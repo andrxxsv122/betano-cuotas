@@ -149,6 +149,7 @@ def main():
     if isinstance(events, dict):
         events = events.get("items") or events.get("events") or []
     now = datetime.now(CHILE)
+    print(f"Eventos de Apify (sin filtrar): {len(events)}")
     events = [e for e in events if not e.get("outright")]
     if not busqueda:
         events = [e for e in events if in_window(e, now, horas)]
