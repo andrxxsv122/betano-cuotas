@@ -1,90 +1,1884 @@
-# Cuotas Betano Chile — 29/11/2026 23:37 (hora Chile)
-Modo: resumen · Partidos: 29
+# Cuotas Betano Chile — 29/11/2026 23:38 (hora Chile)
+Modo: completo · Partidos: 8
+
+## Champions League
+### Liverpool FC - FC Porto · 09/12 17:00
+- **Match Result**: 1 1.5 | X 4.75 | 2 5.8
+- **Over/Under Total Goals**: Over 0.5 1.03 | Under 0.5 13 | Over 1.5 1.16 | Under 1.5 5.3 | Over 2.5 1.5 | Under 2.5 2.62 | Over 3.5 2.22 | Under 3.5 1.67 | Over 4.5 3.65 | Under 4.5 1.29 | Over 5.5 6.4 | Under 5.5 1.12 | Over 6.5 10.75 | Under 6.5 1.04 | Over 7.5 15.5 | Under 7.5 1.015
+- **Double Chance**: Liverpool FC or Draw 1.16 | Liverpool FC or FC Porto 1.19 | FC Porto or Draw 2.65
+- **Both Teams to Score**: Yes 1.62 | No 2.22
+- **First-Half Result**: Liverpool FC 1.95 | Draw 2.57 | FC Porto 5.3
+- **Over/Under First Half Goals**: Over 0.5 1.27 | Under 0.5 3.65 | Over 1.5 2.18 | Under 1.5 1.65 | Over 2.5 4.6 | Under 2.5 1.19 | Over 3.5 9.25 | Under 3.5 1.05 | Over 4.5 14 | Under 4.5 1.01
+- **Liverpool FC - Over/Under Total Goals**: Over 0.5 1.09 | Under 0.5 6.6 | Over 1.5 1.44 | Under 1.5 2.67 | Over 2.5 2.3 | Under 2.5 1.57 | Over 3.5 4.15 | Under 3.5 1.21 | Over 4.5 7.5 | Under 4.5 1.07 | Over 5.5 11.25 | Under 5.5 1.02 | Over 6.5 15 | Under 6.5 1.005
+- **FC Porto - Over/Under Total Goals**: Over 0.5 1.47 | Under 0.5 2.57 | Over 1.5 3.1 | Under 1.5 1.34 | Over 2.5 7.1 | Under 2.5 1.08 | Over 3.5 12 | Under 3.5 1.015
+- **Both Teams to Score or Over 2.5**: Yes 1.32 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 3.25
+- **Draw No Bet**: Liverpool FC 1.21 | FC Porto 4.15
+- **Handicap Match Result**: Liverpool FC -4 0 15 | Draw -4 0 10 | FC Porto +4 0 1.09 | Liverpool FC -3 0 7.7 | Draw -3 0 6.5 | FC Porto +3 0 1.26 | Liverpool FC -2 0 3.95 | Draw -2 0 4.55 | FC Porto +2 0 1.65 | Liverpool FC -1 0 2.25 | Draw -1 0 3.9 | FC Porto +1 0 2.65 | Liverpool FC +1 0 1.16 | Draw +1 0 7.2 | FC Porto -1 0 12.5
+- **Halftime/Full Time**: Liverpool FC / Liverpool FC 2.18 | Liverpool FC / Draw 16.5 | Liverpool FC / FC Porto 50 | Draw / Liverpool FC 4.4 | Draw / Draw 7.5 | Draw / FC Porto 12.5 | FC Porto / Liverpool FC 19 | FC Porto / Draw 17 | FC Porto / FC Porto 9.25
+- **Correct Score**: 1 - 0 9 | 2 - 0 9.25 | 2 - 1 8.75 | 3 - 0 12 | 3 - 1 11.5 | 3 - 2 21 | 4 - 0 21 | 4 - 1 19.5 | 4 - 2 35 | 4 - 3 100 | 5 - 0 45 | 5 - 1 40 | 5 - 2 75 | 5 - 3 200 | 5 - 4 700 | 6 - 0 110 | 6 - 1 110 | 6 - 2 200 | 6 - 3 500 | 7 - 0 300 | 7 - 1 300 | 7 - 2 600 | 8 - 0 1000 | 8 - 1 1000 | 0 - 0 13 | 1 - 1 9.75 | 2 - 2 16 | 3 - 3 55 | 4 - 4 350 | 0 - 1 18.5 | 0 - 2 40 | 1 - 2 18.5 | 0 - 3 120 | 1 - 3 50 | 2 - 3 45 | 0 - 4 400 | 1 - 4 175 | 2 - 4 150 | 3 - 4 200 | 1 - 5 800 | 2 - 5 700 | 3 - 5 900
+- **Next Team to Score (Goal 1)**: Liverpool FC 1.45 | No Score 13 | FC Porto 2.9
+- **Over/Under First Half Goals Liverpool FC**: Over 0.5 1.52 | Under 0.5 2.45 | Over 1.5 3.3 | Under 1.5 1.31 | Over 2.5 7.6 | Under 2.5 1.07 | Over 3.5 12.5 | Under 3.5 1.01
+- **Over/Under First Half Goals FC Porto**: Over 0.5 2.47 | Under 0.5 1.5 | Over 1.5 7.6 | Under 1.5 1.06 | Over 2.5 13.5 | Under 2.5 1.006
+- **Over/Under Second Half Goals**: Over 0.5 1.15 | Under 0.5 5.2 | Over 1.5 1.7 | Under 1.5 2.12 | Over 2.5 3.05 | Under 2.5 1.37
+- **Goals**: 0-2 2.62 | 0-3 1.67 | 0-4 1.29 | 1-2 2.52 | 1-3 1.65 | 1-4 1.3 | 1-5 1.15 | 2-4 1.5 | 2-5 1.3 | 2-6 1.21 | 3-4 2.07 | 3-5 1.67 | 3-6 1.53 | 5-6 3.85
+- **Goals (extra)**: 0-1 5.3 | 2-3 2.18 | 4-6 2.4 | 7+ 7+ 10.75
+- **Method of Goal Score (Goal 1)**: Shot 1.42 | Header 5.5 | Penalty 6.7 | Own Goal 29 | Free Kick 14.5 | No Score 13
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.88
+- **First Team to Score 2 Goals**: Liverpool FC 2 1.6 | Neither 2 3.55 | FC Porto 2 4.85 | Liverpool FC 3 2.35 | Neither 3 1.7 | FC Porto 3 10.75
+- **Liverpool FC Goals**: 0 0 6.6 | 0 0 2.57 | 1 0 3.75 | 1 0 2.45 | 2 0 3.3 | 2 0 4.35 | 3 0 4.25 | 3 0 11.25 | 4+ 4+ 4.15 | 4+ 4+ 12
+- **Halftime Double Chance**: Liverpool FC or Draw 1.17 | Liverpool FC or FC Porto 1.45 | FC Porto or Draw 1.83
+- **Handicap First Half**: Liverpool FC -2 0 13 | Draw -2 0 5.9 | FC Porto +2 0 1.2 | Liverpool FC -1 0 4.7 | Draw -1 0 3.15 | FC Porto +1 0 1.83 | Liverpool FC +1 0 1.17 | Draw +1 0 5.8 | FC Porto -1 0 19.5
+- **Win Either Half**: Liverpool FC 1.26 | FC Porto 2.7
+- **Half- or Full-Time Result**: Liverpool FC 1.35 | Draw 2 | FC Porto 3.4
+- **Halftime/Full Time - Double Chance**: Liverpool FC or Draw / Liverpool FC or Draw 1.29 | Liverpool FC or Draw / Liverpool FC or FC Porto 1.42 | Liverpool FC or Draw / FC Porto or Draw 4 | Liverpool FC or FC Porto / Liverpool FC or Draw 1.75 | Liverpool FC or FC Porto / Liverpool FC or FC Porto 1.72 | Liverpool FC or FC Porto / FC Porto or Draw 4.8 | FC Porto or Draw / Liverpool FC or Draw 2.45 | FC Porto or Draw / Liverpool FC or FC Porto 2.5 | FC Porto or Draw / FC Porto or Draw 3.1
+- **Next Team to Score First Half (Goal 1)**: Liverpool FC 1.8 | No Score 3.65 | FC Porto 3.7
+- **Both Teams to Score in First Half**: Yes 3.6 | No 1.26
+- **Correct Score in the First Half**: 1 - 0 3.65 | 2 - 0 6.8 | 2 - 1 13.5 | 3 - 0 18.5 | 3 - 1 37 | 3 - 2 150 | 4 - 0 65 | 4 - 1 120 | 5 - 0 300 | 0 - 0 3.65 | 1 - 1 7.2 | 2 - 2 50 | 0 - 1 7.4 | 0 - 2 28 | 1 - 2 27 | 0 - 3 150 | 1 - 3 150 | 2 - 3 250
+- **Halftime Draw No Bet**: Liverpool FC 1.29 | FC Porto 3.3
+- **Goal Scored in both Halves**: Yes 1.47 | No 2.55
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 10.25 | Yes and No 5.3 | No and Yes 3.5 | No and No 1.82
+- **Half With Most Goals**: First Half 2.95 | Second Half 1.91 | Tie 3.75
+- **Liverpool FC to Win Both Halves**: Yes 3.2 | No 1.28
+- **FC Porto to Win Both Halves**: Yes 9.25 | No 1.015
+- **Second-Half Result**: Liverpool FC 1.75 | Draw 3.05 | FC Porto 4.9
+- **Second-Half Double Chance**: Liverpool FC or Draw 1.17 | Liverpool FC or FC Porto 1.35 | FC Porto or Draw 1.93
+- **Both Teams to Score in Second Half**: Yes 2.7 | No 1.42
+- **First Half Liverpool FC Exact Total Goals**: 0 2.45 | 1 2.37 | 2+ 2+ 3.3
+- **First Half FC Porto Exact Total Goals**: 0 1.5 | 1 2.82 | 2+ 2+ 7.6
+- **Second Half - Over/Under Total Goals Liverpool FC**: Over 0.5 1.33 | Under 0.5 3.15 | Over 1.5 2.45 | Under 1.5 1.52 | Over 2.5 5.3 | Under 2.5 1.14 | Over 3.5 10 | Under 3.5 1.03 | Over 4.5 13.5 | Under 4.5 1.006
+- **Second Half - Over/Under Total Goals FC Porto**: Over 0.5 2.05 | Under 0.5 1.72 | Over 1.5 5.8 | Under 1.5 1.11 | Over 2.5 11.75 | Under 2.5 1.015
+- **First Half Total Goals**: 0 3.65 | 1 2.67 | 2 3.55 | 3 6.9 | 4+ 4+ 9.25
+- **Total Goals Range First Half**: 0-1 1.65 | 0-2 1.19 | 1-2 1.55 | 2-3 2.25
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 1.5 2.4 | Liverpool FC / Liverpool FC and Under 1.5 21 | Liverpool FC / Draw and Over 1.5 17.5 | Draw / Liverpool FC and Over 1.5 5.8 | Draw / Liverpool FC and Under 1.5 16 | Draw / Draw and Over 1.5 11.25 | Draw / Draw and Under 1.5 13 | Draw / FC Porto and Over 1.5 19.5 | Draw / FC Porto and Under 1.5 35 | FC Porto / Draw and Over 1.5 18 | FC Porto / FC Porto and Over 1.5 11.75 | FC Porto / FC Porto and Under 1.5 45
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 2.5 2.85 | Liverpool FC / Liverpool FC and Under 2.5 8.5 | Liverpool FC / Draw and Over 2.5 35 | Liverpool FC / Draw and Under 2.5 35 | Draw / Liverpool FC and Over 2.5 7.3 | Draw / Liverpool FC and Under 2.5 10.75 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 10.25 | Draw / FC Porto and Over 2.5 23 | Draw / FC Porto and Under 2.5 28 | FC Porto / Draw and Over 2.5 35 | FC Porto / Draw and Under 2.5 35 | FC Porto / FC Porto and Over 2.5 14.5 | FC Porto / FC Porto and Under 2.5 27
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 3.5 4.05 | Liverpool FC / Liverpool FC and Under 3.5 4.4 | Liverpool FC / Draw and Over 3.5 35 | Liverpool FC / Draw and Under 3.5 35 | Draw / Liverpool FC and Over 3.5 13 | Draw / Liverpool FC and Under 3.5 6.7 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 10.25 | Draw / FC Porto and Over 3.5 50 | Draw / FC Porto and Under 3.5 17.5 | FC Porto / Draw and Over 3.5 35 | FC Porto / Draw and Under 3.5 35 | FC Porto / FC Porto and Over 3.5 26 | FC Porto / FC Porto and Under 3.5 15
+- **Match Result with Over/Under (1.5)**: Liverpool FC and Over 1.5 1.65 | Liverpool FC and Under 1.5 9 | FC Porto and Over 1.5 6.4 | FC Porto and Under 1.5 18.5 | Draw and Over 1.5 5.1 | Draw and Under 1.5 13
+- **Match Result with Over/Under (2.5)**: Liverpool FC and Over 2.5 1.95 | Liverpool FC and Under 2.5 4.75 | FC Porto and Over 2.5 7.7 | FC Porto and Under 2.5 13.5 | Draw and Over 2.5 10.75 | Draw and Under 2.5 6.4
+- **Match Result with Over/Under (3.5)**: Liverpool FC and Over 3.5 2.9 | Liverpool FC and Under 3.5 2.6 | FC Porto and Over 3.5 14.5 | FC Porto and Under 3.5 7.5 | Draw and Over 3.5 11 | Draw and Under 3.5 6.4
+- **Match Result with Over/Under (4.5)**: Liverpool FC and Over 4.5 4.35 | Liverpool FC and Under 4.5 2 | FC Porto and Over 4.5 20 | FC Porto and Under 4.5 6.4 | Draw and Over 4.5 37 | Draw and Under 4.5 4.65
+- **Match Result with Over/Under (5.5)**: Liverpool FC and Over 5.5 8 | Liverpool FC and Under 5.5 1.67 | FC Porto and Over 5.5 50 | FC Porto and Under 5.5 5.4 | Draw and Over 5.5 37 | Draw and Under 5.5 4.65
+- **Double Chance with Over/Under (1.5)**: Liverpool FC or FC Porto and Over 1.5 1.4 | Liverpool FC or FC Porto and Under 1.5 6.8 | Liverpool FC or Draw and Over 1.5 1.33 | Liverpool FC or Draw and Under 1.5 6.8 | FC Porto or Draw and Over 1.5 3.15 | FC Porto or Draw and Under 1.5 10.5
+- **Double Chance with Over/Under (2.5)**: Liverpool FC or FC Porto and Over 2.5 1.65 | Liverpool FC or FC Porto and Under 2.5 3.85 | Liverpool FC or Draw and Over 2.5 1.75 | Liverpool FC or Draw and Under 2.5 3.05 | FC Porto or Draw and Over 2.5 5.1 | FC Porto or Draw and Under 2.5 4.85
+- **Double Chance with Over/Under (3.5)**: Liverpool FC or FC Porto and Over 3.5 2.6 | Liverpool FC or FC Porto and Under 3.5 2.07 | Liverpool FC or Draw and Over 3.5 2.47 | Liverpool FC or Draw and Under 3.5 2 | FC Porto or Draw and Over 3.5 7.1 | FC Porto or Draw and Under 3.5 3.85
+- **Double Chance with Over/Under (4.5)**: Liverpool FC or FC Porto and Over 4.5 3.9 | Liverpool FC or FC Porto and Under 4.5 1.65 | Liverpool FC or Draw and Over 4.5 4.2 | Liverpool FC or Draw and Under 4.5 1.5 | FC Porto or Draw and Over 4.5 15 | FC Porto or Draw and Under 4.5 3
+- **Double Chance with Over/Under (5.5)**: Liverpool FC or FC Porto and Over 5.5 7.5 | Liverpool FC or FC Porto and Under 5.5 1.37 | Liverpool FC or Draw and Over 5.5 7.3 | Liverpool FC or Draw and Under 5.5 1.31 | FC Porto or Draw and Over 5.5 24 | FC Porto or Draw and Under 5.5 2.75
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.87 | No and Over 2.5 5.6 | Yes and Under 2.5 9.75 | No and Under 2.5 3.3
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.55 | No and Over 3.5 11.25 | Yes and Under 3.5 3.75 | No and Under 3.5 2.62
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 4 | No and Over 4.5 25 | Yes and Under 4.5 2.42 | No and Under 4.5 2.35
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 7 | No and Over 5.5 60 | Yes and Under 5.5 1.91 | No and Under 5.5 2.22
+- **Match Result / Both Teams to Score**: Liverpool FC / Yes 2.65 | Liverpool FC / No 2.82 | Draw / Yes 5.1 | Draw / No 13 | FC Porto / Yes 8.25 | FC Porto / No 11.75
+- **Double Chance / Both Teams to Score**: Liverpool FC or FC Porto and Yes 2.18 | Liverpool FC or FC Porto and No 2.47 | Liverpool FC or Draw and Yes 1.91 | Liverpool FC or Draw and No 2.65 | FC Porto or Draw and Yes 3.6 | FC Porto or Draw and No 8
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.27 | Under 27:59 minutes 1.67 | No Score 13
+- **Liverpool FC to Score in Both Halves**: Yes 2.05 | No 1.72
+- **FC Porto to Score in Both Halves**: Yes 4.7 | No 1.17
+- **Winning Margin**: Liverpool FC to win by exactly 1 goal 3.9 | Liverpool FC to win by exactly 2 goals 4.55 | Liverpool FC to win by 3 or more goals 3.95 | Draw 4.75 | FC Porto to win by exactly 1 goal 7.2 | FC Porto to win by exactly 2 goals 12 | FC Porto to win by 3 or more goals 26
+- **Run of Play**: Liverpool FC to score first and win 1.72 | Liverpool FC to score first and draw 9.75 | Liverpool FC to score first and lose 23 | FC Porto to score first and win 6.4 | FC Porto to score first and draw 9.75 | FC Porto to score first and lose 8.25 | No Score 13
+- **Liverpool FC Wins From Behind**: Yes 6.1 | No 1.09
+- **FC Porto Wins From Behind**: Yes 9.75 | No 1.02
+- **Match Result or Both Teams to Score**: Liverpool FC or GG 1.08 | Liverpool FC or NG 1.25 | Draw or GG 1.44 | Draw or NG 1.53 | FC Porto or GG 1.39 | FC Porto or NG 1.67
+- **Match Result or Over/Under Total Goals 2.5**: Liverpool FC or Over 2.5 1.16 | Liverpool FC or Under 2.5 1.15 | Draw or Over 2.5 1.22 | Draw or Under 2.5 1.93 | FC Porto or Over 2.5 1.31 | FC Porto or Under 2.5 1.82
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.6 | (0-1) (0-2) or (0-3) 13 | (4-0) (5-0) or (6-0) 12.5 | (0-4) (0-5) or (0-6) 300 | (2-1) (3-1) or (4-1) 4.05 | (1-2) (1-3) or (1-4) 12.5 | (3-2) (4-2) (4-3) or (5-1) 9 | (2-3) (2-4) (3-4) or (1-5) 27 | Liverpool FC to win by any other score 21 | FC Porto to win by any other score 200 | Score Draw 5.1 | No Score 13
+- **Anytime Correct Score**: 1 - 0 1.45 | 2 - 0 2.25 | 2 - 1 2.92 | 3 - 0 3.95 | 3 - 1 4.6 | 3 - 2 9 | 4 - 0 8 | 4 - 1 8.75 | 4 - 2 16.5 | 4 - 3 45 | 5 - 0 18.5 | 5 - 1 19 | 5 - 2 37 | 5 - 3 110 | 6 - 0 50 | 6 - 1 50 | 6 - 2 100 | 6 - 3 300 | 7 - 0 175 | 7 - 1 175 | 7 - 2 350 | 1 - 1 2.37 | 2 - 2 6.2 | 3 - 3 26 | 4 - 4 200 | 0 - 1 2.9 | 0 - 2 9 | 1 - 2 5.8 | 0 - 3 32 | 1 - 3 18.5 | 2 - 3 18.5 | 0 - 4 150 | 1 - 4 80 | 2 - 4 75 | 3 - 4 100
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 13 | 0 - 0 / 1 - 0 16 | 1 - 0 / 2 - 0 16.5 | 1 - 0 / 1 - 0 21 | 0 - 0 / 2 - 0 24 | 1 - 0 / 3 - 0 25 | 0 - 0 / 1 - 1 26 | 1 - 0 / 2 - 1 26 | 0 - 1 / 1 - 1 32 | 1 - 0 / 1 - 1 32 | 1 - 1 / 2 - 1 32 | 2 - 0 / 3 - 0 32 | 0 - 0 / 0 - 1 35 | 0 - 0 / 2 - 1 37 | 1 - 0 / 3 - 1 40 | 1 - 1 / 1 - 1 40 | 2 - 0 / 2 - 0 40 | 0 - 1 / 0 - 1 45 | 2 - 0 / 4 - 0 45 | 0 - 1 / 2 - 1 50 | 1 - 1 / 2 - 2 50 | 1 - 1 / 3 - 1 50 | 2 - 0 / 3 - 1 50 | 0 - 0 / 3 - 0 55 | 0 - 1 / 1 - 2 55 | 1 - 0 / 4 - 0 55 | 2 - 0 / 2 - 1 60 | 2 - 1 / 3 - 1 65 | 0 - 1 / 0 - 2 70 | 1 - 1 / 1 - 2 70 | 1 - 0 / 2 - 2 75 | 1 - 1 / 3 - 2 75 | 2 - 0 / 4 - 1 75 | 0 - 0 / 1 - 2 80 | 0 - 0 / 3 - 1 80 | 0 - 1 / 2 - 2 80 | 2 - 1 / 2 - 1 80 | 1 - 0 / 4 - 1 90 | 2 - 1 / 4 - 1 90 | 3 - 0 / 4 - 0 90 | 0 - 0 / 0 - 2 100 | 1 - 0 / 1 - 2 100 | 2 - 0 / 5 - 0 100 | 2 - 1 / 3 - 2 100 | 0 - 0 / 2 - 2 110 | 0 - 1 / 3 - 1 110 | 1 - 1 / 4 - 1 110 | 3 - 0 / 3 - 0 110 | 0 - 2 / 1 - 2 120 | 1 - 0 / 3 - 2 120 | 1 - 2 / 2 - 2 120 | 2 - 1 / 2 - 2 120 | 3 - 0 / 5 - 0 120 | 0 - 0 / 4 - 0 150 | 1 - 0 / 5 - 0 150 | 1 - 1 / 2 - 3 150 | 2 - 0 / 3 - 2 150 | 2 - 0 / 5 - 1 150 | 2 - 1 / 4 - 2 150 | 3 - 0 / 4 - 1 150 | 0 - 1 / 1 - 3 175 | 0 - 1 / 3 - 2 175 | 0 - 2 / 0 - 2 175 | 0 - 2 / 2 - 2 175 | 1 - 1 / 4 - 2 175 | 1 - 2 / 1 - 2 175 | 1 - 2 / 3 - 2 175 | 2 - 0 / 2 - 2 175 | 3 - 0 / 3 - 1 175 | 3 - 1 / 4 - 1 175 | 0 - 1 / 0 - 3 200 | 0 - 2 / 1 - 3 200 | 1 - 1 / 1 - 3 200 | 1 - 2 / 2 - 3 200 | 2 - 0 / 4 - 2 200 | 2 - 1 / 5 - 1 200 | 3 - 0 / 5 - 1 200 | 3 - 1 / 3 - 1 200 | 0 - 0 / 3 - 2 250 | 0 - 0 / 4 - 1 250 | 0 - 1 / 2 - 3 250 | 1 - 0 / 4 - 2 250 | 1 - 0 / 5 - 1 250 | 1 - 1 / 3 - 3 250 | 1 - 2 / 1 - 3 250 | 2 - 2 / 3 - 2 250 | 3 - 1 / 5 - 1 250 | 0 - 1 / 4 - 1 300 | 0 - 2 / 0 - 3 300 | 0 - 2 / 2 - 3 300 | 1 - 1 / 5 - 1 300 | 1 - 2 / 3 - 3 300 | 2 - 0 / 6 - 0 300 | 2 - 1 / 3 - 3 300 | 2 - 2 / 2 - 2 300 | 3 - 0 / 6 - 0 300 | 3 - 1 / 4 - 2 300 | 4 - 0 / 5 - 0 300 | 0 - 0 / 1 - 3 350 | 1 - 0 / 2 - 3 350 | 2 - 1 / 5 - 2 350 | 2 - 2 / 3 - 3 350 | 2 - 2 / 4 - 2 350 | 3 - 1 / 3 - 2 350 | 0 - 2 / 3 - 2 400 | 1 - 2 / 4 - 2 400 | 2 - 1 / 2 - 3 400 | 3 - 0 / 4 - 2 400 | 4 - 0 / 4 - 0 400 | 3 - 1 / 5 - 2 400 | 0 - 0 / 0 - 3 450 | 1 - 0 / 1 - 3 450 | 2 - 1 / 4 - 3 450 | 2 - 0 / 6 - 1 450 | 3 - 0 / 6 - 1 450 | 4 - 0 / 6 - 0 450 | 0 - 0 / 2 - 3 500 | 1 - 0 / 3 - 3 500 | 2 - 2 / 2 - 3 500 | 0 - 1 / 3 - 3 500 | 0 - 1 / 4 - 2 500 | 1 - 1 / 4 - 3 500 | 1 - 1 / 5 - 2 500 | 2 - 0 / 5 - 2 500 | 3 - 0 / 3 - 2 500 | 4 - 0 / 5 - 1 500 | 0 - 0 / 5 - 0 500 | 1 - 0 / 6 - 0 500
+- **Asian Handicap (Current Score 0 - 0)**: Liverpool FC -1.5 2.27 | FC Porto +1.5 1.67 | Liverpool FC -1.0 1.78 | FC Porto +1.0 2.1 | Liverpool FC -0.5 1.5 | FC Porto +0.5 2.67
+- **Asian (Over/Under) Goals**: Over 2.5 1.5 | Under 2.5 2.65 | Over 3.0 1.78 | Under 3.0 2.1 | Over 3.5 2.22 | Under 3.5 1.7 | Over 4.0 3.15 | Under 4.0 1.39
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Liverpool FC -1.0 3.4 | FC Porto +1.0 1.33 | Liverpool FC -0.5 1.98 | FC Porto +0.5 1.83 | Liverpool FC 0.0 1.31 | FC Porto 0.0 3.5
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.5 | Under 1.0 2.6 | Over 1.5 2.22 | Under 1.5 1.67
+- **First Goal Before 24:00**: Goal Before Minute 24 1.85 | No Goal Before Minute 24 1.88
+- **Goal Scored After Minute 77:00**: Goal After Minute 77 1.88 | No Goal After Minute 77 1.87
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 3.55 | No Goal Before Minute 10:00 10:00 1.27 | Goal Before Minute 20:00 20:00 2.12 | No Goal Before Minute 20:00 20:00 1.67 | Goal Before Minute 30:00 30:00 1.6 | No Goal Before Minute 30:00 30:00 2.25 | Goal Before Minute 40:00 40:00 1.36 | No Goal Before Minute 40:00 40:00 3 | Goal Before Minute 50:00 50:00 1.21 | No Goal Before Minute 50:00 50:00 4.05 | Goal Before Minute 60:00 60:00 1.13 | No Goal Before Minute 60:00 60:00 5.3 | Goal Before Minute 70:00 70:00 1.08 | No Goal Before Minute 70:00 70:00 6.8 | Goal Before Minute 80:00 80:00 1.05 | No Goal Before Minute 80:00 80:00 8.25
+- **Liverpool FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.6 | No Goal Before Minute 10 10:00 1.17 | Goal Before Minute 20 20:00 2.72 | No Goal Before Minute 20 20:00 1.42 | Goal Before Minute 30 30:00 2.02 | No Goal Before Minute 30 30:00 1.75 | Goal Before Minute 40 40:00 1.65 | No Goal Before Minute 40 40:00 2.15 | Goal Before Minute 50 50:00 1.42 | No Goal Before Minute 50 50:00 2.7 | Goal Before Minute 60 60:00 1.3 | No Goal Before Minute 60 60:00 3.35 | Goal Before Minute 70 70:00 1.21 | No Goal Before Minute 70 70:00 4.15 | Goal Before Minute 80 80:00 1.15 | No Goal Before Minute 80 80:00 5.1
+- **FC Porto Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.4 | No Goal Before Minute 10 10:00 1.07 | Goal Before Minute 20 20:00 4.7 | No Goal Before Minute 20 20:00 1.17 | Goal Before Minute 30 30:00 3.45 | No Goal Before Minute 30 30:00 1.28 | Goal Before Minute 40 40:00 2.75 | No Goal Before Minute 40 40:00 1.42 | Goal Before Minute 50 50:00 2.3 | No Goal Before Minute 50 50:00 1.57 | Goal Before Minute 60 60:00 2 | No Goal Before Minute 60 60:00 1.75 | Goal Before Minute 70 70:00 1.78 | No Goal Before Minute 70 70:00 1.98 | Goal Before Minute 80 80:00 1.62 | No Goal Before Minute 80 80:00 2.2
+- **Result By Minute 00:00 - 09:59**: Liverpool FC 5.5 | Draw 1.25 | FC Porto 11.5
+- **Result By Minute 00:00 - 19:59**: Liverpool FC 3.3 | Draw 1.57 | FC Porto 7.5
+- **Result By Minute 00:00 - 29:59**: Liverpool FC 2.52 | Draw 1.95 | FC Porto 6.2
+- **Result By Minute 00:00 - 39:59**: Liverpool FC 2.15 | Draw 2.35 | FC Porto 5.6
+- **Result By Minute 00:00 - 49:59**: Liverpool FC 1.91 | Draw 2.8 | FC Porto 5.4
+- **Result By Minute 00:00 - 59:59**: Liverpool FC 1.75 | Draw 3.2 | FC Porto 5.3
+- **Result By Minute 00:00 - 69:59**: Liverpool FC 1.65 | Draw 3.6 | FC Porto 5.3
+- **Result By Minute 00:00 - 79:59**: Liverpool FC 1.57 | Draw 4 | FC Porto 5.4
+- **Result per Minute Range (00:00 - 14:59)**: Liverpool FC 3.95 | Draw 1.42 | FC Porto 8.75
+- **Result per Minute Range (15:00 - 29:59)**: Liverpool FC 3.65 | Draw 1.47 | FC Porto 8.5
+- **Result per Minute Range (30:00 - 45:00)**: Liverpool FC 3.35 | Draw 1.57 | FC Porto 7.6
+- **Result per Minute Range (45:00 - 59:59)**: Liverpool FC 3.4 | Draw 1.55 | FC Porto 7.7
+- **Result per Minute Range (60:00 - 74:59)**: Liverpool FC 3.25 | Draw 1.6 | FC Porto 7.4
+- **Result per Minute Range (75:00 - 90:00)**: Liverpool FC 2.75 | Draw 1.8 | FC Porto 6.6
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.6 | Under 0.5 1.45
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.4 | Under 0.5 1.53
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.15 | Under 0.5 1.65
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.22 | Under 0.5 1.62
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.1 | Under 0.5 1.67
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.55 | 10:00 - 19:59 4.45 | 20:00 - 29:59 5.7 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9.25 | 50:00 - 59:59 13.5 | 60:00 - 69:59 18.5 | 70:00 - 79:59 26 | 80:00 - 90+ 28 | No Score 13
+- **Time of Next Goal Liverpool FC (Goal 1)**: 00:00 - 09:59 4.6 | 10:00 - 19:59 5.6 | 20:00 - 29:59 6.5 | 30:00 - 39:59 7.7 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 14 | 70:00 - 79:59 17.5 | 80:00 - 90+ 17 | No Score 6.6
+- **Time of Next Goal FC Porto (Goal 1)**: 00:00 - 09:59 7.4 | 10:00 - 19:59 10 | 20:00 - 29:59 10.5 | 30:00 - 39:59 11 | 40:00 - 49:59 10.75 | 50:00 - 59:59 12.5 | 60:00 - 69:59 13.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.57
+- **Exact Total Goals**: 0 13 | 1 7 | 2 4.35 | 3 4 | 4 4.7 | 5 6.9 | 6 11.75 | 7+ 7+ 10.75
+- **Win Rest of Match [0 - 0]**: Liverpool FC 1.5 | Draw 4.75 | FC Porto 5.8
+- **Second-Half Draw No Bet**: Liverpool FC 1.28 | FC Porto 3.5
+- **Over 1.5 Goals Scored in Both Halves**: Yes 3.55 | No 1.27
+- **Under 1.5 Goals Scored in Both Halves**: Yes 3.4 | No 1.29
+
+### Champions League 2026/27 - League Phase · 31/05 17:00
+- **Winner - League Phase**: Real Madrid 1.62 | Paris Saint-Germain 3.75 | FC Barcelona 9 | Liverpool FC 21 | Arsenal FC 24 | Como 1907 75 | Manchester City 600 | Real Betis Balompie 600 | Borussia Dortmund 2000 | Inter Milan 5000 | Sporting CP 5000
+- **Top 8 Finish**: Real Madrid 1.001 | Paris Saint-Germain 1.02 | FC Barcelona 1.08 | Liverpool FC 1.12 | Arsenal FC 1.13 | Como 1907 1.72 | Manchester City 1.75 | FC Bayern Munchen 2.02 | Borussia Dortmund 2.1 | Inter Milan 2.5 | Real Betis Balompie 2.7 | Aston Villa 3.75 | Atletico Madrid 4.75 | Club Brugge KV 5.8 | Sporting CP 7.9 | Galatasaray SK 9.25 | Manchester United 9.25 | VfB Stuttgart 10 | Fenerbahce SK 19 | FC Porto 24 | FK Bodo/Glimt 32 | RB Leipzig 40 | Villarreal CF 45 | AS Roma 50 | Linzer ASK 350
+- **To Finish Outside the Top 8**: Linzer ASK 1.001 | AS Roma 1.005 | RB Leipzig 1.007 | Villarreal CF 1.007 | FK Bodo/Glimt 1.01 | FC Porto 1.015 | Fenerbahce SK 1.025 | VfB Stuttgart 1.05 | Galatasaray SK 1.06 | Manchester United 1.06 | Sporting CP 1.07 | Club Brugge KV 1.11 | Atletico Madrid 1.15 | Aston Villa 1.21 | Real Betis Balompie 1.35 | Inter Milan 1.4 | Borussia Dortmund 1.57 | FC Bayern Munchen 1.6 | Manchester City 1.83 | Como 1907 1.85 | Arsenal FC 5.1 | Liverpool FC 5.7 | FC Barcelona 7.3 | Paris Saint-Germain 22 | Real Madrid 250
+- **Top 24 Finish**: Borussia Dortmund 1.001 | Manchester City 1.001 | FC Bayern Munchen 1.003 | Inter Milan 1.004 | Aston Villa 1.015 | Sporting CP 1.015 | Atletico Madrid 1.05 | Club Brugge KV 1.06 | Galatasaray SK 1.07 | VfB Stuttgart 1.12 | Manchester United 1.14 | FC Porto 1.18 | AS Roma 1.25 | Fenerbahce SK 1.25 | Villarreal CF 1.29 | RB Leipzig 1.36 | SSC Napoli 1.37 | FK Bodo/Glimt 1.57 | PSV Eindhoven 2.5 | Linzer ASK 2.75 | Lille OSC 2.87 | Viking FK 4.05 | FC Shakhtar Donetsk 4.8 | Feyenoord Rotterdam 5.7 | AEK Athens 11 | RC Lens 15 | FC Sabah 100 | SK Slavia Praha 100 | SK Slovan Bratislava 400
+- **To Finish Outside the Top 24**: FC Sabah 1.001 | SK Slavia Praha 1.001 | SK Slovan Bratislava 1.001 | RC Lens 1.03 | AEK Athens 1.05 | Feyenoord Rotterdam 1.12 | FC Shakhtar Donetsk 1.15 | Viking FK 1.19 | Lille OSC 1.32 | Linzer ASK 1.35 | PSV Eindhoven 1.4 | FK Bodo/Glimt 2.07 | SSC Napoli 2.65 | RB Leipzig 2.67 | Villarreal CF 3.05 | AS Roma 3.35 | Fenerbahce SK 3.4 | FC Porto 4.2 | Manchester United 5.1 | VfB Stuttgart 5.6 | Galatasaray SK 8.25 | Club Brugge KV 9.5 | Atletico Madrid 11.25 | Aston Villa 25 | Sporting CP 25 | Inter Milan 55 | FC Bayern Munchen 65 | Borussia Dortmund 110 | Manchester City 300
+- **To Finish 9-24**: Sporting CP 1.1 | Galatasaray SK 1.14 | Club Brugge KV 1.19 | VfB Stuttgart 1.19 | FC Porto 1.21 | Atletico Madrid 1.22 | Manchester United 1.22 | Aston Villa 1.24 | AS Roma 1.26 | Fenerbahce SK 1.29 | Villarreal CF 1.31 | Real Betis Balompie 1.35 | SSC Napoli 1.37 | RB Leipzig 1.38 | Inter Milan 1.42 | Borussia Dortmund 1.57 | FC Bayern Munchen 1.6 | FK Bodo/Glimt 1.6 | Manchester City 1.83 | Como 1907 1.85 | PSV Eindhoven 2.5 | Linzer ASK 2.75 | Lille OSC 2.87 | Viking FK 4.05 | FC Shakhtar Donetsk 4.8 | Arsenal FC 5.1 | Feyenoord Rotterdam 5.7 | Liverpool FC 5.7 | FC Barcelona 7.3 | AEK Athens 11 | RC Lens 15 | Paris Saint-Germain 22 | FC Sabah 100 | SK Slavia Praha 100 | Real Madrid 250 | SK Slovan Bratislava 400
+- **To Finish Outside 9-24**: FC Sabah 1.001 | Real Madrid 1.001 | SK Slavia Praha 1.001 | SK Slovan Bratislava 1.001 | Paris Saint-Germain 1.02 | RC Lens 1.03 | AEK Athens 1.05 | FC Barcelona 1.08 | Feyenoord Rotterdam 1.12 | Liverpool FC 1.12 | Arsenal FC 1.13 | FC Shakhtar Donetsk 1.15 | Viking FK 1.19 | Lille OSC 1.32 | Linzer ASK 1.35 | PSV Eindhoven 1.4 | Como 1907 1.72 | Manchester City 1.75 | FC Bayern Munchen 2.02 | FK Bodo/Glimt 2.02 | Borussia Dortmund 2.07 | Inter Milan 2.45 | RB Leipzig 2.6 | SSC Napoli 2.65 | Real Betis Balompie 2.7 | Villarreal CF 2.95 | Fenerbahce SK 3.05 | AS Roma 3.25 | Aston Villa 3.45 | Atletico Madrid 3.65 | Manchester United 3.65 | FC Porto 3.8 | VfB Stuttgart 3.95 | Club Brugge KV 4 | Galatasaray SK 4.9 | Sporting CP 6.6
+- **Finish Bottom**: SK Slovan Bratislava 1.33 | SK Slavia Praha 3.85 | FC Sabah 11.5 | RC Lens 26 | AEK Athens 55 | Feyenoord Rotterdam 80 | FC Shakhtar Donetsk 250 | Viking FK 250 | Lille OSC 300 | PSV Eindhoven 350 | SSC Napoli 450
+- **Group Total Goals Scored (Over/Under)**: Over 517.5 1.78 | Under 517.5 1.95 | Over 518.5 1.88 | Under 518.5 1.85 | Over 519.5 2 | Under 519.5 1.75
+- **SK Slovan Bratislava - Total Points (Over/Under)**: Over 0.5 1.33 | Under 0.5 3.25
+- **SK Slovan Bratislava - Total Points (Over/Under)**: Over 1.5 1.98 | Under 1.5 1.78
+- **SK Slavia Praha - Total Points (Over/Under)**: Over 1.5 1.25 | Under 1.5 3.9
+- **SK Slovan Bratislava - Total Points (Over/Under)**: Over 2.5 2.35 | Under 2.5 1.55
+- **SK Slavia Praha - Total Points (Over/Under)**: Over 2.5 1.72 | Under 2.5 2.05
+- **FC Sabah - Total Points (Over/Under)**: Over 3.5 1.75 | Under 3.5 2.02
+- **SK Slavia Praha - Total Points (Over/Under)**: Over 3.5 1.93 | Under 3.5 1.8
+- **FC Sabah - Total Points (Over/Under)**: Over 4.5 3.1 | Under 4.5 1.36
+- **AEK Athens - Total Points (Over/Under)**: Over 4.5 1.4 | Under 4.5 2.85
+- **RC Lens - Total Points (Over/Under)**: Over 4.5 1.37 | Under 4.5 3
+- **FC Sabah - Total Points (Over/Under)**: Over 5.5 3.5 | Under 5.5 1.3
+- **Viking FK - Total Points (Over/Under)**: Over 5.5 1.37 | Under 5.5 3
+- **AEK Athens - Total Points (Over/Under)**: Over 5.5 1.57 | Under 5.5 2.35
+- **RC Lens - Total Points (Over/Under)**: Over 5.5 1.52 | Under 5.5 2.47
+- **FC Shakhtar Donetsk - Total Points (Over/Under)**: Over 5.5 1.31 | Under 5.5 3.4
+- **FC Shakhtar Donetsk - Total Points (Over/Under)**: Over 6.5 1.42 | Under 6.5 2.77
+- **Viking FK - Total Points (Over/Under)**: Over 6.5 1.52 | Under 6.5 2.45
+- **AEK Athens - Total Points (Over/Under)**: Over 6.5 2.45 | Under 6.5 1.52
+- **RC Lens - Total Points (Over/Under)**: Over 6.5 2.4 | Under 6.5 1.53
+- **Feyenoord Rotterdam - Total Points (Over/Under)**: Over 6.5 1.75 | Under 6.5 2.02
+- **FC Shakhtar Donetsk - Total Points (Over/Under)**: Over 7.5 2.5 | Under 7.5 1.5
+- **Viking FK - Total Points (Over/Under)**: Over 7.5 2.3 | Under 7.5 1.57
+- **Linzer ASK - Total Points (Over/Under)**: Over 7.5 1.7 | Under 7.5 2.07
+- **Feyenoord Rotterdam - Total Points (Over/Under)**: Over 7.5 2.7 | Under 7.5 1.44
+- **Lille OSC - Total Points (Over/Under)**: Over 7.5 1.65 | Under 7.5 2.18
+- **PSV Eindhoven - Total Points (Over/Under)**: Over 7.5 1.52 | Under 7.5 2.47
+- **Feyenoord Rotterdam - Total Points (Over/Under)**: Over 8.5 3.2 | Under 8.5 1.34
+- **Lille OSC - Total Points (Over/Under)**: Over 8.5 2.6 | Under 8.5 1.47
+- **FK Bodo/Glimt - Total Points (Over/Under)**: Over 8.5 1.35 | Under 8.5 3.1
+- **PSV Eindhoven - Total Points (Over/Under)**: Over 8.5 2.2 | Under 8.5 1.62
+- **SSC Napoli - Total Points (Over/Under)**: Over 8.5 1.31 | Under 8.5 3.4
+- **Linzer ASK - Total Points (Over/Under)**: Over 8.5 1.9 | Under 8.5 1.85
+- **Lille OSC - Total Points (Over/Under)**: Over 9.5 3.05 | Under 9.5 1.37
+- **FK Bodo/Glimt - Total Points (Over/Under)**: Over 9.5 1.5 | Under 9.5 2.5
+- **PSV Eindhoven - Total Points (Over/Under)**: Over 9.5 2.6 | Under 9.5 1.47
+- **RB Leipzig - Total Points (Over/Under)**: Over 9.5 1.4 | Under 9.5 2.85
+- **Villarreal CF - Total Points (Over/Under)**: Over 9.5 1.33 | Under 9.5 3.25
+- **FC Porto - Total Points (Over/Under)**: Over 9.5 1.28 | Under 9.5 3.6
+- **SSC Napoli - Total Points (Over/Under)**: Over 9.5 1.44 | Under 9.5 2.72
+- **AS Roma - Total Points (Over/Under)**: Over 9.5 1.45 | Under 9.5 2.62
+- **Linzer ASK - Total Points (Over/Under)**: Over 9.5 3.85 | Under 9.5 1.26
+- **RB Leipzig - Total Points (Over/Under)**: Over 10.5 1.95 | Under 10.5 1.78
+- **Fenerbahce SK - Total Points (Over/Under)**: Over 10.5 1.38 | Under 10.5 2.95
+- **Villarreal CF - Total Points (Over/Under)**: Over 10.5 1.82 | Under 10.5 1.91
+- **AS Roma - Total Points (Over/Under)**: Over 10.5 1.65 | Under 10.5 2.18
+- **FC Porto - Total Points (Over/Under)**: Over 10.5 1.72 | Under 10.5 2.02
+- **SSC Napoli - Total Points (Over/Under)**: Over 10.5 2.05 | Under 10.5 1.72
+- **FK Bodo/Glimt - Total Points (Over/Under)**: Over 10.5 2.2 | Under 10.5 1.62
+- **Manchester United - Total Points (Over/Under)**: Over 10.5 1.4 | Under 10.5 2.82
+- **VfB Stuttgart - Total Points (Over/Under)**: Over 10.5 1.39 | Under 10.5 2.9
+- **Atletico Madrid - Total Points (Over/Under)**: Over 11.5 1.42 | Under 11.5 2.75
+- **AS Roma - Total Points (Over/Under)**: Over 11.5 2.45 | Under 11.5 1.52
+- **FC Porto - Total Points (Over/Under)**: Over 11.5 1.9 | Under 11.5 1.83
+- **Sporting CP - Total Points (Over/Under)**: Over 11.5 1.75 | Under 11.5 2.02
+- **RB Leipzig - Total Points (Over/Under)**: Over 11.5 2.25 | Under 11.5 1.6
+- **VfB Stuttgart - Total Points (Over/Under)**: Over 11.5 1.93 | Under 11.5 1.82
+- **Villarreal CF - Total Points (Over/Under)**: Over 11.5 2.05 | Under 11.5 1.72
+- **Manchester United - Total Points (Over/Under)**: Over 11.5 1.93 | Under 11.5 1.82
+- **Galatasaray SK - Total Points (Over/Under)**: Over 11.5 1.34 | Under 11.5 3.2
+- **Fenerbahce SK - Total Points (Over/Under)**: Over 11.5 1.95 | Under 11.5 1.8
+- **VfB Stuttgart - Total Points (Over/Under)**: Over 12.5 2.22 | Under 12.5 1.62
+- **Atletico Madrid - Total Points (Over/Under)**: Over 12.5 1.6 | Under 12.5 2.27
+- **Aston Villa - Total Points (Over/Under)**: Over 12.5 1.6 | Under 12.5 2.25
+- **Manchester United - Total Points (Over/Under)**: Over 12.5 2.22 | Under 12.5 1.62
+- **Sporting CP - Total Points (Over/Under)**: Over 12.5 2 | Under 12.5 1.75
+- **Club Brugge KV - Total Points (Over/Under)**: Over 12.5 1.78 | Under 12.5 1.98
+- **Galatasaray SK - Total Points (Over/Under)**: Over 12.5 1.91 | Under 12.5 1.82
+- **Fenerbahce SK - Total Points (Over/Under)**: Over 12.5 3.3 | Under 12.5 1.32
+- **Borussia Dortmund - Total Points (Over/Under)**: Over 13.5 1.36 | Under 13.5 3.05
+- **Inter Milan - Total Points (Over/Under)**: Over 13.5 1.67 | Under 13.5 2.12
+- **Manchester City - Total Points (Over/Under)**: Over 13.5 1.27 | Under 13.5 3.7
+- **Atletico Madrid - Total Points (Over/Under)**: Over 13.5 2.37 | Under 13.5 1.55
+- **Aston Villa - Total Points (Over/Under)**: Over 13.5 2.4 | Under 13.5 1.53
+- **Como 1907 - Total Points (Over/Under)**: Over 13.5 1.44 | Under 13.5 2.75
+- **Sporting CP - Total Points (Over/Under)**: Over 13.5 3.55 | Under 13.5 1.29
+- **Real Betis Balompie - Total Points (Over/Under)**: Over 13.5 1.57 | Under 13.5 2.35
+- **Club Brugge KV - Total Points (Over/Under)**: Over 13.5 2.8 | Under 13.5 1.42
+- **Galatasaray SK - Total Points (Over/Under)**: Over 13.5 3.35 | Under 13.5 1.31
+- **Manchester City - Total Points (Over/Under)**: Over 14.5 1.7 | Under 14.5 2.1
+- **Inter Milan - Total Points (Over/Under)**: Over 14.5 1.95 | Under 14.5 1.8
+- **Borussia Dortmund - Total Points (Over/Under)**: Over 14.5 1.88 | Under 14.5 1.87
+- **Aston Villa - Total Points (Over/Under)**: Over 14.5 2.85 | Under 14.5 1.4
+- **FC Bayern Munchen - Total Points (Over/Under)**: Over 14.5 1.87 | Under 14.5 1.87
+- **Real Betis Balompie - Total Points (Over/Under)**: Over 14.5 1.78 | Under 14.5 1.98
+- **Como 1907 - Total Points (Over/Under)**: Over 14.5 1.6 | Under 14.5 2.27
+- **Club Brugge KV - Total Points (Over/Under)**: Over 14.5 3.25 | Under 14.5 1.33
+- **Manchester City - Total Points (Over/Under)**: Over 15.5 1.88 | Under 15.5 1.87
+- **FC Bayern Munchen - Total Points (Over/Under)**: Over 15.5 3.35 | Under 15.5 1.31
+- **Inter Milan - Total Points (Over/Under)**: Over 15.5 3.25 | Under 15.5 1.33
+- **Borussia Dortmund - Total Points (Over/Under)**: Over 15.5 2.15 | Under 15.5 1.65
+- **Real Betis Balompie - Total Points (Over/Under)**: Over 15.5 3.05 | Under 15.5 1.37
+- **Como 1907 - Total Points (Over/Under)**: Over 15.5 2.55 | Under 15.5 1.47
+- **FC Bayern Munchen - Total Points (Over/Under)**: Over 16.5 3.35 | Under 16.5 1.31
+- **Arsenal FC - Total Points (Over/Under)**: Over 16.5 1.32 | Under 16.5 3.35
+- **Liverpool FC - Total Points (Over/Under)**: Over 16.5 1.45 | Under 16.5 2.65
+- **FC Barcelona - Total Points (Over/Under)**: Over 16.5 1.36 | Under 16.5 3.1
+- **Arsenal FC - Total Points (Over/Under)**: Over 17.5 1.93 | Under 17.5 1.82
+- **Liverpool FC - Total Points (Over/Under)**: Over 17.5 1.62 | Under 17.5 2.22
+- **FC Barcelona - Total Points (Over/Under)**: Over 17.5 1.5 | Under 17.5 2.55
+- **Paris Saint-Germain - Total Points (Over/Under)**: Over 17.5 1.28 | Under 17.5 3.65
+- **Arsenal FC - Total Points (Over/Under)**: Over 18.5 3.6 | Under 18.5 1.29
+- **FC Barcelona - Total Points (Over/Under)**: Over 18.5 2.18 | Under 18.5 1.65
+- **Paris Saint-Germain - Total Points (Over/Under)**: Over 18.5 1.4 | Under 18.5 2.82
+- **Liverpool FC - Total Points (Over/Under)**: Over 18.5 2.67 | Under 18.5 1.45
+- **Paris Saint-Germain - Total Points (Over/Under)**: Over 19.5 1.98 | Under 19.5 1.78
+- **Real Madrid - Total Points (Over/Under)**: Over 20.5 1.3 | Under 20.5 3.5
+- **Real Madrid - Total Points (Over/Under)**: Over 21.5 2.15 | Under 21.5 1.67
+- **Real Madrid - Total Points (Over/Under)**: Over 22.5 4.15 | Under 22.5 1.23
+- **SK Slovan Bratislava - Total Goals Scored (Over/Under)**: Over 2.5 1.25 | Under 2.5 3.9
+- **SK Slovan Bratislava - Total Goals Scored (Over/Under)**: Over 3.5 1.75 | Under 3.5 2.02
+- **SK Slovan Bratislava - Total Goals Scored (Over/Under)**: Over 4.5 2.82 | Under 4.5 1.4
+- **FC Sabah - Total Goals Scored (Over/Under)**: Over 6.5 1.4 | Under 6.5 2.82
+- **FC Shakhtar Donetsk - Total Goals Scored (Over/Under)**: Over 6.5 1.35 | Under 6.5 3.1
+- **SK Slavia Praha - Total Goals Scored (Over/Under)**: Over 7.5 1.5 | Under 7.5 2.5
+- **FC Shakhtar Donetsk - Total Goals Scored (Over/Under)**: Over 7.5 1.83 | Under 7.5 1.9
+- **FC Sabah - Total Goals Scored (Over/Under)**: Over 7.5 2.2 | Under 7.5 1.62
+- **AEK Athens - Total Goals Scored (Over/Under)**: Over 7.5 1.29 | Under 7.5 3.55
+- **PSV Eindhoven - Total Goals Scored (Over/Under)**: Over 7.5 1.32 | Under 7.5 3.35
+- **Feyenoord Rotterdam - Total Goals Scored (Over/Under)**: Over 7.5 1.42 | Under 7.5 2.8
+- **SK Slavia Praha - Total Goals Scored (Over/Under)**: Over 8.5 2.2 | Under 8.5 1.62
+- **AEK Athens - Total Goals Scored (Over/Under)**: Over 8.5 1.7 | Under 8.5 2.07
+- **FC Shakhtar Donetsk - Total Goals Scored (Over/Under)**: Over 8.5 2.85 | Under 8.5 1.4
+- **Feyenoord Rotterdam - Total Goals Scored (Over/Under)**: Over 8.5 1.9 | Under 8.5 1.85
+- **FC Sabah - Total Goals Scored (Over/Under)**: Over 8.5 4.1 | Under 8.5 1.24
+- **PSV Eindhoven - Total Goals Scored (Over/Under)**: Over 8.5 1.67 | Under 8.5 2.1
+- **FK Bodo/Glimt - Total Goals Scored (Over/Under)**: Over 8.5 1.62 | Under 8.5 2.22
+- **RC Lens - Total Goals Scored (Over/Under)**: Over 8.5 1.6 | Under 8.5 2.27
+- **Lille OSC - Total Goals Scored (Over/Under)**: Over 9.5 1.33 | Under 9.5 3.2
+- **Feyenoord Rotterdam - Total Goals Scored (Over/Under)**: Over 9.5 2.8 | Under 9.5 1.42
+- **AEK Athens - Total Goals Scored (Over/Under)**: Over 9.5 2.55 | Under 9.5 1.5
+- **SK Slavia Praha - Total Goals Scored (Over/Under)**: Over 9.5 3.7 | Under 9.5 1.27
+- **RC Lens - Total Goals Scored (Over/Under)**: Over 9.5 2.3 | Under 9.5 1.57
+- **FK Bodo/Glimt - Total Goals Scored (Over/Under)**: Over 9.5 2.32 | Under 9.5 1.57
+- **PSV Eindhoven - Total Goals Scored (Over/Under)**: Over 9.5 2.37 | Under 9.5 1.55
+- **RC Lens - Total Goals Scored (Over/Under)**: Over 10.5 3.7 | Under 10.5 1.27
+- **Fenerbahce SK - Total Goals Scored (Over/Under)**: Over 10.5 1.55 | Under 10.5 2.4
+- **FK Bodo/Glimt - Total Goals Scored (Over/Under)**: Over 10.5 3.75 | Under 10.5 1.27
+- **Lille OSC - Total Goals Scored (Over/Under)**: Over 10.5 1.72 | Under 10.5 2.05
+- **Atletico Madrid - Total Goals Scored (Over/Under)**: Over 11.5 1.62 | Under 11.5 2.22
+- **FC Porto - Total Goals Scored (Over/Under)**: Over 11.5 1.5 | Under 11.5 2.55
+- **Fenerbahce SK - Total Goals Scored (Over/Under)**: Over 11.5 2.18 | Under 11.5 1.65
+- **Lille OSC - Total Goals Scored (Over/Under)**: Over 11.5 2.42 | Under 11.5 1.53
+- **VfB Stuttgart - Total Goals Scored (Over/Under)**: Over 11.5 1.55 | Under 11.5 2.37
+- **Atletico Madrid - Total Goals Scored (Over/Under)**: Over 12.5 2.18 | Under 12.5 1.65
+- **Sporting CP - Total Goals Scored (Over/Under)**: Over 12.5 1.45 | Under 12.5 2.62
+- **FC Porto - Total Goals Scored (Over/Under)**: Over 12.5 1.98 | Under 12.5 1.78
+- **Borussia Dortmund - Total Goals Scored (Over/Under)**: Over 12.5 1.44 | Under 12.5 2.7
+- **RB Leipzig - Total Goals Scored (Over/Under)**: Over 12.5 1.55 | Under 12.5 2.37
+- **VfB Stuttgart - Total Goals Scored (Over/Under)**: Over 12.5 2.1 | Under 12.5 1.67
+- **Real Betis Balompie - Total Goals Scored (Over/Under)**: Over 12.5 1.45 | Under 12.5 2.65
+- **Galatasaray SK - Total Goals Scored (Over/Under)**: Over 12.5 1.5 | Under 12.5 2.5
+- **Linzer ASK - Total Goals Scored (Over/Under)**: Over 12.5 1.5 | Under 12.5 2.5
+- **Viking FK - Total Goals Scored (Over/Under)**: Over 12.5 1.55 | Under 12.5 2.35
+- **Fenerbahce SK - Total Goals Scored (Over/Under)**: Over 12.5 3.4 | Under 12.5 1.31
+- **Borussia Dortmund - Total Goals Scored (Over/Under)**: Over 13.5 1.87 | Under 13.5 1.87
+- **VfB Stuttgart - Total Goals Scored (Over/Under)**: Over 13.5 3.15 | Under 13.5 1.35
+- **Atletico Madrid - Total Goals Scored (Over/Under)**: Over 13.5 3.15 | Under 13.5 1.35
+- **SSC Napoli - Total Goals Scored (Over/Under)**: Over 13.5 1.44 | Under 13.5 2.75
+- **FC Porto - Total Goals Scored (Over/Under)**: Over 13.5 2.87 | Under 13.5 1.4
+- **Real Betis Balompie - Total Goals Scored (Over/Under)**: Over 13.5 2.1 | Under 13.5 1.67
+- **Sporting CP - Total Goals Scored (Over/Under)**: Over 13.5 2.1 | Under 13.5 1.67
+- **Villarreal CF - Total Goals Scored (Over/Under)**: Over 13.5 1.36 | Under 13.5 3.05
+- **Galatasaray SK - Total Goals Scored (Over/Under)**: Over 13.5 2.07 | Under 13.5 1.7
+- **Linzer ASK - Total Goals Scored (Over/Under)**: Over 13.5 2.22 | Under 13.5 1.62
+- **Viking FK - Total Goals Scored (Over/Under)**: Over 13.5 2.22 | Under 13.5 1.62
+- **RB Leipzig - Total Goals Scored (Over/Under)**: Over 13.5 2.12 | Under 13.5 1.67
+- **Arsenal FC - Total Goals Scored (Over/Under)**: Over 14.5 1.42 | Under 14.5 2.77
+- **Borussia Dortmund - Total Goals Scored (Over/Under)**: Over 14.5 2.67 | Under 14.5 1.45
+- **Manchester United - Total Goals Scored (Over/Under)**: Over 14.5 1.52 | Under 14.5 2.45
+- **Inter Milan - Total Goals Scored (Over/Under)**: Over 14.5 1.53 | Under 14.5 2.42
+- **Real Betis Balompie - Total Goals Scored (Over/Under)**: Over 14.5 3.5 | Under 14.5 1.3
+- **Sporting CP - Total Goals Scored (Over/Under)**: Over 14.5 3.45 | Under 14.5 1.3
+- **Club Brugge KV - Total Goals Scored (Over/Under)**: Over 14.5 1.36 | Under 14.5 3.1
+- **Villarreal CF - Total Goals Scored (Over/Under)**: Over 14.5 1.72 | Under 14.5 2.05
+- **SSC Napoli - Total Goals Scored (Over/Under)**: Over 14.5 1.83 | Under 14.5 1.91
+- **Galatasaray SK - Total Goals Scored (Over/Under)**: Over 14.5 3.25 | Under 14.5 1.33
+- **Linzer ASK - Total Goals Scored (Over/Under)**: Over 14.5 3.8 | Under 14.5 1.26
+- **Viking FK - Total Goals Scored (Over/Under)**: Over 14.5 3.5 | Under 14.5 1.3
+- **RB Leipzig - Total Goals Scored (Over/Under)**: Over 14.5 3.1 | Under 14.5 1.35
+- **Arsenal FC - Total Goals Scored (Over/Under)**: Over 15.5 1.8 | Under 15.5 1.93
+- **Aston Villa - Total Goals Scored (Over/Under)**: Over 15.5 1.34 | Under 15.5 3.15
+- **Inter Milan - Total Goals Scored (Over/Under)**: Over 15.5 2.05 | Under 15.5 1.72
+- **Manchester United - Total Goals Scored (Over/Under)**: Over 15.5 2.05 | Under 15.5 1.72
+- **Club Brugge KV - Total Goals Scored (Over/Under)**: Over 15.5 1.78 | Under 15.5 1.98
+- **Villarreal CF - Total Goals Scored (Over/Under)**: Over 15.5 2.37 | Under 15.5 1.55
+- **SSC Napoli - Total Goals Scored (Over/Under)**: Over 15.5 2.5 | Under 15.5 1.5
+- **Arsenal FC - Total Goals Scored (Over/Under)**: Over 16.5 2.47 | Under 16.5 1.52
+- **Aston Villa - Total Goals Scored (Over/Under)**: Over 16.5 1.75 | Under 16.5 2.02
+- **Inter Milan - Total Goals Scored (Over/Under)**: Over 16.5 3.05 | Under 16.5 1.36
+- **Club Brugge KV - Total Goals Scored (Over/Under)**: Over 16.5 2.55 | Under 16.5 1.47
+- **Manchester United - Total Goals Scored (Over/Under)**: Over 16.5 3 | Under 16.5 1.37
+- **Aston Villa - Total Goals Scored (Over/Under)**: Over 17.5 2.47 | Under 17.5 1.5
+- **AS Roma - Total Goals Scored (Over/Under)**: Over 17.5 1.65 | Under 17.5 2.18
+- **Manchester City - Total Goals Scored (Over/Under)**: Over 18.5 1.35 | Under 18.5 3.1
+- **AS Roma - Total Goals Scored (Over/Under)**: Over 18.5 2.2 | Under 18.5 1.62
+- **FC Bayern Munchen - Total Goals Scored (Over/Under)**: Over 19.5 1.57 | Under 19.5 2.3
+- **Manchester City - Total Goals Scored (Over/Under)**: Over 19.5 1.7 | Under 19.5 2.07
+- **AS Roma - Total Goals Scored (Over/Under)**: Over 19.5 3.2 | Under 19.5 1.34
+- **FC Bayern Munchen - Total Goals Scored (Over/Under)**: Over 20.5 2.05 | Under 20.5 1.72
+- **Manchester City - Total Goals Scored (Over/Under)**: Over 20.5 2.35 | Under 20.5 1.57
+- **FC Bayern Munchen - Total Goals Scored (Over/Under)**: Over 21.5 2.82 | Under 21.5 1.4
+- **Liverpool FC - Total Goals Scored (Over/Under)**: Over 21.5 1.34 | Under 21.5 3.2
+- **Liverpool FC - Total Goals Scored (Over/Under)**: Over 22.5 1.67 | Under 22.5 2.1
+- **Como 1907 - Total Goals Scored (Over/Under)**: Over 22.5 1.26 | Under 22.5 3.8
+- **FC Barcelona - Total Goals Scored (Over/Under)**: Over 23.5 1.36 | Under 23.5 3.1
+- **Como 1907 - Total Goals Scored (Over/Under)**: Over 23.5 1.62 | Under 23.5 2.2
+- **Liverpool FC - Total Goals Scored (Over/Under)**: Over 23.5 2.3 | Under 23.5 1.57
+- **Como 1907 - Total Goals Scored (Over/Under)**: Over 24.5 2.37 | Under 24.5 1.55
+- **FC Barcelona - Total Goals Scored (Over/Under)**: Over 24.5 1.67 | Under 24.5 2.12
+- **Real Madrid - Total Goals Scored (Over/Under)**: Over 24.5 1.65 | Under 24.5 2.15
+- **FC Barcelona - Total Goals Scored (Over/Under)**: Over 25.5 2.22 | Under 25.5 1.62
+- **Real Madrid - Total Goals Scored (Over/Under)**: Over 25.5 2.18 | Under 25.5 1.65
+- **Real Madrid - Total Goals Scored (Over/Under)**: Over 26.5 3.1 | Under 26.5 1.36
+- **Paris Saint-Germain - Total Goals Scored (Over/Under)**: Over 27.5 1.37 | Under 27.5 3
+- **Paris Saint-Germain - Total Goals Scored (Over/Under)**: Over 28.5 1.72 | Under 28.5 2.05
+- **Paris Saint-Germain - Total Goals Scored (Over/Under)**: Over 29.5 2.3 | Under 29.5 1.57
+- **Arsenal FC - Total Goals Conceded (Over/Under)**: Over 5.5 1.3 | Under 5.5 3.5
+- **Arsenal FC - Total Goals Conceded (Over/Under)**: Over 6.5 1.85 | Under 6.5 1.88
+- **Arsenal FC - Total Goals Conceded (Over/Under)**: Over 7.5 3.15 | Under 7.5 1.35
+- **Atletico Madrid - Total Goals Conceded (Over/Under)**: Over 7.5 1.37 | Under 7.5 3
+- **Inter Milan - Total Goals Conceded (Over/Under)**: Over 8.5 1.3 | Under 8.5 3.5
+- **Atletico Madrid - Total Goals Conceded (Over/Under)**: Over 8.5 1.9 | Under 8.5 1.85
+- **Inter Milan - Total Goals Conceded (Over/Under)**: Over 9.5 1.72 | Under 9.5 2.07
+- **Atletico Madrid - Total Goals Conceded (Over/Under)**: Over 9.5 2.95 | Under 9.5 1.38
+- **Paris Saint-Germain - Total Goals Conceded (Over/Under)**: Over 9.5 1.4 | Under 9.5 2.85
+- **FC Bayern Munchen - Total Goals Conceded (Over/Under)**: Over 9.5 1.52 | Under 9.5 2.45
+- **Borussia Dortmund - Total Goals Conceded (Over/Under)**: Over 9.5 1.47 | Under 9.5 2.62
+- **VfB Stuttgart - Total Goals Conceded (Over/Under)**: Over 9.5 1.47 | Under 9.5 2.57
+- **FC Barcelona - Total Goals Conceded (Over/Under)**: Over 9.5 1.26 | Under 9.5 3.85
+- **FC Shakhtar Donetsk - Total Goals Conceded (Over/Under)**: Over 9.5 1.44 | Under 9.5 2.7
+- **Aston Villa - Total Goals Conceded (Over/Under)**: Over 10.5 1.33 | Under 10.5 3.25
+- **Borussia Dortmund - Total Goals Conceded (Over/Under)**: Over 10.5 1.98 | Under 10.5 1.78
+- **VfB Stuttgart - Total Goals Conceded (Over/Under)**: Over 10.5 2.02 | Under 10.5 1.75
+- **FC Porto - Total Goals Conceded (Over/Under)**: Over 10.5 1.53 | Under 10.5 2.42
+- **Inter Milan - Total Goals Conceded (Over/Under)**: Over 10.5 2.52 | Under 10.5 1.5
+- **Paris Saint-Germain - Total Goals Conceded (Over/Under)**: Over 10.5 1.98 | Under 10.5 1.75
+- **FC Bayern Munchen - Total Goals Conceded (Over/Under)**: Over 10.5 2.22 | Under 10.5 1.62
+- **Real Madrid - Total Goals Conceded (Over/Under)**: Over 10.5 1.57 | Under 10.5 2.3
+- **FC Barcelona - Total Goals Conceded (Over/Under)**: Over 10.5 1.62 | Under 10.5 2.2
+- **FC Shakhtar Donetsk - Total Goals Conceded (Over/Under)**: Over 10.5 1.88 | Under 10.5 1.85
+- **Real Betis Balompie - Total Goals Conceded (Over/Under)**: Over 10.5 1.33 | Under 10.5 3.3
+- **Como 1907 - Total Goals Conceded (Over/Under)**: Over 11.5 1.6 | Under 11.5 2.3
+- **Sporting CP - Total Goals Conceded (Over/Under)**: Over 11.5 1.5 | Under 11.5 2.5
+- **FC Porto - Total Goals Conceded (Over/Under)**: Over 11.5 2.15 | Under 11.5 1.67
+- **Aston Villa - Total Goals Conceded (Over/Under)**: Over 11.5 1.7 | Under 11.5 2.07
+- **Borussia Dortmund - Total Goals Conceded (Over/Under)**: Over 11.5 3 | Under 11.5 1.37
+- **VfB Stuttgart - Total Goals Conceded (Over/Under)**: Over 11.5 3.1 | Under 11.5 1.36
+- **Real Betis Balompie - Total Goals Conceded (Over/Under)**: Over 11.5 1.67 | Under 11.5 2.15
+- **FC Shakhtar Donetsk - Total Goals Conceded (Over/Under)**: Over 11.5 2.67 | Under 11.5 1.45
+- **Paris Saint-Germain - Total Goals Conceded (Over/Under)**: Over 11.5 3.2 | Under 11.5 1.34
+- **FC Barcelona - Total Goals Conceded (Over/Under)**: Over 11.5 2.35 | Under 11.5 1.57
+- **Real Madrid - Total Goals Conceded (Over/Under)**: Over 11.5 2.42 | Under 11.5 1.53
+- **FC Bayern Munchen - Total Goals Conceded (Over/Under)**: Over 11.5 3.75 | Under 11.5 1.27
+- **PSV Eindhoven - Total Goals Conceded (Over/Under)**: Over 12.5 1.37 | Under 12.5 3
+- **Real Betis Balompie - Total Goals Conceded (Over/Under)**: Over 12.5 2.27 | Under 12.5 1.6
+- **Como 1907 - Total Goals Conceded (Over/Under)**: Over 12.5 2.1 | Under 12.5 1.7
+- **Sporting CP - Total Goals Conceded (Over/Under)**: Over 12.5 1.95 | Under 12.5 1.8
+- **FC Porto - Total Goals Conceded (Over/Under)**: Over 12.5 3.35 | Under 12.5 1.32
+- **Aston Villa - Total Goals Conceded (Over/Under)**: Over 12.5 2.4 | Under 12.5 1.53
+- **AS Roma - Total Goals Conceded (Over/Under)**: Over 12.5 1.33 | Under 12.5 3.25
+- **Liverpool FC - Total Goals Conceded (Over/Under)**: Over 12.5 1.37 | Under 12.5 3
+- **Manchester City - Total Goals Conceded (Over/Under)**: Over 12.5 1.42 | Under 12.5 2.8
+- **Real Madrid - Total Goals Conceded (Over/Under)**: Over 12.5 4.25 | Under 12.5 1.22
+- **FK Bodo/Glimt - Total Goals Conceded (Over/Under)**: Over 13.5 1.45 | Under 13.5 2.67
+- **Como 1907 - Total Goals Conceded (Over/Under)**: Over 13.5 3 | Under 13.5 1.37
+- **PSV Eindhoven - Total Goals Conceded (Over/Under)**: Over 13.5 1.82 | Under 13.5 1.93
+- **Galatasaray SK - Total Goals Conceded (Over/Under)**: Over 13.5 1.42 | Under 13.5 2.77
+- **AS Roma - Total Goals Conceded (Over/Under)**: Over 13.5 1.78 | Under 13.5 1.95
+- **Liverpool FC - Total Goals Conceded (Over/Under)**: Over 13.5 1.88 | Under 13.5 1.85
+- **Sporting CP - Total Goals Conceded (Over/Under)**: Over 13.5 2.72 | Under 13.5 1.44
+- **Manchester United - Total Goals Conceded (Over/Under)**: Over 13.5 1.42 | Under 13.5 2.77
+- **Manchester City - Total Goals Conceded (Over/Under)**: Over 13.5 1.9 | Under 13.5 1.85
+- **FK Bodo/Glimt - Total Goals Conceded (Over/Under)**: Over 14.5 1.88 | Under 14.5 1.85
+- **Club Brugge KV - Total Goals Conceded (Over/Under)**: Over 14.5 1.52 | Under 14.5 2.45
+- **Lille OSC - Total Goals Conceded (Over/Under)**: Over 14.5 1.31 | Under 14.5 3.45
+- **Galatasaray SK - Total Goals Conceded (Over/Under)**: Over 14.5 1.85 | Under 14.5 1.88
+- **Manchester United - Total Goals Conceded (Over/Under)**: Over 14.5 1.91 | Under 14.5 1.83
+- **AS Roma - Total Goals Conceded (Over/Under)**: Over 14.5 2.7 | Under 14.5 1.44
+- **Liverpool FC - Total Goals Conceded (Over/Under)**: Over 14.5 2.95 | Under 14.5 1.38
+- **PSV Eindhoven - Total Goals Conceded (Over/Under)**: Over 14.5 2.62 | Under 14.5 1.47
+- **Manchester City - Total Goals Conceded (Over/Under)**: Over 14.5 2.82 | Under 14.5 1.4
+- **SK Slavia Praha - Total Goals Conceded (Over/Under)**: Over 15.5 1.39 | Under 15.5 2.92
+- **Club Brugge KV - Total Goals Conceded (Over/Under)**: Over 15.5 2.05 | Under 15.5 1.72
+- **Lille OSC - Total Goals Conceded (Over/Under)**: Over 15.5 1.67 | Under 15.5 2.12
+- **Galatasaray SK - Total Goals Conceded (Over/Under)**: Over 15.5 2.62 | Under 15.5 1.47
+- **RB Leipzig - Total Goals Conceded (Over/Under)**: Over 15.5 1.44 | Under 15.5 2.7
+- **FK Bodo/Glimt - Total Goals Conceded (Over/Under)**: Over 15.5 2.7 | Under 15.5 1.44
+- **Fenerbahce SK - Total Goals Conceded (Over/Under)**: Over 15.5 1.5 | Under 15.5 2.52
+- **SSC Napoli - Total Goals Conceded (Over/Under)**: Over 15.5 1.39 | Under 15.5 2.9
+- **Manchester United - Total Goals Conceded (Over/Under)**: Over 15.5 2.8 | Under 15.5 1.42
+- **Linzer ASK - Total Goals Conceded (Over/Under)**: Over 16.5 1.62 | Under 16.5 2.2
+- **Viking FK - Total Goals Conceded (Over/Under)**: Over 16.5 1.34 | Under 16.5 3.2
+- **Club Brugge KV - Total Goals Conceded (Over/Under)**: Over 16.5 3.05 | Under 16.5 1.37
+- **Lille OSC - Total Goals Conceded (Over/Under)**: Over 16.5 2.37 | Under 16.5 1.55
+- **Feyenoord Rotterdam - Total Goals Conceded (Over/Under)**: Over 16.5 1.62 | Under 16.5 2.2
+- **SK Slavia Praha - Total Goals Conceded (Over/Under)**: Over 16.5 1.72 | Under 16.5 2.05
+- **Fenerbahce SK - Total Goals Conceded (Over/Under)**: Over 16.5 1.98 | Under 16.5 1.78
+- **AEK Athens - Total Goals Conceded (Over/Under)**: Over 16.5 1.35 | Under 16.5 3.15
+- **RB Leipzig - Total Goals Conceded (Over/Under)**: Over 16.5 1.95 | Under 16.5 1.8
+- **SSC Napoli - Total Goals Conceded (Over/Under)**: Over 16.5 1.95 | Under 16.5 1.8
+- **Linzer ASK - Total Goals Conceded (Over/Under)**: Over 17.5 2.15 | Under 17.5 1.67
+- **Viking FK - Total Goals Conceded (Over/Under)**: Over 17.5 1.67 | Under 17.5 2.12
+- **SK Slavia Praha - Total Goals Conceded (Over/Under)**: Over 17.5 2.3 | Under 17.5 1.57
+- **Feyenoord Rotterdam - Total Goals Conceded (Over/Under)**: Over 17.5 2.25 | Under 17.5 1.6
+- **AEK Athens - Total Goals Conceded (Over/Under)**: Over 17.5 1.7 | Under 17.5 2.1
+- **Fenerbahce SK - Total Goals Conceded (Over/Under)**: Over 17.5 2.85 | Under 17.5 1.4
+- **Villarreal CF - Total Goals Conceded (Over/Under)**: Over 17.5 1.53 | Under 17.5 2.42
+- **RB Leipzig - Total Goals Conceded (Over/Under)**: Over 17.5 2.95 | Under 17.5 1.38
+- **SSC Napoli - Total Goals Conceded (Over/Under)**: Over 17.5 3.1 | Under 17.5 1.36
+- **Viking FK - Total Goals Conceded (Over/Under)**: Over 18.5 2.27 | Under 18.5 1.6
+- **Linzer ASK - Total Goals Conceded (Over/Under)**: Over 18.5 3 | Under 18.5 1.37
+- **AEK Athens - Total Goals Conceded (Over/Under)**: Over 18.5 2.3 | Under 18.5 1.57
+- **Villarreal CF - Total Goals Conceded (Over/Under)**: Over 18.5 2.15 | Under 18.5 1.67
+- **Feyenoord Rotterdam - Total Goals Conceded (Over/Under)**: Over 18.5 3.45 | Under 18.5 1.3
+- **Villarreal CF - Total Goals Conceded (Over/Under)**: Over 19.5 3.3 | Under 19.5 1.32
+- **FC Sabah - Total Goals Conceded (Over/Under)**: Over 21.5 1.55 | Under 21.5 2.4
+- **FC Sabah - Total Goals Conceded (Over/Under)**: Over 22.5 1.95 | Under 22.5 1.8
+- **RC Lens - Total Goals Conceded (Over/Under)**: Over 23.5 1.33 | Under 23.5 3.25
+- **FC Sabah - Total Goals Conceded (Over/Under)**: Over 23.5 2.57 | Under 23.5 1.47
+- **SK Slovan Bratislava - Total Goals Conceded (Over/Under)**: Over 24.5 1.52 | Under 24.5 2.47
+- **RC Lens - Total Goals Conceded (Over/Under)**: Over 24.5 1.67 | Under 24.5 2.15
+- **SK Slovan Bratislava - Total Goals Conceded (Over/Under)**: Over 25.5 1.98 | Under 25.5 1.78
+- **RC Lens - Total Goals Conceded (Over/Under)**: Over 25.5 2.25 | Under 25.5 1.6
+- **SK Slovan Bratislava - Total Goals Conceded (Over/Under)**: Over 26.5 2.75 | Under 26.5 1.42
+- **SK Slovan Bratislava - Total Wins (Over/Under)**: Over 0.5 2.4 | Under 0.5 1.53
+- **SK Slavia Praha - Total Wins (Over/Under)**: Over 0.5 1.95 | Under 0.5 1.78
+- **SK Slavia Praha - Total Wins (Over/Under)**: Over 1.5 10.5 | Under 1.5 1.07
+- **SK Slovan Bratislava - Total Wins (Over/Under)**: Over 1.5 13 | Under 1.5 1.05
+- **Viking FK - Total Wins (Over/Under)**: Over 1.5 1.53 | Under 1.5 2.4
+- **AEK Athens - Total Wins (Over/Under)**: Over 1.5 1.57 | Under 1.5 2.3
+- **FC Sabah - Total Wins (Over/Under)**: Over 1.5 3.5 | Under 1.5 1.3
+- **FC Shakhtar Donetsk - Total Wins (Over/Under)**: Over 1.5 1.44 | Under 1.5 2.72
+- **PSV Eindhoven - Total Wins (Over/Under)**: Over 1.5 1.23 | Under 1.5 4.15
+- **Lille OSC - Total Wins (Over/Under)**: Over 1.5 1.18 | Under 1.5 5
+- **RC Lens - Total Wins (Over/Under)**: Over 1.5 1.53 | Under 1.5 2.4
+- **Feyenoord Rotterdam - Total Wins (Over/Under)**: Over 1.5 1.34 | Under 1.5 3.2
+- **AS Roma - Total Wins (Over/Under)**: Over 1.5 1.09 | Under 1.5 9
+- **SSC Napoli - Total Wins (Over/Under)**: Over 1.5 1.05 | Under 1.5 13.5
+- **PSV Eindhoven - Total Wins (Over/Under)**: Over 2.5 2.6 | Under 2.5 1.47
+- **Lille OSC - Total Wins (Over/Under)**: Over 2.5 3.05 | Under 2.5 1.37
+- **RC Lens - Total Wins (Over/Under)**: Over 2.5 5.3 | Under 2.5 1.17
+- **FC Shakhtar Donetsk - Total Wins (Over/Under)**: Over 2.5 5.9 | Under 2.5 1.15
+- **RB Leipzig - Total Wins (Over/Under)**: Over 2.5 1.16 | Under 2.5 5.6
+- **Fenerbahce SK - Total Wins (Over/Under)**: Over 2.5 1.4 | Under 2.5 2.87
+- **Feyenoord Rotterdam - Total Wins (Over/Under)**: Over 2.5 3.2 | Under 2.5 1.34
+- **FK Bodo/Glimt - Total Wins (Over/Under)**: Over 2.5 1.53 | Under 2.5 2.42
+- **Villarreal CF - Total Wins (Over/Under)**: Over 2.5 1.08 | Under 2.5 9.25
+- **AEK Athens - Total Wins (Over/Under)**: Over 2.5 5.4 | Under 2.5 1.17
+- **Atletico Madrid - Total Wins (Over/Under)**: Over 2.5 1.07 | Under 2.5 10.25
+- **AS Roma - Total Wins (Over/Under)**: Over 2.5 1.65 | Under 2.5 2.18
+- **FC Porto - Total Wins (Over/Under)**: Over 2.5 1.1 | Under 2.5 7.7
+- **Linzer ASK - Total Wins (Over/Under)**: Over 2.5 1.91 | Under 2.5 1.83
+- **Manchester United - Total Wins (Over/Under)**: Over 2.5 1.18 | Under 2.5 4.9
+- **Viking FK - Total Wins (Over/Under)**: Over 2.5 4.8 | Under 2.5 1.19
+- **VfB Stuttgart - Total Wins (Over/Under)**: Over 2.5 1.17 | Under 2.5 5.2
+- **SSC Napoli - Total Wins (Over/Under)**: Over 2.5 1.44 | Under 2.5 2.72
+- **FC Sabah - Total Wins (Over/Under)**: Over 2.5 40 | Under 2.5 1.015
+- **FC Bayern Munchen - Total Wins (Over/Under)**: Over 2.5 1.03 | Under 2.5 23
+- **Atletico Madrid - Total Wins (Over/Under)**: Over 3.5 1.6 | Under 3.5 2.27
+- **AS Roma - Total Wins (Over/Under)**: Over 3.5 5 | Under 3.5 1.18
+- **Aston Villa - Total Wins (Over/Under)**: Over 3.5 1.27 | Under 3.5 3.7
+- **FC Porto - Total Wins (Over/Under)**: Over 3.5 1.9 | Under 3.5 1.83
+- **Borussia Dortmund - Total Wins (Over/Under)**: Over 3.5 1.13 | Under 3.5 6.5
+- **Manchester United - Total Wins (Over/Under)**: Over 3.5 2.22 | Under 3.5 1.62
+- **VfB Stuttgart - Total Wins (Over/Under)**: Over 3.5 2.22 | Under 3.5 1.62
+- **SSC Napoli - Total Wins (Over/Under)**: Over 3.5 3.75 | Under 3.5 1.27
+- **Inter Milan - Total Wins (Over/Under)**: Over 3.5 1.12 | Under 3.5 6.7
+- **Arsenal FC - Total Wins (Over/Under)**: Over 3.5 1.015 | Under 3.5 37
+- **PSV Eindhoven - Total Wins (Over/Under)**: Over 3.5 13 | Under 3.5 1.06
+- **Manchester City - Total Wins (Over/Under)**: Over 3.5 1.11 | Under 3.5 7.5
+- **Lille OSC - Total Wins (Over/Under)**: Over 3.5 21 | Under 3.5 1.03
+- **RC Lens - Total Wins (Over/Under)**: Over 3.5 50 | Under 3.5 1.01
+- **FC Shakhtar Donetsk - Total Wins (Over/Under)**: Over 3.5 70 | Under 3.5 1.009
+- **Galatasaray SK - Total Wins (Over/Under)**: Over 3.5 1.35 | Under 3.5 3.1
+- **Sporting CP - Total Wins (Over/Under)**: Over 3.5 2.05 | Under 3.5 1.72
+- **FC Bayern Munchen - Total Wins (Over/Under)**: Over 3.5 1.3 | Under 3.5 3.5
+- **RB Leipzig - Total Wins (Over/Under)**: Over 3.5 2.25 | Under 3.5 1.6
+- **Fenerbahce SK - Total Wins (Over/Under)**: Over 3.5 3.85 | Under 3.5 1.26
+- **Feyenoord Rotterdam - Total Wins (Over/Under)**: Over 3.5 18.5 | Under 3.5 1.04
+- **AEK Athens - Total Wins (Over/Under)**: Over 3.5 55 | Under 3.5 1.01
+- **Club Brugge KV - Total Wins (Over/Under)**: Over 3.5 1.31 | Under 3.5 3.4
+- **FK Bodo/Glimt - Total Wins (Over/Under)**: Over 3.5 4.6 | Under 3.5 1.2
+- **Villarreal CF - Total Wins (Over/Under)**: Over 3.5 2.05 | Under 3.5 1.72
+- **Linzer ASK - Total Wins (Over/Under)**: Over 3.5 10.5 | Under 3.5 1.07
+- **Viking FK - Total Wins (Over/Under)**: Over 3.5 40 | Under 3.5 1.015
+- **Arsenal FC - Total Wins (Over/Under)**: Over 4.5 1.32 | Under 4.5 3.35
+- **Manchester City - Total Wins (Over/Under)**: Over 4.5 1.88 | Under 4.5 1.87
+- **Paris Saint-Germain - Total Wins (Over/Under)**: Over 4.5 1.04 | Under 4.5 16
+- **FC Bayern Munchen - Total Wins (Over/Under)**: Over 4.5 3.35 | Under 4.5 1.31
+- **Liverpool FC - Total Wins (Over/Under)**: Over 4.5 1.07 | Under 4.5 10.25
+- **FC Barcelona - Total Wins (Over/Under)**: Over 4.5 1.06 | Under 4.5 12
+- **Atletico Madrid - Total Wins (Over/Under)**: Over 4.5 4.8 | Under 4.5 1.19
+- **Aston Villa - Total Wins (Over/Under)**: Over 4.5 2.85 | Under 4.5 1.4
+- **FC Porto - Total Wins (Over/Under)**: Over 4.5 11.5 | Under 4.5 1.06
+- **Borussia Dortmund - Total Wins (Over/Under)**: Over 4.5 2.15 | Under 4.5 1.65
+- **Manchester United - Total Wins (Over/Under)**: Over 4.5 10 | Under 4.5 1.08
+- **VfB Stuttgart - Total Wins (Over/Under)**: Over 4.5 10.5 | Under 4.5 1.07
+- **Inter Milan - Total Wins (Over/Under)**: Over 4.5 1.95 | Under 4.5 1.8
+- **Sporting CP - Total Wins (Over/Under)**: Over 4.5 9.25 | Under 4.5 1.08
+- **Villarreal CF - Total Wins (Over/Under)**: Over 4.5 10 | Under 4.5 1.08
+- **Real Betis Balompie - Total Wins (Over/Under)**: Over 4.5 1.8 | Under 4.5 1.95
+- **Como 1907 - Total Wins (Over/Under)**: Over 4.5 1.62 | Under 4.5 2.22
+- **RB Leipzig - Total Wins (Over/Under)**: Over 4.5 10.75 | Under 4.5 1.07
+- **Club Brugge KV - Total Wins (Over/Under)**: Over 4.5 3.25 | Under 4.5 1.33
+- **FK Bodo/Glimt - Total Wins (Over/Under)**: Over 4.5 32 | Under 4.5 1.02
+- **Galatasaray SK - Total Wins (Over/Under)**: Over 4.5 3.85 | Under 4.5 1.26
+- **Fenerbahce SK - Total Wins (Over/Under)**: Over 4.5 30 | Under 4.5 1.02
+- **Arsenal FC - Total Wins (Over/Under)**: Over 5.5 3.6 | Under 5.5 1.29
+- **Manchester City - Total Wins (Over/Under)**: Over 5.5 8.5 | Under 5.5 1.09
+- **Paris Saint-Germain - Total Wins (Over/Under)**: Over 5.5 1.4 | Under 5.5 2.82
+- **Real Madrid - Total Wins (Over/Under)**: Over 5.5 1.02 | Under 5.5 35
+- **Liverpool FC - Total Wins (Over/Under)**: Over 5.5 1.62 | Under 5.5 2.22
+- **FC Barcelona - Total Wins (Over/Under)**: Over 5.5 1.5 | Under 5.5 2.55
+- **Inter Milan - Total Wins (Over/Under)**: Over 5.5 7.6 | Under 5.5 1.11
+- **Borussia Dortmund - Total Wins (Over/Under)**: Over 5.5 9.5 | Under 5.5 1.08
+- **Sporting CP - Total Wins (Over/Under)**: Over 5.5 110 | Under 5.5 1.005
+- **Aston Villa - Total Wins (Over/Under)**: Over 5.5 16 | Under 5.5 1.04
+- **Real Betis Balompie - Total Wins (Over/Under)**: Over 5.5 7.6 | Under 5.5 1.11
+- **Como 1907 - Total Wins (Over/Under)**: Over 5.5 5.7 | Under 5.5 1.15
+- **Club Brugge KV - Total Wins (Over/Under)**: Over 5.5 21 | Under 5.5 1.03
+- **Galatasaray SK - Total Wins (Over/Under)**: Over 5.5 45 | Under 5.5 1.015
+- **Real Madrid - Total Wins (Over/Under)**: Over 6.5 1.3 | Under 6.5 3.5
+- **FC Barcelona - Total Wins (Over/Under)**: Over 6.5 4.1 | Under 6.5 1.24
+- **Paris Saint-Germain - Total Wins (Over/Under)**: Over 6.5 3.7 | Under 6.5 1.27
+- **Liverpool FC - Total Wins (Over/Under)**: Over 6.5 5.9 | Under 6.5 1.15
+- **Como 1907 - Total Wins (Over/Under)**: Over 6.5 55 | Under 6.5 1.01
+- **Real Betis Balompie - Total Wins (Over/Under)**: Over 6.5 100 | Under 6.5 1.006
+- **Real Madrid - Total Wins (Over/Under)**: Over 7.5 4.15 | Under 7.5 1.23
+- **SK Slovan Bratislava - Total Draws (Over/Under)**: Over 0.5 1.88 | Under 0.5 1.85
+- **Aston Villa - Total Draws (Over/Under)**: Over 0.5 1.7 | Under 0.5 2.1
+- **Real Madrid - Total Draws (Over/Under)**: Over 0.5 2.18 | Under 0.5 1.65
+- **FC Porto - Total Draws (Over/Under)**: Over 0.5 1.95 | Under 0.5 1.8
+- **RB Leipzig - Total Draws (Over/Under)**: Over 0.5 1.78 | Under 0.5 1.95
+- **Linzer ASK - Total Draws (Over/Under)**: Over 0.5 2.05 | Under 0.5 1.72
+- **Feyenoord Rotterdam - Total Draws (Over/Under)**: Over 0.5 1.7 | Under 0.5 2.07
+- **Liverpool FC - Total Draws (Over/Under)**: Over 0.5 1.85 | Under 0.5 1.9
+- **Inter Milan - Total Draws (Over/Under)**: Over 0.5 1.7 | Under 0.5 2.07
+- **AEK Athens - Total Draws (Over/Under)**: Over 0.5 1.8 | Under 0.5 1.95
+- **Club Brugge KV - Total Draws (Over/Under)**: Over 0.5 1.78 | Under 0.5 1.95
+- **FC Barcelona - Total Draws (Over/Under)**: Over 0.5 1.93 | Under 0.5 1.8
+- **Real Betis Balompie - Total Draws (Over/Under)**: Over 0.5 1.83 | Under 0.5 1.91
+- **FC Sabah - Total Draws (Over/Under)**: Over 0.5 2.6 | Under 0.5 1.47
+- **Villarreal CF - Total Draws (Over/Under)**: Over 0.5 1.93 | Under 0.5 1.8
+- **Como 1907 - Total Draws (Over/Under)**: Over 0.5 1.82 | Under 0.5 1.93
+- **Galatasaray SK - Total Draws (Over/Under)**: Over 0.5 1.82 | Under 0.5 1.91
+- **RC Lens - Total Draws (Over/Under)**: Over 0.5 1.83 | Under 0.5 1.9
+- **Como 1907 - Total Draws (Over/Under)**: Over 1.5 7 | Under 1.5 1.12
+- **PSV Eindhoven - Total Draws (Over/Under)**: Over 1.5 1.7 | Under 1.5 2.1
+- **SK Slavia Praha - Total Draws (Over/Under)**: Over 1.5 2.02 | Under 1.5 1.72
+- **Manchester City - Total Draws (Over/Under)**: Over 1.5 1.87 | Under 1.5 1.87
+- **Lille OSC - Total Draws (Over/Under)**: Over 1.5 1.88 | Under 1.5 1.87
+- **SK Slovan Bratislava - Total Draws (Over/Under)**: Over 1.5 7.4 | Under 1.5 1.11
+- **Atletico Madrid - Total Draws (Over/Under)**: Over 1.5 1.82 | Under 1.5 1.93
+- **RC Lens - Total Draws (Over/Under)**: Over 1.5 7 | Under 1.5 1.12
+- **Aston Villa - Total Draws (Over/Under)**: Over 1.5 5.8 | Under 1.5 1.15
+- **FC Shakhtar Donetsk - Total Draws (Over/Under)**: Over 1.5 1.91 | Under 1.5 1.82
+- **Paris Saint-Germain - Total Draws (Over/Under)**: Over 1.5 1.91 | Under 1.5 1.83
+- **Galatasaray SK - Total Draws (Over/Under)**: Over 1.5 7.2 | Under 1.5 1.11
+- **Sporting CP - Total Draws (Over/Under)**: Over 1.5 1.87 | Under 1.5 1.87
+- **Real Madrid - Total Draws (Over/Under)**: Over 1.5 11.5 | Under 1.5 1.06
+- **FC Porto - Total Draws (Over/Under)**: Over 1.5 8.25 | Under 1.5 1.1
+- **Borussia Dortmund - Total Draws (Over/Under)**: Over 1.5 1.8 | Under 1.5 1.93
+- **RB Leipzig - Total Draws (Over/Under)**: Over 1.5 6.5 | Under 1.5 1.13
+- **Linzer ASK - Total Draws (Over/Under)**: Over 1.5 10 | Under 1.5 1.08
+- **Feyenoord Rotterdam - Total Draws (Over/Under)**: Over 1.5 5.8 | Under 1.5 1.15
+- **Manchester United - Total Draws (Over/Under)**: Over 1.5 1.75 | Under 1.5 2
+- **Viking FK - Total Draws (Over/Under)**: Over 1.5 1.8 | Under 1.5 1.95
+- **VfB Stuttgart - Total Draws (Over/Under)**: Over 1.5 1.72 | Under 1.5 2.05
+- **Liverpool FC - Total Draws (Over/Under)**: Over 1.5 7.3 | Under 1.5 1.11
+- **SSC Napoli - Total Draws (Over/Under)**: Over 1.5 1.93 | Under 1.5 1.82
+- **Inter Milan - Total Draws (Over/Under)**: Over 1.5 5.8 | Under 1.5 1.15
+- **AEK Athens - Total Draws (Over/Under)**: Over 1.5 6.9 | Under 1.5 1.12
+- **Club Brugge KV - Total Draws (Over/Under)**: Over 1.5 6.5 | Under 1.5 1.13
+- **FK Bodo/Glimt - Total Draws (Over/Under)**: Over 1.5 1.72 | Under 1.5 2.05
+- **FC Barcelona - Total Draws (Over/Under)**: Over 1.5 8 | Under 1.5 1.1
+- **Real Betis Balompie - Total Draws (Over/Under)**: Over 1.5 7.3 | Under 1.5 1.11
+- **FC Sabah - Total Draws (Over/Under)**: Over 1.5 18 | Under 1.5 1.04
+- **Villarreal CF - Total Draws (Over/Under)**: Over 1.5 8.25 | Under 1.5 1.09
+- **Arsenal FC - Total Draws (Over/Under)**: Over 2.5 2.07 | Under 2.5 1.72
+- **Como 1907 - Total Draws (Over/Under)**: Over 2.5 70 | Under 2.5 1.008
+- **PSV Eindhoven - Total Draws (Over/Under)**: Over 2.5 5.8 | Under 2.5 1.15
+- **SK Slavia Praha - Total Draws (Over/Under)**: Over 2.5 9 | Under 2.5 1.09
+- **Manchester City - Total Draws (Over/Under)**: Over 2.5 7.5 | Under 2.5 1.11
+- **Lille OSC - Total Draws (Over/Under)**: Over 2.5 7.3 | Under 2.5 1.11
+- **SK Slovan Bratislava - Total Draws (Over/Under)**: Over 2.5 80 | Under 2.5 1.007
+- **Atletico Madrid - Total Draws (Over/Under)**: Over 2.5 7 | Under 2.5 1.12
+- **AS Roma - Total Draws (Over/Under)**: Over 2.5 1.8 | Under 2.5 1.95
+- **RC Lens - Total Draws (Over/Under)**: Over 2.5 70 | Under 2.5 1.008
+- **Aston Villa - Total Draws (Over/Under)**: Over 2.5 45 | Under 2.5 1.015
+- **FC Shakhtar Donetsk - Total Draws (Over/Under)**: Over 2.5 7.8 | Under 2.5 1.1
+- **Paris Saint-Germain - Total Draws (Over/Under)**: Over 2.5 7.7 | Under 2.5 1.1
+- **Galatasaray SK - Total Draws (Over/Under)**: Over 2.5 70 | Under 2.5 1.008
+- **Sporting CP - Total Draws (Over/Under)**: Over 2.5 7.5 | Under 2.5 1.11
+- **FC Bayern Munchen - Total Draws (Over/Under)**: Over 2.5 2.1 | Under 2.5 1.7
+- **FC Porto - Total Draws (Over/Under)**: Over 2.5 90 | Under 2.5 1.007
+- **Borussia Dortmund - Total Draws (Over/Under)**: Over 2.5 6.8 | Under 2.5 1.12
+- **RB Leipzig - Total Draws (Over/Under)**: Over 2.5 65 | Under 2.5 1.009
+- **Fenerbahce SK - Total Draws (Over/Under)**: Over 2.5 1.78 | Under 2.5 1.98
+- **Feyenoord Rotterdam - Total Draws (Over/Under)**: Over 2.5 50 | Under 2.5 1.01
+- **Manchester United - Total Draws (Over/Under)**: Over 2.5 6.2 | Under 2.5 1.14
+- **Viking FK - Total Draws (Over/Under)**: Over 2.5 6.7 | Under 2.5 1.12
+- **VfB Stuttgart - Total Draws (Over/Under)**: Over 2.5 6 | Under 2.5 1.14
+- **Liverpool FC - Total Draws (Over/Under)**: Over 2.5 75 | Under 2.5 1.007
+- **SSC Napoli - Total Draws (Over/Under)**: Over 2.5 7.8 | Under 2.5 1.1
+- **Inter Milan - Total Draws (Over/Under)**: Over 2.5 45 | Under 2.5 1.015
+- **AEK Athens - Total Draws (Over/Under)**: Over 2.5 60 | Under 2.5 1.009
+- **Club Brugge KV - Total Draws (Over/Under)**: Over 2.5 60 | Under 2.5 1.01
+- **FK Bodo/Glimt - Total Draws (Over/Under)**: Over 2.5 6 | Under 2.5 1.14
+- **FC Barcelona - Total Draws (Over/Under)**: Over 2.5 80 | Under 2.5 1.007
+- **Real Betis Balompie - Total Draws (Over/Under)**: Over 2.5 75 | Under 2.5 1.007
+- **Villarreal CF - Total Draws (Over/Under)**: Over 2.5 110 | Under 2.5 1.005
+- **Fenerbahce SK - Total Draws (Over/Under)**: Over 3.5 6.6 | Under 3.5 1.13
+- **Borussia Dortmund - Total Draws (Over/Under)**: Over 3.5 65 | Under 3.5 1.009
+- **Lille OSC - Total Draws (Over/Under)**: Over 3.5 80 | Under 3.5 1.007
+- **PSV Eindhoven - Total Draws (Over/Under)**: Over 3.5 50 | Under 3.5 1.01
+- **AS Roma - Total Draws (Over/Under)**: Over 3.5 6.7 | Under 3.5 1.12
+- **FC Shakhtar Donetsk - Total Draws (Over/Under)**: Over 3.5 90 | Under 3.5 1.007
+- **FC Bayern Munchen - Total Draws (Over/Under)**: Over 3.5 10 | Under 3.5 1.08
+- **Viking FK - Total Draws (Over/Under)**: Over 3.5 60 | Under 3.5 1.01
+- **SK Slavia Praha - Total Draws (Over/Under)**: Over 3.5 110 | Under 3.5 1.005
+- **Atletico Madrid - Total Draws (Over/Under)**: Over 3.5 65 | Under 3.5 1.009
+- **VfB Stuttgart - Total Draws (Over/Under)**: Over 3.5 50 | Under 3.5 1.01
+- **Arsenal FC - Total Draws (Over/Under)**: Over 3.5 10.25 | Under 3.5 1.07
+- **FK Bodo/Glimt - Total Draws (Over/Under)**: Over 3.5 55 | Under 3.5 1.01
+- **Manchester City - Total Draws (Over/Under)**: Over 3.5 75 | Under 3.5 1.008
+- **SSC Napoli - Total Draws (Over/Under)**: Over 3.5 75 | Under 3.5 1.008
+- **Paris Saint-Germain - Total Draws (Over/Under)**: Over 3.5 90 | Under 3.5 1.006
+- **Sporting CP - Total Draws (Over/Under)**: Over 3.5 75 | Under 3.5 1.008
+- **Manchester United - Total Draws (Over/Under)**: Over 3.5 55 | Under 3.5 1.01
+- **Fenerbahce SK - Total Draws (Over/Under)**: Over 4.5 60 | Under 4.5 1.01
+- **AS Roma - Total Draws (Over/Under)**: Over 4.5 60 | Under 4.5 1.01
+- **Arsenal FC - Total Losses (Over/Under)**: Over 0.5 2.07 | Under 0.5 1.7
+- **Paris Saint-Germain - Total Losses (Over/Under)**: Over 0.5 2.07 | Under 0.5 1.7
+- **Real Madrid - Total Losses (Over/Under)**: Over 0.5 1.83 | Under 0.5 1.91
+- **Arsenal FC - Total Losses (Over/Under)**: Over 1.5 12.5 | Under 1.5 1.06
+- **Manchester City - Total Losses (Over/Under)**: Over 1.5 1.39 | Under 1.5 2.92
+- **Paris Saint-Germain - Total Losses (Over/Under)**: Over 1.5 10 | Under 1.5 1.08
+- **Real Madrid - Total Losses (Over/Under)**: Over 1.5 13 | Under 1.5 1.06
+- **FC Bayern Munchen - Total Losses (Over/Under)**: Over 1.5 2.12 | Under 1.5 1.67
+- **Liverpool FC - Total Losses (Over/Under)**: Over 1.5 1.62 | Under 1.5 2.2
+- **FC Barcelona - Total Losses (Over/Under)**: Over 1.5 1.85 | Under 1.5 1.88
+- **Borussia Dortmund - Total Losses (Over/Under)**: Over 1.5 1.37 | Under 1.5 3
+- **Real Betis Balompie - Total Losses (Over/Under)**: Over 1.5 1.06 | Under 1.5 12.5
+- **Sporting CP - Total Losses (Over/Under)**: Over 1.5 1.05 | Under 1.5 13.5
+- **Como 1907 - Total Losses (Over/Under)**: Over 1.5 1.09 | Under 1.5 9
+- **Fenerbahce SK - Total Losses (Over/Under)**: Over 1.5 1.13 | Under 1.5 6.3
+- **Atletico Madrid - Total Losses (Over/Under)**: Over 2.5 1.78 | Under 2.5 1.98
+- **AS Roma - Total Losses (Over/Under)**: Over 2.5 1.75 | Under 2.5 2.02
+- **Aston Villa - Total Losses (Over/Under)**: Over 2.5 1.26 | Under 2.5 3.8
+- **Borussia Dortmund - Total Losses (Over/Under)**: Over 2.5 3.65 | Under 2.5 1.28
+- **Manchester United - Total Losses (Over/Under)**: Over 2.5 1.36 | Under 2.5 3.05
+- **VfB Stuttgart - Total Losses (Over/Under)**: Over 2.5 1.37 | Under 2.5 3
+- **Inter Milan - Total Losses (Over/Under)**: Over 2.5 1.52 | Under 2.5 2.45
+- **Como 1907 - Total Losses (Over/Under)**: Over 2.5 1.67 | Under 2.5 2.1
+- **Manchester City - Total Losses (Over/Under)**: Over 2.5 4.5 | Under 2.5 1.21
+- **Galatasaray SK - Total Losses (Over/Under)**: Over 2.5 1.1 | Under 2.5 7.7
+- **Sporting CP - Total Losses (Over/Under)**: Over 2.5 1.44 | Under 2.5 2.7
+- **FC Bayern Munchen - Total Losses (Over/Under)**: Over 2.5 13 | Under 2.5 1.06
+- **Fenerbahce SK - Total Losses (Over/Under)**: Over 2.5 2.1 | Under 2.5 1.7
+- **Liverpool FC - Total Losses (Over/Under)**: Over 2.5 6.4 | Under 2.5 1.13
+- **Club Brugge KV - Total Losses (Over/Under)**: Over 2.5 1.18 | Under 2.5 4.9
+- **FK Bodo/Glimt - Total Losses (Over/Under)**: Over 2.5 1.14 | Under 2.5 6.2
+- **FC Barcelona - Total Losses (Over/Under)**: Over 2.5 7.3 | Under 2.5 1.11
+- **Real Betis Balompie - Total Losses (Over/Under)**: Over 2.5 1.53 | Under 2.5 2.4
+- **Como 1907 - Total Losses (Over/Under)**: Over 3.5 6 | Under 3.5 1.14
+- **PSV Eindhoven - Total Losses (Over/Under)**: Over 3.5 1.3 | Under 3.5 3.5
+- **Lille OSC - Total Losses (Over/Under)**: Over 3.5 1.19 | Under 3.5 4.85
+- **Galatasaray SK - Total Losses (Over/Under)**: Over 3.5 2.1 | Under 3.5 1.67
+- **Sporting CP - Total Losses (Over/Under)**: Over 3.5 3.8 | Under 3.5 1.26
+- **RB Leipzig - Total Losses (Over/Under)**: Over 3.5 1.33 | Under 3.5 3.25
+- **Fenerbahce SK - Total Losses (Over/Under)**: Over 3.5 9 | Under 3.5 1.09
+- **Club Brugge KV - Total Losses (Over/Under)**: Over 3.5 2.32 | Under 3.5 1.57
+- **FK Bodo/Glimt - Total Losses (Over/Under)**: Over 3.5 1.9 | Under 3.5 1.83
+- **Real Betis Balompie - Total Losses (Over/Under)**: Over 3.5 4.85 | Under 3.5 1.19
+- **Villarreal CF - Total Losses (Over/Under)**: Over 3.5 1.34 | Under 3.5 3.2
+- **Manchester City - Total Losses (Over/Under)**: Over 3.5 40 | Under 3.5 1.015
+- **Atletico Madrid - Total Losses (Over/Under)**: Over 3.5 6.7 | Under 3.5 1.12
+- **AS Roma - Total Losses (Over/Under)**: Over 3.5 6.3 | Under 3.5 1.14
+- **Aston Villa - Total Losses (Over/Under)**: Over 3.5 2.75 | Under 3.5 1.44
+- **FC Shakhtar Donetsk - Total Losses (Over/Under)**: Over 3.5 1.08 | Under 3.5 10
+- **FC Porto - Total Losses (Over/Under)**: Over 3.5 1.29 | Under 3.5 3.5
+- **Borussia Dortmund - Total Losses (Over/Under)**: Over 3.5 32 | Under 3.5 1.02
+- **Linzer ASK - Total Losses (Over/Under)**: Over 3.5 1.025 | Under 3.5 28
+- **Manchester United - Total Losses (Over/Under)**: Over 3.5 3.45 | Under 3.5 1.3
+- **Viking FK - Total Losses (Over/Under)**: Over 3.5 1.11 | Under 3.5 7.6
+- **VfB Stuttgart - Total Losses (Over/Under)**: Over 3.5 3.55 | Under 3.5 1.29
+- **SSC Napoli - Total Losses (Over/Under)**: Over 3.5 2 | Under 3.5 1.75
+- **Inter Milan - Total Losses (Over/Under)**: Over 3.5 4.7 | Under 3.5 1.2
+- **FC Barcelona - Total Losses (Over/Under)**: Over 3.5 75 | Under 3.5 1.008
+- **Liverpool FC - Total Losses (Over/Under)**: Over 3.5 65 | Under 3.5 1.009
+- **SK Slavia Praha - Total Losses (Over/Under)**: Over 4.5 1.03 | Under 4.5 19.5
+- **FC Shakhtar Donetsk - Total Losses (Over/Under)**: Over 4.5 1.67 | Under 4.5 2.12
+- **Linzer ASK - Total Losses (Over/Under)**: Over 4.5 1.36 | Under 4.5 3.05
+- **Viking FK - Total Losses (Over/Under)**: Over 4.5 1.82 | Under 4.5 1.93
+- **AEK Athens - Total Losses (Over/Under)**: Over 4.5 1.09 | Under 4.5 8.75
+- **PSV Eindhoven - Total Losses (Over/Under)**: Over 4.5 3.05 | Under 4.5 1.37
+- **Lille OSC - Total Losses (Over/Under)**: Over 4.5 2.47 | Under 4.5 1.52
+- **RC Lens - Total Losses (Over/Under)**: Over 4.5 1.09 | Under 4.5 8.5
+- **Galatasaray SK - Total Losses (Over/Under)**: Over 4.5 10.25 | Under 4.5 1.07
+- **RB Leipzig - Total Losses (Over/Under)**: Over 4.5 3.45 | Under 4.5 1.3
+- **Feyenoord Rotterdam - Total Losses (Over/Under)**: Over 4.5 1.21 | Under 4.5 4.4
+- **Club Brugge KV - Total Losses (Over/Under)**: Over 4.5 11.25 | Under 4.5 1.07
+- **FK Bodo/Glimt - Total Losses (Over/Under)**: Over 4.5 7 | Under 4.5 1.12
+- **FC Sabah - Total Losses (Over/Under)**: Over 4.5 1.005 | Under 4.5 110
+- **Villarreal CF - Total Losses (Over/Under)**: Over 4.5 3.7 | Under 4.5 1.27
+- **FC Porto - Total Losses (Over/Under)**: Over 4.5 4.3 | Under 4.5 1.22
+- **Atletico Madrid - Total Losses (Over/Under)**: Over 4.5 70 | Under 4.5 1.008
+- **SSC Napoli - Total Losses (Over/Under)**: Over 4.5 8.75 | Under 4.5 1.09
+- **Inter Milan - Total Losses (Over/Under)**: Over 4.5 45 | Under 4.5 1.015
+- **AS Roma - Total Losses (Over/Under)**: Over 4.5 60 | Under 4.5 1.01
+- **Manchester United - Total Losses (Over/Under)**: Over 4.5 21 | Under 4.5 1.03
+- **Aston Villa - Total Losses (Over/Under)**: Over 4.5 14 | Under 4.5 1.05
+- **VfB Stuttgart - Total Losses (Over/Under)**: Over 4.5 23 | Under 4.5 1.03
+- **FC Sabah - Total Losses (Over/Under)**: Over 5.5 1.11 | Under 5.5 7.5
+- **SK Slavia Praha - Total Losses (Over/Under)**: Over 5.5 1.36 | Under 5.5 3.1
+- **SK Slovan Bratislava - Total Losses (Over/Under)**: Over 5.5 1.04 | Under 5.5 18
+- **FC Shakhtar Donetsk - Total Losses (Over/Under)**: Over 5.5 8.25 | Under 5.5 1.1
+- **Linzer ASK - Total Losses (Over/Under)**: Over 5.5 3.95 | Under 5.5 1.25
+- **Viking FK - Total Losses (Over/Under)**: Over 5.5 6.6 | Under 5.5 1.13
+- **AEK Athens - Total Losses (Over/Under)**: Over 5.5 1.75 | Under 5.5 2.02
+- **Lille OSC - Total Losses (Over/Under)**: Over 5.5 22 | Under 5.5 1.03
+- **FC Porto - Total Losses (Over/Under)**: Over 5.5 40 | Under 5.5 1.015
+- **RC Lens - Total Losses (Over/Under)**: Over 5.5 1.75 | Under 5.5 2.02
+- **Feyenoord Rotterdam - Total Losses (Over/Under)**: Over 5.5 2.42 | Under 5.5 1.53
+- **RB Leipzig - Total Losses (Over/Under)**: Over 5.5 27 | Under 5.5 1.025
+- **Villarreal CF - Total Losses (Over/Under)**: Over 5.5 45 | Under 5.5 1.015
+- **SSC Napoli - Total Losses (Over/Under)**: Over 5.5 90 | Under 5.5 1.006
+- **PSV Eindhoven - Total Losses (Over/Under)**: Over 5.5 17 | Under 5.5 1.04
+- **FC Sabah - Total Losses (Over/Under)**: Over 6.5 2.02 | Under 6.5 1.75
+- **SK Slovan Bratislava - Total Losses (Over/Under)**: Over 6.5 1.35 | Under 6.5 3.15
+- **SK Slavia Praha - Total Losses (Over/Under)**: Over 6.5 3.9 | Under 6.5 1.25
+- **AEK Athens - Total Losses (Over/Under)**: Over 6.5 6.4 | Under 6.5 1.13
+- **RC Lens - Total Losses (Over/Under)**: Over 6.5 6.5 | Under 6.5 1.13
+- **Feyenoord Rotterdam - Total Losses (Over/Under)**: Over 6.5 11.25 | Under 6.5 1.07
+- **SK Slovan Bratislava - Total Losses (Over/Under)**: Over 7.5 3.25 | Under 7.5 1.33
+- **Arsenal FC - to go Unbeaten**: Yes 1.7 | No 2.07
+- **Paris Saint-Germain - to go Unbeaten**: Yes 1.7 | No 2.07
+- **Real Madrid - to go Unbeaten**: Yes 1.91 | No 1.83
+- **Arsenal FC - to go Unbeaten at Home**: Yes 1.44 | No 2.72
+- **Aston Villa - to go Unbeaten at Home**: Yes 2.6 | No 1.47
+- **Borussia Dortmund - to go Unbeaten at Home**: Yes 1.7 | No 2.07
+- **Como 1907 - to go Unbeaten at Home**: Yes 2.22 | No 1.62
+- **FC Barcelona - to go Unbeaten at Home**: Yes 1.5 | No 2.5
+- **FC Bayern Munchen - to go Unbeaten at Home**: Yes 1.19 | No 4.85
+- **Fenerbahce SK - to go Unbeaten at Home**: Yes 1.5 | No 2.5
+- **FK Bodo/Glimt - to go Unbeaten at Home**: Yes 1.9 | No 1.85
+- **Liverpool FC - to go Unbeaten at Home**: Yes 1.33 | No 3.25
+- **Manchester United - to go Unbeaten at Home**: Yes 2.32 | No 1.57
+- **Paris Saint-Germain - to go Unbeaten at Home**: Yes 1.08 | No 10
+- **Real Betis Balompie - to go Unbeaten at Home**: Yes 3.7 | No 1.27
+- **Real Madrid - to go Unbeaten at Home**: Yes 1.025 | No 25
+- **VfB Stuttgart - to go Unbeaten at Home**: Yes 1.67 | No 2.12
+- **Viking FK - to go Unbeaten at Home**: Yes 2.7 | No 1.44
+- **SK Slavia Praha - To Win a Group Game**: Yes 1.95 | No 1.78
+- **SK Slovan Bratislava - To Win a Group Game**: Yes 2.4 | No 1.53
+- **Real Madrid - To Win All Group Games**: Yes 4.15 | No 1.23
+- **SK Slovan Bratislava - To Lose All Group Games**: Yes 3.25 | No 1.33
+- **H2H Arsenal FC - Real Madrid**: Arsenal FC 6.6 | Real Madrid 1.09
+- **H2H Paris Saint-Germain - Real Madrid**: Paris Saint-Germain 3 | Real Madrid 1.36
+- **H2H FC Barcelona - Real Madrid**: FC Barcelona 4.55 | Real Madrid 1.18
+- **H2H Liverpool FC - Real Madrid**: Liverpool FC 6.7 | Real Madrid 1.09
+- **H2H Manchester City - Real Madrid**: Manchester City 13 | Real Madrid 1.008
+- **H2H Arsenal FC - FC Bayern Munchen**: Arsenal FC 1.21 | FC Bayern Munchen 4.1
+- **H2H FC Bayern Munchen - Paris Saint-Germain**: FC Bayern Munchen 10.25 | Paris Saint-Germain 1.03
+- **H2H FC Barcelona - FC Bayern Munchen**: FC Barcelona 1.11 | FC Bayern Munchen 5.9
+- **H2H FC Bayern Munchen - Liverpool FC**: FC Bayern Munchen 4.65 | Liverpool FC 1.17
+- **H2H FC Bayern Munchen - Manchester City**: FC Bayern Munchen 1.91 | Manchester City 1.82
+- **H2H Arsenal FC - Paris Saint-Germain**: Arsenal FC 3.75 | Paris Saint-Germain 1.24
+- **H2H Arsenal FC - FC Barcelona**: Arsenal FC 2.42 | FC Barcelona 1.52
+- **H2H Arsenal FC - Liverpool FC**: Arsenal FC 2.02 | Liverpool FC 1.75
+- **H2H Arsenal FC - Manchester City**: Arsenal FC 1.23 | Manchester City 3.85
+- **H2H FC Barcelona - Paris Saint-Germain**: FC Barcelona 2.9 | Paris Saint-Germain 1.38
+- **H2H Liverpool FC - Paris Saint-Germain**: Liverpool FC 3.45 | Paris Saint-Germain 1.28
+- **H2H Manchester City - Paris Saint-Germain**: Manchester City 9 | Paris Saint-Germain 1.04
+- **H2H FC Barcelona - Liverpool FC**: FC Barcelona 1.53 | Liverpool FC 2.4
+- **H2H FC Barcelona - Manchester City**: FC Barcelona 1.22 | Manchester City 4
+- **H2H Liverpool FC - Manchester City**: Liverpool FC 1.22 | Manchester City 4
+
+## EFL Cup
+### Liverpool FC - AFC Bournemouth · 16/12 17:00
+- **Match Result**: 1 1.6 | X 4.05 | 2 5.7
+- **To Qualify**: Liverpool FC 1.34 | AFC Bournemouth 3.3
+- **Method Of Qualification**: Liverpool FC in Regular Time 1.6 | AFC Bournemouth in Regular Time 5.7 | Liverpool FC on Penalties 7 | AFC Bournemouth on Penalties 7
+- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 10 | Over 1.5 1.26 | Under 1.5 3.9 | Over 2.5 1.78 | Under 2.5 2.05 | Over 3.5 2.9 | Under 3.5 1.42 | Over 4.5 5.2 | Under 4.5 1.17 | Over 5.5 9.25 | Under 5.5 1.06 | Over 6.5 14.5 | Under 6.5 1.02
+- **Double Chance**: Liverpool FC or Draw 1.16 | Liverpool FC or AFC Bournemouth 1.23 | AFC Bournemouth or Draw 2.42
+- **Both Teams to Score**: Yes 1.8 | No 1.95
+- **First-Half Result**: Liverpool FC 2.15 | Draw 2.25 | AFC Bournemouth 5.5
+- **Over/Under First Half Goals**: Over 0.5 1.38 | Under 0.5 2.95 | Over 1.5 2.65 | Under 1.5 1.47 | Over 2.5 6 | Under 2.5 1.12 | Over 3.5 11.75 | Under 3.5 1.025 | Over 4.5 16.5 | Under 4.5 1.005
+- **Liverpool FC - Over/Under Total Goals**: Over 0.5 1.13 | Under 0.5 5.3 | Over 1.5 1.65 | Under 1.5 2.15 | Over 2.5 2.9 | Under 2.5 1.38 | Over 3.5 5.6 | Under 3.5 1.12 | Over 4.5 9.75 | Under 4.5 1.03 | Over 5.5 13 | Under 5.5 1.008
+- **AFC Bournemouth - Over/Under Total Goals**: Over 0.5 1.6 | Under 0.5 2.27 | Over 1.5 3.65 | Under 1.5 1.25 | Over 2.5 8.5 | Under 2.5 1.05 | Over 3.5 13 | Under 3.5 1.008
+- **Both Teams to Score or Over 2.5**: Yes 1.47 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.55
+- **Draw No Bet**: Liverpool FC 1.22 | AFC Bournemouth 4
+- **Handicap Match Result**: Liverpool FC -4 0 20 | Draw -4 0 11.75 | AFC Bournemouth +4 0 1.06 | Liverpool FC -3 0 10.5 | Draw -3 0 7.2 | AFC Bournemouth +3 0 1.18 | Liverpool FC -2 0 5 | Draw -2 0 4.6 | AFC Bournemouth +2 0 1.5 | Liverpool FC -1 0 2.57 | Draw -1 0 3.6 | AFC Bournemouth +1 0 2.42 | Liverpool FC +1 0 1.16 | Draw +1 0 6.8 | AFC Bournemouth -1 0 14
+- **Halftime/Full Time**: Liverpool FC / Liverpool FC 2.4 | Liverpool FC / Draw 16 | Liverpool FC / AFC Bournemouth 55 | Draw / Liverpool FC 4.15 | Draw / Draw 5.9 | Draw / AFC Bournemouth 11.5 | AFC Bournemouth / Liverpool FC 23 | AFC Bournemouth / Draw 16.5 | AFC Bournemouth / AFC Bournemouth 9.75
+- **Correct Score**: 1 - 0 6.9 | 2 - 0 8 | 2 - 1 8.5 | 3 - 0 12.5 | 3 - 1 13 | 3 - 2 26 | 4 - 0 25 | 4 - 1 26 | 4 - 2 55 | 4 - 3 150 | 5 - 0 60 | 5 - 1 65 | 5 - 2 150 | 5 - 3 400 | 6 - 0 175 | 6 - 1 200 | 6 - 2 400 | 6 - 3 1250 | 7 - 0 600 | 7 - 1 700 | 0 - 0 10 | 1 - 1 8 | 2 - 2 17 | 3 - 3 80 | 4 - 4 600 | 0 - 1 14.5 | 0 - 2 37 | 1 - 2 18.5 | 0 - 3 120 | 1 - 3 60 | 2 - 3 55 | 0 - 4 500 | 1 - 4 250 | 2 - 4 250 | 3 - 4 350 | 2 - 5 1250
+- **Next Team to Score (Goal 1)**: Liverpool FC 1.5 | No Score 10 | AFC Bournemouth 2.95
+- **Over/Under First Half Goals Liverpool FC**: Over 0.5 1.67 | Under 0.5 2.12 | Over 1.5 4.05 | Under 1.5 1.21 | Over 2.5 9.25 | Under 2.5 1.04 | Over 3.5 14 | Under 3.5 1.006
+- **Over/Under First Half Goals AFC Bournemouth**: Over 0.5 2.77 | Under 0.5 1.42 | Over 1.5 8.75 | Under 1.5 1.05
+- **Over/Under Second Half Goals**: Over 0.5 1.21 | Under 0.5 4.25 | Over 1.5 1.95 | Under 1.5 1.83 | Over 2.5 3.8 | Under 2.5 1.25
+- **Goals**: 0-2 2.05 | 0-3 1.42 | 0-4 1.17 | 1-2 2.1 | 1-3 1.47 | 1-4 1.22 | 1-5 1.12 | 2-4 1.47 | 2-5 1.32 | 2-6 1.26 | 3-4 2.2 | 3-5 1.85 | 3-6 1.72 | 5-6 5.2
+- **Goals (extra)**: 0-1 3.9 | 2-3 2 | 4-6 3 | 7+ 7+ 14.5
+- **Method of Goal Score (Goal 1)**: Shot 1.45 | Header 5.7 | Penalty 6.9 | Own Goal 30 | Free Kick 15 | No Score 10
+- **Total Goals Odd/Even**: Odd 1.91 | Even 1.87
+- **First Team to Score 2 Goals**: Liverpool FC 2 1.8 | Neither 2 2.67 | AFC Bournemouth 2 5.5 | Liverpool FC 3 2.92 | Neither 3 1.44 | AFC Bournemouth 3 13.5
+- **Liverpool FC Goals**: 0 0 5.3 | 0 0 2.27 | 1 0 3.15 | 1 0 2.42 | 2 0 3.25 | 2 0 4.9 | 3 0 4.9 | 3 0 14.5 | 4+ 4+ 5.6 | 4+ 4+ 13
+- **Halftime Double Chance**: Liverpool FC or Draw 1.16 | Liverpool FC or AFC Bournemouth 1.57 | AFC Bournemouth or Draw 1.7
+- **Handicap First Half**: Liverpool FC -2 0 17.5 | Draw -2 0 6.6 | AFC Bournemouth +2 0 1.15 | Liverpool FC -1 0 5.8 | Draw -1 0 3.15 | AFC Bournemouth +1 0 1.7 | Liverpool FC +1 0 1.16 | Draw +1 0 5.8 | AFC Bournemouth -1 0 23
+- **Win Either Half**: Liverpool FC 1.32 | AFC Bournemouth 2.75
+- **Half- or Full-Time Result**: Liverpool FC 1.4 | Draw 1.8 | AFC Bournemouth 3.45
+- **Halftime/Full Time - Double Chance**: Liverpool FC or Draw / Liverpool FC or Draw 1.28 | Liverpool FC or Draw / Liverpool FC or AFC Bournemouth 1.47 | Liverpool FC or Draw / AFC Bournemouth or Draw 3.45 | Liverpool FC or AFC Bournemouth / Liverpool FC or Draw 1.91 | Liverpool FC or AFC Bournemouth / Liverpool FC or AFC Bournemouth 1.9 | Liverpool FC or AFC Bournemouth / AFC Bournemouth or Draw 4.9 | AFC Bournemouth or Draw / Liverpool FC or Draw 2.25 | AFC Bournemouth or Draw / Liverpool FC or AFC Bournemouth 2.45 | AFC Bournemouth or Draw / AFC Bournemouth or Draw 2.8
+- **Next Team to Score First Half (Goal 1)**: Liverpool FC 1.98 | No Score 2.95 | AFC Bournemouth 4
+- **Both Teams to Score in First Half**: Yes 4.25 | No 1.2
+- **Correct Score in the First Half**: 1 - 0 3.45 | 2 - 0 7.6 | 2 - 1 16.5 | 3 - 0 24 | 3 - 1 55 | 3 - 2 200 | 4 - 0 100 | 4 - 1 200 | 5 - 0 500 | 0 - 0 2.95 | 1 - 1 7.5 | 2 - 2 70 | 0 - 1 7 | 0 - 2 30 | 1 - 2 32 | 0 - 3 200 | 1 - 3 200 | 2 - 3 450
+- **Halftime Draw No Bet**: Liverpool FC 1.3 | AFC Bournemouth 3.2
+- **Goal Scored in both Halves**: Yes 1.67 | No 2.1
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 14 | Yes and No 6 | No and Yes 3.8 | No and No 1.62
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.95 | Tie 3.45
+- **Liverpool FC to Win Both Halves**: Yes 3.7 | No 1.22
+- **AFC Bournemouth to Win Both Halves**: Yes 9.5 | No 1.015
+- **Second-Half Result**: Liverpool FC 1.88 | Draw 2.72 | AFC Bournemouth 5
+- **Second-Half Double Chance**: Liverpool FC or Draw 1.17 | Liverpool FC or AFC Bournemouth 1.42 | AFC Bournemouth or Draw 1.82
+- **Both Teams to Score in Second Half**: Yes 3.1 | No 1.34
+- **First Half Liverpool FC Exact Total Goals**: 0 2.12 | 1 2.4 | 2+ 2+ 4.05
+- **First Half AFC Bournemouth Exact Total Goals**: 0 1.42 | 1 3 | 2+ 2+ 8.75
+- **Second Half - Over/Under Total Goals Liverpool FC**: Over 0.5 1.42 | Under 0.5 2.72 | Over 1.5 2.9 | Under 1.5 1.38 | Over 2.5 6.6 | Under 2.5 1.09 | Over 3.5 11.5 | Under 3.5 1.015
+- **Second Half - Over/Under Total Goals AFC Bournemouth**: Over 0.5 2.25 | Under 0.5 1.6 | Over 1.5 6.7 | Under 1.5 1.09 | Over 2.5 12.5 | Under 2.5 1.01
+- **First Half Total Goals**: 0 2.95 | 1 2.55 | 2 3.9 | 3 9 | 4+ 4+ 11.75
+- **Total Goals Range First Half**: 0-1 1.47 | 0-2 1.12 | 1-2 1.57 | 2-3 2.6
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 1.5 2.77 | Liverpool FC / Liverpool FC and Under 1.5 15.5 | Liverpool FC / Draw and Over 1.5 17.5 | Draw / Liverpool FC and Over 1.5 6.2 | Draw / Liverpool FC and Under 1.5 11.75 | Draw / Draw and Over 1.5 10.5 | Draw / Draw and Under 1.5 10 | Draw / AFC Bournemouth and Over 1.5 20 | Draw / AFC Bournemouth and Under 1.5 24 | AFC Bournemouth / Draw and Over 1.5 17.5 | AFC Bournemouth / AFC Bournemouth and Over 1.5 13.5 | AFC Bournemouth / AFC Bournemouth and Under 1.5 35
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 2.5 3.5 | Liverpool FC / Liverpool FC and Under 2.5 7.1 | Liverpool FC / Draw and Over 2.5 40 | Liverpool FC / Draw and Under 2.5 29 | Draw / Liverpool FC and Over 2.5 8.25 | Draw / Liverpool FC and Under 2.5 8.25 | Draw / Draw and Over 2.5 35 | Draw / Draw and Under 2.5 7.3 | Draw / AFC Bournemouth and Over 2.5 25 | Draw / AFC Bournemouth and Under 2.5 21 | AFC Bournemouth / Draw and Over 2.5 40 | AFC Bournemouth / Draw and Under 2.5 30 | AFC Bournemouth / AFC Bournemouth and Over 2.5 17 | AFC Bournemouth / AFC Bournemouth and Under 2.5 23
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 3.5 5.6 | Liverpool FC / Liverpool FC and Under 3.5 4 | Liverpool FC / Draw and Over 3.5 40 | Liverpool FC / Draw and Under 3.5 29 | Draw / Liverpool FC and Over 3.5 16.5 | Draw / Liverpool FC and Under 3.5 5.6 | Draw / Draw and Over 3.5 35 | Draw / Draw and Under 3.5 7.2 | Draw / AFC Bournemouth and Over 3.5 65 | Draw / AFC Bournemouth and Under 3.5 14.5 | AFC Bournemouth / Draw and Over 3.5 40 | AFC Bournemouth / Draw and Under 3.5 30 | AFC Bournemouth / AFC Bournemouth and Over 3.5 35 | AFC Bournemouth / AFC Bournemouth and Under 3.5 14
+- **Match Result with Over/Under (1.5)**: Liverpool FC and Over 1.5 1.85 | Liverpool FC and Under 1.5 6.9 | AFC Bournemouth and Over 1.5 7.2 | AFC Bournemouth and Under 1.5 14.5 | Draw and Over 1.5 4.9 | Draw and Under 1.5 10
+- **Match Result with Over/Under (2.5)**: Liverpool FC and Over 2.5 2.32 | Liverpool FC and Under 2.5 3.85 | AFC Bournemouth and Over 2.5 8.75 | AFC Bournemouth and Under 2.5 10.75 | Draw and Over 2.5 12.5 | Draw and Under 2.5 4.9
+- **Match Result with Over/Under (3.5)**: Liverpool FC and Over 3.5 3.85 | Liverpool FC and Under 3.5 2.3 | AFC Bournemouth and Over 3.5 19 | AFC Bournemouth and Under 3.5 6.6 | Draw and Over 3.5 12.5 | Draw and Under 3.5 4.9
+- **Match Result with Over/Under (4.5)**: Liverpool FC and Over 4.5 6.3 | Liverpool FC and Under 4.5 1.88 | AFC Bournemouth and Over 4.5 27 | AFC Bournemouth and Under 4.5 5.8 | Draw and Over 4.5 55 | Draw and Under 4.5 3.8
+- **Match Result with Over/Under (5.5)**: Liverpool FC and Over 5.5 13 | Liverpool FC and Under 5.5 1.65 | AFC Bournemouth and Over 5.5 75 | AFC Bournemouth and Under 5.5 5.1 | Draw and Over 5.5 50 | Draw and Under 5.5 3.8
+- **Double Chance with Over/Under (1.5)**: Liverpool FC or AFC Bournemouth and Over 1.5 1.57 | Liverpool FC or AFC Bournemouth and Under 1.5 5.2 | Liverpool FC or Draw and Over 1.5 1.45 | Liverpool FC or Draw and Under 1.5 4.85 | AFC Bournemouth or Draw and Over 1.5 3.2 | AFC Bournemouth or Draw and Under 1.5 7.4
+- **Double Chance with Over/Under (2.5)**: Liverpool FC or AFC Bournemouth and Over 2.5 1.98 | Liverpool FC or AFC Bournemouth and Under 2.5 3.1 | Liverpool FC or Draw and Over 2.5 2.1 | Liverpool FC or Draw and Under 2.5 2.37 | AFC Bournemouth or Draw and Over 2.5 5.7 | AFC Bournemouth or Draw and Under 2.5 3.75
+- **Double Chance with Over/Under (3.5)**: Liverpool FC or AFC Bournemouth and Over 3.5 3.45 | Liverpool FC or AFC Bournemouth and Under 3.5 1.85 | Liverpool FC or Draw and Over 3.5 3.2 | Liverpool FC or Draw and Under 3.5 1.7 | AFC Bournemouth or Draw and Over 3.5 8.5 | AFC Bournemouth or Draw and Under 3.5 3.1
+- **Double Chance with Over/Under (4.5)**: Liverpool FC or AFC Bournemouth and Over 4.5 5.6 | Liverpool FC or AFC Bournemouth and Under 4.5 1.53 | Liverpool FC or Draw and Over 4.5 6.1 | Liverpool FC or Draw and Under 4.5 1.36 | AFC Bournemouth or Draw and Over 4.5 21 | AFC Bournemouth or Draw and Under 4.5 2.55
+- **Double Chance with Over/Under (5.5)**: Liverpool FC or AFC Bournemouth and Over 5.5 12 | Liverpool FC or AFC Bournemouth and Under 5.5 1.34 | Liverpool FC or Draw and Over 5.5 11.5 | Liverpool FC or Draw and Under 5.5 1.24 | AFC Bournemouth or Draw and Over 5.5 35 | AFC Bournemouth or Draw and Under 5.5 2.37
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.22 | No and Over 2.5 6.5 | Yes and Under 2.5 8 | No and Under 2.5 2.55
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.3 | No and Over 3.5 14.5 | Yes and Under 3.5 3.4 | No and Under 3.5 2.15
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 5.7 | No and Over 4.5 37 | Yes and Under 4.5 2.35 | No and Under 4.5 1.98
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 11 | No and Over 5.5 100 | Yes and Under 5.5 1.98 | No and Under 5.5 1.91
+- **Match Result / Both Teams to Score**: Liverpool FC / Yes 3.2 | Liverpool FC / No 2.62 | Draw / Yes 4.9 | Draw / No 10 | AFC Bournemouth / Yes 9.5 | AFC Bournemouth / No 10
+- **Double Chance / Both Teams to Score**: Liverpool FC or AFC Bournemouth and Yes 2.6 | Liverpool FC or AFC Bournemouth and No 2.25 | Liverpool FC or Draw and Yes 2.12 | Liverpool FC or Draw and No 2.32 | AFC Bournemouth or Draw and Yes 3.6 | AFC Bournemouth or Draw and No 6.2
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.1 | Under 27:59 minutes 1.88 | No Score 10
+- **Liverpool FC to Score in Both Halves**: Yes 2.4 | No 1.53
+- **AFC Bournemouth to Score in Both Halves**: Yes 5.6 | No 1.12
+- **Winning Margin**: Liverpool FC to win by exactly 1 goal 3.6 | Liverpool FC to win by exactly 2 goals 4.6 | Liverpool FC to win by 3 or more goals 5 | Draw 4.05 | AFC Bournemouth to win by exactly 1 goal 6.8 | AFC Bournemouth to win by exactly 2 goals 20 | AFC Bournemouth to win by 3 or more goals 60
+- **Run of Play**: Liverpool FC to score first and win 1.78 | Liverpool FC to score first and draw 9.25 | Liverpool FC to score first and lose 27 | AFC Bournemouth to score first and win 6.2 | AFC Bournemouth to score first and draw 9.25 | AFC Bournemouth to score first and lose 10 | No Score 10
+- **Liverpool FC Wins From Behind**: Yes 6.8 | No 1.07
+- **AFC Bournemouth Wins From Behind**: Yes 10.25 | No 1.02
+- **Match Result or Both Teams to Score**: Liverpool FC or GG 1.12 | Liverpool FC or NG 1.24 | Draw or GG 1.5 | Draw or NG 1.39 | AFC Bournemouth or GG 1.47 | AFC Bournemouth or NG 1.55
+- **Match Result or Over/Under Total Goals 2.5**: Liverpool FC or Over 2.5 1.23 | Liverpool FC or Under 2.5 1.13 | Draw or Over 2.5 1.3 | Draw or Under 2.5 1.65 | AFC Bournemouth or Over 2.5 1.47 | AFC Bournemouth or Under 2.5 1.57
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.1 | (0-1) (0-2) or (0-3) 10.5 | (4-0) (5-0) or (6-0) 16 | (0-4) (0-5) or (0-6) 300 | (2-1) (3-1) or (4-1) 4.4 | (1-2) (1-3) or (1-4) 13 | (3-2) (4-2) (4-3) or (5-1) 13 | (2-3) (2-4) (3-4) or (1-5) 37 | Liverpool FC to win by any other score 40 | AFC Bournemouth to win by any other score 450 | Score Draw 4.9 | No Score 10
+- **Anytime Correct Score**: 1 - 0 1.5 | 2 - 0 2.45 | 2 - 1 3.4 | 3 - 0 4.8 | 3 - 1 5.9 | 3 - 2 13 | 4 - 0 10.75 | 4 - 1 13 | 4 - 2 27 | 4 - 3 80 | 5 - 0 29 | 5 - 1 35 | 5 - 2 70 | 5 - 3 250 | 6 - 0 90 | 6 - 1 120 | 6 - 2 250 | 7 - 0 400 | 1 - 1 2.5 | 2 - 2 7.7 | 3 - 3 40 | 4 - 4 350 | 0 - 1 2.95 | 0 - 2 9.75 | 1 - 2 6.7 | 0 - 3 40 | 1 - 3 24 | 2 - 3 25 | 0 - 4 200 | 1 - 4 110 | 2 - 4 120 | 3 - 4 175
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 10 | 0 - 0 / 1 - 0 11.75 | 1 - 0 / 2 - 0 14.5 | 1 - 0 / 1 - 0 15.5 | 0 - 0 / 1 - 1 20 | 0 - 0 / 2 - 0 20 | 0 - 0 / 0 - 1 24 | 1 - 0 / 2 - 1 25 | 1 - 0 / 3 - 0 25 | 1 - 0 / 1 - 1 27 | 0 - 1 / 1 - 1 28 | 1 - 1 / 2 - 1 32 | 2 - 0 / 3 - 0 32 | 0 - 0 / 2 - 1 35 | 0 - 1 / 0 - 1 35 | 1 - 1 / 1 - 1 35 | 2 - 0 / 2 - 0 35 | 1 - 0 / 3 - 1 45 | 0 - 0 / 3 - 0 50 | 0 - 1 / 2 - 1 50 | 0 - 1 / 1 - 2 55 | 1 - 1 / 2 - 2 55 | 1 - 1 / 3 - 1 55 | 2 - 0 / 3 - 1 55 | 2 - 0 / 4 - 0 55 | 1 - 0 / 4 - 0 60 | 2 - 0 / 2 - 1 60 | 0 - 1 / 0 - 2 65 | 1 - 1 / 1 - 2 65 | 0 - 0 / 1 - 2 75 | 2 - 1 / 3 - 1 75 | 0 - 1 / 2 - 2 80 | 1 - 0 / 2 - 2 80 | 2 - 1 / 2 - 1 80 | 0 - 0 / 0 - 2 90 | 0 - 0 / 3 - 1 90 | 1 - 0 / 1 - 2 100 | 1 - 1 / 3 - 2 100 | 2 - 0 / 4 - 1 100 | 1 - 0 / 4 - 1 110 | 3 - 0 / 4 - 0 110 | 0 - 0 / 2 - 2 120 | 0 - 1 / 3 - 1 120 | 2 - 1 / 3 - 2 120 | 2 - 1 / 4 - 1 120 | 3 - 0 / 3 - 0 120 | 0 - 2 / 0 - 2 150 | 0 - 2 / 1 - 2 150 | 1 - 0 / 3 - 2 150 | 1 - 1 / 4 - 1 150 | 1 - 2 / 2 - 2 150 | 2 - 0 / 5 - 0 150 | 2 - 1 / 2 - 2 150 | 0 - 0 / 4 - 0 175 | 1 - 2 / 1 - 2 175 | 2 - 0 / 3 - 2 175 | 3 - 0 / 4 - 1 175 | 3 - 0 / 5 - 0 175 | 0 - 1 / 1 - 3 200 | 0 - 1 / 3 - 2 200 | 0 - 2 / 2 - 2 200 | 1 - 0 / 5 - 0 200 | 1 - 1 / 2 - 3 200 | 2 - 0 / 2 - 2 200 | 3 - 0 / 3 - 1 200 | 0 - 1 / 0 - 3 250 | 0 - 2 / 1 - 3 250 | 1 - 1 / 1 - 3 250 | 1 - 1 / 4 - 2 250 | 1 - 2 / 2 - 3 250 | 1 - 2 / 3 - 2 250 | 2 - 0 / 5 - 1 250 | 2 - 1 / 4 - 2 250 | 3 - 1 / 3 - 1 250 | 3 - 1 / 4 - 1 250 | 0 - 0 / 3 - 2 300 | 0 - 0 / 4 - 1 300 | 0 - 1 / 2 - 3 300 | 0 - 2 / 0 - 3 300 | 1 - 1 / 3 - 3 300 | 2 - 1 / 5 - 1 300 | 2 - 2 / 3 - 2 300 | 3 - 0 / 5 - 1 300 | 0 - 0 / 1 - 3 350 | 1 - 0 / 4 - 2 350 | 1 - 0 / 5 - 1 350 | 1 - 2 / 1 - 3 350 | 2 - 0 / 4 - 2 350 | 2 - 2 / 2 - 2 350 | 0 - 1 / 4 - 1 400 | 0 - 2 / 2 - 3 400 | 1 - 0 / 2 - 3 400 | 1 - 2 / 3 - 3 400 | 2 - 1 / 3 - 3 400 | 3 - 1 / 4 - 2 400 | 3 - 1 / 5 - 1 400 | 0 - 0 / 0 - 3 450 | 1 - 1 / 5 - 1 450 | 2 - 0 / 6 - 0 450 | 3 - 0 / 6 - 0 450 | 3 - 1 / 3 - 2 450 | 4 - 0 / 5 - 0 450 | 0 - 2 / 3 - 2 500 | 1 - 0 / 1 - 3 500 | 2 - 1 / 2 - 3 500 | 4 - 0 / 4 - 0 500
+- **Asian Handicap (Current Score 0 - 0)**: Liverpool FC -1.5 2.6 | AFC Bournemouth +1.5 1.52 | Liverpool FC -1.0 1.98 | AFC Bournemouth +1.0 1.87 | Liverpool FC -0.5 1.6 | AFC Bournemouth +0.5 2.42
+- **Asian (Over/Under) Goals**: Over 2.0 1.39 | Under 2.0 3.15 | Over 2.5 1.8 | Under 2.5 2.07 | Over 3.0 2.35 | Under 3.0 1.62 | Over 3.5 2.95 | Under 3.5 1.42
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Liverpool FC -1.0 4.2 | AFC Bournemouth +1.0 1.23 | Liverpool FC -0.5 2.18 | AFC Bournemouth +0.5 1.7 | Liverpool FC 0.0 1.32 | AFC Bournemouth 0.0 3.4
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.39 | Under 0.5 3 | Over 1.0 1.8 | Under 1.0 2.02 | Over 1.5 2.67 | Under 1.5 1.47
+- **First Goal Before 28:00**: Goal Before Minute 28 1.88 | No Goal Before Minute 28 1.85
+- **Goal Scored After Minute 74:00**: Goal After Minute 74 1.88 | No Goal After Minute 74 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 4.05 | No Goal Before Minute 10:00 10:00 1.21 | Goal Before Minute 20:00 20:00 2.4 | No Goal Before Minute 20:00 20:00 1.53 | Goal Before Minute 30:00 30:00 1.8 | No Goal Before Minute 30:00 30:00 1.95 | Goal Before Minute 40:00 40:00 1.5 | No Goal Before Minute 40:00 40:00 2.5 | Goal Before Minute 50:00 50:00 1.31 | No Goal Before Minute 50:00 50:00 3.25 | Goal Before Minute 60:00 60:00 1.2 | No Goal Before Minute 60:00 60:00 4.2 | Goal Before Minute 70:00 70:00 1.13 | No Goal Before Minute 70:00 70:00 5.3 | Goal Before Minute 80:00 80:00 1.09 | No Goal Before Minute 80:00 80:00 6.6 | Goal Before Minute 90:00 90:00 1.06 | No Goal Before Minute 90:00 90:00 8
+- **Liverpool FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.2 | No Goal Before Minute 10 10:00 1.14 | Goal Before Minute 20 20:00 3.1 | No Goal Before Minute 20 20:00 1.34 | Goal Before Minute 30 30:00 2.27 | No Goal Before Minute 30 30:00 1.6 | Goal Before Minute 40 40:00 1.85 | No Goal Before Minute 40 40:00 1.9 | Goal Before Minute 50 50:00 1.57 | No Goal Before Minute 50 50:00 2.32 | Goal Before Minute 60 60:00 1.4 | No Goal Before Minute 60 60:00 2.8 | Goal Before Minute 70 70:00 1.29 | No Goal Before Minute 70 70:00 3.4 | Goal Before Minute 80 80:00 1.21 | No Goal Before Minute 80 80:00 4.1 | Goal Before Minute 90 90:00 1.15 | No Goal Before Minute 90 90:00 4.9
+- **AFC Bournemouth Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 8 | No Goal Before Minute 10 10:00 1.06 | Goal Before Minute 20 20:00 5.3 | No Goal Before Minute 20 20:00 1.14 | Goal Before Minute 30 30:00 3.9 | No Goal Before Minute 30 30:00 1.23 | Goal Before Minute 40 40:00 3.1 | No Goal Before Minute 40 40:00 1.34 | Goal Before Minute 50 50:00 2.55 | No Goal Before Minute 50 50:00 1.47 | Goal Before Minute 60 60:00 2.22 | No Goal Before Minute 60 60:00 1.62 | Goal Before Minute 70 70:00 1.95 | No Goal Before Minute 70 70:00 1.78 | Goal Before Minute 80 80:00 1.78 | No Goal Before Minute 80 80:00 1.98 | Goal Before Minute 90 90:00 1.62 | No Goal Before Minute 90 90:00 2.2
+- **Result By Minute 00:00 - 09:59**: Liverpool FC 6.2 | Draw 1.2 | AFC Bournemouth 13
+- **Result By Minute 00:00 - 19:59**: Liverpool FC 3.7 | Draw 1.47 | AFC Bournemouth 8.25
+- **Result By Minute 00:00 - 29:59**: Liverpool FC 2.82 | Draw 1.78 | AFC Bournemouth 6.7
+- **Result By Minute 00:00 - 39:59**: Liverpool FC 2.37 | Draw 2.07 | AFC Bournemouth 6
+- **Result By Minute 00:00 - 49:59**: Liverpool FC 2.07 | Draw 2.45 | AFC Bournemouth 5.6
+- **Result By Minute 00:00 - 59:59**: Liverpool FC 1.9 | Draw 2.8 | AFC Bournemouth 5.4
+- **Result By Minute 00:00 - 69:59**: Liverpool FC 1.78 | Draw 3.15 | AFC Bournemouth 5.3
+- **Result By Minute 00:00 - 79:59**: Liverpool FC 1.67 | Draw 3.45 | AFC Bournemouth 5.4
+- **Result per Minute Range (00:00 - 14:59)**: Liverpool FC 4.5 | Draw 1.34 | AFC Bournemouth 9.75
+- **Result per Minute Range (15:00 - 29:59)**: Liverpool FC 4.15 | Draw 1.39 | AFC Bournemouth 9.25
+- **Result per Minute Range (30:00 - 45:00)**: Liverpool FC 3.75 | Draw 1.45 | AFC Bournemouth 8.5
+- **Result per Minute Range (45:00 - 59:59)**: Liverpool FC 3.8 | Draw 1.45 | AFC Bournemouth 8.5
+- **Result per Minute Range (60:00 - 74:59)**: Liverpool FC 3.6 | Draw 1.5 | AFC Bournemouth 8
+- **Result per Minute Range (75:00 - 90:00)**: Liverpool FC 3.05 | Draw 1.67 | AFC Bournemouth 7.1
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.95 | Under 0.5 1.36
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.72 | Under 0.5 1.42
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.47 | Under 0.5 1.5
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.47 | Under 0.5 1.5
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.35 | Under 0.5 1.55
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.05 | 10:00 - 19:59 5 | 20:00 - 29:59 6.1 | 30:00 - 39:59 7.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11.75 | 60:00 - 69:59 15.5 | 70:00 - 79:59 21 | 80:00 - 90+ 21 | No Score 10
+- **Time of Next Goal Liverpool FC (Goal 1)**: 00:00 - 09:59 5.2 | 10:00 - 19:59 6.3 | 20:00 - 29:59 7.1 | 30:00 - 39:59 8.25 | 40:00 - 49:59 8.75 | 50:00 - 59:59 10.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15.5 | 80:00 - 90+ 14.5 | No Score 5.3
+- **Time of Next Goal AFC Bournemouth (Goal 1)**: 00:00 - 09:59 8 | 10:00 - 19:59 11.25 | 20:00 - 29:59 11.5 | 30:00 - 39:59 12 | 40:00 - 49:59 11.5 | 50:00 - 59:59 13 | 60:00 - 69:59 14 | 70:00 - 79:59 15 | 80:00 - 90+ 12 | No Score 2.27
+- **Exact Total Goals**: 0 10 | 1 5.2 | 2 3.7 | 3 3.95 | 4 5.4 | 5 9 | 6 18 | 7+ 7+ 14.5
+- **Win Rest of Match [0 - 0]**: Liverpool FC 1.6 | Draw 4.05 | AFC Bournemouth 5.7
+- **Second-Half Draw No Bet**: Liverpool FC 1.29 | AFC Bournemouth 3.35
+- **Over 1.5 Goals Scored in Both Halves**: Yes 4.65 | No 1.17
+- **Under 1.5 Goals Scored in Both Halves**: Yes 2.65 | No 1.45
+
+## Liga AUF Uruguaya
+### Liverpool Montevideo - CA Penarol Montevideo · 03/12 20:00
+- **Match Result**: 1 3.05 | X 3.05 | 2 2.25
+- **Over/Under Total Goals**: Over 0.5 1.1 | Under 0.5 6.1 | Over 1.5 1.47 | Under 1.5 2.55 | Over 2.5 2.4 | Under 2.5 1.53 | Over 3.5 4.35 | Under 3.5 1.19 | Over 4.5 7.8 | Under 4.5 1.06 | Over 5.5 11.5 | Under 5.5 1.015
+- **Double Chance**: Liverpool Montevideo or Draw 1.65 | Liverpool Montevideo or CA Penarol Montevideo 1.34 | CA Penarol Montevideo or Draw 1.38
+- **Both Teams to Score**: Yes 2.05 | No 1.7
+- **First-Half Result**: Liverpool Montevideo 3.85 | Draw 1.93 | CA Penarol Montevideo 3
+- **Over/Under First Half Goals**: Over 0.5 1.55 | Under 0.5 2.35 | Over 1.5 3.45 | Under 1.5 1.28 | Over 2.5 8 | Under 2.5 1.06 | Over 3.5 12.5 | Under 3.5 1.01
+- **Liverpool Montevideo - Over/Under Total Goals**: Over 0.5 1.52 | Under 0.5 2.45 | Over 1.5 3.3 | Under 1.5 1.3 | Over 2.5 7.6 | Under 2.5 1.06 | Over 3.5 12.5 | Under 3.5 1.01
+- **CA Penarol Montevideo - Over/Under Total Goals**: Over 0.5 1.36 | Under 0.5 2.95 | Over 1.5 2.6 | Under 1.5 1.45 | Over 2.5 5.7 | Under 2.5 1.12 | Over 3.5 10.5 | Under 3.5 1.025
+- **Both Teams to Score or Over 2.5**: Yes 1.82 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 1.91
+- **Draw No Bet**: Liverpool Montevideo 2.2 | CA Penarol Montevideo 1.62
+- **Handicap Match Result**: Liverpool Montevideo -2 0 20 | Draw -2 0 9 | CA Penarol Montevideo +2 0 1.1 | Liverpool Montevideo -1 0 7.8 | Draw -1 0 4.65 | CA Penarol Montevideo +1 0 1.38 | Liverpool Montevideo +1 0 1.65 | Draw +1 0 3.85 | CA Penarol Montevideo -1 0 5 | Liverpool Montevideo +2 0 1.19 | Draw +2 0 6.7 | CA Penarol Montevideo -2 0 12.5 | Liverpool Montevideo +3 0 1.05 | Draw +3 0 12.5 | CA Penarol Montevideo -3 0 27
+- **Halftime/Full Time**: Liverpool Montevideo / Liverpool Montevideo 5.4 | Liverpool Montevideo / Draw 16 | Liverpool Montevideo / CA Penarol Montevideo 37 | Draw / Liverpool Montevideo 6.7 | Draw / Draw 4.35 | Draw / CA Penarol Montevideo 5.2 | CA Penarol Montevideo / Liverpool Montevideo 45 | CA Penarol Montevideo / Draw 15.5 | CA Penarol Montevideo / CA Penarol Montevideo 3.8
+- **Correct Score**: 1 - 0 7.5 | 2 - 0 15.5 | 2 - 1 12.5 | 3 - 0 45 | 3 - 1 37 | 3 - 2 55 | 4 - 0 175 | 4 - 1 150 | 4 - 2 200 | 4 - 3 500 | 5 - 0 800 | 5 - 1 600 | 5 - 2 1000 | 0 - 0 6.1 | 1 - 1 6.4 | 2 - 2 19.5 | 3 - 3 120 | 0 - 1 6.2 | 0 - 2 10.5 | 1 - 2 10.25 | 0 - 3 24 | 1 - 3 24 | 2 - 3 45 | 0 - 4 75 | 1 - 4 75 | 2 - 4 150 | 3 - 4 400 | 0 - 5 300 | 1 - 5 300 | 2 - 5 500
+- **Next Team to Score (Goal 1)**: Liverpool Montevideo 2.3 | No Score 6.1 | CA Penarol Montevideo 1.88
+- **Over/Under First Half Goals Liverpool Montevideo**: Over 0.5 2.57 | Under 0.5 1.47 | Over 1.5 8 | Under 1.5 1.06
+- **Over/Under First Half Goals CA Penarol Montevideo**: Over 0.5 2.25 | Under 0.5 1.6 | Over 1.5 6.7 | Under 1.5 1.09 | Over 2.5 12.5 | Under 2.5 1.01
+- **Over/Under Second Half Goals**: Over 0.5 1.35 | Under 0.5 3.15 | Over 1.5 2.52 | Under 1.5 1.5 | Over 2.5 5.6 | Under 2.5 1.13
+- **Goals**: 0-2 1.53 | 0-3 1.19 | 0-4 1.06 | 1-2 1.72 | 1-3 1.33 | 1-4 1.18 | 1-5 1.13 | 2-4 1.57 | 2-5 1.47 | 2-6 1.44 | 3-4 2.62 | 3-5 2.32 | 3-6 2.25 | 5-6 9.25
+- **Goals (extra)**: 0-1 2.55 | 2-3 1.95 | 4-6 4.65 | 7+ 7+ 15.5
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.82
+- **First Team to Score 2 Goals**: Liverpool Montevideo 2 4.05 | Neither 2 1.9 | CA Penarol Montevideo 2 2.95 | Liverpool Montevideo 3 9.5 | Neither 3 1.19 | CA Penarol Montevideo 3 6
+- **Halftime Double Chance**: Liverpool Montevideo or Draw 1.37 | Liverpool Montevideo or CA Penarol Montevideo 1.75 | CA Penarol Montevideo or Draw 1.25
+- **Handicap First Half**: Liverpool Montevideo -1 0 16.5 | Draw -1 0 4.55 | CA Penarol Montevideo +1 0 1.25 | Liverpool Montevideo +1 0 1.37 | Draw +1 0 3.85 | CA Penarol Montevideo -1 0 11.5 | Liverpool Montevideo +2 0 1.06 | Draw +2 0 9.5 | CA Penarol Montevideo -2 0 35
+- **Win Either Half**: Liverpool Montevideo 2 | CA Penarol Montevideo 1.65
+- **Half- or Full-Time Result**: Liverpool Montevideo 2.4 | Draw 1.6 | CA Penarol Montevideo 1.88
+- **Halftime/Full Time - Double Chance**: Liverpool Montevideo or Draw / Liverpool Montevideo or Draw 1.82 | Liverpool Montevideo or Draw / Liverpool Montevideo or CA Penarol Montevideo 2.05 | Liverpool Montevideo or Draw / CA Penarol Montevideo or Draw 2.2 | Liverpool Montevideo or CA Penarol Montevideo / Liverpool Montevideo or Draw 3.4 | Liverpool Montevideo or CA Penarol Montevideo / Liverpool Montevideo or CA Penarol Montevideo 2.25 | Liverpool Montevideo or CA Penarol Montevideo / CA Penarol Montevideo or Draw 2.7 | CA Penarol Montevideo or Draw / Liverpool Montevideo or Draw 2.45 | CA Penarol Montevideo or Draw / Liverpool Montevideo or CA Penarol Montevideo 1.8 | CA Penarol Montevideo or Draw / CA Penarol Montevideo or Draw 1.52
+- **Next Team to Score First Half (Goal 1)**: Liverpool Montevideo 3.3 | No Score 2.35 | CA Penarol Montevideo 2.72
+- **Both Teams to Score in First Half**: Yes 5.2 | No 1.14
+- **Correct Score in the First Half**: 1 - 0 4.8 | 2 - 0 18.5 | 2 - 1 32 | 3 - 0 100 | 3 - 1 175 | 0 - 0 2.35 | 1 - 1 8.25 | 2 - 2 100 | 0 - 1 4 | 0 - 2 13 | 1 - 2 27 | 0 - 3 60 | 1 - 3 120 | 2 - 3 450 | 0 - 4 350
+- **Halftime Draw No Bet**: Liverpool Montevideo 2.1 | CA Penarol Montevideo 1.65
+- **Goal Scored in both Halves**: Yes 2.07 | No 1.67
+- **Half With Most Goals**: First Half 3.15 | Second Half 2.07 | Tie 3
+- **Liverpool Montevideo to Win Both Halves**: Yes 7.2 | No 1.04
+- **CA Penarol Montevideo to Win Both Halves**: Yes 5.7 | No 1.08
+- **Second-Half Result**: Liverpool Montevideo 3.45 | Draw 2.27 | CA Penarol Montevideo 2.7
+- **Second-Half Double Chance**: Liverpool Montevideo or Draw 1.44 | Liverpool Montevideo or CA Penarol Montevideo 1.57 | CA Penarol Montevideo or Draw 1.29
+- **Both Teams to Score in Second Half**: Yes 3.75 | No 1.24
+- **First Half Liverpool Montevideo Exact Total Goals**: 0 1.47 | 1 2.92 | 2+ 2+ 8
+- **First Half CA Penarol Montevideo Exact Total Goals**: 0 1.6 | 1 2.7 | 2+ 2+ 6.7
+- **Second Half - Over/Under Total Goals Liverpool Montevideo**: Over 0.5 2.12 | Under 0.5 1.67 | Over 1.5 6.2 | Under 1.5 1.1 | Over 2.5 12 | Under 2.5 1.015
+- **Second Half - Over/Under Total Goals CA Penarol Montevideo**: Over 0.5 1.85 | Under 0.5 1.88 | Over 1.5 4.9 | Under 1.5 1.15 | Over 2.5 10.75 | Under 2.5 1.025
+- **First Half Total Goals**: 0 2.35 | 1 2.45 | 2 4.75 | 3 13.5 | 4+ 4+ 12.5
+- **Total Goals Range First Half**: 0-1 1.28 | 0-2 1.06 | 1-2 1.65 | 2-3 3.3
+- **Halftime/Full Time and Over/Under Goals**: Liverpool Montevideo / Liverpool Montevideo and Over 1.5 7.6 | Liverpool Montevideo / Liverpool Montevideo and Under 1.5 17.5 | Liverpool Montevideo / Draw and Over 1.5 17 | Draw / Liverpool Montevideo and Over 1.5 13.5 | Draw / Liverpool Montevideo and Under 1.5 13 | Draw / Draw and Over 1.5 9.5 | Draw / Draw and Under 1.5 6.1 | Draw / CA Penarol Montevideo and Over 1.5 9.75 | Draw / CA Penarol Montevideo and Under 1.5 10.75 | CA Penarol Montevideo / Draw and Over 1.5 16.5 | CA Penarol Montevideo / CA Penarol Montevideo and Over 1.5 5.1 | CA Penarol Montevideo / CA Penarol Montevideo and Under 1.5 14.5
+- **Halftime/Full Time and Over/Under Goals**: Liverpool Montevideo / Liverpool Montevideo and Over 2.5 10.75 | Liverpool Montevideo / Liverpool Montevideo and Under 2.5 10.25 | Liverpool Montevideo / Draw and Over 2.5 50 | Liverpool Montevideo / Draw and Under 2.5 24 | Draw / Liverpool Montevideo and Over 2.5 18.5 | Draw / Liverpool Montevideo and Under 2.5 10.5 | Draw / Draw and Over 2.5 40 | Draw / Draw and Under 2.5 4.9 | Draw / CA Penarol Montevideo and Over 2.5 14 | Draw / CA Penarol Montevideo and Under 2.5 8.25 | CA Penarol Montevideo / Draw and Over 2.5 50 | CA Penarol Montevideo / Draw and Under 2.5 23 | CA Penarol Montevideo / CA Penarol Montevideo and Over 2.5 7.2 | CA Penarol Montevideo / CA Penarol Montevideo and Under 2.5 7.7
+- **Halftime/Full Time and Over/Under Goals**: Liverpool Montevideo / Liverpool Montevideo and Over 3.5 24 | Liverpool Montevideo / Liverpool Montevideo and Under 3.5 6.8 | Liverpool Montevideo / Draw and Over 3.5 50 | Liverpool Montevideo / Draw and Under 3.5 23 | Draw / Liverpool Montevideo and Over 3.5 55 | Draw / Liverpool Montevideo and Under 3.5 7.8 | Draw / Draw and Over 3.5 40 | Draw / Draw and Under 3.5 4.85 | Draw / CA Penarol Montevideo and Over 3.5 37 | Draw / CA Penarol Montevideo and Under 3.5 6.1 | CA Penarol Montevideo / Draw and Over 3.5 50 | CA Penarol Montevideo / Draw and Under 3.5 23 | CA Penarol Montevideo / CA Penarol Montevideo and Over 3.5 14.5 | CA Penarol Montevideo / CA Penarol Montevideo and Under 3.5 5
+- **Halftime/Full Time and Over/Under Goals**: Liverpool Montevideo / Liverpool Montevideo and Over 4.5 45 | Liverpool Montevideo / Liverpool Montevideo and Under 4.5 6 | Liverpool Montevideo / Draw and Over 4.5 300 | Liverpool Montevideo / Draw and Under 4.5 17 | Draw / Liverpool Montevideo and Over 4.5 100 | Draw / Liverpool Montevideo and Under 4.5 7.3 | Draw / Draw and Over 4.5 300 | Draw / Draw and Under 4.5 4.45 | Draw / CA Penarol Montevideo and Over 4.5 70 | Draw / CA Penarol Montevideo and Under 4.5 5.6 | CA Penarol Montevideo / Draw and Over 4.5 300 | CA Penarol Montevideo / Draw and Under 4.5 17 | CA Penarol Montevideo / CA Penarol Montevideo and Over 4.5 28 | CA Penarol Montevideo / CA Penarol Montevideo and Under 4.5 4.3
+- **Halftime/Full Time and Over/Under Goals**: Liverpool Montevideo / Liverpool Montevideo and Over 5.5 150 | Liverpool Montevideo / Liverpool Montevideo and Under 5.5 5.5 | Liverpool Montevideo / Draw and Over 5.5 300 | Liverpool Montevideo / Draw and Under 5.5 17 | Draw / Liverpool Montevideo and Over 5.5 350 | Draw / Liverpool Montevideo and Under 5.5 6.9 | Draw / Draw and Over 5.5 300 | Draw / Draw and Under 5.5 4.4 | Draw / CA Penarol Montevideo and Over 5.5 250 | Draw / CA Penarol Montevideo and Under 5.5 5.3 | CA Penarol Montevideo / Draw and Over 5.5 300 | CA Penarol Montevideo / Draw and Under 5.5 16.5 | CA Penarol Montevideo / CA Penarol Montevideo and Over 5.5 80 | CA Penarol Montevideo / CA Penarol Montevideo and Under 5.5 3.95
+- **Match Result with Over/Under (1.5)**: Liverpool Montevideo and Over 1.5 4.6 | Liverpool Montevideo and Under 1.5 7.5 | CA Penarol Montevideo and Over 1.5 3.2 | CA Penarol Montevideo and Under 1.5 6.2 | Draw and Over 1.5 4.65 | Draw and Under 1.5 6.1
+- **Match Result with Over/Under (2.5)**: Liverpool Montevideo and Over 2.5 6.2 | Liverpool Montevideo and Under 2.5 5.2 | CA Penarol Montevideo and Over 2.5 4.35 | CA Penarol Montevideo and Under 2.5 4.05 | Draw and Over 2.5 15.5 | Draw and Under 2.5 3.55
+- **Match Result with Over/Under (3.5)**: Liverpool Montevideo and Over 3.5 14.5 | Liverpool Montevideo and Under 3.5 3.55 | CA Penarol Montevideo and Over 3.5 9.25 | CA Penarol Montevideo and Under 3.5 2.72 | Draw and Over 3.5 15.5 | Draw and Under 3.5 3.55
+- **Match Result with Over/Under (4.5)**: Liverpool Montevideo and Over 4.5 25 | Liverpool Montevideo and Under 4.5 3.2 | CA Penarol Montevideo and Over 4.5 16.5 | CA Penarol Montevideo and Under 4.5 2.4 | Draw and Over 4.5 80 | Draw and Under 4.5 3
+- **Match Result with Over/Under (5.5)**: Liverpool Montevideo and Over 5.5 75 | Liverpool Montevideo and Under 5.5 2.95 | CA Penarol Montevideo and Over 5.5 45 | CA Penarol Montevideo and Under 5.5 2.22 | Draw and Over 5.5 90 | Draw and Under 5.5 3
+- **Double Chance with Over/Under (1.5)**: Liverpool Montevideo or CA Penarol Montevideo and Over 1.5 2.02 | Liverpool Montevideo or CA Penarol Montevideo and Under 1.5 3.7 | Liverpool Montevideo or Draw and Over 1.5 2.5 | Liverpool Montevideo or Draw and Under 1.5 4.05 | CA Penarol Montevideo or Draw and Over 1.5 2.05 | CA Penarol Montevideo or Draw and Under 1.5 3.65
+- **Double Chance with Over/Under (2.5)**: Liverpool Montevideo or CA Penarol Montevideo and Over 2.5 2.77 | Liverpool Montevideo or CA Penarol Montevideo and Under 2.5 2.47 | Liverpool Montevideo or Draw and Over 2.5 4.85 | Liverpool Montevideo or Draw and Under 2.5 2.3 | CA Penarol Montevideo or Draw and Over 2.5 3.65 | CA Penarol Montevideo or Draw and Under 2.5 2.05
+- **Double Chance with Over/Under (3.5)**: Liverpool Montevideo or CA Penarol Montevideo and Over 3.5 6.2 | Liverpool Montevideo or CA Penarol Montevideo and Under 3.5 1.67 | Liverpool Montevideo or Draw and Over 3.5 8.25 | Liverpool Montevideo or Draw and Under 3.5 1.91 | CA Penarol Montevideo or Draw and Over 3.5 6.4 | CA Penarol Montevideo or Draw and Under 3.5 1.65
+- **Double Chance with Over/Under (4.5)**: Liverpool Montevideo or CA Penarol Montevideo and Over 4.5 11 | Liverpool Montevideo or CA Penarol Montevideo and Under 4.5 1.47 | Liverpool Montevideo or Draw and Over 4.5 21 | Liverpool Montevideo or Draw and Under 4.5 1.7 | CA Penarol Montevideo or Draw and Over 4.5 15 | CA Penarol Montevideo or Draw and Under 4.5 1.44
+- **Double Chance with Over/Under (5.5)**: Liverpool Montevideo or CA Penarol Montevideo and Over 5.5 29 | Liverpool Montevideo or CA Penarol Montevideo and Under 5.5 1.38 | Liverpool Montevideo or Draw and Over 5.5 40 | Liverpool Montevideo or Draw and Under 5.5 1.6 | CA Penarol Montevideo or Draw and Over 5.5 30 | CA Penarol Montevideo or Draw and Under 5.5 1.38
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.85 | No and Over 2.5 11.25 | Yes and Under 2.5 6.4 | No and Under 2.5 1.91
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 5 | No and Over 3.5 35 | Yes and Under 3.5 3.05 | No and Under 3.5 1.75
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 10.25 | No and Over 4.5 150 | Yes and Under 4.5 2.32 | No and Under 4.5 1.67
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 24 | No and Over 5.5 450 | Yes and Under 5.5 2.07 | No and Under 5.5 1.65
+- **Match Result / Both Teams to Score**: Liverpool Montevideo / Yes 7.3 | Liverpool Montevideo / No 4.65 | Draw / Yes 4.65 | Draw / No 6.1 | CA Penarol Montevideo / Yes 5.5 | CA Penarol Montevideo / No 3.4
+- **Double Chance / Both Teams to Score**: Liverpool Montevideo or CA Penarol Montevideo and Yes 3.45 | Liverpool Montevideo or CA Penarol Montevideo and No 2.15 | Liverpool Montevideo or Draw and Yes 3.1 | Liverpool Montevideo or Draw and No 3.1 | CA Penarol Montevideo or Draw and Yes 2.77 | CA Penarol Montevideo or Draw and No 2.52
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 1.98 | Under 27:59 minutes 2.22 | No Score 6.1
+- **Liverpool Montevideo to Score in Both Halves**: Yes 5.1 | No 1.15
+- **CA Penarol Montevideo to Score in Both Halves**: Yes 4 | No 1.22
+- **Winning Margin**: Liverpool Montevideo to win by exactly 1 goal 4.65 | Liverpool Montevideo to win by exactly 2 goals 9 | Liverpool Montevideo to win by 3 or more goals 20 | Draw 3.05 | CA Penarol Montevideo to win by exactly 1 goal 3.85 | CA Penarol Montevideo to win by exactly 2 goals 6.7 | CA Penarol Montevideo to win by 3 or more goals 12.5
+- **Run of Play**: Liverpool Montevideo to score first and win 3.45 | Liverpool Montevideo to score first and draw 8.75 | Liverpool Montevideo to score first and lose 17 | CA Penarol Montevideo to score first and win 2.52 | CA Penarol Montevideo to score first and draw 8.75 | CA Penarol Montevideo to score first and lose 21 | No Score 6.1
+- **Liverpool Montevideo Wins From Behind**: Yes 8 | No 1.025
+- **CA Penarol Montevideo Wins From Behind**: Yes 7.5 | No 1.03
+- **Match Result or Both Teams to Score**: Liverpool Montevideo or GG 1.4 | Liverpool Montevideo or NG 1.35 | Draw or GG 1.53 | Draw or NG 1.25 | CA Penarol Montevideo or GG 1.29 | CA Penarol Montevideo or NG 1.29
+- **Match Result or Over/Under Total Goals 2.5**: CA Penarol Montevideo or Under 2.5 1.16 | Liverpool Montevideo or Under 2.5 1.24 | Draw or Under 2.5 1.36 | Draw or Over 2.5 1.42 | CA Penarol Montevideo or Over 2.5 1.5 | Liverpool Montevideo or Over 2.5 1.6
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.8 | (0-1) (0-2) or (0-3) 3.55 | (4-0) (5-0) or (6-0) 120 | (0-4) (0-5) or (0-6) 55 | (2-1) (3-1) or (4-1) 8.75 | (1-2) (1-3) or (1-4) 6.6 | (3-2) (4-2) (4-3) or (5-1) 37 | (2-3) (2-4) (3-4) or (1-5) 28 | Liverpool Montevideo to win by any other score 400 | CA Penarol Montevideo to win by any other score 200 | Score Draw 4.65 | No Score 6.1
+- **Anytime Correct Score**: 1 - 0 2.3 | 2 - 0 6 | 2 - 1 6 | 3 - 0 20 | 3 - 1 18.5 | 3 - 2 30 | 4 - 0 90 | 4 - 1 80 | 4 - 2 120 | 4 - 3 300 | 1 - 1 2.65 | 2 - 2 10.25 | 3 - 3 70 | 0 - 1 1.88 | 0 - 2 4.1 | 1 - 2 5 | 0 - 3 11 | 1 - 3 12.5 | 2 - 3 25 | 0 - 4 37 | 1 - 4 40 | 2 - 4 75 | 3 - 4 250 | 0 - 5 150 | 1 - 5 175 | 2 - 5 350
+- **Goal In Injury Time Of First Half**: Yes 10 | No 1.03
+- **Asian Handicap (Current Score 0 - 0)**: Liverpool Montevideo 0.0 2.22 | CA Penarol Montevideo 0.0 1.65 | Liverpool Montevideo +0.5 1.62 | CA Penarol Montevideo -0.5 2.25
+- **Asian (Over/Under) Goals**: Over 1.5 1.5 | Under 1.5 2.57 | Over 2.0 1.83 | Under 2.0 1.95 | Over 2.5 2.42 | Under 2.5 1.55
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Liverpool Montevideo -0.5 3.8 | CA Penarol Montevideo +0.5 1.25 | Liverpool Montevideo 0.0 2.15 | CA Penarol Montevideo 0.0 1.67 | Liverpool Montevideo +0.5 1.37 | CA Penarol Montevideo -0.5 3.05
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.57 | Under 0.5 2.37 | Over 1.0 2.4 | Under 1.0 1.55 | Over 1.5 3.55 | Under 1.5 1.29
+- **First Goal Before 35:00**: Goal Before Minute 35 1.87 | No Goal Before Minute 35 1.87
+- **Goal Scored After Minute 68:00**: Goal After Minute 68 1.83 | No Goal After Minute 68 1.83
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 4.75 | No Goal Before Minute 10:00 10:00 1.16 | Goal Before Minute 20:00 20:00 2.82 | No Goal Before Minute 20:00 20:00 1.4 | Goal Before Minute 30:00 30:00 2.07 | No Goal Before Minute 30:00 30:00 1.7 | Goal Before Minute 40:00 40:00 1.72 | No Goal Before Minute 40:00 40:00 2.05 | Goal Before Minute 50:00 50:00 1.47 | No Goal Before Minute 50:00 50:00 2.57 | Goal Before Minute 60:00 60:00 1.33 | No Goal Before Minute 60:00 60:00 3.15 | Goal Before Minute 70:00 70:00 1.23 | No Goal Before Minute 70:00 70:00 3.9 | Goal Before Minute 80:00 80:00 1.16 | No Goal Before Minute 80:00 80:00 4.75
+- **Liverpool Montevideo Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.7 | No Goal Before Minute 10 10:00 1.06 | Goal Before Minute 20 20:00 4.9 | No Goal Before Minute 20 20:00 1.15 | Goal Before Minute 30 30:00 3.65 | No Goal Before Minute 30 30:00 1.26 | Goal Before Minute 40 40:00 2.9 | No Goal Before Minute 40 40:00 1.38 | Goal Before Minute 50 50:00 2.4 | No Goal Before Minute 50 50:00 1.53 | Goal Before Minute 60 60:00 2.07 | No Goal Before Minute 60 60:00 1.7 | Goal Before Minute 70 70:00 1.85 | No Goal Before Minute 70 70:00 1.88 | Goal Before Minute 80 80:00 1.7 | No Goal Before Minute 80 80:00 2.07
+- **CA Penarol Montevideo Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.9 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.25 | No Goal Before Minute 20 20:00 1.2 | Goal Before Minute 30 30:00 3.15 | No Goal Before Minute 30 30:00 1.33 | Goal Before Minute 40 40:00 2.5 | No Goal Before Minute 40 40:00 1.5 | Goal Before Minute 50 50:00 2.07 | No Goal Before Minute 50 50:00 1.7 | Goal Before Minute 60 60:00 1.82 | No Goal Before Minute 60 60:00 1.91 | Goal Before Minute 70 70:00 1.65 | No Goal Before Minute 70 70:00 2.15 | Goal Before Minute 80 80:00 1.5 | No Goal Before Minute 80 80:00 2.47
+- **Result By Minute 00:00 - 09:59**: Liverpool Montevideo 10.75 | Draw 1.16 | CA Penarol Montevideo 9
+- **Result By Minute 00:00 - 19:59**: Liverpool Montevideo 6.7 | Draw 1.36 | CA Penarol Montevideo 5.4
+- **Result By Minute 00:00 - 29:59**: Liverpool Montevideo 5.2 | Draw 1.57 | CA Penarol Montevideo 4.1
+- **Result By Minute 00:00 - 39:59**: Liverpool Montevideo 4.4 | Draw 1.82 | CA Penarol Montevideo 3.45
+- **Result By Minute 00:00 - 49:59**: Liverpool Montevideo 3.9 | Draw 2.1 | CA Penarol Montevideo 3
+- **Result By Minute 00:00 - 59:59**: Liverpool Montevideo 3.6 | Draw 2.35 | CA Penarol Montevideo 2.75
+- **Result By Minute 00:00 - 69:59**: Liverpool Montevideo 3.4 | Draw 2.6 | CA Penarol Montevideo 2.57
+- **Result By Minute 00:00 - 79:59**: Liverpool Montevideo 3.3 | Draw 2.82 | CA Penarol Montevideo 2.42
+- **Result per Minute Range (00:00 - 14:59)**: Liverpool Montevideo 8 | Draw 1.26 | CA Penarol Montevideo 6.5
+- **Result per Minute Range (15:00 - 29:59)**: Liverpool Montevideo 7.5 | Draw 1.3 | CA Penarol Montevideo 6.1
+- **Result per Minute Range (30:00 - 45:00)**: Liverpool Montevideo 6.8 | Draw 1.35 | CA Penarol Montevideo 5.5
+- **Result per Minute Range (45:00 - 59:59)**: Liverpool Montevideo 6.8 | Draw 1.35 | CA Penarol Montevideo 5.5
+- **Result per Minute Range (60:00 - 74:59)**: Liverpool Montevideo 6.5 | Draw 1.38 | CA Penarol Montevideo 5.2
+- **Result per Minute Range (75:00 - 90:00)**: Liverpool Montevideo 5.6 | Draw 1.5 | CA Penarol Montevideo 4.4
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 3.5 | Under 0.5 1.27
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 3.25 | Under 0.5 1.31
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.9 | Under 0.5 1.38
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.92 | Under 0.5 1.37
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.77 | Under 0.5 1.42
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.75 | 10:00 - 19:59 5.9 | 20:00 - 29:59 6.8 | 30:00 - 39:59 7.9 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11 | 60:00 - 69:59 13.5 | 70:00 - 79:59 17 | 80:00 - 90+ 16 | No Score 6.1
+- **Time of Next Goal Liverpool Montevideo (Goal 1)**: 00:00 - 09:59 7.7 | 10:00 - 19:59 10.5 | 20:00 - 29:59 11 | 30:00 - 39:59 11.5 | 40:00 - 49:59 11 | 50:00 - 59:59 12.5 | 60:00 - 69:59 13.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 11.75 | No Score 2.45
+- **Time of Next Goal CA Penarol Montevideo (Goal 1)**: 00:00 - 09:59 6.9 | 10:00 - 19:59 9 | 20:00 - 29:59 9.5 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10 | 50:00 - 59:59 11.5 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.95
+- **Exact Total Goals**: 0 6.1 | 1 3.65 | 2 3.3 | 3 4.35 | 4 7.5 | 5 16 | 6 40 | 7+ 7+ 15.5
+- **Win Rest of Match [0 - 0]**: Liverpool Montevideo 3.2 | Draw 3.2 | CA Penarol Montevideo 2.35
+- **Second-Half Draw No Bet**: Liverpool Montevideo 2.12 | CA Penarol Montevideo 1.67
 
 ## Premier League
-### Coventry City - Ipswich Town · 01/12 17:00
-- **Match Result**: 1 2.37 | X 3.55 | 2 2.9
-
-### Chelsea FC - Crystal Palace FC · 02/12 16:30
-- **Match Result**: 1 1.6 | X 4.45 | 2 5
-
-### Manchester City - Leeds United · 02/12 16:30
-- **Match Result**: 1 1.67 | X 4.15 | 2 4.75
-
-### Hull City - Nottingham Forest · 02/12 16:30
-- **Match Result**: 1 3.9 | X 3.45 | 2 1.98
-
 ### Liverpool FC - Sunderland · 02/12 16:30
 - **Match Result**: 1 1.33 | X 5.2 | 2 9.25
-
-### Brentford FC - Arsenal FC · 02/12 17:15
-- **Match Result**: 1 3.9 | X 3.65 | 2 1.91
-
-### Newcastle United - Manchester United · 02/12 17:15
-- **Match Result**: 1 2.3 | X 3.9 | 2 2.8
-
-### Aston Villa - Everton FC · 02/12 17:15
-- **Match Result**: 1 2 | X 3.7 | 2 3.6
-
-### AFC Bournemouth - Brighton & Hove Albion · 02/12 17:15
-- **Match Result**: 1 2.15 | X 3.6 | 2 3.25
-
-### Tottenham Hotspur - Fulham · 03/12 17:00
-- **Match Result**: 1 1.75 | X 3.85 | 2 4.65
+- **Over/Under Total Goals**: Over 0.5 1.04 | Under 0.5 11.75 | Over 1.5 1.19 | Under 1.5 4.8 | Over 2.5 1.57 | Under 2.5 2.45 | Over 3.5 2.35 | Under 3.5 1.6 | Over 4.5 4 | Under 4.5 1.25 | Over 5.5 7 | Under 5.5 1.1 | Over 6.5 11.75 | Under 6.5 1.04 | Over 7.5 16 | Under 7.5 1.01
+- **Double Chance**: Liverpool FC or Draw 1.08 | Liverpool FC or Sunderland 1.16 | Sunderland or Draw 3.45
+- **Both Teams to Score**: Yes 1.85 | No 1.88
+- **Over/Under Corners**: Over 4.5 1.01 | Under 4.5 12.5 | Over 5.5 1.03 | Under 5.5 9.75 | Over 6.5 1.08 | Under 6.5 6.9 | Over 7.5 1.16 | Under 7.5 4.75 | Over 8.5 1.31 | Under 8.5 3.3 | Over 9.5 1.52 | Under 9.5 2.42 | Over 10.5 1.87 | Under 10.5 1.87 | Over 11.5 2.42 | Under 11.5 1.53 | Over 12.5 3.25 | Under 12.5 1.31 | Over 13.5 4.4 | Under 13.5 1.19 | Over 14.5 5.9 | Under 14.5 1.11 | Over 15.5 7.8 | Under 15.5 1.06 | Over 16.5 9.75 | Under 16.5 1.03 | Over 17.5 11.75 | Under 17.5 1.015 | Over 18.5 13 | Under 18.5 1.007
+- **Total Cards Over/Under**: Over 2.5 1.18 | Under 2.5 4.4 | Over 3.5 1.44 | Under 3.5 2.67 | Over 4.5 1.87 | Under 4.5 1.88 | Over 5.5 2.57 | Under 5.5 1.47 | Over 6.5 3.75 | Under 6.5 1.24
+- **Both teams to receive a card**: Yes 1.21 | No 4.15
+- **Shots On Target**: Alexander Isak: 1+ 1+ 1.16 | Alexander Isak: 2+ 2+ 1.8 | Alexander Isak: 3+ 3+ 3.45 | Alexander Isak: 4+ 4+ 7.2 | Alexander Isak: 5+ 5+ 14 | Victor Munoz: 1+ 1+ 1.31 | Victor Munoz: 2+ 2+ 2.42 | Victor Munoz: 3+ 3+ 5.6 | Victor Munoz: 4+ 4+ 12.5 | Victor Munoz: 5+ 5+ 20 | Will Wright: 1+ 1+ 1.32 | Will Wright: 2+ 2+ 2.42 | Will Wright: 3+ 3+ 5.7 | Will Wright: 4+ 4+ 12.5 | Will Wright: 5+ 5+ 20 | Florian Wirtz: 1+ 1+ 1.34 | Florian Wirtz: 2+ 2+ 2.55 | Florian Wirtz: 3+ 3+ 6 | Florian Wirtz: 4+ 4+ 13 | Florian Wirtz: 5+ 5+ 21 | Dominik Szoboszlai: 1+ 1+ 1.35 | Dominik Szoboszlai: 2+ 2+ 2.57 | Dominik Szoboszlai: 3+ 3+ 6.1 | Dominik Szoboszlai: 4+ 4+ 13.5 | Dominik Szoboszlai: 5+ 5+ 21 | Lewis Koumas: 1+ 1+ 1.47 | Lewis Koumas: 2+ 2+ 3.1 | Lewis Koumas: 3+ 3+ 7.7 | Lewis Koumas: 4+ 4+ 16 | Lewis Koumas: 5+ 5+ 23 | Bradley Barcola: 1+ 1+ 1.5 | Bradley Barcola: 2+ 2+ 3.25 | Bradley Barcola: 3+ 3+ 8.25 | Bradley Barcola: 4+ 4+ 17 | Bradley Barcola: 5+ 5+ 23 | Federico Chiesa: 1+ 1+ 1.5 | Federico Chiesa: 2+ 2+ 3.3 | Federico Chiesa: 3+ 3+ 8.5 | Federico Chiesa: 4+ 4+ 17 | Federico Chiesa: 5+ 5+ 23 | Joshua Abe: 1+ 1+ 1.5 | Joshua Abe: 2+ 2+ 3.3 | Joshua Abe: 3+ 3+ 8.5 | Joshua Abe: 4+ 4+ 17 | Joshua Abe: 5+ 5+ 23 | Rio Ngumoha: 1+ 1+ 1.55 | Rio Ngumoha: 2+ 2+ 3.6 | Rio Ngumoha: 3+ 3+ 9.25 | Rio Ngumoha: 4+ 4+ 18 | Rio Ngumoha: 5+ 5+ 23 | Alexis Mac Allister: 1+ 1+ 1.67 | Alexis Mac Allister: 2+ 2+ 4.2 | Alexis Mac Allister: 3+ 3+ 11 | Alexis Mac Allister: 4+ 4+ 20 | Wilson Isidor: 1+ 1+ 1.83 | Wilson Isidor: 2+ 2+ 5.1 | Wilson Isidor: 3+ 3+ 13.5 | Wilson Isidor: 4+ 4+ 22 | Malick Fofana: 1+ 1+ 1.93 | Malick Fofana: 2+ 2+ 5.7 | Malick Fofana: 3+ 3+ 15 | Malick Fofana: 4+ 4+ 23 | Ronald Araújo: 1+ 1+ 1.93 | Ronald Araújo: 2+ 2+ 5.7 | Ronald Araújo: 3+ 3+ 15 | Ronald Araújo: 4+ 4+ 23 | Jocelin Ta Bi: 1+ 1+ 2.07 | Jocelin Ta Bi: 2+ 2+ 6.4 | Jocelin Ta Bi: 3+ 3+ 16.5 | Jocelin Ta Bi: 4+ 4+ 23 | Nilson Angulo: 1+ 1+ 2.07 | Nilson Angulo: 2+ 2+ 6.5 | Nilson Angulo: 3+ 3+ 16.5 | Nilson Angulo: 4+ 4+ 23 | Finn Geragusyan: 1+ 1+ 2.15 | Finn Geragusyan: 2+ 2+ 7 | Finn Geragusyan: 3+ 3+ 17.5 | Finn Geragusyan: 4+ 4+ 24 | Juan Riquelme Angulo Caicedo: 1+ 1+ 2.15 | Juan Riquelme Angulo Caicedo: 2+ 2+ 7 | Juan Riquelme Angulo Caicedo: 3+ 3+ 17.5 | Juan Riquelme Angulo Caicedo: 4+ 4+ 24 | James McConnell: 1+ 1+ 2.2 | James McConnell: 2+ 2+ 7.2 | James McConnell: 3+ 3+ 17.5 | James McConnell: 4+ 4+ 24 | Trey Nyoni: 1+ 1+ 2.2 | Trey Nyoni: 2+ 2+ 7.2 | Trey Nyoni: 3+ 3+ 17.5 | Trey Nyoni: 4+ 4+ 24 | Chemsdine Talbi: 1+ 1+ 2.25 | Chemsdine Talbi: 2+ 2+ 7.4 | Chemsdine Talbi: 3+ 3+ 18 | Chemsdine Talbi: 4+ 4+ 24 | Enzo Le Fee: 1+ 1+ 2.42 | Enzo Le Fee: 2+ 2+ 8.5 | Enzo Le Fee: 3+ 3+ 19.5 | Enzo Le Fee: 4+ 4+ 24 | Timur Tuterov: 1+ 1+ 2.52 | Timur Tuterov: 2+ 2+ 9 | Timur Tuterov: 3+ 3+ 20 | Trai Hume: 1+ 1+ 2.55 | Trai Hume: 2+ 2+ 9.25 | Trai Hume: 3+ 3+ 20 | Charlie Dinsdale: 1+ 1+ 2.57 | Charlie Dinsdale: 2+ 2+ 9.25 | Charlie Dinsdale: 3+ 3+ 20 | Chris Rigg: 1+ 1+ 2.57 | Chris Rigg: 2+ 2+ 9.25 | Chris Rigg: 3+ 3+ 20 | Tom Proctor: 1+ 1+ 2.57 | Tom Proctor: 2+ 2+ 9.25 | Tom Proctor: 3+ 3+ 20 | Virgil van Dijk: 1+ 1+ 2.72 | Virgil van Dijk: 2+ 2+ 10.25 | Virgil van Dijk: 3+ 3+ 21 | Jules Ahoka: 1+ 1+ 3.1 | Jules Ahoka: 2+ 2+ 12.5 | Jules Ahoka: 3+ 3+ 23 | Konstantinos Tsimikas: 1+ 1+ 3.4 | Konstantinos Tsimikas: 2+ 2+ 14 | Konstantinos Tsimikas: 3+ 3+ 23 | Milos Kerkez: 1+ 1+ 3.4 | Milos Kerkez: 2+ 2+ 14 | Milos Kerkez: 3+ 3+ 23 | Thomas Meunier: 1+ 1+ 3.5 | Thomas Meunier: 2+ 2+ 14 | Thomas Meunier: 3+ 3+ 23 | Jeremie Frimpong: 1+ 1+ 3.55 | Jeremie Frimpong: 2+ 2+ 14.5 | Jeremie Frimpong: 3+ 3+ 24 | Jeremy Jacquet: 1+ 1+ 3.55 | Jeremy Jacquet: 2+ 2+ 14.5 | Jeremy Jacquet: 3+ 3+ 24 | Joe Gomez: 1+ 1+ 3.55 | Joe Gomez: 2+ 2+ 14.5 | Joe Gomez: 3+ 3+ 24 | Talla Ndiaye: 1+ 1+ 3.55 | Talla Ndiaye: 2+ 2+ 14.5 | Talla Ndiaye: 3+ 3+ 24 | Abdoullah Ba: 1+ 1+ 3.9 | Abdoullah Ba: 2+ 2+ 16 | Abdoullah Ba: 3+ 3+ 24 | Jaydon Jones: 1+ 1+ 3.9 | Jaydon Jones: 2+ 2+ 16 | Jaydon Jones: 3+ 3+ 24 | Noah Sadiki: 1+ 1+ 3.9 | Noah Sadiki: 2+ 2+ 16 | Noah Sadiki: 3+ 3+ 24 | Nordi Mukiele: 1+ 1+ 5 | Nordi Mukiele: 2+ 2+ 19.5 | Nordi Mukiele: 3+ 3+ 25 | Dayann Methalie: 1+ 1+ 5.1 | Dayann Methalie: 2+ 2+ 20 | Archie Lightfoot: 1+ 1+ 5.8 | Archie Lightfoot: 2+ 2+ 21 | Reinildo Mandava: 1+ 1+ 5.8 | Reinildo Mandava: 2+ 2+ 21 | Aji Alese: 1+ 1+ 6.1 | Aji Alese: 2+ 2+ 22 | Ben Kindon: 1+ 1+ 6.1 | Ben Kindon: 2+ 2+ 22 | Luke O'Nien: 1+ 1+ 6.1 | Luke O'Nien: 2+ 2+ 22
+- **Score Anytime**: Alexander Isak: Alexander Isak (Liverpool FC) 0 1.7 | Alexander Isak: Alexander Isak (Liverpool FC) 0 3.55 | Alexander Isak: Alexander Isak (Liverpool FC) 0 3.55 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 0 2.32 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 0 5.5 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 0 5.5 | Victor Munoz: Victor Munoz (Liverpool FC) 0 2.5 | Victor Munoz: Victor Munoz (Liverpool FC) 0 5.9 | Victor Munoz: Victor Munoz (Liverpool FC) 0 5.9 | Bradley Barcola: Bradley Barcola (Liverpool FC) 0 2.95 | Bradley Barcola: Bradley Barcola (Liverpool FC) 0 7.3 | Bradley Barcola: Bradley Barcola (Liverpool FC) 0 7.3 | Will Wright: Will Wright (Liverpool FC) 0 2.95 | Will Wright: Will Wright (Liverpool FC) 0 7.3 | Will Wright: Will Wright (Liverpool FC) 0 7.3 | Florian Wirtz: Florian Wirtz (Liverpool FC) 0 3.25 | Florian Wirtz: Florian Wirtz (Liverpool FC) 0 8 | Florian Wirtz: Florian Wirtz (Liverpool FC) 0 8.25 | Federico Chiesa: Federico Chiesa (Liverpool FC) 0 3.4 | Federico Chiesa: Federico Chiesa (Liverpool FC) 0 8.75 | Federico Chiesa: Federico Chiesa (Liverpool FC) 0 8.75 | Lewis Koumas: Lewis Koumas (Liverpool FC) 0 3.4 | Lewis Koumas: Lewis Koumas (Liverpool FC) 0 8.75 | Lewis Koumas: Lewis Koumas (Liverpool FC) 0 8.75 | Joshua Abe: Joshua Abe (Liverpool FC) 0 3.4 | Joshua Abe: Joshua Abe (Liverpool FC) 0 8.75 | Joshua Abe: Joshua Abe (Liverpool FC) 0 8.75 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 0 3.5 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 0 8.75 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 0 9 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 0 3.7 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 0 9.5 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 0 9.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 3.75 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 10.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 10.5 | Ronald Araújo: Ronald Araújo (Liverpool FC) 0 4.15 | Ronald Araújo: Ronald Araújo (Liverpool FC) 0 10.75 | Ronald Araújo: Ronald Araújo (Liverpool FC) 0 10.75 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 4.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 13 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 13 | James McConnell: James McConnell (Liverpool FC) 0 5.6 | James McConnell: James McConnell (Liverpool FC) 0 15 | James McConnell: James McConnell (Liverpool FC) 0 15 | Trey Nyoni: Trey Nyoni (Liverpool FC) 0 5.6 | Trey Nyoni: Trey Nyoni (Liverpool FC) 0 15 | Trey Nyoni: Trey Nyoni (Liverpool FC) 0 15 | Wilson Isidor: Wilson Isidor (Sunderland) 0 5.6 | Wilson Isidor: Wilson Isidor (Sunderland) 0 16.5 | Wilson Isidor: Wilson Isidor (Sunderland) 0 17 | Timur Tuterov: Timur Tuterov (Sunderland) 0 5.8 | Timur Tuterov: Timur Tuterov (Sunderland) 0 17 | Timur Tuterov: Timur Tuterov (Sunderland) 0 17.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 7.2 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 21 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 22 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 7.2 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 21 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 22 | Malick Fofana: Malick Fofana (Sunderland) 0 7.5 | Malick Fofana: Malick Fofana (Sunderland) 0 23 | Malick Fofana: Malick Fofana (Sunderland) 0 23 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 7.7 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 23 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 24 | Noah Sadiki: Noah Sadiki (Sunderland) 0 7.8 | Noah Sadiki: Noah Sadiki (Sunderland) 0 23 | Noah Sadiki: Noah Sadiki (Sunderland) 0 24 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 0 8.5 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 0 23 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 0 24 | Chris Rigg: Chris Rigg (Sunderland) 0 8.5 | Chris Rigg: Chris Rigg (Sunderland) 0 26 | Chris Rigg: Chris Rigg (Sunderland) 0 27 | Trai Hume: Trai Hume (Sunderland) 0 8.5 | Trai Hume: Trai Hume (Sunderland) 0 25 | Trai Hume: Trai Hume (Sunderland) 0 26 | Tom Proctor: Tom Proctor (Sunderland) 0 8.5 | Tom Proctor: Tom Proctor (Sunderland) 0 26 | Tom Proctor: Tom Proctor (Sunderland) 0 27 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 8.5 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 26 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 27 | Nilson Angulo: Nilson Angulo (Sunderland) 0 9.25 | Nilson Angulo: Nilson Angulo (Sunderland) 0 28 | Nilson Angulo: Nilson Angulo (Sunderland) 0 29 | Luke O'Nien: Luke O'Nien (Sunderland) 0 9.25 | Luke O'Nien: Luke O'Nien (Sunderland) 0 28 | Luke O'Nien: Luke O'Nien (Sunderland) 0 29 | Jules Ahoka: Jules Ahoka (Sunderland) 0 9.75 | Jules Ahoka: Jules Ahoka (Sunderland) 0 30 | Jules Ahoka: Jules Ahoka (Sunderland) 0 32 | Joe Gomez: Joe Gomez (Liverpool FC) 0 10.25 | Joe Gomez: Joe Gomez (Liverpool FC) 0 29 | Joe Gomez: Joe Gomez (Liverpool FC) 0 30 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 0 10.25 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 0 29 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 0 30 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 0 10.25 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 0 29 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 0 30 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 0 10.25 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 0 29 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 0 30 | Milos Kerkez: Milos Kerkez (Liverpool FC) 0 10.5 | Milos Kerkez: Milos Kerkez (Liverpool FC) 0 30 | Milos Kerkez: Milos Kerkez (Liverpool FC) 0 32 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 0 10.5 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 0 30 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 0 32 | Jaydon Jones: Jaydon Jones (Sunderland) 0 14 | Jaydon Jones: Jaydon Jones (Sunderland) 0 45 | Jaydon Jones: Jaydon Jones (Sunderland) 0 45 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 14 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 45 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 45 | Dayann Methalie: Dayann Methalie (Sunderland) 0 14.5 | Dayann Methalie: Dayann Methalie (Sunderland) 0 45 | Dayann Methalie: Dayann Methalie (Sunderland) 0 50 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 23 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 75 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 80 | Aji Alese: Aji Alese (Sunderland) 0 24 | Aji Alese: Aji Alese (Sunderland) 0 80 | Aji Alese: Aji Alese (Sunderland) 0 90 | Ben Kindon: Ben Kindon (Sunderland) 0 24 | Ben Kindon: Ben Kindon (Sunderland) 0 80 | Ben Kindon: Ben Kindon (Sunderland) 0 90 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 25 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 80 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 90 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 25 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 80 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 90 | Thomas Meunier: Thomas Meunier (Sunderland) 0 26 | Thomas Meunier: Thomas Meunier (Sunderland) 0 90 | Thomas Meunier: Thomas Meunier (Sunderland) 0 100 | No Score 0 11.75 | No Score 0 11.75
+- **Total shots**: Alexander Isak: 3+ 3+ 1.27 | Alexander Isak: 4+ 4+ 1.72 | Alexander Isak: 5+ 5+ 2.57 | Alexander Isak: 6+ 6+ 4.2 | Alexander Isak: 7+ 7+ 7.1 | Alexander Isak: 8+ 8+ 11.75 | Alexander Isak: 9+ 9+ 17 | Alexander Isak: 10+ 10+ 21 | Bradley Barcola: 2+ 2+ 1.16 | Bradley Barcola: 3+ 3+ 1.57 | Bradley Barcola: 4+ 4+ 2.37 | Bradley Barcola: 5+ 5+ 4.05 | Bradley Barcola: 6+ 6+ 7.3 | Bradley Barcola: 7+ 7+ 12.5 | Bradley Barcola: 8+ 8+ 18 | Bradley Barcola: 9+ 9+ 22 | Florian Wirtz: 2+ 2+ 1.18 | Florian Wirtz: 3+ 3+ 1.6 | Florian Wirtz: 4+ 4+ 2.47 | Florian Wirtz: 5+ 5+ 4.3 | Florian Wirtz: 6+ 6+ 7.8 | Florian Wirtz: 7+ 7+ 13 | Florian Wirtz: 8+ 8+ 19 | Florian Wirtz: 9+ 9+ 23 | Victor Munoz: 2+ 2+ 1.18 | Victor Munoz: 3+ 3+ 1.62 | Victor Munoz: 4+ 4+ 2.5 | Victor Munoz: 5+ 5+ 4.35 | Victor Munoz: 6+ 6+ 7.9 | Victor Munoz: 7+ 7+ 13.5 | Victor Munoz: 8+ 8+ 19 | Victor Munoz: 9+ 9+ 23 | Will Wright: 2+ 2+ 1.19 | Will Wright: 3+ 3+ 1.62 | Will Wright: 4+ 4+ 2.52 | Will Wright: 5+ 5+ 4.4 | Will Wright: 6+ 6+ 8 | Will Wright: 7+ 7+ 13.5 | Will Wright: 8+ 8+ 19 | Will Wright: 9+ 9+ 23 | Dominik Szoboszlai: 2+ 2+ 1.26 | Dominik Szoboszlai: 3+ 3+ 1.82 | Dominik Szoboszlai: 4+ 4+ 3 | Dominik Szoboszlai: 5+ 5+ 5.5 | Dominik Szoboszlai: 6+ 6+ 10 | Dominik Szoboszlai: 7+ 7+ 16.5 | Dominik Szoboszlai: 8+ 8+ 21 | Rio Ngumoha: 2+ 2+ 1.27 | Rio Ngumoha: 3+ 3+ 1.85 | Rio Ngumoha: 4+ 4+ 3.15 | Rio Ngumoha: 5+ 5+ 5.8 | Rio Ngumoha: 6+ 6+ 10.5 | Rio Ngumoha: 7+ 7+ 17 | Rio Ngumoha: 8+ 8+ 22 | Federico Chiesa: 2+ 2+ 1.28 | Federico Chiesa: 3+ 3+ 1.88 | Federico Chiesa: 4+ 4+ 3.2 | Federico Chiesa: 5+ 5+ 6 | Federico Chiesa: 6+ 6+ 11 | Federico Chiesa: 7+ 7+ 17 | Federico Chiesa: 8+ 8+ 22 | Joshua Abe: 2+ 2+ 1.28 | Joshua Abe: 3+ 3+ 1.88 | Joshua Abe: 4+ 4+ 3.2 | Joshua Abe: 5+ 5+ 6 | Joshua Abe: 6+ 6+ 11 | Joshua Abe: 7+ 7+ 17 | Joshua Abe: 8+ 8+ 22 | Lewis Koumas: 2+ 2+ 1.32 | Lewis Koumas: 3+ 3+ 2 | Lewis Koumas: 4+ 4+ 3.5 | Lewis Koumas: 5+ 5+ 6.6 | Lewis Koumas: 6+ 6+ 12 | Lewis Koumas: 7+ 7+ 18.5 | Lewis Koumas: 8+ 8+ 23 | Alexis Mac Allister: 2+ 2+ 1.4 | Alexis Mac Allister: 3+ 3+ 2.2 | Alexis Mac Allister: 4+ 4+ 4.05 | Alexis Mac Allister: 5+ 5+ 7.9 | Alexis Mac Allister: 6+ 6+ 14 | Alexis Mac Allister: 7+ 7+ 20 | Wilson Isidor: 2+ 2+ 1.47 | Wilson Isidor: 3+ 3+ 2.4 | Wilson Isidor: 4+ 4+ 4.6 | Wilson Isidor: 5+ 5+ 9 | Wilson Isidor: 6+ 6+ 15.5 | Wilson Isidor: 7+ 7+ 21 | James McConnell: 1+ 1+ 1.18 | James McConnell: 2+ 2+ 1.88 | James McConnell: 3+ 3+ 3.7 | James McConnell: 4+ 4+ 7.9 | James McConnell: 5+ 5+ 15 | James McConnell: 6+ 6+ 21 | Trey Nyoni: 1+ 1+ 1.18 | Trey Nyoni: 2+ 2+ 1.88 | Trey Nyoni: 3+ 3+ 3.7 | Trey Nyoni: 4+ 4+ 7.9 | Trey Nyoni: 5+ 5+ 15 | Trey Nyoni: 6+ 6+ 21 | Chemsdine Talbi: 1+ 1+ 1.19 | Chemsdine Talbi: 2+ 2+ 1.93 | Chemsdine Talbi: 3+ 3+ 3.9 | Chemsdine Talbi: 4+ 4+ 8.5 | Chemsdine Talbi: 5+ 5+ 15.5 | Chemsdine Talbi: 6+ 6+ 22 | Ronald Araújo: 1+ 1+ 1.19 | Ronald Araújo: 2+ 2+ 1.93 | Ronald Araújo: 3+ 3+ 3.9 | Ronald Araújo: 4+ 4+ 8.5 | Ronald Araújo: 5+ 5+ 16 | Ronald Araújo: 6+ 6+ 22 | Jocelin Ta Bi: 1+ 1+ 1.21 | Jocelin Ta Bi: 2+ 2+ 2 | Jocelin Ta Bi: 3+ 3+ 4.1 | Jocelin Ta Bi: 4+ 4+ 9 | Jocelin Ta Bi: 5+ 5+ 16.5 | Jocelin Ta Bi: 6+ 6+ 22 | Finn Geragusyan: 1+ 1+ 1.22 | Finn Geragusyan: 2+ 2+ 2.05 | Finn Geragusyan: 3+ 3+ 4.3 | Finn Geragusyan: 4+ 4+ 9.5 | Finn Geragusyan: 5+ 5+ 17 | Finn Geragusyan: 6+ 6+ 22 | Juan Riquelme Angulo Caicedo: 1+ 1+ 1.22 | Juan Riquelme Angulo Caicedo: 2+ 2+ 2.05 | Juan Riquelme Angulo Caicedo: 3+ 3+ 4.3 | Juan Riquelme Angulo Caicedo: 4+ 4+ 9.5 | Juan Riquelme Angulo Caicedo: 5+ 5+ 17 | Juan Riquelme Angulo Caicedo: 6+ 6+ 22 | Malick Fofana: 1+ 1+ 1.24 | Malick Fofana: 2+ 2+ 2.12 | Malick Fofana: 3+ 3+ 4.55 | Malick Fofana: 4+ 4+ 10 | Malick Fofana: 5+ 5+ 17.5 | Malick Fofana: 6+ 6+ 23 | Charlie Dinsdale: 1+ 1+ 1.28 | Charlie Dinsdale: 2+ 2+ 2.3 | Charlie Dinsdale: 3+ 3+ 5.1 | Charlie Dinsdale: 4+ 4+ 11.25 | Charlie Dinsdale: 5+ 5+ 19 | Charlie Dinsdale: 6+ 6+ 23 | Chris Rigg: 1+ 1+ 1.28 | Chris Rigg: 2+ 2+ 2.3 | Chris Rigg: 3+ 3+ 5.1 | Chris Rigg: 4+ 4+ 11.25 | Chris Rigg: 5+ 5+ 19 | Chris Rigg: 6+ 6+ 23 | Enzo Le Fee: 1+ 1+ 1.28 | Enzo Le Fee: 2+ 2+ 2.3 | Enzo Le Fee: 3+ 3+ 5.1 | Enzo Le Fee: 4+ 4+ 11.25 | Enzo Le Fee: 5+ 5+ 19 | Enzo Le Fee: 6+ 6+ 23 | Tom Proctor: 1+ 1+ 1.28 | Tom Proctor: 2+ 2+ 2.3 | Tom Proctor: 3+ 3+ 5.1 | Tom Proctor: 4+ 4+ 11.25 | Tom Proctor: 5+ 5+ 19 | Tom Proctor: 6+ 6+ 23 | Timur Tuterov: 1+ 1+ 1.29 | Timur Tuterov: 2+ 2+ 2.32 | Timur Tuterov: 3+ 3+ 5.2 | Timur Tuterov: 4+ 4+ 11.5 | Timur Tuterov: 5+ 5+ 19 | Timur Tuterov: 6+ 6+ 23 | Trai Hume: 1+ 1+ 1.3 | Trai Hume: 2+ 2+ 2.35 | Trai Hume: 3+ 3+ 5.4 | Trai Hume: 4+ 4+ 11.75 | Trai Hume: 5+ 5+ 19.5 | Trai Hume: 6+ 6+ 24 | Nilson Angulo: 1+ 1+ 1.32 | Nilson Angulo: 2+ 2+ 2.5 | Nilson Angulo: 3+ 3+ 5.8 | Nilson Angulo: 4+ 4+ 12.5 | Nilson Angulo: 5+ 5+ 20 | Virgil van Dijk: 1+ 1+ 1.32 | Virgil van Dijk: 2+ 2+ 2.5 | Virgil van Dijk: 3+ 3+ 5.8 | Virgil van Dijk: 4+ 4+ 12.5 | Virgil van Dijk: 5+ 5+ 20 | Jules Ahoka: 1+ 1+ 1.36 | Jules Ahoka: 2+ 2+ 2.65 | Jules Ahoka: 3+ 3+ 6.3 | Jules Ahoka: 4+ 4+ 14 | Jules Ahoka: 5+ 5+ 21 | Nordi Mukiele: 1+ 1+ 1.5 | Nordi Mukiele: 2+ 2+ 3.3 | Nordi Mukiele: 3+ 3+ 8.25 | Nordi Mukiele: 4+ 4+ 17 | Nordi Mukiele: 5+ 5+ 23 | Konstantinos Tsimikas: 1+ 1+ 1.55 | Konstantinos Tsimikas: 2+ 2+ 3.55 | Konstantinos Tsimikas: 3+ 3+ 9.25 | Konstantinos Tsimikas: 4+ 4+ 18 | Konstantinos Tsimikas: 5+ 5+ 23 | Milos Kerkez: 1+ 1+ 1.55 | Milos Kerkez: 2+ 2+ 3.55 | Milos Kerkez: 3+ 3+ 9.25 | Milos Kerkez: 4+ 4+ 18 | Milos Kerkez: 5+ 5+ 23 | Jeremie Frimpong: 1+ 1+ 1.6 | Jeremie Frimpong: 2+ 2+ 3.75 | Jeremie Frimpong: 3+ 3+ 9.75 | Jeremie Frimpong: 4+ 4+ 18.5 | Jeremie Frimpong: 5+ 5+ 24 | Jeremy Jacquet: 1+ 1+ 1.62 | Jeremy Jacquet: 2+ 2+ 3.95 | Jeremy Jacquet: 3+ 3+ 10.25 | Jeremy Jacquet: 4+ 4+ 19.5 | Jeremy Jacquet: 5+ 5+ 24 | Joe Gomez: 1+ 1+ 1.62 | Joe Gomez: 2+ 2+ 3.95 | Joe Gomez: 3+ 3+ 10.25 | Joe Gomez: 4+ 4+ 19.5 | Joe Gomez: 5+ 5+ 24 | Talla Ndiaye: 1+ 1+ 1.62 | Talla Ndiaye: 2+ 2+ 3.95 | Talla Ndiaye: 3+ 3+ 10.25 | Talla Ndiaye: 4+ 4+ 19.5 | Talla Ndiaye: 5+ 5+ 24 | Abdoullah Ba: 1+ 1+ 1.67 | Abdoullah Ba: 2+ 2+ 4.15 | Abdoullah Ba: 3+ 3+ 11 | Abdoullah Ba: 4+ 4+ 20 | Abdoullah Ba: 5+ 5+ 24 | Jaydon Jones: 1+ 1+ 1.67 | Jaydon Jones: 2+ 2+ 4.15 | Jaydon Jones: 3+ 3+ 11 | Jaydon Jones: 4+ 4+ 20 | Jaydon Jones: 5+ 5+ 24 | Noah Sadiki: 1+ 1+ 1.67 | Noah Sadiki: 2+ 2+ 4.15 | Noah Sadiki: 3+ 3+ 11 | Noah Sadiki: 4+ 4+ 20 | Noah Sadiki: 5+ 5+ 24 | Thomas Meunier: 1+ 1+ 1.72 | Thomas Meunier: 2+ 2+ 4.5 | Thomas Meunier: 3+ 3+ 12 | Thomas Meunier: 4+ 4+ 21 | Luke O'Nien: 1+ 1+ 2.22 | Luke O'Nien: 2+ 2+ 7.3 | Luke O'Nien: 3+ 3+ 18 | Luke O'Nien: 4+ 4+ 24 | Archie Lightfoot: 1+ 1+ 2.37 | Archie Lightfoot: 2+ 2+ 8.25 | Archie Lightfoot: 3+ 3+ 19 | Archie Lightfoot: 4+ 4+ 24 | Dayann Methalie: 1+ 1+ 2.37 | Dayann Methalie: 2+ 2+ 8.25 | Dayann Methalie: 3+ 3+ 19 | Dayann Methalie: 4+ 4+ 24 | Reinildo Mandava: 1+ 1+ 2.37 | Reinildo Mandava: 2+ 2+ 8.25 | Reinildo Mandava: 3+ 3+ 19 | Reinildo Mandava: 4+ 4+ 24 | Aji Alese: 1+ 1+ 2.52 | Aji Alese: 2+ 2+ 9 | Aji Alese: 3+ 3+ 20 | Ben Kindon: 1+ 1+ 2.52 | Ben Kindon: 2+ 2+ 9 | Ben Kindon: 3+ 3+ 20
+- **Goalkeeper Saves**: Robin Roefs: 4+ 4+ 1.44 | Robin Roefs: 5+ 5+ 1.98 | Robin Roefs: 6+ 6+ 3 | Robin Roefs: 7+ 7+ 4.8 | Robin Roefs: 8+ 8+ 8 | Alisson: 1+ 1+ 1.09 | Alisson: 2+ 2+ 1.5 | Alisson: 3+ 3+ 2.5 | Alisson: 4+ 4+ 4.8 | Alisson: 5+ 5+ 9.5
+- **First-Half Result**: Liverpool FC 1.78 | Draw 2.55 | Sunderland 7.5
+- **Over/Under First Half Goals**: Over 0.5 1.31 | Under 0.5 3.35 | Over 1.5 2.32 | Under 1.5 1.6 | Over 2.5 5 | Under 2.5 1.16 | Over 3.5 10 | Under 3.5 1.04 | Over 4.5 14.5 | Under 4.5 1.008
+- **Over/Under 1st Half Corners**: Over 1.5 1.025 | Under 1.5 10.75 | Over 2.5 1.1 | Under 2.5 6.2 | Over 3.5 1.27 | Under 3.5 3.55 | Over 4.5 1.62 | Under 4.5 2.2 | Over 5.5 2.25 | Under 5.5 1.6 | Over 6.5 3.35 | Under 6.5 1.29 | Over 7.5 5.2 | Under 7.5 1.14 | Over 8.5 7.7 | Under 8.5 1.06 | Over 9.5 10.5 | Under 9.5 1.025
+- **Total Cards (Over/Under) First Half**: Over 1.5 1.88 | Under 1.5 1.85 | Over 2.5 3.3 | Under 2.5 1.3
+- **Liverpool FC - Over/Under Total Goals**: Over 0.5 1.08 | Under 0.5 7 | Over 1.5 1.38 | Under 1.5 2.87 | Over 2.5 2.12 | Under 2.5 1.67 | Over 3.5 3.7 | Under 3.5 1.25 | Over 4.5 6.7 | Under 4.5 1.09 | Over 5.5 10.5 | Under 5.5 1.025 | Over 6.5 13.5 | Under 6.5 1.007
+- **Sunderland - Over/Under Total Goals**: Over 0.5 1.72 | Under 0.5 2.05 | Over 1.5 4.35 | Under 1.5 1.19 | Over 2.5 10 | Under 2.5 1.03
+- **Both Teams to Score or Over 2.5**: Yes 1.38 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.9
+- **Draw No Bet**: Liverpool FC 1.1 | Sunderland 6.1
+- **Handicap Match Result**: Liverpool FC -4 0 11.75 | Draw -4 0 8.5 | Sunderland +4 0 1.14 | Liverpool FC -3 0 6 | Draw -3 0 5.6 | Sunderland +3 0 1.36 | Liverpool FC -2 0 3.15 | Draw -2 0 4.15 | Sunderland +2 0 1.91 | Liverpool FC -1 0 1.88 | Draw -1 0 3.9 | Sunderland +1 0 3.45 | Liverpool FC +1 0 1.08 | Draw +1 0 9 | Sunderland -1 0 21
+- **Halftime/Full Time**: Liverpool FC / Liverpool FC 1.9 | Liverpool FC / Draw 18.5 | Liverpool FC / Sunderland 75 | Draw / Liverpool FC 3.9 | Draw / Draw 7.6 | Draw / Sunderland 17.5 | Sunderland / Liverpool FC 22 | Sunderland / Draw 21 | Sunderland / Sunderland 15.5
+- **Correct Score**: 1 - 0 7.5 | 2 - 0 7.5 | 2 - 1 9 | 3 - 0 9.25 | 3 - 1 11 | 3 - 2 26 | 4 - 0 15 | 4 - 1 18 | 4 - 2 40 | 4 - 3 150 | 5 - 0 30 | 5 - 1 35 | 5 - 2 80 | 5 - 3 300 | 6 - 0 70 | 6 - 1 80 | 6 - 2 200 | 6 - 3 700 | 7 - 0 200 | 7 - 1 250 | 7 - 2 500 | 8 - 0 600 | 8 - 1 700 | 0 - 0 11.75 | 1 - 1 10.5 | 2 - 2 22 | 3 - 3 90 | 4 - 4 700 | 0 - 1 20 | 0 - 2 70 | 1 - 2 28 | 0 - 3 250 | 1 - 3 110 | 2 - 3 90 | 1 - 4 600 | 2 - 4 450 | 3 - 4 500
+- **Next Team to Score (Goal 1)**: Liverpool FC 1.3 | No Score 11.75 | Sunderland 3.85
+- **Over/Under First Half Goals Liverpool FC**: Over 0.5 1.47 | Under 0.5 2.55 | Over 1.5 3.1 | Under 1.5 1.34 | Over 2.5 7.1 | Under 2.5 1.08 | Over 3.5 12 | Under 3.5 1.015
+- **Over/Under First Half Goals Sunderland**: Over 0.5 3.1 | Under 0.5 1.34 | Over 1.5 10 | Under 1.5 1.03
+- **Over/Under Second Half Goals**: Over 0.5 1.16 | Under 0.5 5 | Over 1.5 1.75 | Under 1.5 2.05 | Over 2.5 3.15 | Under 2.5 1.34
+- **Goals**: 0-2 2.45 | 0-3 1.6 | 0-4 1.25 | 1-2 2.4 | 1-3 1.6 | 1-4 1.28 | 1-5 1.14 | 2-4 1.5 | 2-5 1.3 | 2-6 1.22 | 3-4 2.12 | 3-5 1.72 | 3-6 1.57 | 5-6 4.1
+- **Goals (extra)**: 0-1 4.8 | 2-3 2.12 | 4-6 2.52 | 7+ 7+ 11.75
+- **Method of Goal Score (Goal 1)**: Shot 1.44 | Header 5.5 | Penalty 6.8 | Own Goal 29 | Free Kick 14.5 | No Score 11.75
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.87
+- **First Team to Score 2 Goals**: Liverpool FC 2 1.45 | Neither 2 3.35 | Sunderland 2 8 | Liverpool FC 3 2.1 | Neither 3 1.7 | Sunderland 3 23
+- **Liverpool FC Goals**: 0 0 7 | 0 0 2.05 | 1 0 4.05 | 1 0 2.42 | 2 0 3.4 | 2 0 5.6 | 3 0 4.15 | 3 0 19.5 | 4+ 4+ 3.7 | 4+ 4+ 16
+- **Total Red Cards**: Over 0.5 5 | Under 0.5 1.15 | Over 1.5 14 | Under 1.5 1.006
+- **Both teams to receive 2+ cards**: Yes 2 | No 1.75
+- **Shots On Target**: Over 8.5 1.44 | Under 8.5 2.67 | Over 9.5 1.75 | Under 9.5 2.02 | Over 10.5 2.2 | Under 10.5 1.62
+- **Liverpool FC Shots On Target**: Over 5.5 1.38 | Under 5.5 2.92 | Over 6.5 1.72 | Under 6.5 2.05 | Over 7.5 2.27 | Under 7.5 1.6
+- **Sunderland Shots On Target**: Over 1.5 1.21 | Under 1.5 4.05 | Over 2.5 1.65 | Under 2.5 2.15 | Over 3.5 2.55 | Under 3.5 1.47
+- **Total Shots**: Over 28.5 1.6 | Under 28.5 2.27 | Over 29.5 1.8 | Under 29.5 1.95 | Over 30.5 2.05 | Under 30.5 1.72
+- **To score 2+ Goals**: Alexander Isak: Alexander Isak (Liverpool FC) 4.3 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 8.5 | Victor Munoz: Victor Munoz (Liverpool FC) 9.5 | Bradley Barcola: Bradley Barcola (Liverpool FC) 13 | Will Wright: Will Wright (Liverpool FC) 13 | Florian Wirtz: Florian Wirtz (Liverpool FC) 15.5 | Federico Chiesa: Federico Chiesa (Liverpool FC) 17.5 | Lewis Koumas: Lewis Koumas (Liverpool FC) 17.5 | Joshua Abe: Joshua Abe (Liverpool FC) 17.5 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 18 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 20 | Enzo Le Fee: Enzo Le Fee (Sunderland) 21 | Ronald Araújo: Ronald Araújo (Liverpool FC) 24 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 28 | James McConnell: James McConnell (Liverpool FC) 37 | Trey Nyoni: Trey Nyoni (Liverpool FC) 37 | Wilson Isidor: Wilson Isidor (Sunderland) 40 | Timur Tuterov: Timur Tuterov (Sunderland) 40 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 50 | Finn Geragusyan: Finn Geragusyan (Sunderland) 50 | Malick Fofana: Malick Fofana (Sunderland) 55 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 55 | Noah Sadiki: Noah Sadiki (Sunderland) 55 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 60 | Chris Rigg: Chris Rigg (Sunderland) 60 | Trai Hume: Trai Hume (Sunderland) 60 | Tom Proctor: Tom Proctor (Sunderland) 60 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 60 | Nilson Angulo: Nilson Angulo (Sunderland) 65 | Luke O'Nien: Luke O'Nien (Sunderland) 65 | Joe Gomez: Joe Gomez (Liverpool FC) 70 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 70 | Milos Kerkez: Milos Kerkez (Liverpool FC) 70 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 70 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 70 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 70 | Jules Ahoka: Jules Ahoka (Sunderland) 70 | Dayann Methalie: Dayann Methalie (Sunderland) 80 | Jaydon Jones: Jaydon Jones (Sunderland) 80 | Abdoullah Ba: Abdoullah Ba (Sunderland) 80 | Nordi Mukiele: Nordi Mukiele (Sunderland) 90 | Reinildo Mandava: Reinildo Mandava (Sunderland) 100 | Thomas Meunier: Thomas Meunier (Sunderland) 100 | Aji Alese: Aji Alese (Sunderland) 100 | Ben Kindon: Ben Kindon (Sunderland) 100 | Archie Lightfoot: Archie Lightfoot (Sunderland) 100
+- **Player Hat-Trick**: Alexander Isak: Alexander Isak (Liverpool FC) 14 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 32 | Victor Munoz: Victor Munoz (Liverpool FC) 37 | Bradley Barcola: Bradley Barcola (Liverpool FC) 50 | Will Wright: Will Wright (Liverpool FC) 50 | Florian Wirtz: Florian Wirtz (Liverpool FC) 60 | Federico Chiesa: Federico Chiesa (Liverpool FC) 65 | Lewis Koumas: Lewis Koumas (Liverpool FC) 65 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 65 | Joshua Abe: Joshua Abe (Liverpool FC) 65 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 70 | Ronald Araújo: Ronald Araújo (Liverpool FC) 75 | Enzo Le Fee: Enzo Le Fee (Sunderland) 75 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 80 | James McConnell: James McConnell (Liverpool FC) 90 | Trey Nyoni: Trey Nyoni (Liverpool FC) 90 | Wilson Isidor: Wilson Isidor (Sunderland) 90 | Timur Tuterov: Timur Tuterov (Sunderland) 90 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 100 | Joe Gomez: Joe Gomez (Liverpool FC) 100 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 100 | Milos Kerkez: Milos Kerkez (Liverpool FC) 100 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 100 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 100 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 100 | Malick Fofana: Malick Fofana (Sunderland) 100 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 100 | Nilson Angulo: Nilson Angulo (Sunderland) 100 | Luke O'Nien: Luke O'Nien (Sunderland) 100 | Chris Rigg: Chris Rigg (Sunderland) 100 | Trai Hume: Trai Hume (Sunderland) 100 | Reinildo Mandava: Reinildo Mandava (Sunderland) 100 | Thomas Meunier: Thomas Meunier (Sunderland) 100 | Nordi Mukiele: Nordi Mukiele (Sunderland) 100 | Noah Sadiki: Noah Sadiki (Sunderland) 100 | Jules Ahoka: Jules Ahoka (Sunderland) 100 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 100 | Dayann Methalie: Dayann Methalie (Sunderland) 100 | Tom Proctor: Tom Proctor (Sunderland) 100 | Finn Geragusyan: Finn Geragusyan (Sunderland) 100 | Jaydon Jones: Jaydon Jones (Sunderland) 100 | Aji Alese: Aji Alese (Sunderland) 100 | Abdoullah Ba: Abdoullah Ba (Sunderland) 100 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 100 | Ben Kindon: Ben Kindon (Sunderland) 100 | Archie Lightfoot: Archie Lightfoot (Sunderland) 100
+- **Player to Score or Give an Assist**: Bradley Barcola: Bradley Barcola (Liverpool FC) 1.8 | Federico Chiesa: Federico Chiesa (Liverpool FC) 2.25 | Alexander Isak: Alexander Isak (Liverpool FC) 1.55 | Lewis Koumas: Lewis Koumas (Liverpool FC) 2.35 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 2.5 | James McConnell: James McConnell (Liverpool FC) 3.25 | Trey Nyoni: Trey Nyoni (Liverpool FC) 3.25 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 1.82 | Florian Wirtz: Florian Wirtz (Liverpool FC) 1.83 | Ronald Araújo: Ronald Araújo (Liverpool FC) 3.6 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 3.65 | Joe Gomez: Joe Gomez (Liverpool FC) 7.1 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 7.2 | Milos Kerkez: Milos Kerkez (Liverpool FC) 4.9 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 2.92 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 7.2 | Victor Munoz: Victor Munoz (Liverpool FC) 1.95 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 2.12 | Will Wright: Will Wright (Liverpool FC) 2.27 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 7.2 | Malick Fofana: Malick Fofana (Sunderland) 5.2 | Wilson Isidor: Wilson Isidor (Sunderland) 4.5 | Joshua Abe: Joshua Abe (Liverpool FC) 2.25 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 4.1 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 3.5 | Timur Tuterov: Timur Tuterov (Sunderland) 4.35 | Nilson Angulo: Nilson Angulo (Sunderland) 3.25 | Enzo Le Fee: Enzo Le Fee (Sunderland) 3.05 | Luke O'Nien: Luke O'Nien (Sunderland) 8.25 | Chris Rigg: Chris Rigg (Sunderland) 5.3 | Trai Hume: Trai Hume (Sunderland) 5.3 | Reinildo Mandava: Reinildo Mandava (Sunderland) 12.5 | Thomas Meunier: Thomas Meunier (Sunderland) 4.05 | Nordi Mukiele: Nordi Mukiele (Sunderland) 6.8 | Noah Sadiki: Noah Sadiki (Sunderland) 5.6 | Jules Ahoka: Jules Ahoka (Sunderland) 7.3 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 5.4 | Dayann Methalie: Dayann Methalie (Sunderland) 9.25 | Tom Proctor: Tom Proctor (Sunderland) 5.3 | Finn Geragusyan: Finn Geragusyan (Sunderland) 5.4 | Jaydon Jones: Jaydon Jones (Sunderland) 7.9 | Aji Alese: Aji Alese (Sunderland) 18.5 | Abdoullah Ba: Abdoullah Ba (Sunderland) 7.9 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 5.3 | Ben Kindon: Ben Kindon (Sunderland) 18.5 | Archie Lightfoot: Archie Lightfoot (Sunderland) 12.5
+- **Bradley Barcola Total Assists**: Bradley Barcola: 1+ 1+ 2.8 | Bradley Barcola: 2+ 2+ 10.5 | Bradley Barcola: 3+ 3+ 22
+- **Federico Chiesa Total Assists**: Federico Chiesa: 1+ 1+ 3.95 | Federico Chiesa: 2+ 2+ 16 | Federico Chiesa: 3+ 3+ 24
+- **Alexander Isak Total Assists**: Alexander Isak: 1+ 1+ 5.1 | Alexander Isak: 2+ 2+ 20
+- **Lewis Koumas Total Assists**: Lewis Koumas: 1+ 1+ 4.3 | Lewis Koumas: 2+ 2+ 17.5 | Lewis Koumas: 3+ 3+ 24
+- **Alexis Mac Allister Total Assists**: Alexis Mac Allister: 1+ 1+ 4.9 | Alexis Mac Allister: 2+ 2+ 19.5
+- **James McConnell Total Assists**: James McConnell: 1+ 1+ 4.9 | James McConnell: 2+ 2+ 19.5
+- **Trey Nyoni Total Assists**: Trey Nyoni: 1+ 1+ 4.9 | Trey Nyoni: 2+ 2+ 19.5
+- **Dominik Szoboszlai Total Assists**: Dominik Szoboszlai: 1+ 1+ 3.9 | Dominik Szoboszlai: 2+ 2+ 16 | Dominik Szoboszlai: 3+ 3+ 24
+- **Florian Wirtz Total Assists**: Florian Wirtz: 1+ 1+ 2.67 | Florian Wirtz: 2+ 2+ 10 | Florian Wirtz: 3+ 3+ 21
+- **Ronald Araújo Total Assists**: Ronald Araújo: 1+ 1+ 9
+- **Jeremie Frimpong Total Assists**: Jeremie Frimpong: 1+ 1+ 4.6 | Jeremie Frimpong: 2+ 2+ 18.5
+- **Joe Gomez Total Assists**: Joe Gomez: 1+ 1+ 9 | Joe Gomez: 2+ 2+ 24
+- **Jeremy Jacquet Total Assists**: Jeremy Jacquet: 1+ 1+ 9
+- **Milos Kerkez Total Assists**: Milos Kerkez: 1+ 1+ 5.9 | Milos Kerkez: 2+ 2+ 22
+- **Konstantinos Tsimikas Total Assists**: Konstantinos Tsimikas: 1+ 1+ 3.3 | Konstantinos Tsimikas: 2+ 2+ 13.5 | Konstantinos Tsimikas: 3+ 3+ 23
+- **Virgil van Dijk Total Assists**: Virgil van Dijk: 1+ 1+ 9
+- **Victor Munoz Total Assists**: Victor Munoz: 1+ 1+ 4.35 | Victor Munoz: 2+ 2+ 18 | Victor Munoz: 3+ 3+ 24
+- **Rio Ngumoha Total Assists**: Rio Ngumoha: 1+ 1+ 3.25 | Rio Ngumoha: 2+ 2+ 13 | Rio Ngumoha: 3+ 3+ 23
+- **Will Wright Total Assists**: Will Wright: 1+ 1+ 5.1 | Will Wright: 2+ 2+ 20
+- **Talla Ndiaye Total Assists**: Talla Ndiaye: 1+ 1+ 9
+- **Joshua Abe Total Assists**: Joshua Abe: 1+ 1+ 3.95 | Joshua Abe: 2+ 2+ 16 | Joshua Abe: 3+ 3+ 24
+- **Malick Fofana Total Assists**: Malick Fofana: 1+ 1+ 7.8 | Malick Fofana: 2+ 2+ 24
+- **Wilson Isidor Total Assists**: Wilson Isidor: 1+ 1+ 8.5 | Wilson Isidor: 2+ 2+ 24
+- **Jocelin Ta Bi Total Assists**: Jocelin Ta Bi: 1+ 1+ 5.6 | Jocelin Ta Bi: 2+ 2+ 21
+- **Chemsdine Talbi Total Assists**: Chemsdine Talbi: 1+ 1+ 7.3 | Chemsdine Talbi: 2+ 2+ 23
+- **Timur Tuterov Total Assists**: Timur Tuterov: 1+ 1+ 7.8 | Timur Tuterov: 2+ 2+ 24
+- **Nilson Angulo Total Assists**: Nilson Angulo: 1+ 1+ 3.85 | Nilson Angulo: 2+ 2+ 16 | Nilson Angulo: 3+ 3+ 24
+- **Enzo Le Fee Total Assists**: Enzo Le Fee: 1+ 1+ 7.4 | Enzo Le Fee: 2+ 2+ 23
+- **Chris Rigg Total Assists**: Chris Rigg: 1+ 1+ 7.2 | Chris Rigg: 2+ 2+ 23
+- **Trai Hume Total Assists**: Trai Hume: 1+ 1+ 7.3 | Trai Hume: 2+ 2+ 23
+- **Reinildo Mandava Total Assists**: Reinildo Mandava: 1+ 1+ 9.25
+- **Thomas Meunier Total Assists**: Thomas Meunier: 1+ 1+ 4 | Thomas Meunier: 2+ 2+ 16.5 | Thomas Meunier: 3+ 3+ 24
+- **Nordi Mukiele Total Assists**: Nordi Mukiele: 1+ 1+ 6.4 | Nordi Mukiele: 2+ 2+ 22
+- **Noah Sadiki Total Assists**: Noah Sadiki: 1+ 1+ 8.5 | Noah Sadiki: 2+ 2+ 24
+- **Jules Ahoka Total Assists**: Jules Ahoka: 1+ 1+ 9.5
+- **Juan Riquelme Angulo Caicedo Total Assists**: Juan Riquelme Angulo Caicedo: 1+ 1+ 8.5 | Juan Riquelme Angulo Caicedo: 2+ 2+ 24
+- **Dayann Methalie Total Assists**: Dayann Methalie: 1+ 1+ 9.25
+- **Tom Proctor Total Assists**: Tom Proctor: 1+ 1+ 7.2 | Tom Proctor: 2+ 2+ 23
+- **Finn Geragusyan Total Assists**: Finn Geragusyan: 1+ 1+ 8.5 | Finn Geragusyan: 2+ 2+ 24
+- **Jaydon Jones Total Assists**: Jaydon Jones: 1+ 1+ 8.5 | Jaydon Jones: 2+ 2+ 24
+- **Abdoullah Ba Total Assists**: Abdoullah Ba: 1+ 1+ 8.5 | Abdoullah Ba: 2+ 2+ 24
+- **Charlie Dinsdale Total Assists**: Charlie Dinsdale: 1+ 1+ 7.2 | Charlie Dinsdale: 2+ 2+ 23
+- **Archie Lightfoot Total Assists**: Archie Lightfoot: 1+ 1+ 9.25
+- **To Get a Card**: Trai Hume: Trai Hume (Sunderland) 2.42 | Thomas Meunier: Thomas Meunier (Sunderland) 2.45 | Bradley Barcola: Bradley Barcola (Liverpool FC) 2.65 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 2.65 | Nilson Angulo: Nilson Angulo (Sunderland) 2.67 | Dayann Methalie: Dayann Methalie (Sunderland) 2.9 | Chris Rigg: Chris Rigg (Sunderland) 3.2 | Jules Ahoka: Jules Ahoka (Sunderland) 3.2 | Enzo Le Fee: Enzo Le Fee (Sunderland) 3.4 | Luke O'Nien: Luke O'Nien (Sunderland) 3.4 | Noah Sadiki: Noah Sadiki (Sunderland) 3.4 | Jaydon Jones: Jaydon Jones (Sunderland) 3.4 | Abdoullah Ba: Abdoullah Ba (Sunderland) 3.4 | Ronald Araújo: Ronald Araújo (Liverpool FC) 3.65 | Reinildo Mandava: Reinildo Mandava (Sunderland) 3.7 | Nordi Mukiele: Nordi Mukiele (Sunderland) 3.7 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 3.85 | Tom Proctor: Tom Proctor (Sunderland) 3.95 | Aji Alese: Aji Alese (Sunderland) 3.95 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 3.95 | Ben Kindon: Ben Kindon (Sunderland) 3.95 | Archie Lightfoot: Archie Lightfoot (Sunderland) 3.95 | James McConnell: James McConnell (Liverpool FC) 4.1 | Wilson Isidor: Wilson Isidor (Sunderland) 4.45 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 4.45 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 4.45 | Finn Geragusyan: Finn Geragusyan (Sunderland) 4.45 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 4.5 | Malick Fofana: Malick Fofana (Sunderland) 4.65 | Timur Tuterov: Timur Tuterov (Sunderland) 4.65 | Trey Nyoni: Trey Nyoni (Liverpool FC) 4.75 | Milos Kerkez: Milos Kerkez (Liverpool FC) 4.9 | Victor Munoz: Victor Munoz (Liverpool FC) 4.9 | Joe Gomez: Joe Gomez (Liverpool FC) 5.1 | Lewis Koumas: Lewis Koumas (Liverpool FC) 5.3 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 5.6 | Florian Wirtz: Florian Wirtz (Liverpool FC) 5.6 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 5.6 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 5.6 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 5.6 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 5.6 | Melker Ellborg: Melker Ellborg (Sunderland) 6.1 | Robin Roefs: Robin Roefs (Sunderland) 6.1 | Federico Chiesa: Federico Chiesa (Liverpool FC) 6.3 | Alexander Isak: Alexander Isak (Liverpool FC) 6.3 | Will Wright: Will Wright (Liverpool FC) 6.3 | Joshua Abe: Joshua Abe (Liverpool FC) 6.3 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 6.6 | Alisson: Alisson (Liverpool FC) 8.75 | Giorgi Mamardashvili: Giorgi Mamardashvili (Liverpool FC) 8.75
+- **To Get a Red Card**: Trai Hume: Trai Hume (Sunderland) 18 | Thomas Meunier: Thomas Meunier (Sunderland) 18 | Nilson Angulo: Nilson Angulo (Sunderland) 19.5 | Dayann Methalie: Dayann Methalie (Sunderland) 21 | Bradley Barcola: Bradley Barcola (Liverpool FC) 22 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 22 | Chris Rigg: Chris Rigg (Sunderland) 23 | Jules Ahoka: Jules Ahoka (Sunderland) 23 | Enzo Le Fee: Enzo Le Fee (Sunderland) 25 | Luke O'Nien: Luke O'Nien (Sunderland) 25 | Noah Sadiki: Noah Sadiki (Sunderland) 25 | Jaydon Jones: Jaydon Jones (Sunderland) 25 | Abdoullah Ba: Abdoullah Ba (Sunderland) 25 | Reinildo Mandava: Reinildo Mandava (Sunderland) 27 | Nordi Mukiele: Nordi Mukiele (Sunderland) 27 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 28 | Tom Proctor: Tom Proctor (Sunderland) 28 | Aji Alese: Aji Alese (Sunderland) 28 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 28 | Ben Kindon: Ben Kindon (Sunderland) 28 | Archie Lightfoot: Archie Lightfoot (Sunderland) 28 | Ronald Araújo: Ronald Araújo (Liverpool FC) 30 | James McConnell: James McConnell (Liverpool FC) 32 | Malick Fofana: Malick Fofana (Sunderland) 32 | Wilson Isidor: Wilson Isidor (Sunderland) 32 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 32 | Timur Tuterov: Timur Tuterov (Sunderland) 32 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 32 | Finn Geragusyan: Finn Geragusyan (Sunderland) 32 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 35 | Trey Nyoni: Trey Nyoni (Liverpool FC) 37 | Lewis Koumas: Lewis Koumas (Liverpool FC) 40 | Joe Gomez: Joe Gomez (Liverpool FC) 40 | Milos Kerkez: Milos Kerkez (Liverpool FC) 40 | Victor Munoz: Victor Munoz (Liverpool FC) 40 | Melker Ellborg: Melker Ellborg (Sunderland) 40 | Robin Roefs: Robin Roefs (Sunderland) 40 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 45 | Florian Wirtz: Florian Wirtz (Liverpool FC) 45 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 45 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 45 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 45 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 45 | Federico Chiesa: Federico Chiesa (Liverpool FC) 50 | Alexander Isak: Alexander Isak (Liverpool FC) 50 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 50 | Will Wright: Will Wright (Liverpool FC) 50 | Joshua Abe: Joshua Abe (Liverpool FC) 50 | Alisson: Alisson (Liverpool FC) 65 | Giorgi Mamardashvili: Giorgi Mamardashvili (Liverpool FC) 65
+- **Player to Receive First Booking**: Trai Hume: Trai Hume (Sunderland) 8.5 | Thomas Meunier: Thomas Meunier (Sunderland) 8.5 | Bradley Barcola: Bradley Barcola (Liverpool FC) 9.25 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 9.25 | Nilson Angulo: Nilson Angulo (Sunderland) 9.25 | Dayann Methalie: Dayann Methalie (Sunderland) 10.25 | Chris Rigg: Chris Rigg (Sunderland) 11.25 | Jules Ahoka: Jules Ahoka (Sunderland) 11.25 | Enzo Le Fee: Enzo Le Fee (Sunderland) 11.75 | Noah Sadiki: Noah Sadiki (Sunderland) 11.75 | Jaydon Jones: Jaydon Jones (Sunderland) 11.75 | Abdoullah Ba: Abdoullah Ba (Sunderland) 11.75 | Luke O'Nien: Luke O'Nien (Sunderland) 12 | Ronald Araújo: Ronald Araújo (Liverpool FC) 13 | Reinildo Mandava: Reinildo Mandava (Sunderland) 13 | Nordi Mukiele: Nordi Mukiele (Sunderland) 13 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 13.5 | Tom Proctor: Tom Proctor (Sunderland) 14 | Aji Alese: Aji Alese (Sunderland) 14 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 14 | Ben Kindon: Ben Kindon (Sunderland) 14 | Archie Lightfoot: Archie Lightfoot (Sunderland) 14 | James McConnell: James McConnell (Liverpool FC) 14.5 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 15.5 | Wilson Isidor: Wilson Isidor (Sunderland) 15.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 15.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 15.5 | Finn Geragusyan: Finn Geragusyan (Sunderland) 15.5 | Trey Nyoni: Trey Nyoni (Liverpool FC) 16.5 | Malick Fofana: Malick Fofana (Sunderland) 16.5 | Timur Tuterov: Timur Tuterov (Sunderland) 16.5 | Milos Kerkez: Milos Kerkez (Liverpool FC) 17 | Victor Munoz: Victor Munoz (Liverpool FC) 17.5 | Joe Gomez: Joe Gomez (Liverpool FC) 18 | Lewis Koumas: Lewis Koumas (Liverpool FC) 18.5 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 19.5 | Florian Wirtz: Florian Wirtz (Liverpool FC) 19.5 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 19.5 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 19.5 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 19.5 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 19.5 | Melker Ellborg: Melker Ellborg (Sunderland) 21 | Robin Roefs: Robin Roefs (Sunderland) 21 | Federico Chiesa: Federico Chiesa (Liverpool FC) 22 | Alexander Isak: Alexander Isak (Liverpool FC) 22 | Will Wright: Will Wright (Liverpool FC) 22 | Joshua Abe: Joshua Abe (Liverpool FC) 22 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 23 | Alisson: Alisson (Liverpool FC) 30 | Giorgi Mamardashvili: Giorgi Mamardashvili (Liverpool FC) 30
+- **Bradley Barcola Total Passes**: Bradley Barcola: 40+ 40+ 1.7 | Bradley Barcola: 43+ 43+ 1.87 | Bradley Barcola: 46+ 46+ 2.07 | Bradley Barcola: 49+ 49+ 2.32 | Bradley Barcola: 52+ 52+ 2.62 | Bradley Barcola: 55+ 55+ 3 | Bradley Barcola: 58+ 58+ 3.4
+- **Federico Chiesa Total Passes**: Federico Chiesa: 36+ 36+ 1.67 | Federico Chiesa: 39+ 39+ 1.85 | Federico Chiesa: 42+ 42+ 2.1 | Federico Chiesa: 45+ 45+ 2.37 | Federico Chiesa: 48+ 48+ 2.7 | Federico Chiesa: 51+ 51+ 3.1 | Federico Chiesa: 54+ 54+ 3.6
+- **Alexander Isak Total Passes**: Alexander Isak: 25+ 25+ 1.72 | Alexander Isak: 27+ 27+ 1.9 | Alexander Isak: 29+ 29+ 2.1 | Alexander Isak: 31+ 31+ 2.32 | Alexander Isak: 33+ 33+ 2.6 | Alexander Isak: 35+ 35+ 2.92 | Alexander Isak: 37+ 37+ 3.3
+- **Lewis Koumas Total Passes**: Lewis Koumas: 40+ 40+ 1.7 | Lewis Koumas: 43+ 43+ 1.87 | Lewis Koumas: 46+ 46+ 2.07 | Lewis Koumas: 49+ 49+ 2.32 | Lewis Koumas: 52+ 52+ 2.62 | Lewis Koumas: 55+ 55+ 3 | Lewis Koumas: 58+ 58+ 3.4
+- **Alexis Mac Allister Total Passes**: Alexis Mac Allister: 63+ 63+ 1.67 | Alexis Mac Allister: 68+ 68+ 1.85 | Alexis Mac Allister: 73+ 73+ 2.07 | Alexis Mac Allister: 78+ 78+ 2.35 | Alexis Mac Allister: 83+ 83+ 2.67 | Alexis Mac Allister: 88+ 88+ 3.05 | Alexis Mac Allister: 93+ 93+ 3.55
+- **James McConnell Total Passes**: James McConnell: 57+ 57+ 1.65 | James McConnell: 62+ 62+ 1.85 | James McConnell: 67+ 67+ 2.1 | James McConnell: 72+ 72+ 2.4 | James McConnell: 77+ 77+ 2.77 | James McConnell: 82+ 82+ 3.2 | James McConnell: 87+ 87+ 3.75
+- **Trey Nyoni Total Passes**: Trey Nyoni: 91+ 91+ 1.72 | Trey Nyoni: 96+ 96+ 1.87 | Trey Nyoni: 101+ 101+ 2.05 | Trey Nyoni: 106+ 106+ 2.25 | Trey Nyoni: 111+ 111+ 2.47 | Trey Nyoni: 116+ 116+ 2.75 | Trey Nyoni: 121+ 121+ 3.05
+- **Dominik Szoboszlai Total Passes**: Dominik Szoboszlai: 62+ 62+ 1.67 | Dominik Szoboszlai: 67+ 67+ 1.85 | Dominik Szoboszlai: 72+ 72+ 2.1 | Dominik Szoboszlai: 77+ 77+ 2.37 | Dominik Szoboszlai: 82+ 82+ 2.7 | Dominik Szoboszlai: 87+ 87+ 3.1 | Dominik Szoboszlai: 92+ 92+ 3.6
+- **Florian Wirtz Total Passes**: Florian Wirtz: 61+ 61+ 1.67 | Florian Wirtz: 66+ 66+ 1.85 | Florian Wirtz: 71+ 71+ 2.07 | Florian Wirtz: 76+ 76+ 2.37 | Florian Wirtz: 81+ 81+ 2.7 | Florian Wirtz: 86+ 86+ 3.1 | Florian Wirtz: 91+ 91+ 3.6
+- **Ronald Araújo Total Passes**: Ronald Araújo: 61+ 61+ 1.65 | Ronald Araújo: 66+ 66+ 1.83 | Ronald Araújo: 71+ 71+ 2.05 | Ronald Araújo: 76+ 76+ 2.32 | Ronald Araújo: 81+ 81+ 2.67 | Ronald Araújo: 86+ 86+ 3.05 | Ronald Araújo: 91+ 91+ 3.55
+- **Jeremie Frimpong Total Passes**: Jeremie Frimpong: 51+ 51+ 1.67 | Jeremie Frimpong: 55+ 55+ 1.85 | Jeremie Frimpong: 59+ 59+ 2.07 | Jeremie Frimpong: 63+ 63+ 2.32 | Jeremie Frimpong: 67+ 67+ 2.65 | Jeremie Frimpong: 71+ 71+ 3 | Jeremie Frimpong: 75+ 75+ 3.45
+- **Joe Gomez Total Passes**: Joe Gomez: 61+ 61+ 1.65 | Joe Gomez: 66+ 66+ 1.83 | Joe Gomez: 71+ 71+ 2.05 | Joe Gomez: 76+ 76+ 2.32 | Joe Gomez: 81+ 81+ 2.67 | Joe Gomez: 86+ 86+ 3.05 | Joe Gomez: 91+ 91+ 3.55
+- **Jeremy Jacquet Total Passes**: Jeremy Jacquet: 66+ 66+ 1.67 | Jeremy Jacquet: 71+ 71+ 1.87 | Jeremy Jacquet: 76+ 76+ 2.07 | Jeremy Jacquet: 81+ 81+ 2.35 | Jeremy Jacquet: 86+ 86+ 2.65 | Jeremy Jacquet: 91+ 91+ 3 | Jeremy Jacquet: 96+ 96+ 3.45
+- **Milos Kerkez Total Passes**: Milos Kerkez: 50+ 50+ 1.67 | Milos Kerkez: 54+ 54+ 1.85 | Milos Kerkez: 58+ 58+ 2.07 | Milos Kerkez: 62+ 62+ 2.35 | Milos Kerkez: 66+ 66+ 2.67 | Milos Kerkez: 70+ 70+ 3.05 | Milos Kerkez: 74+ 74+ 3.55
+- **Konstantinos Tsimikas Total Passes**: Konstantinos Tsimikas: 53+ 53+ 1.67 | Konstantinos Tsimikas: 57+ 57+ 1.85 | Konstantinos Tsimikas: 61+ 61+ 2.07 | Konstantinos Tsimikas: 65+ 65+ 2.32 | Konstantinos Tsimikas: 69+ 69+ 2.62 | Konstantinos Tsimikas: 73+ 73+ 3 | Konstantinos Tsimikas: 77+ 77+ 3.4
+- **Virgil van Dijk Total Passes**: Virgil van Dijk: 76+ 76+ 1.7 | Virgil van Dijk: 81+ 81+ 1.87 | Virgil van Dijk: 86+ 86+ 2.07 | Virgil van Dijk: 91+ 91+ 2.32 | Virgil van Dijk: 96+ 96+ 2.62 | Virgil van Dijk: 101+ 101+ 2.95 | Virgil van Dijk: 106+ 106+ 3.4
+- **Victor Munoz Total Passes**: Victor Munoz: 40+ 40+ 1.7 | Victor Munoz: 43+ 43+ 1.87 | Victor Munoz: 46+ 46+ 2.07 | Victor Munoz: 49+ 49+ 2.32 | Victor Munoz: 52+ 52+ 2.62 | Victor Munoz: 55+ 55+ 3 | Victor Munoz: 58+ 58+ 3.4
+- **Rio Ngumoha Total Passes**: Rio Ngumoha: 40+ 40+ 1.7 | Rio Ngumoha: 43+ 43+ 1.87 | Rio Ngumoha: 46+ 46+ 2.07 | Rio Ngumoha: 49+ 49+ 2.32 | Rio Ngumoha: 52+ 52+ 2.62 | Rio Ngumoha: 55+ 55+ 3 | Rio Ngumoha: 58+ 58+ 3.4
+- **Will Wright Total Passes**: Will Wright: 25+ 25+ 1.72 | Will Wright: 27+ 27+ 1.9 | Will Wright: 29+ 29+ 2.1 | Will Wright: 31+ 31+ 2.32 | Will Wright: 33+ 33+ 2.6 | Will Wright: 35+ 35+ 2.92 | Will Wright: 37+ 37+ 3.3
+- **Talla Ndiaye Total Passes**: Talla Ndiaye: 61+ 61+ 1.65 | Talla Ndiaye: 66+ 66+ 1.83 | Talla Ndiaye: 71+ 71+ 2.05 | Talla Ndiaye: 76+ 76+ 2.32 | Talla Ndiaye: 81+ 81+ 2.67 | Talla Ndiaye: 86+ 86+ 3.05 | Talla Ndiaye: 91+ 91+ 3.55
+- **Joshua Abe Total Passes**: Joshua Abe: 36+ 36+ 1.67 | Joshua Abe: 39+ 39+ 1.85 | Joshua Abe: 42+ 42+ 2.1 | Joshua Abe: 45+ 45+ 2.37 | Joshua Abe: 48+ 48+ 2.7 | Joshua Abe: 51+ 51+ 3.1 | Joshua Abe: 54+ 54+ 3.6
+- **Malick Fofana Total Passes**: Malick Fofana: 28+ 28+ 1.72 | Malick Fofana: 30+ 30+ 1.9 | Malick Fofana: 32+ 32+ 2.1 | Malick Fofana: 34+ 34+ 2.35 | Malick Fofana: 36+ 36+ 2.62 | Malick Fofana: 38+ 38+ 2.95 | Malick Fofana: 40+ 40+ 3.35
+- **Wilson Isidor Total Passes**: Wilson Isidor: 16+ 16+ 1.57 | Wilson Isidor: 18+ 18+ 1.8 | Wilson Isidor: 20+ 20+ 2.07 | Wilson Isidor: 22+ 22+ 2.42 | Wilson Isidor: 24+ 24+ 2.85 | Wilson Isidor: 26+ 26+ 3.4 | Wilson Isidor: 28+ 28+ 4.05
+- **Jocelin Ta Bi Total Passes**: Jocelin Ta Bi: 24+ 24+ 1.65 | Jocelin Ta Bi: 26+ 26+ 1.82 | Jocelin Ta Bi: 28+ 28+ 2 | Jocelin Ta Bi: 30+ 30+ 2.22 | Jocelin Ta Bi: 32+ 32+ 2.47 | Jocelin Ta Bi: 34+ 34+ 2.8 | Jocelin Ta Bi: 36+ 36+ 3.15
+- **Chemsdine Talbi Total Passes**: Chemsdine Talbi: 24+ 24+ 1.65 | Chemsdine Talbi: 26+ 26+ 1.82 | Chemsdine Talbi: 28+ 28+ 2 | Chemsdine Talbi: 30+ 30+ 2.22 | Chemsdine Talbi: 32+ 32+ 2.47 | Chemsdine Talbi: 34+ 34+ 2.8 | Chemsdine Talbi: 36+ 36+ 3.15
+- **Timur Tuterov Total Passes**: Timur Tuterov: 28+ 28+ 1.72 | Timur Tuterov: 30+ 30+ 1.9 | Timur Tuterov: 32+ 32+ 2.1 | Timur Tuterov: 34+ 34+ 2.35 | Timur Tuterov: 36+ 36+ 2.62 | Timur Tuterov: 38+ 38+ 2.95 | Timur Tuterov: 40+ 40+ 3.35
+- **Nilson Angulo Total Passes**: Nilson Angulo: 28+ 28+ 1.72 | Nilson Angulo: 30+ 30+ 1.9 | Nilson Angulo: 32+ 32+ 2.1 | Nilson Angulo: 34+ 34+ 2.35 | Nilson Angulo: 36+ 36+ 2.62 | Nilson Angulo: 38+ 38+ 2.95 | Nilson Angulo: 40+ 40+ 3.35
+- **Enzo Le Fee Total Passes**: Enzo Le Fee: 37+ 37+ 1.65 | Enzo Le Fee: 40+ 40+ 1.82 | Enzo Le Fee: 43+ 43+ 2.05 | Enzo Le Fee: 46+ 46+ 2.3 | Enzo Le Fee: 49+ 49+ 2.6 | Enzo Le Fee: 52+ 52+ 3 | Enzo Le Fee: 55+ 55+ 3.45
+- **Luke O'Nien Total Passes**: Luke O'Nien: 54+ 54+ 1.7 | Luke O'Nien: 58+ 58+ 1.87 | Luke O'Nien: 62+ 62+ 2.07 | Luke O'Nien: 66+ 66+ 2.32 | Luke O'Nien: 70+ 70+ 2.62 | Luke O'Nien: 74+ 74+ 3 | Luke O'Nien: 78+ 78+ 3.4
+- **Chris Rigg Total Passes**: Chris Rigg: 33+ 33+ 1.62 | Chris Rigg: 36+ 36+ 1.83 | Chris Rigg: 39+ 39+ 2.07 | Chris Rigg: 42+ 42+ 2.37 | Chris Rigg: 45+ 45+ 2.75 | Chris Rigg: 48+ 48+ 3.2 | Chris Rigg: 51+ 51+ 3.75
+- **Trai Hume Total Passes**: Trai Hume: 35+ 35+ 1.67 | Trai Hume: 38+ 38+ 1.85 | Trai Hume: 41+ 41+ 2.1 | Trai Hume: 44+ 44+ 2.4 | Trai Hume: 47+ 47+ 2.75 | Trai Hume: 50+ 50+ 3.15 | Trai Hume: 53+ 53+ 3.7
+- **Reinildo Mandava Total Passes**: Reinildo Mandava: 38+ 38+ 1.65 | Reinildo Mandava: 41+ 41+ 1.83 | Reinildo Mandava: 44+ 44+ 2.05 | Reinildo Mandava: 47+ 47+ 2.3 | Reinildo Mandava: 50+ 50+ 2.62 | Reinildo Mandava: 53+ 53+ 3 | Reinildo Mandava: 56+ 56+ 3.4
+- **Thomas Meunier Total Passes**: Thomas Meunier: 38+ 38+ 1.65 | Thomas Meunier: 41+ 41+ 1.83 | Thomas Meunier: 44+ 44+ 2.05 | Thomas Meunier: 47+ 47+ 2.3 | Thomas Meunier: 50+ 50+ 2.6 | Thomas Meunier: 53+ 53+ 2.95 | Thomas Meunier: 56+ 56+ 3.4
+- **Nordi Mukiele Total Passes**: Nordi Mukiele: 39+ 39+ 1.65 | Nordi Mukiele: 42+ 42+ 1.83 | Nordi Mukiele: 45+ 45+ 2.02 | Nordi Mukiele: 48+ 48+ 2.27 | Nordi Mukiele: 51+ 51+ 2.57 | Nordi Mukiele: 54+ 54+ 2.92 | Nordi Mukiele: 57+ 57+ 3.35
+- **Noah Sadiki Total Passes**: Noah Sadiki: 38+ 38+ 1.67 | Noah Sadiki: 41+ 41+ 1.87 | Noah Sadiki: 44+ 44+ 2.1 | Noah Sadiki: 47+ 47+ 2.35 | Noah Sadiki: 50+ 50+ 2.67 | Noah Sadiki: 53+ 53+ 3.05 | Noah Sadiki: 56+ 56+ 3.5
+- **Jules Ahoka Total Passes**: Jules Ahoka: 40+ 40+ 1.7 | Jules Ahoka: 43+ 43+ 1.87 | Jules Ahoka: 46+ 46+ 2.07 | Jules Ahoka: 49+ 49+ 2.32 | Jules Ahoka: 52+ 52+ 2.65 | Jules Ahoka: 55+ 55+ 3 | Jules Ahoka: 58+ 58+ 3.4
+- **Juan Riquelme Angulo Caicedo Total Passes**: Juan Riquelme Angulo Caicedo: 16+ 16+ 1.57 | Juan Riquelme Angulo Caicedo: 18+ 18+ 1.8 | Juan Riquelme Angulo Caicedo: 20+ 20+ 2.07 | Juan Riquelme Angulo Caicedo: 22+ 22+ 2.42 | Juan Riquelme Angulo Caicedo: 24+ 24+ 2.85 | Juan Riquelme Angulo Caicedo: 26+ 26+ 3.4 | Juan Riquelme Angulo Caicedo: 28+ 28+ 4.05
+- **Dayann Methalie Total Passes**: Dayann Methalie: 33+ 33+ 1.65 | Dayann Methalie: 36+ 36+ 1.85 | Dayann Methalie: 39+ 39+ 2.1 | Dayann Methalie: 42+ 42+ 2.42 | Dayann Methalie: 45+ 45+ 2.8 | Dayann Methalie: 48+ 48+ 3.25 | Dayann Methalie: 51+ 51+ 3.85
+- **Tom Proctor Total Passes**: Tom Proctor: 33+ 33+ 1.62 | Tom Proctor: 36+ 36+ 1.83 | Tom Proctor: 39+ 39+ 2.07 | Tom Proctor: 42+ 42+ 2.37 | Tom Proctor: 45+ 45+ 2.75 | Tom Proctor: 48+ 48+ 3.2 | Tom Proctor: 51+ 51+ 3.75
+- **Finn Geragusyan Total Passes**: Finn Geragusyan: 16+ 16+ 1.57 | Finn Geragusyan: 18+ 18+ 1.8 | Finn Geragusyan: 20+ 20+ 2.07 | Finn Geragusyan: 22+ 22+ 2.42 | Finn Geragusyan: 24+ 24+ 2.85 | Finn Geragusyan: 26+ 26+ 3.4 | Finn Geragusyan: 28+ 28+ 4.05
+- **Jaydon Jones Total Passes**: Jaydon Jones: 37+ 37+ 1.65 | Jaydon Jones: 40+ 40+ 1.82 | Jaydon Jones: 43+ 43+ 2.05 | Jaydon Jones: 46+ 46+ 2.3 | Jaydon Jones: 49+ 49+ 2.6 | Jaydon Jones: 52+ 52+ 3 | Jaydon Jones: 55+ 55+ 3.45
+- **Aji Alese Total Passes**: Aji Alese: 43+ 43+ 1.7 | Aji Alese: 46+ 46+ 1.85 | Aji Alese: 49+ 49+ 2.05 | Aji Alese: 52+ 52+ 2.27 | Aji Alese: 55+ 55+ 2.55 | Aji Alese: 58+ 58+ 2.87 | Aji Alese: 61+ 61+ 3.25
+- **Abdoullah Ba Total Passes**: Abdoullah Ba: 37+ 37+ 1.65 | Abdoullah Ba: 40+ 40+ 1.82 | Abdoullah Ba: 43+ 43+ 2.05 | Abdoullah Ba: 46+ 46+ 2.3 | Abdoullah Ba: 49+ 49+ 2.6 | Abdoullah Ba: 52+ 52+ 3 | Abdoullah Ba: 55+ 55+ 3.45
+- **Charlie Dinsdale Total Passes**: Charlie Dinsdale: 33+ 33+ 1.62 | Charlie Dinsdale: 36+ 36+ 1.83 | Charlie Dinsdale: 39+ 39+ 2.07 | Charlie Dinsdale: 42+ 42+ 2.37 | Charlie Dinsdale: 45+ 45+ 2.75 | Charlie Dinsdale: 48+ 48+ 3.2 | Charlie Dinsdale: 51+ 51+ 3.75
+- **Ben Kindon Total Passes**: Ben Kindon: 43+ 43+ 1.7 | Ben Kindon: 46+ 46+ 1.85 | Ben Kindon: 49+ 49+ 2.05 | Ben Kindon: 52+ 52+ 2.27 | Ben Kindon: 55+ 55+ 2.55 | Ben Kindon: 58+ 58+ 2.87 | Ben Kindon: 61+ 61+ 3.25
+- **Archie Lightfoot Total Passes**: Archie Lightfoot: 33+ 33+ 1.65 | Archie Lightfoot: 36+ 36+ 1.85 | Archie Lightfoot: 39+ 39+ 2.1 | Archie Lightfoot: 42+ 42+ 2.42 | Archie Lightfoot: 45+ 45+ 2.8 | Archie Lightfoot: 48+ 48+ 3.25 | Archie Lightfoot: 51+ 51+ 3.85
+- **Bradley Barcola Total Tackles**: Bradley Barcola: 1+ 1+ 1.12 | Bradley Barcola: 2+ 2+ 1.6 | Bradley Barcola: 3+ 3+ 2.8 | Bradley Barcola: 4+ 4+ 5.5 | Bradley Barcola: 5+ 5+ 10.5
+- **Federico Chiesa Total Tackles**: Federico Chiesa: 1+ 1+ 1.4 | Federico Chiesa: 2+ 2+ 2.77 | Federico Chiesa: 3+ 3+ 6.5 | Federico Chiesa: 4+ 4+ 14 | Federico Chiesa: 5+ 5+ 21
+- **Alexander Isak Total Tackles**: Alexander Isak: 1+ 1+ 1.85 | Alexander Isak: 2+ 2+ 5 | Alexander Isak: 3+ 3+ 13 | Alexander Isak: 4+ 4+ 21
+- **Lewis Koumas Total Tackles**: Lewis Koumas: 1+ 1+ 1.42 | Lewis Koumas: 2+ 2+ 2.87 | Lewis Koumas: 3+ 3+ 6.8 | Lewis Koumas: 4+ 4+ 14.5 | Lewis Koumas: 5+ 5+ 21
+- **Alexis Mac Allister Total Tackles**: Alexis Mac Allister: 1+ 1+ 1.1 | Alexis Mac Allister: 2+ 2+ 1.55 | Alexis Mac Allister: 3+ 3+ 2.62 | Alexis Mac Allister: 4+ 4+ 5 | Alexis Mac Allister: 5+ 5+ 9.75
+- **James McConnell Total Tackles**: James McConnell: 1+ 1+ 1.15 | James McConnell: 2+ 2+ 1.75 | James McConnell: 3+ 3+ 3.25 | James McConnell: 4+ 4+ 6.6 | James McConnell: 5+ 5+ 12.5
+- **Trey Nyoni Total Tackles**: Trey Nyoni: 2+ 2+ 1.37 | Trey Nyoni: 3+ 3+ 2.07 | Trey Nyoni: 4+ 4+ 3.7 | Trey Nyoni: 5+ 5+ 7 | Trey Nyoni: 6+ 6+ 12.5
+- **Dominik Szoboszlai Total Tackles**: Dominik Szoboszlai: 1+ 1+ 1.36 | Dominik Szoboszlai: 2+ 2+ 2.55 | Dominik Szoboszlai: 3+ 3+ 5.8 | Dominik Szoboszlai: 4+ 4+ 12.5 | Dominik Szoboszlai: 5+ 5+ 20
+- **Florian Wirtz Total Tackles**: Florian Wirtz: 1+ 1+ 1.25 | Florian Wirtz: 2+ 2+ 2.12 | Florian Wirtz: 3+ 3+ 4.5 | Florian Wirtz: 4+ 4+ 9.75 | Florian Wirtz: 5+ 5+ 17
+- **Ronald Araújo Total Tackles**: Ronald Araújo: 1+ 1+ 1.42 | Ronald Araújo: 2+ 2+ 2.82 | Ronald Araújo: 3+ 3+ 6.7 | Ronald Araújo: 4+ 4+ 14 | Ronald Araújo: 5+ 5+ 21
+- **Jeremie Frimpong Total Tackles**: Jeremie Frimpong: 1+ 1+ 1.19 | Jeremie Frimpong: 2+ 2+ 1.91 | Jeremie Frimpong: 3+ 3+ 3.75 | Jeremie Frimpong: 4+ 4+ 7.9 | Jeremie Frimpong: 5+ 5+ 14.5
+- **Joe Gomez Total Tackles**: Joe Gomez: 1+ 1+ 1.25 | Joe Gomez: 2+ 2+ 2.12 | Joe Gomez: 3+ 3+ 4.5 | Joe Gomez: 4+ 4+ 9.75 | Joe Gomez: 5+ 5+ 17
+- **Jeremy Jacquet Total Tackles**: Jeremy Jacquet: 1+ 1+ 1.09 | Jeremy Jacquet: 2+ 2+ 1.5 | Jeremy Jacquet: 3+ 3+ 2.47 | Jeremy Jacquet: 4+ 4+ 4.65 | Jeremy Jacquet: 5+ 5+ 9
+- **Milos Kerkez Total Tackles**: Milos Kerkez: 1+ 1+ 1.12 | Milos Kerkez: 2+ 2+ 1.62 | Milos Kerkez: 3+ 3+ 2.85 | Milos Kerkez: 4+ 4+ 5.6 | Milos Kerkez: 5+ 5+ 10.75
+- **Konstantinos Tsimikas Total Tackles**: Konstantinos Tsimikas: 1+ 1+ 1.17 | Konstantinos Tsimikas: 2+ 2+ 1.82 | Konstantinos Tsimikas: 3+ 3+ 3.5 | Konstantinos Tsimikas: 4+ 4+ 7.2 | Konstantinos Tsimikas: 5+ 5+ 13.5
+- **Virgil van Dijk Total Tackles**: Virgil van Dijk: 1+ 1+ 1.42 | Virgil van Dijk: 2+ 2+ 2.82 | Virgil van Dijk: 3+ 3+ 6.7 | Virgil van Dijk: 4+ 4+ 14 | Virgil van Dijk: 5+ 5+ 21
+- **Victor Munoz Total Tackles**: Victor Munoz: 1+ 1+ 1.42 | Victor Munoz: 2+ 2+ 2.87 | Victor Munoz: 3+ 3+ 6.8 | Victor Munoz: 4+ 4+ 14.5 | Victor Munoz: 5+ 5+ 21
+- **Rio Ngumoha Total Tackles**: Rio Ngumoha: 1+ 1+ 1.42 | Rio Ngumoha: 2+ 2+ 2.87 | Rio Ngumoha: 3+ 3+ 6.8 | Rio Ngumoha: 4+ 4+ 14.5 | Rio Ngumoha: 5+ 5+ 21
+- **Will Wright Total Tackles**: Will Wright: 1+ 1+ 1.85 | Will Wright: 2+ 2+ 5 | Will Wright: 3+ 3+ 13 | Will Wright: 4+ 4+ 21
+- **Talla Ndiaye Total Tackles**: Talla Ndiaye: 1+ 1+ 1.42 | Talla Ndiaye: 2+ 2+ 2.82 | Talla Ndiaye: 3+ 3+ 6.7 | Talla Ndiaye: 4+ 4+ 14 | Talla Ndiaye: 5+ 5+ 21
+- **Joshua Abe Total Tackles**: Joshua Abe: 1+ 1+ 1.4 | Joshua Abe: 2+ 2+ 2.77 | Joshua Abe: 3+ 3+ 6.5 | Joshua Abe: 4+ 4+ 14 | Joshua Abe: 5+ 5+ 21
+- **Malick Fofana Total Tackles**: Malick Fofana: 1+ 1+ 1.23 | Malick Fofana: 2+ 2+ 2.05 | Malick Fofana: 3+ 3+ 4.25 | Malick Fofana: 4+ 4+ 9.25 | Malick Fofana: 5+ 5+ 16.5
+- **Wilson Isidor Total Tackles**: Wilson Isidor: 1+ 1+ 1.65 | Wilson Isidor: 2+ 2+ 4 | Wilson Isidor: 3+ 3+ 10.25 | Wilson Isidor: 4+ 4+ 19
+- **Jocelin Ta Bi Total Tackles**: Jocelin Ta Bi: 1+ 1+ 1.21 | Jocelin Ta Bi: 2+ 2+ 1.98 | Jocelin Ta Bi: 3+ 3+ 4 | Jocelin Ta Bi: 4+ 4+ 8.5 | Jocelin Ta Bi: 5+ 5+ 15.5
+- **Chemsdine Talbi Total Tackles**: Chemsdine Talbi: 1+ 1+ 1.27 | Chemsdine Talbi: 2+ 2+ 2.2 | Chemsdine Talbi: 3+ 3+ 4.75 | Chemsdine Talbi: 4+ 4+ 10.25 | Chemsdine Talbi: 5+ 5+ 18
+- **Timur Tuterov Total Tackles**: Timur Tuterov: 1+ 1+ 1.29 | Timur Tuterov: 2+ 2+ 2.27 | Timur Tuterov: 3+ 3+ 5 | Timur Tuterov: 4+ 4+ 11 | Timur Tuterov: 5+ 5+ 18.5
+- **Nilson Angulo Total Tackles**: Nilson Angulo: 2+ 2+ 1.37 | Nilson Angulo: 3+ 3+ 2.07 | Nilson Angulo: 4+ 4+ 3.7 | Nilson Angulo: 5+ 5+ 6.9 | Nilson Angulo: 6+ 6+ 12.5
+- **Enzo Le Fee Total Tackles**: Enzo Le Fee: 2+ 2+ 1.4 | Enzo Le Fee: 3+ 3+ 2.15 | Enzo Le Fee: 4+ 4+ 3.95 | Enzo Le Fee: 5+ 5+ 7.5 | Enzo Le Fee: 6+ 6+ 13
+- **Luke O'Nien Total Tackles**: Luke O'Nien: 1+ 1+ 1.2 | Luke O'Nien: 2+ 2+ 1.95 | Luke O'Nien: 3+ 3+ 3.85 | Luke O'Nien: 4+ 4+ 8.25 | Luke O'Nien: 5+ 5+ 15
+- **Chris Rigg Total Tackles**: Chris Rigg: 1+ 1+ 1.08 | Chris Rigg: 2+ 2+ 1.47 | Chris Rigg: 3+ 3+ 2.4 | Chris Rigg: 4+ 4+ 4.5 | Chris Rigg: 5+ 5+ 8.75
+- **Trai Hume Total Tackles**: Trai Hume: 2+ 2+ 1.27 | Trai Hume: 3+ 3+ 1.83 | Trai Hume: 4+ 4+ 3.05 | Trai Hume: 5+ 5+ 5.5 | Trai Hume: 6+ 6+ 10
+- **Reinildo Mandava Total Tackles**: Reinildo Mandava: 1+ 1+ 1.1 | Reinildo Mandava: 2+ 2+ 1.55 | Reinildo Mandava: 3+ 3+ 2.6 | Reinildo Mandava: 4+ 4+ 4.9 | Reinildo Mandava: 5+ 5+ 9.5
+- **Thomas Meunier Total Tackles**: Thomas Meunier: 1+ 1+ 1.13 | Thomas Meunier: 2+ 2+ 1.65 | Thomas Meunier: 3+ 3+ 2.95 | Thomas Meunier: 4+ 4+ 5.8 | Thomas Meunier: 5+ 5+ 11.25
+- **Nordi Mukiele Total Tackles**: Nordi Mukiele: 2+ 2+ 1.31 | Nordi Mukiele: 3+ 3+ 1.95 | Nordi Mukiele: 4+ 4+ 3.3 | Nordi Mukiele: 5+ 5+ 6.1 | Nordi Mukiele: 6+ 6+ 11
+- **Noah Sadiki Total Tackles**: Noah Sadiki: 1+ 1+ 1.12 | Noah Sadiki: 2+ 2+ 1.62 | Noah Sadiki: 3+ 3+ 2.82 | Noah Sadiki: 4+ 4+ 5.5 | Noah Sadiki: 5+ 5+ 10.75
+- **Jules Ahoka Total Tackles**: Jules Ahoka: 1+ 1+ 1.09 | Jules Ahoka: 2+ 2+ 1.5 | Jules Ahoka: 3+ 3+ 2.45 | Jules Ahoka: 4+ 4+ 4.6 | Jules Ahoka: 5+ 5+ 9
+- **Juan Riquelme Angulo Caicedo Total Tackles**: Juan Riquelme Angulo Caicedo: 1+ 1+ 1.65 | Juan Riquelme Angulo Caicedo: 2+ 2+ 4 | Juan Riquelme Angulo Caicedo: 3+ 3+ 10.25 | Juan Riquelme Angulo Caicedo: 4+ 4+ 19
+- **Dayann Methalie Total Tackles**: Dayann Methalie: 2+ 2+ 1.4 | Dayann Methalie: 3+ 3+ 2.18 | Dayann Methalie: 4+ 4+ 4 | Dayann Methalie: 5+ 5+ 7.6 | Dayann Methalie: 6+ 6+ 13.5
+- **Tom Proctor Total Tackles**: Tom Proctor: 1+ 1+ 1.25 | Tom Proctor: 2+ 2+ 2.12 | Tom Proctor: 3+ 3+ 4.45 | Tom Proctor: 4+ 4+ 9.5 | Tom Proctor: 5+ 5+ 17
+- **Finn Geragusyan Total Tackles**: Finn Geragusyan: 1+ 1+ 1.65 | Finn Geragusyan: 2+ 2+ 4 | Finn Geragusyan: 3+ 3+ 10.25 | Finn Geragusyan: 4+ 4+ 19
+- **Jaydon Jones Total Tackles**: Jaydon Jones: 1+ 1+ 1.12 | Jaydon Jones: 2+ 2+ 1.62 | Jaydon Jones: 3+ 3+ 2.82 | Jaydon Jones: 4+ 4+ 5.5 | Jaydon Jones: 5+ 5+ 10.75
+- **Aji Alese Total Tackles**: Aji Alese: 1+ 1+ 1.28 | Aji Alese: 2+ 2+ 2.22 | Aji Alese: 3+ 3+ 4.9 | Aji Alese: 4+ 4+ 10.5 | Aji Alese: 5+ 5+ 18
+- **Abdoullah Ba Total Tackles**: Abdoullah Ba: 1+ 1+ 1.12 | Abdoullah Ba: 2+ 2+ 1.62 | Abdoullah Ba: 3+ 3+ 2.82 | Abdoullah Ba: 4+ 4+ 5.5 | Abdoullah Ba: 5+ 5+ 10.75
+- **Charlie Dinsdale Total Tackles**: Charlie Dinsdale: 1+ 1+ 1.25 | Charlie Dinsdale: 2+ 2+ 2.12 | Charlie Dinsdale: 3+ 3+ 4.45 | Charlie Dinsdale: 4+ 4+ 9.5 | Charlie Dinsdale: 5+ 5+ 17
+- **Ben Kindon Total Tackles**: Ben Kindon: 1+ 1+ 1.28 | Ben Kindon: 2+ 2+ 2.22 | Ben Kindon: 3+ 3+ 4.9 | Ben Kindon: 4+ 4+ 10.5 | Ben Kindon: 5+ 5+ 18
+- **Archie Lightfoot Total Tackles**: Archie Lightfoot: 1+ 1+ 1.13 | Archie Lightfoot: 2+ 2+ 1.65 | Archie Lightfoot: 3+ 3+ 2.92 | Archie Lightfoot: 4+ 4+ 5.8 | Archie Lightfoot: 5+ 5+ 11.25
+- **Bradley Barcola First Half Shots on target**: Bradley Barcola: 1+ 1+ 2.37 | Bradley Barcola: 2+ 2+ 8.25 | Bradley Barcola: 3+ 3+ 19 | Bradley Barcola: 4+ 4+ 24
+- **Federico Chiesa First Half Shots on target**: Federico Chiesa: 1+ 1+ 2.42 | Federico Chiesa: 2+ 2+ 8.5 | Federico Chiesa: 3+ 3+ 19.5 | Federico Chiesa: 4+ 4+ 24
+- **Alexander Isak First Half Shots on target**: Alexander Isak: 1+ 1+ 1.7 | Alexander Isak: 2+ 2+ 4.3 | Alexander Isak: 3+ 3+ 11.5 | Alexander Isak: 4+ 4+ 20
+- **Lewis Koumas First Half Shots on target**: Lewis Koumas: 1+ 1+ 2.35 | Lewis Koumas: 2+ 2+ 8 | Lewis Koumas: 3+ 3+ 19 | Lewis Koumas: 4+ 4+ 24
+- **Alexis Mac Allister First Half Shots on target**: Alexis Mac Allister: 1+ 1+ 2.75 | Alexis Mac Allister: 2+ 2+ 10.5 | Alexis Mac Allister: 3+ 3+ 21
+- **James McConnell First Half Shots on target**: James McConnell: 1+ 1+ 3.7 | James McConnell: 2+ 2+ 15.5 | James McConnell: 3+ 3+ 24
+- **Trey Nyoni First Half Shots on target**: Trey Nyoni: 1+ 1+ 3.7 | Trey Nyoni: 2+ 2+ 15.5 | Trey Nyoni: 3+ 3+ 24
+- **Dominik Szoboszlai First Half Shots on target**: Dominik Szoboszlai: 1+ 1+ 2.12 | Dominik Szoboszlai: 2+ 2+ 6.7 | Dominik Szoboszlai: 3+ 3+ 17 | Dominik Szoboszlai: 4+ 4+ 23
+- **Florian Wirtz First Half Shots on target**: Florian Wirtz: 1+ 1+ 2.1 | Florian Wirtz: 2+ 2+ 6.6 | Florian Wirtz: 3+ 3+ 16.5 | Florian Wirtz: 4+ 4+ 23
+- **Ronald Araújo First Half Shots on target**: Ronald Araújo: 1+ 1+ 3.25 | Ronald Araújo: 2+ 2+ 13 | Ronald Araújo: 3+ 3+ 23
+- **Jeremie Frimpong First Half Shots on target**: Jeremie Frimpong: 1+ 1+ 5.8 | Jeremie Frimpong: 2+ 2+ 21
+- **Joe Gomez First Half Shots on target**: Joe Gomez: 1+ 1+ 5.8 | Joe Gomez: 2+ 2+ 21
+- **Jeremy Jacquet First Half Shots on target**: Jeremy Jacquet: 1+ 1+ 5.8 | Jeremy Jacquet: 2+ 2+ 21
+- **Milos Kerkez First Half Shots on target**: Milos Kerkez: 1+ 1+ 5.6 | Milos Kerkez: 2+ 2+ 21
+- **Konstantinos Tsimikas First Half Shots on target**: Konstantinos Tsimikas: 1+ 1+ 5.6 | Konstantinos Tsimikas: 2+ 2+ 21
+- **Virgil van Dijk First Half Shots on target**: Virgil van Dijk: 1+ 1+ 4.6 | Virgil van Dijk: 2+ 2+ 18.5 | Virgil van Dijk: 3+ 3+ 25
+- **Victor Munoz First Half Shots on target**: Victor Munoz: 1+ 1+ 2.05 | Victor Munoz: 2+ 2+ 6.3 | Victor Munoz: 3+ 3+ 16 | Victor Munoz: 4+ 4+ 23
+- **Rio Ngumoha First Half Shots on target**: Rio Ngumoha: 1+ 1+ 2.52 | Rio Ngumoha: 2+ 2+ 9 | Rio Ngumoha: 3+ 3+ 20
+- **Will Wright First Half Shots on target**: Will Wright: 1+ 1+ 2.07 | Will Wright: 2+ 2+ 6.4 | Will Wright: 3+ 3+ 16 | Will Wright: 4+ 4+ 23
+- **Talla Ndiaye First Half Shots on target**: Talla Ndiaye: 1+ 1+ 5.8 | Talla Ndiaye: 2+ 2+ 21
+- **Joshua Abe First Half Shots on target**: Joshua Abe: 1+ 1+ 2.42 | Joshua Abe: 2+ 2+ 8.5 | Joshua Abe: 3+ 3+ 19.5 | Joshua Abe: 4+ 4+ 24
+- **Malick Fofana First Half Shots on target**: Malick Fofana: 1+ 1+ 3.25 | Malick Fofana: 2+ 2+ 13 | Malick Fofana: 3+ 3+ 23
+- **Wilson Isidor First Half Shots on target**: Wilson Isidor: 1+ 1+ 3.05 | Wilson Isidor: 2+ 2+ 12 | Wilson Isidor: 3+ 3+ 23
+- **Jocelin Ta Bi First Half Shots on target**: Jocelin Ta Bi: 1+ 1+ 3.5 | Jocelin Ta Bi: 2+ 2+ 14.5 | Jocelin Ta Bi: 3+ 3+ 23
+- **Chemsdine Talbi First Half Shots on target**: Chemsdine Talbi: 1+ 1+ 3.75 | Chemsdine Talbi: 2+ 2+ 15.5 | Chemsdine Talbi: 3+ 3+ 24
+- **Timur Tuterov First Half Shots on target**: Timur Tuterov: 1+ 1+ 4.25 | Timur Tuterov: 2+ 2+ 17.5 | Timur Tuterov: 3+ 3+ 24
+- **Nilson Angulo First Half Shots on target**: Nilson Angulo: 1+ 1+ 3.5 | Nilson Angulo: 2+ 2+ 14.5 | Nilson Angulo: 3+ 3+ 24
+- **Enzo Le Fee First Half Shots on target**: Enzo Le Fee: 1+ 1+ 4.1 | Enzo Le Fee: 2+ 2+ 17 | Enzo Le Fee: 3+ 3+ 24
+- **Luke O'Nien First Half Shots on target**: Luke O'Nien: 1+ 1+ 8.5 | Luke O'Nien: 2+ 2+ 24
+- **Chris Rigg First Half Shots on target**: Chris Rigg: 1+ 1+ 4.3 | Chris Rigg: 2+ 2+ 17.5 | Chris Rigg: 3+ 3+ 24
+- **Trai Hume First Half Shots on target**: Trai Hume: 1+ 1+ 4.3 | Trai Hume: 2+ 2+ 17.5 | Trai Hume: 3+ 3+ 24
+- **Reinildo Mandava First Half Shots on target**: Reinildo Mandava: 1+ 1+ 8.5 | Reinildo Mandava: 2+ 2+ 24
+- **Thomas Meunier First Half Shots on target**: Thomas Meunier: 1+ 1+ 5.7 | Thomas Meunier: 2+ 2+ 21
+- **Nordi Mukiele First Half Shots on target**: Nordi Mukiele: 1+ 1+ 7.5 | Nordi Mukiele: 2+ 2+ 24
+- **Noah Sadiki First Half Shots on target**: Noah Sadiki: 1+ 1+ 6.3 | Noah Sadiki: 2+ 2+ 22
+- **Jules Ahoka First Half Shots on target**: Jules Ahoka: 1+ 1+ 5.2 | Jules Ahoka: 2+ 2+ 20
+- **Juan Riquelme Angulo Caicedo First Half Shots on target**: Juan Riquelme Angulo Caicedo: 1+ 1+ 3.65 | Juan Riquelme Angulo Caicedo: 2+ 2+ 15 | Juan Riquelme Angulo Caicedo: 3+ 3+ 24
+- **Dayann Methalie First Half Shots on target**: Dayann Methalie: 1+ 1+ 7.7 | Dayann Methalie: 2+ 2+ 24
+- **Tom Proctor First Half Shots on target**: Tom Proctor: 1+ 1+ 4.3 | Tom Proctor: 2+ 2+ 17.5 | Tom Proctor: 3+ 3+ 24
+- **Finn Geragusyan First Half Shots on target**: Finn Geragusyan: 1+ 1+ 3.65 | Finn Geragusyan: 2+ 2+ 15 | Finn Geragusyan: 3+ 3+ 24
+- **Jaydon Jones First Half Shots on target**: Jaydon Jones: 1+ 1+ 6.3 | Jaydon Jones: 2+ 2+ 22
+- **Aji Alese First Half Shots on target**: Aji Alese: 1+ 1+ 8.5 | Aji Alese: 2+ 2+ 24
+- **Abdoullah Ba First Half Shots on target**: Abdoullah Ba: 1+ 1+ 6.3 | Abdoullah Ba: 2+ 2+ 22
+- **Charlie Dinsdale First Half Shots on target**: Charlie Dinsdale: 1+ 1+ 4.3 | Charlie Dinsdale: 2+ 2+ 17.5 | Charlie Dinsdale: 3+ 3+ 24
+- **Ben Kindon First Half Shots on target**: Ben Kindon: 1+ 1+ 8.5 | Ben Kindon: 2+ 2+ 24
+- **Archie Lightfoot First Half Shots on target**: Archie Lightfoot: 1+ 1+ 8.5 | Archie Lightfoot: 2+ 2+ 24
+- **Bradley Barcola First Half Total shots**: Bradley Barcola: 1+ 1+ 1.24 | Bradley Barcola: 2+ 2+ 2.15 | Bradley Barcola: 3+ 3+ 4.6 | Bradley Barcola: 4+ 4+ 10 | Bradley Barcola: 5+ 5+ 18 | Bradley Barcola: 6+ 6+ 23
+- **Federico Chiesa First Half Total shots**: Federico Chiesa: 1+ 1+ 1.34 | Federico Chiesa: 2+ 2+ 2.57 | Federico Chiesa: 3+ 3+ 6.1 | Federico Chiesa: 4+ 4+ 13.5 | Federico Chiesa: 5+ 5+ 21
+- **Alexander Isak First Half Total shots**: Alexander Isak: 1+ 1+ 1.14 | Alexander Isak: 2+ 2+ 1.75 | Alexander Isak: 3+ 3+ 3.25 | Alexander Isak: 4+ 4+ 6.7 | Alexander Isak: 5+ 5+ 13 | Alexander Isak: 6+ 6+ 20 | Alexander Isak: 7+ 7+ 24
+- **Lewis Koumas First Half Total shots**: Lewis Koumas: 1+ 1+ 1.38 | Lewis Koumas: 2+ 2+ 2.7 | Lewis Koumas: 3+ 3+ 6.6 | Lewis Koumas: 4+ 4+ 14 | Lewis Koumas: 5+ 5+ 21
+- **Alexis Mac Allister First Half Total shots**: Alexis Mac Allister: 1+ 1+ 1.44 | Alexis Mac Allister: 2+ 2+ 3 | Alexis Mac Allister: 3+ 3+ 7.4 | Alexis Mac Allister: 4+ 4+ 15.5 | Alexis Mac Allister: 5+ 5+ 22
+- **James McConnell First Half Total shots**: James McConnell: 1+ 1+ 1.75 | James McConnell: 2+ 2+ 4.6 | James McConnell: 3+ 3+ 12 | James McConnell: 4+ 4+ 21
+- **Trey Nyoni First Half Total shots**: Trey Nyoni: 1+ 1+ 1.75 | Trey Nyoni: 2+ 2+ 4.6 | Trey Nyoni: 3+ 3+ 12 | Trey Nyoni: 4+ 4+ 21
+- **Dominik Szoboszlai First Half Total shots**: Dominik Szoboszlai: 1+ 1+ 1.32 | Dominik Szoboszlai: 2+ 2+ 2.5 | Dominik Szoboszlai: 3+ 3+ 5.8 | Dominik Szoboszlai: 4+ 4+ 12.5 | Dominik Szoboszlai: 5+ 5+ 20
+- **Florian Wirtz First Half Total shots**: Florian Wirtz: 1+ 1+ 1.26 | Florian Wirtz: 2+ 2+ 2.2 | Florian Wirtz: 3+ 3+ 4.8 | Florian Wirtz: 4+ 4+ 10.5 | Florian Wirtz: 5+ 5+ 18.5 | Florian Wirtz: 6+ 6+ 23
+- **Ronald Araújo First Half Total shots**: Ronald Araújo: 1+ 1+ 1.78 | Ronald Araújo: 2+ 2+ 4.8 | Ronald Araújo: 3+ 3+ 12.5 | Ronald Araújo: 4+ 4+ 21
+- **Jeremie Frimpong First Half Total shots**: Jeremie Frimpong: 1+ 1+ 2.57 | Jeremie Frimpong: 2+ 2+ 9.5 | Jeremie Frimpong: 3+ 3+ 20
+- **Joe Gomez First Half Total shots**: Joe Gomez: 1+ 1+ 2.65 | Joe Gomez: 2+ 2+ 9.75 | Joe Gomez: 3+ 3+ 21
+- **Jeremy Jacquet First Half Total shots**: Jeremy Jacquet: 1+ 1+ 2.65 | Jeremy Jacquet: 2+ 2+ 9.75 | Jeremy Jacquet: 3+ 3+ 21
+- **Milos Kerkez First Half Total shots**: Milos Kerkez: 1+ 1+ 2.52 | Milos Kerkez: 2+ 2+ 9 | Milos Kerkez: 3+ 3+ 20
+- **Konstantinos Tsimikas First Half Total shots**: Konstantinos Tsimikas: 1+ 1+ 2.52 | Konstantinos Tsimikas: 2+ 2+ 9 | Konstantinos Tsimikas: 3+ 3+ 20
+- **Virgil van Dijk First Half Total shots**: Virgil van Dijk: 1+ 1+ 2.07 | Virgil van Dijk: 2+ 2+ 6.4 | Virgil van Dijk: 3+ 3+ 16.5 | Virgil van Dijk: 4+ 4+ 23
+- **Victor Munoz First Half Total shots**: Victor Munoz: 1+ 1+ 1.26 | Victor Munoz: 2+ 2+ 2.22 | Victor Munoz: 3+ 3+ 4.85 | Victor Munoz: 4+ 4+ 10.75 | Victor Munoz: 5+ 5+ 18.5 | Victor Munoz: 6+ 6+ 23
+- **Rio Ngumoha First Half Total shots**: Rio Ngumoha: 1+ 1+ 1.34 | Rio Ngumoha: 2+ 2+ 2.52 | Rio Ngumoha: 3+ 3+ 6 | Rio Ngumoha: 4+ 4+ 13 | Rio Ngumoha: 5+ 5+ 21
+- **Will Wright First Half Total shots**: Will Wright: 1+ 1+ 1.26 | Will Wright: 2+ 2+ 2.22 | Will Wright: 3+ 3+ 4.9 | Will Wright: 4+ 4+ 10.75 | Will Wright: 5+ 5+ 18.5 | Will Wright: 6+ 6+ 23
+- **Talla Ndiaye First Half Total shots**: Talla Ndiaye: 1+ 1+ 2.65 | Talla Ndiaye: 2+ 2+ 9.75 | Talla Ndiaye: 3+ 3+ 21
+- **Joshua Abe First Half Total shots**: Joshua Abe: 1+ 1+ 1.34 | Joshua Abe: 2+ 2+ 2.57 | Joshua Abe: 3+ 3+ 6.1 | Joshua Abe: 4+ 4+ 13.5 | Joshua Abe: 5+ 5+ 21
+- **Malick Fofana First Half Total shots**: Malick Fofana: 1+ 1+ 1.88 | Malick Fofana: 2+ 2+ 5.4 | Malick Fofana: 3+ 3+ 14 | Malick Fofana: 4+ 4+ 22
+- **Wilson Isidor First Half Total shots**: Wilson Isidor: 1+ 1+ 1.5 | Wilson Isidor: 2+ 2+ 3.25 | Wilson Isidor: 3+ 3+ 8.25 | Wilson Isidor: 4+ 4+ 17 | Wilson Isidor: 5+ 5+ 23
+- **Jocelin Ta Bi First Half Total shots**: Jocelin Ta Bi: 1+ 1+ 1.82 | Jocelin Ta Bi: 2+ 2+ 5 | Jocelin Ta Bi: 3+ 3+ 13 | Jocelin Ta Bi: 4+ 4+ 22
+- **Chemsdine Talbi First Half Total shots**: Chemsdine Talbi: 1+ 1+ 1.78 | Chemsdine Talbi: 2+ 2+ 4.8 | Chemsdine Talbi: 3+ 3+ 12.5 | Chemsdine Talbi: 4+ 4+ 21
+- **Timur Tuterov First Half Total shots**: Timur Tuterov: 1+ 1+ 2 | Timur Tuterov: 2+ 2+ 5.9 | Timur Tuterov: 3+ 3+ 15.5 | Timur Tuterov: 4+ 4+ 23
+- **Nilson Angulo First Half Total shots**: Nilson Angulo: 1+ 1+ 2.07 | Nilson Angulo: 2+ 2+ 6.4 | Nilson Angulo: 3+ 3+ 16.5 | Nilson Angulo: 4+ 4+ 23
+- **Enzo Le Fee First Half Total shots**: Enzo Le Fee: 1+ 1+ 1.98 | Enzo Le Fee: 2+ 2+ 5.9 | Enzo Le Fee: 3+ 3+ 15.5 | Enzo Le Fee: 4+ 4+ 23
+- **Luke O'Nien First Half Total shots**: Luke O'Nien: 1+ 1+ 3.75 | Luke O'Nien: 2+ 2+ 15.5 | Luke O'Nien: 3+ 3+ 24
+- **Chris Rigg First Half Total shots**: Chris Rigg: 1+ 1+ 1.98 | Chris Rigg: 2+ 2+ 5.9 | Chris Rigg: 3+ 3+ 15 | Chris Rigg: 4+ 4+ 23
+- **Trai Hume First Half Total shots**: Trai Hume: 1+ 1+ 2 | Trai Hume: 2+ 2+ 6.1 | Trai Hume: 3+ 3+ 15.5 | Trai Hume: 4+ 4+ 23
+- **Reinildo Mandava First Half Total shots**: Reinildo Mandava: 1+ 1+ 4.05 | Reinildo Mandava: 2+ 2+ 16.5 | Reinildo Mandava: 3+ 3+ 24
+- **Thomas Meunier First Half Total shots**: Thomas Meunier: 1+ 1+ 2.87 | Thomas Meunier: 2+ 2+ 11 | Thomas Meunier: 3+ 3+ 22
+- **Nordi Mukiele First Half Total shots**: Nordi Mukiele: 1+ 1+ 2.42 | Nordi Mukiele: 2+ 2+ 8.5 | Nordi Mukiele: 3+ 3+ 19.5 | Nordi Mukiele: 4+ 4+ 24
+- **Noah Sadiki First Half Total shots**: Noah Sadiki: 1+ 1+ 2.75 | Noah Sadiki: 2+ 2+ 10.25 | Noah Sadiki: 3+ 3+ 21
+- **Jules Ahoka First Half Total shots**: Jules Ahoka: 1+ 1+ 2.15 | Jules Ahoka: 2+ 2+ 6.9 | Jules Ahoka: 3+ 3+ 17 | Jules Ahoka: 4+ 4+ 24
+- **Juan Riquelme Angulo Caicedo First Half Total shots**: Juan Riquelme Angulo Caicedo: 1+ 1+ 1.85 | Juan Riquelme Angulo Caicedo: 2+ 2+ 5.1 | Juan Riquelme Angulo Caicedo: 3+ 3+ 13.5 | Juan Riquelme Angulo Caicedo: 4+ 4+ 22
+- **Dayann Methalie First Half Total shots**: Dayann Methalie: 1+ 1+ 4 | Dayann Methalie: 2+ 2+ 16.5 | Dayann Methalie: 3+ 3+ 24
+- **Tom Proctor First Half Total shots**: Tom Proctor: 1+ 1+ 1.98 | Tom Proctor: 2+ 2+ 5.9 | Tom Proctor: 3+ 3+ 15 | Tom Proctor: 4+ 4+ 23
+- **Finn Geragusyan First Half Total shots**: Finn Geragusyan: 1+ 1+ 1.85 | Finn Geragusyan: 2+ 2+ 5.1 | Finn Geragusyan: 3+ 3+ 13.5 | Finn Geragusyan: 4+ 4+ 22
+- **Jaydon Jones First Half Total shots**: Jaydon Jones: 1+ 1+ 2.75 | Jaydon Jones: 2+ 2+ 10.25 | Jaydon Jones: 3+ 3+ 21
+- **Aji Alese First Half Total shots**: Aji Alese: 1+ 1+ 4.25 | Aji Alese: 2+ 2+ 17.5 | Aji Alese: 3+ 3+ 24
+- **Abdoullah Ba First Half Total shots**: Abdoullah Ba: 1+ 1+ 2.75 | Abdoullah Ba: 2+ 2+ 10.25 | Abdoullah Ba: 3+ 3+ 21
+- **Charlie Dinsdale First Half Total shots**: Charlie Dinsdale: 1+ 1+ 1.98 | Charlie Dinsdale: 2+ 2+ 5.9 | Charlie Dinsdale: 3+ 3+ 15 | Charlie Dinsdale: 4+ 4+ 23
+- **Ben Kindon First Half Total shots**: Ben Kindon: 1+ 1+ 4.25 | Ben Kindon: 2+ 2+ 17.5 | Ben Kindon: 3+ 3+ 24
+- **Archie Lightfoot First Half Total shots**: Archie Lightfoot: 1+ 1+ 4.05 | Archie Lightfoot: 2+ 2+ 16.5 | Archie Lightfoot: 3+ 3+ 24
+- **Bradley Barcola Offsides**: Bradley Barcola: 1+ 1+ 3.45 | Bradley Barcola: 2+ 2+ 14 | Bradley Barcola: 3+ 3+ 23
+- **Federico Chiesa Offsides**: Federico Chiesa: 1+ 1+ 4.05 | Federico Chiesa: 2+ 2+ 16.5 | Federico Chiesa: 3+ 3+ 24
+- **Alexander Isak Offsides**: Alexander Isak: 1+ 1+ 2.4 | Alexander Isak: 2+ 2+ 8.25 | Alexander Isak: 3+ 3+ 19.5
+- **Lewis Koumas Offsides**: Lewis Koumas: 1+ 1+ 2.67 | Lewis Koumas: 2+ 2+ 10 | Lewis Koumas: 3+ 3+ 21
+- **Jeremie Frimpong Offsides**: Jeremie Frimpong: 1+ 1+ 3.8 | Jeremie Frimpong: 2+ 2+ 15.5 | Jeremie Frimpong: 3+ 3+ 24
+- **Victor Munoz Offsides**: Victor Munoz: 1+ 1+ 4.6 | Victor Munoz: 2+ 2+ 18.5 | Victor Munoz: 3+ 3+ 25
+- **Rio Ngumoha Offsides**: Rio Ngumoha: 1+ 1+ 4.15 | Rio Ngumoha: 2+ 2+ 17 | Rio Ngumoha: 3+ 3+ 24
+- **Will Wright Offsides**: Will Wright: 1+ 1+ 3.4 | Will Wright: 2+ 2+ 14 | Will Wright: 3+ 3+ 23
+- **Joshua Abe Offsides**: Joshua Abe: 1+ 1+ 4.05 | Joshua Abe: 2+ 2+ 16.5 | Joshua Abe: 3+ 3+ 24
+- **Malick Fofana Offsides**: Malick Fofana: 1+ 1+ 3.1 | Malick Fofana: 2+ 2+ 12.5 | Malick Fofana: 3+ 3+ 23
+- **Wilson Isidor Offsides**: Wilson Isidor: 1+ 1+ 1.36 | Wilson Isidor: 2+ 2+ 2.62 | Wilson Isidor: 3+ 3+ 6.3
+- **Jocelin Ta Bi Offsides**: Jocelin Ta Bi: 1+ 1+ 2.5 | Jocelin Ta Bi: 2+ 2+ 8.75 | Jocelin Ta Bi: 3+ 3+ 20
+- **Chemsdine Talbi Offsides**: Chemsdine Talbi: 1+ 1+ 2.7 | Chemsdine Talbi: 2+ 2+ 10.25 | Chemsdine Talbi: 3+ 3+ 21
+- **Timur Tuterov Offsides**: Timur Tuterov: 1+ 1+ 2.67 | Timur Tuterov: 2+ 2+ 10 | Timur Tuterov: 3+ 3+ 21
+- **Nilson Angulo Offsides**: Nilson Angulo: 1+ 1+ 2.18 | Nilson Angulo: 2+ 2+ 7 | Nilson Angulo: 3+ 3+ 17.5
+- **Chris Rigg Offsides**: Chris Rigg: 1+ 1+ 4.3 | Chris Rigg: 2+ 2+ 17.5 | Chris Rigg: 3+ 3+ 24
+- **Trai Hume Offsides**: Trai Hume: 1+ 1+ 2.7 | Trai Hume: 2+ 2+ 10.25 | Trai Hume: 3+ 3+ 21
+- **Reinildo Mandava Offsides**: Reinildo Mandava: 1+ 1+ 5.2 | Reinildo Mandava: 2+ 2+ 20
+- **Thomas Meunier Offsides**: Thomas Meunier: 1+ 1+ 5.1 | Thomas Meunier: 2+ 2+ 20
+- **Nordi Mukiele Offsides**: Nordi Mukiele: 1+ 1+ 3.85 | Nordi Mukiele: 2+ 2+ 16 | Nordi Mukiele: 3+ 3+ 24
+- **Juan Riquelme Angulo Caicedo Offsides**: Juan Riquelme Angulo Caicedo: 1+ 1+ 2.3 | Juan Riquelme Angulo Caicedo: 2+ 2+ 7.7 | Juan Riquelme Angulo Caicedo: 3+ 3+ 18.5
+- **Dayann Methalie Offsides**: Dayann Methalie: 1+ 1+ 5.2 | Dayann Methalie: 2+ 2+ 20
+- **Tom Proctor Offsides**: Tom Proctor: 1+ 1+ 4.3 | Tom Proctor: 2+ 2+ 17.5 | Tom Proctor: 3+ 3+ 24
+- **Finn Geragusyan Offsides**: Finn Geragusyan: 1+ 1+ 2.3 | Finn Geragusyan: 2+ 2+ 7.7 | Finn Geragusyan: 3+ 3+ 18.5
+- **Charlie Dinsdale Offsides**: Charlie Dinsdale: 1+ 1+ 4.3 | Charlie Dinsdale: 2+ 2+ 17.5 | Charlie Dinsdale: 3+ 3+ 24
+- **Archie Lightfoot Offsides**: Archie Lightfoot: 1+ 1+ 5.2 | Archie Lightfoot: 2+ 2+ 20
+- **To Score From outside the box**: Alexander Isak: Alexander Isak (Liverpool FC) 7 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 7.5 | Victor Munoz: Victor Munoz (Liverpool FC) 10.2 | Bradley Barcola: Bradley Barcola (Liverpool FC) 12 | Will Wright: Will Wright (Liverpool FC) 12 | Florian Wirtz: Florian Wirtz (Liverpool FC) 13.2 | Federico Chiesa: Federico Chiesa (Liverpool FC) 14 | Lewis Koumas: Lewis Koumas (Liverpool FC) 14 | Joshua Abe: Joshua Abe (Liverpool FC) 14 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 14.2 | Enzo Le Fee: Enzo Le Fee (Sunderland) 14.4 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 15.2 | Ronald Araújo: Ronald Araújo (Liverpool FC) 17 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 17.4 | Wilson Isidor: Wilson Isidor (Sunderland) 21.6 | Timur Tuterov: Timur Tuterov (Sunderland) 22.4 | James McConnell: James McConnell (Liverpool FC) 22.8 | Trey Nyoni: Trey Nyoni (Liverpool FC) 22.8 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 27.6 | Finn Geragusyan: Finn Geragusyan (Sunderland) 27.6 | Malick Fofana: Malick Fofana (Sunderland) 28.8 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 30 | Noah Sadiki: Noah Sadiki (Sunderland) 30 | Chris Rigg: Chris Rigg (Sunderland) 33 | Trai Hume: Trai Hume (Sunderland) 33 | Tom Proctor: Tom Proctor (Sunderland) 33 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 33 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 35 | Nilson Angulo: Nilson Angulo (Sunderland) 35 | Luke O'Nien: Luke O'Nien (Sunderland) 36 | Jules Ahoka: Jules Ahoka (Sunderland) 38 | Joe Gomez: Joe Gomez (Liverpool FC) 43 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 43 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 43 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 43 | Milos Kerkez: Milos Kerkez (Liverpool FC) 44 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 44 | Jaydon Jones: Jaydon Jones (Sunderland) 54 | Abdoullah Ba: Abdoullah Ba (Sunderland) 54 | Dayann Methalie: Dayann Methalie (Sunderland) 56
+- **Score Anytime - First Half**: Alexander Isak: Alexander Isak (Liverpool FC) 2.82 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 3.65 | Victor Munoz: Victor Munoz (Liverpool FC) 3.8 | Bradley Barcola: Bradley Barcola (Liverpool FC) 4.4 | Will Wright: Will Wright (Liverpool FC) 4.4 | Florian Wirtz: Florian Wirtz (Liverpool FC) 4.7 | Federico Chiesa: Federico Chiesa (Liverpool FC) 4.9 | Lewis Koumas: Lewis Koumas (Liverpool FC) 4.9 | Joshua Abe: Joshua Abe (Liverpool FC) 4.9 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 5 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 5.3 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5.3 | Ronald Araújo: Ronald Araújo (Liverpool FC) 5.8 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 6.2 | James McConnell: James McConnell (Liverpool FC) 7.4 | Trey Nyoni: Trey Nyoni (Liverpool FC) 7.4 | Wilson Isidor: Wilson Isidor (Sunderland) 7.5 | Timur Tuterov: Timur Tuterov (Sunderland) 7.7 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 9.25 | Finn Geragusyan: Finn Geragusyan (Sunderland) 9.25 | Malick Fofana: Malick Fofana (Sunderland) 9.5 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 9.75 | Noah Sadiki: Noah Sadiki (Sunderland) 9.75 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 10.5 | Trai Hume: Trai Hume (Sunderland) 10.5 | Chris Rigg: Chris Rigg (Sunderland) 10.75 | Tom Proctor: Tom Proctor (Sunderland) 10.75 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 10.75 | Nilson Angulo: Nilson Angulo (Sunderland) 11.25 | Luke O'Nien: Luke O'Nien (Sunderland) 11.5 | Jules Ahoka: Jules Ahoka (Sunderland) 12 | Joe Gomez: Joe Gomez (Liverpool FC) 12.5 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 12.5 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 12.5 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 12.5 | Milos Kerkez: Milos Kerkez (Liverpool FC) 13 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 13 | Jaydon Jones: Jaydon Jones (Sunderland) 16.5 | Abdoullah Ba: Abdoullah Ba (Sunderland) 16.5 | Dayann Methalie: Dayann Methalie (Sunderland) 17 | Nordi Mukiele: Nordi Mukiele (Sunderland) 27 | Reinildo Mandava: Reinildo Mandava (Sunderland) 29 | Aji Alese: Aji Alese (Sunderland) 29 | Ben Kindon: Ben Kindon (Sunderland) 29 | Archie Lightfoot: Archie Lightfoot (Sunderland) 29 | Thomas Meunier: Thomas Meunier (Sunderland) 30
+- **Bradley Barcola Fouls Committed**: Bradley Barcola: 1+ 1+ 1.15 | Bradley Barcola: 2+ 2+ 1.78 | Bradley Barcola: 3+ 3+ 3.35 | Bradley Barcola: 4+ 4+ 7 | Bradley Barcola: 5+ 5+ 13.5 | Bradley Barcola: 6+ 6+ 20
+- **Federico Chiesa Fouls Committed**: Federico Chiesa: 1+ 1+ 1.44 | Federico Chiesa: 2+ 2+ 3 | Federico Chiesa: 3+ 3+ 7.4 | Federico Chiesa: 4+ 4+ 15.5 | Federico Chiesa: 5+ 5+ 22
+- **Alexander Isak Fouls Committed**: Alexander Isak: 1+ 1+ 1.28 | Alexander Isak: 2+ 2+ 2.3 | Alexander Isak: 3+ 3+ 5.1 | Alexander Isak: 4+ 4+ 11.25 | Alexander Isak: 5+ 5+ 19 | Alexander Isak: 6+ 6+ 23
+- **Lewis Koumas Fouls Committed**: Lewis Koumas: 1+ 1+ 1.25 | Lewis Koumas: 2+ 2+ 2.15 | Lewis Koumas: 3+ 3+ 4.65 | Lewis Koumas: 4+ 4+ 10.25 | Lewis Koumas: 5+ 5+ 18 | Lewis Koumas: 6+ 6+ 23
+- **Alexis Mac Allister Fouls Committed**: Alexis Mac Allister: 1+ 1+ 1.25 | Alexis Mac Allister: 2+ 2+ 2.15 | Alexis Mac Allister: 3+ 3+ 4.65 | Alexis Mac Allister: 4+ 4+ 10.25 | Alexis Mac Allister: 5+ 5+ 18 | Alexis Mac Allister: 6+ 6+ 23
+- **James McConnell Fouls Committed**: James McConnell: 1+ 1+ 1.18 | James McConnell: 2+ 2+ 1.88 | James McConnell: 3+ 3+ 3.7 | James McConnell: 4+ 4+ 7.9 | James McConnell: 5+ 5+ 15 | James McConnell: 6+ 6+ 21
+- **Trey Nyoni Fouls Committed**: Trey Nyoni: 1+ 1+ 1.21 | Trey Nyoni: 2+ 2+ 2.02 | Trey Nyoni: 3+ 3+ 4.15 | Trey Nyoni: 4+ 4+ 9 | Trey Nyoni: 5+ 5+ 16.5 | Trey Nyoni: 6+ 6+ 22
+- **Dominik Szoboszlai Fouls Committed**: Dominik Szoboszlai: 1+ 1+ 1.27 | Dominik Szoboszlai: 2+ 2+ 2.25 | Dominik Szoboszlai: 3+ 3+ 4.9 | Dominik Szoboszlai: 4+ 4+ 11 | Dominik Szoboszlai: 5+ 5+ 18.5 | Dominik Szoboszlai: 6+ 6+ 23
+- **Florian Wirtz Fouls Committed**: Florian Wirtz: 1+ 1+ 1.21 | Florian Wirtz: 2+ 2+ 2 | Florian Wirtz: 3+ 3+ 4.1 | Florian Wirtz: 4+ 4+ 9 | Florian Wirtz: 5+ 5+ 16.5 | Florian Wirtz: 6+ 6+ 22
+- **Ronald Araújo Fouls Committed**: Ronald Araújo: 1+ 1+ 1.52 | Ronald Araújo: 2+ 2+ 3.35 | Ronald Araújo: 3+ 3+ 8.5 | Ronald Araújo: 4+ 4+ 17 | Ronald Araújo: 5+ 5+ 23
+- **Jeremie Frimpong Fouls Committed**: Jeremie Frimpong: 1+ 1+ 1.22 | Jeremie Frimpong: 2+ 2+ 2.07 | Jeremie Frimpong: 3+ 3+ 4.3 | Jeremie Frimpong: 4+ 4+ 9.5 | Jeremie Frimpong: 5+ 5+ 17 | Jeremie Frimpong: 6+ 6+ 22
+- **Joe Gomez Fouls Committed**: Joe Gomez: 1+ 1+ 1.45 | Joe Gomez: 2+ 2+ 3.1 | Joe Gomez: 3+ 3+ 7.6 | Joe Gomez: 4+ 4+ 16 | Joe Gomez: 5+ 5+ 22
+- **Jeremy Jacquet Fouls Committed**: Jeremy Jacquet: 1+ 1+ 1.44 | Jeremy Jacquet: 2+ 2+ 2.95 | Jeremy Jacquet: 3+ 3+ 7.2 | Jeremy Jacquet: 4+ 4+ 15.5 | Jeremy Jacquet: 5+ 5+ 22
+- **Milos Kerkez Fouls Committed**: Milos Kerkez: 1+ 1+ 1.22 | Milos Kerkez: 2+ 2+ 2.05 | Milos Kerkez: 3+ 3+ 4.25 | Milos Kerkez: 4+ 4+ 9.25 | Milos Kerkez: 5+ 5+ 17 | Milos Kerkez: 6+ 6+ 22
+- **Konstantinos Tsimikas Fouls Committed**: Konstantinos Tsimikas: 1+ 1+ 1.22 | Konstantinos Tsimikas: 2+ 2+ 2.05 | Konstantinos Tsimikas: 3+ 3+ 4.3 | Konstantinos Tsimikas: 4+ 4+ 9.25 | Konstantinos Tsimikas: 5+ 5+ 17 | Konstantinos Tsimikas: 6+ 6+ 22
+- **Virgil van Dijk Fouls Committed**: Virgil van Dijk: 1+ 1+ 1.57 | Virgil van Dijk: 2+ 2+ 3.65 | Virgil van Dijk: 3+ 3+ 9.5 | Virgil van Dijk: 4+ 4+ 18.5 | Virgil van Dijk: 5+ 5+ 23
+- **Victor Munoz Fouls Committed**: Victor Munoz: 1+ 1+ 1.27 | Victor Munoz: 2+ 2+ 2.25 | Victor Munoz: 3+ 3+ 5 | Victor Munoz: 4+ 4+ 11 | Victor Munoz: 5+ 5+ 18.5 | Victor Munoz: 6+ 6+ 23
+- **Rio Ngumoha Fouls Committed**: Rio Ngumoha: 1+ 1+ 1.45 | Rio Ngumoha: 2+ 2+ 3.05 | Rio Ngumoha: 3+ 3+ 7.6 | Rio Ngumoha: 4+ 4+ 16 | Rio Ngumoha: 5+ 5+ 22
+- **Will Wright Fouls Committed**: Will Wright: 1+ 1+ 1.28 | Will Wright: 2+ 2+ 2.3 | Will Wright: 3+ 3+ 5.1 | Will Wright: 4+ 4+ 11.25 | Will Wright: 5+ 5+ 19 | Will Wright: 6+ 6+ 23
+- **Talla Ndiaye Fouls Committed**: Talla Ndiaye: 1+ 1+ 1.57 | Talla Ndiaye: 2+ 2+ 3.65 | Talla Ndiaye: 3+ 3+ 9.5 | Talla Ndiaye: 4+ 4+ 18.5 | Talla Ndiaye: 5+ 5+ 23
+- **Joshua Abe Fouls Committed**: Joshua Abe: 1+ 1+ 1.44 | Joshua Abe: 2+ 2+ 3 | Joshua Abe: 3+ 3+ 7.4 | Joshua Abe: 4+ 4+ 15.5 | Joshua Abe: 5+ 5+ 22
+- **Malick Fofana Fouls Committed**: Malick Fofana: 1+ 1+ 1.62 | Malick Fofana: 2+ 2+ 3.9 | Malick Fofana: 3+ 3+ 10.25 | Malick Fofana: 4+ 4+ 19.5 | Malick Fofana: 5+ 5+ 24
+- **Wilson Isidor Fouls Committed**: Wilson Isidor: 1+ 1+ 1.35 | Wilson Isidor: 2+ 2+ 2.6 | Wilson Isidor: 3+ 3+ 6.2 | Wilson Isidor: 4+ 4+ 13.5 | Wilson Isidor: 5+ 5+ 21
+- **Jocelin Ta Bi Fouls Committed**: Jocelin Ta Bi: 1+ 1+ 1.45 | Jocelin Ta Bi: 2+ 2+ 3.05 | Jocelin Ta Bi: 3+ 3+ 7.6 | Jocelin Ta Bi: 4+ 4+ 16 | Jocelin Ta Bi: 5+ 5+ 22
+- **Chemsdine Talbi Fouls Committed**: Chemsdine Talbi: 1+ 1+ 1.75 | Chemsdine Talbi: 2+ 2+ 4.65 | Chemsdine Talbi: 3+ 3+ 12.5 | Chemsdine Talbi: 4+ 4+ 21
+- **Timur Tuterov Fouls Committed**: Timur Tuterov: 1+ 1+ 1.6 | Timur Tuterov: 2+ 2+ 3.8 | Timur Tuterov: 3+ 3+ 10 | Timur Tuterov: 4+ 4+ 19 | Timur Tuterov: 5+ 5+ 24
+- **Nilson Angulo Fouls Committed**: Nilson Angulo: 1+ 1+ 1.21 | Nilson Angulo: 2+ 2+ 2 | Nilson Angulo: 3+ 3+ 4.15 | Nilson Angulo: 4+ 4+ 9 | Nilson Angulo: 5+ 5+ 16.5 | Nilson Angulo: 6+ 6+ 22
+- **Enzo Le Fee Fouls Committed**: Enzo Le Fee: 1+ 1+ 1.5 | Enzo Le Fee: 2+ 2+ 3.3 | Enzo Le Fee: 3+ 3+ 8.5 | Enzo Le Fee: 4+ 4+ 17 | Enzo Le Fee: 5+ 5+ 23
+- **Luke O'Nien Fouls Committed**: Luke O'Nien: 1+ 1+ 1.93 | Luke O'Nien: 2+ 2+ 5.7 | Luke O'Nien: 3+ 3+ 15 | Luke O'Nien: 4+ 4+ 23
+- **Chris Rigg Fouls Committed**: Chris Rigg: 1+ 1+ 1.6 | Chris Rigg: 2+ 2+ 3.75 | Chris Rigg: 3+ 3+ 9.75 | Chris Rigg: 4+ 4+ 19 | Chris Rigg: 5+ 5+ 24
+- **Trai Hume Fouls Committed**: Trai Hume: 1+ 1+ 1.32 | Trai Hume: 2+ 2+ 2.5 | Trai Hume: 3+ 3+ 5.7 | Trai Hume: 4+ 4+ 12.5 | Trai Hume: 5+ 5+ 20
+- **Reinildo Mandava Fouls Committed**: Reinildo Mandava: 1+ 1+ 1.75 | Reinildo Mandava: 2+ 2+ 4.55 | Reinildo Mandava: 3+ 3+ 12 | Reinildo Mandava: 4+ 4+ 21
+- **Thomas Meunier Fouls Committed**: Thomas Meunier: 1+ 1+ 1.45 | Thomas Meunier: 2+ 2+ 3.05 | Thomas Meunier: 3+ 3+ 7.6 | Thomas Meunier: 4+ 4+ 16 | Thomas Meunier: 5+ 5+ 22
+- **Nordi Mukiele Fouls Committed**: Nordi Mukiele: 1+ 1+ 1.75 | Nordi Mukiele: 2+ 2+ 4.55 | Nordi Mukiele: 3+ 3+ 12 | Nordi Mukiele: 4+ 4+ 21
+- **Noah Sadiki Fouls Committed**: Noah Sadiki: 1+ 1+ 1.5 | Noah Sadiki: 2+ 2+ 3.3 | Noah Sadiki: 3+ 3+ 8.5 | Noah Sadiki: 4+ 4+ 17 | Noah Sadiki: 5+ 5+ 23
+- **Jules Ahoka Fouls Committed**: Jules Ahoka: 1+ 1+ 1.44 | Jules Ahoka: 2+ 2+ 3 | Jules Ahoka: 3+ 3+ 7.3 | Jules Ahoka: 4+ 4+ 15.5 | Jules Ahoka: 5+ 5+ 22
+- **Juan Riquelme Angulo Caicedo Fouls Committed**: Juan Riquelme Angulo Caicedo: 1+ 1+ 1.55 | Juan Riquelme Angulo Caicedo: 2+ 2+ 3.55 | Juan Riquelme Angulo Caicedo: 3+ 3+ 9 | Juan Riquelme Angulo Caicedo: 4+ 4+ 18 | Juan Riquelme Angulo Caicedo: 5+ 5+ 23
+- **Dayann Methalie Fouls Committed**: Dayann Methalie: 1+ 1+ 1.5 | Dayann Methalie: 2+ 2+ 3.3 | Dayann Methalie: 3+ 3+ 8.5 | Dayann Methalie: 4+ 4+ 17 | Dayann Methalie: 5+ 5+ 23
+- **Tom Proctor Fouls Committed**: Tom Proctor: 1+ 1+ 1.7 | Tom Proctor: 2+ 2+ 4.3 | Tom Proctor: 3+ 3+ 11.25 | Tom Proctor: 4+ 4+ 20
+- **Finn Geragusyan Fouls Committed**: Finn Geragusyan: 1+ 1+ 1.55 | Finn Geragusyan: 2+ 2+ 3.55 | Finn Geragusyan: 3+ 3+ 9 | Finn Geragusyan: 4+ 4+ 18 | Finn Geragusyan: 5+ 5+ 23
+- **Jaydon Jones Fouls Committed**: Jaydon Jones: 1+ 1+ 1.5 | Jaydon Jones: 2+ 2+ 3.3 | Jaydon Jones: 3+ 3+ 8.5 | Jaydon Jones: 4+ 4+ 17 | Jaydon Jones: 5+ 5+ 23
+- **Aji Alese Fouls Committed**: Aji Alese: 1+ 1+ 1.93 | Aji Alese: 2+ 2+ 5.7 | Aji Alese: 3+ 3+ 15 | Aji Alese: 4+ 4+ 23
+- **Abdoullah Ba Fouls Committed**: Abdoullah Ba: 1+ 1+ 1.5 | Abdoullah Ba: 2+ 2+ 3.3 | Abdoullah Ba: 3+ 3+ 8.5 | Abdoullah Ba: 4+ 4+ 17 | Abdoullah Ba: 5+ 5+ 23
+- **Charlie Dinsdale Fouls Committed**: Charlie Dinsdale: 1+ 1+ 1.7 | Charlie Dinsdale: 2+ 2+ 4.3 | Charlie Dinsdale: 3+ 3+ 11.25 | Charlie Dinsdale: 4+ 4+ 20
+- **Ben Kindon Fouls Committed**: Ben Kindon: 1+ 1+ 1.93 | Ben Kindon: 2+ 2+ 5.7 | Ben Kindon: 3+ 3+ 15 | Ben Kindon: 4+ 4+ 23
+- **Archie Lightfoot Fouls Committed**: Archie Lightfoot: 1+ 1+ 1.78 | Archie Lightfoot: 2+ 2+ 4.7 | Archie Lightfoot: 3+ 3+ 12.5 | Archie Lightfoot: 4+ 4+ 21
+- **Bradley Barcola Fouls Won**: Bradley Barcola: 1+ 1+ 1.65 | Bradley Barcola: 2+ 2+ 4 | Bradley Barcola: 3+ 3+ 10.5 | Bradley Barcola: 4+ 4+ 19.5 | Bradley Barcola: 5+ 5+ 24
+- **Federico Chiesa Fouls Won**: Federico Chiesa: 1+ 1+ 1.62 | Federico Chiesa: 2+ 2+ 3.95 | Federico Chiesa: 3+ 3+ 10.25 | Federico Chiesa: 4+ 4+ 19.5 | Federico Chiesa: 5+ 5+ 24
+- **Alexander Isak Fouls Won**: Alexander Isak: 1+ 1+ 1.65 | Alexander Isak: 2+ 2+ 4.05 | Alexander Isak: 3+ 3+ 10.75 | Alexander Isak: 4+ 4+ 19.5 | Alexander Isak: 5+ 5+ 24
+- **Lewis Koumas Fouls Won**: Lewis Koumas: 1+ 1+ 1.65 | Lewis Koumas: 2+ 2+ 4 | Lewis Koumas: 3+ 3+ 10.5 | Lewis Koumas: 4+ 4+ 19.5 | Lewis Koumas: 5+ 5+ 24
+- **Alexis Mac Allister Fouls Won**: Alexis Mac Allister: 1+ 1+ 1.45 | Alexis Mac Allister: 2+ 2+ 3.05 | Alexis Mac Allister: 3+ 3+ 7.6 | Alexis Mac Allister: 4+ 4+ 16 | Alexis Mac Allister: 5+ 5+ 22
+- **James McConnell Fouls Won**: James McConnell: 1+ 1+ 1.55 | James McConnell: 2+ 2+ 3.55 | James McConnell: 3+ 3+ 9.25 | James McConnell: 4+ 4+ 18 | James McConnell: 5+ 5+ 23
+- **Trey Nyoni Fouls Won**: Trey Nyoni: 1+ 1+ 1.67 | Trey Nyoni: 2+ 2+ 4.15 | Trey Nyoni: 3+ 3+ 11 | Trey Nyoni: 4+ 4+ 20 | Trey Nyoni: 5+ 5+ 24
+- **Dominik Szoboszlai Fouls Won**: Dominik Szoboszlai: 1+ 1+ 1.6 | Dominik Szoboszlai: 2+ 2+ 3.75 | Dominik Szoboszlai: 3+ 3+ 9.75 | Dominik Szoboszlai: 4+ 4+ 18.5 | Dominik Szoboszlai: 5+ 5+ 24
+- **Florian Wirtz Fouls Won**: Florian Wirtz: 1+ 1+ 1.6 | Florian Wirtz: 2+ 2+ 3.75 | Florian Wirtz: 3+ 3+ 9.75 | Florian Wirtz: 4+ 4+ 18.5 | Florian Wirtz: 5+ 5+ 24
+- **Ronald Araújo Fouls Won**: Ronald Araújo: 1+ 1+ 2.42 | Ronald Araújo: 2+ 2+ 8.75 | Ronald Araújo: 3+ 3+ 19.5 | Ronald Araújo: 4+ 4+ 24
+- **Jeremie Frimpong Fouls Won**: Jeremie Frimpong: 1+ 1+ 1.6 | Jeremie Frimpong: 2+ 2+ 3.85 | Jeremie Frimpong: 3+ 3+ 10 | Jeremie Frimpong: 4+ 4+ 19 | Jeremie Frimpong: 5+ 5+ 24
+- **Joe Gomez Fouls Won**: Joe Gomez: 1+ 1+ 2.25 | Joe Gomez: 2+ 2+ 7.5 | Joe Gomez: 3+ 3+ 18 | Joe Gomez: 4+ 4+ 24
+- **Jeremy Jacquet Fouls Won**: Jeremy Jacquet: 1+ 1+ 1.98 | Jeremy Jacquet: 2+ 2+ 5.8 | Jeremy Jacquet: 3+ 3+ 15 | Jeremy Jacquet: 4+ 4+ 23
+- **Milos Kerkez Fouls Won**: Milos Kerkez: 1+ 1+ 1.29 | Milos Kerkez: 2+ 2+ 2.35 | Milos Kerkez: 3+ 3+ 5.3 | Milos Kerkez: 4+ 4+ 11.75 | Milos Kerkez: 5+ 5+ 19.5 | Milos Kerkez: 6+ 6+ 24
+- **Konstantinos Tsimikas Fouls Won**: Konstantinos Tsimikas: 1+ 1+ 1.6 | Konstantinos Tsimikas: 2+ 2+ 3.85 | Konstantinos Tsimikas: 3+ 3+ 10 | Konstantinos Tsimikas: 4+ 4+ 19 | Konstantinos Tsimikas: 5+ 5+ 24
+- **Virgil van Dijk Fouls Won**: Virgil van Dijk: 1+ 1+ 2.42 | Virgil van Dijk: 2+ 2+ 8.75 | Virgil van Dijk: 3+ 3+ 19.5 | Virgil van Dijk: 4+ 4+ 24
+- **Victor Munoz Fouls Won**: Victor Munoz: 1+ 1+ 1.24 | Victor Munoz: 2+ 2+ 2.15 | Victor Munoz: 3+ 3+ 4.55 | Victor Munoz: 4+ 4+ 10 | Victor Munoz: 5+ 5+ 18 | Victor Munoz: 6+ 6+ 23
+- **Rio Ngumoha Fouls Won**: Rio Ngumoha: 1+ 1+ 1.14 | Rio Ngumoha: 2+ 2+ 1.72 | Rio Ngumoha: 3+ 3+ 3.2 | Rio Ngumoha: 4+ 4+ 6.6 | Rio Ngumoha: 5+ 5+ 13 | Rio Ngumoha: 6+ 6+ 19.5 | Rio Ngumoha: 7+ 7+ 23
+- **Will Wright Fouls Won**: Will Wright: 1+ 1+ 1.65 | Will Wright: 2+ 2+ 4.05 | Will Wright: 3+ 3+ 10.75 | Will Wright: 4+ 4+ 19.5 | Will Wright: 5+ 5+ 24
+- **Talla Ndiaye Fouls Won**: Talla Ndiaye: 1+ 1+ 2.42 | Talla Ndiaye: 2+ 2+ 8.75 | Talla Ndiaye: 3+ 3+ 19.5 | Talla Ndiaye: 4+ 4+ 24
+- **Joshua Abe Fouls Won**: Joshua Abe: 1+ 1+ 1.62 | Joshua Abe: 2+ 2+ 3.95 | Joshua Abe: 3+ 3+ 10.25 | Joshua Abe: 4+ 4+ 19.5 | Joshua Abe: 5+ 5+ 24
+- **Malick Fofana Fouls Won**: Malick Fofana: 1+ 1+ 1.26 | Malick Fofana: 2+ 2+ 2.22 | Malick Fofana: 3+ 3+ 4.85 | Malick Fofana: 4+ 4+ 10.75 | Malick Fofana: 5+ 5+ 18.5 | Malick Fofana: 6+ 6+ 23
+- **Wilson Isidor Fouls Won**: Wilson Isidor: 1+ 1+ 1.35 | Wilson Isidor: 2+ 2+ 2.57 | Wilson Isidor: 3+ 3+ 6.1 | Wilson Isidor: 4+ 4+ 13.5 | Wilson Isidor: 5+ 5+ 21
+- **Jocelin Ta Bi Fouls Won**: Jocelin Ta Bi: 1+ 1+ 1.1 | Jocelin Ta Bi: 2+ 2+ 1.57 | Jocelin Ta Bi: 3+ 3+ 2.75 | Jocelin Ta Bi: 4+ 4+ 5.4 | Jocelin Ta Bi: 5+ 5+ 10.75 | Jocelin Ta Bi: 6+ 6+ 17.5 | Jocelin Ta Bi: 7+ 7+ 22
+- **Chemsdine Talbi Fouls Won**: Chemsdine Talbi: 1+ 1+ 1.33 | Chemsdine Talbi: 2+ 2+ 2.5 | Chemsdine Talbi: 3+ 3+ 5.9 | Chemsdine Talbi: 4+ 4+ 13 | Chemsdine Talbi: 5+ 5+ 20
+- **Timur Tuterov Fouls Won**: Timur Tuterov: 1+ 1+ 1.28 | Timur Tuterov: 2+ 2+ 2.3 | Timur Tuterov: 3+ 3+ 5.1 | Timur Tuterov: 4+ 4+ 11.25 | Timur Tuterov: 5+ 5+ 19 | Timur Tuterov: 6+ 6+ 23
+- **Nilson Angulo Fouls Won**: Nilson Angulo: 1+ 1+ 1.2 | Nilson Angulo: 2+ 2+ 1.95 | Nilson Angulo: 3+ 3+ 4 | Nilson Angulo: 4+ 4+ 8.75 | Nilson Angulo: 5+ 5+ 16 | Nilson Angulo: 6+ 6+ 22
+- **Enzo Le Fee Fouls Won**: Enzo Le Fee: 1+ 1+ 1.12 | Enzo Le Fee: 2+ 2+ 1.62 | Enzo Le Fee: 3+ 3+ 2.87 | Enzo Le Fee: 4+ 4+ 5.8 | Enzo Le Fee: 5+ 5+ 11.5 | Enzo Le Fee: 6+ 6+ 18.5 | Enzo Le Fee: 7+ 7+ 23
+- **Luke O'Nien Fouls Won**: Luke O'Nien: 1+ 1+ 1.55 | Luke O'Nien: 2+ 2+ 3.5 | Luke O'Nien: 3+ 3+ 9 | Luke O'Nien: 4+ 4+ 18 | Luke O'Nien: 5+ 5+ 23
+- **Chris Rigg Fouls Won**: Chris Rigg: 1+ 1+ 1.19 | Chris Rigg: 2+ 2+ 1.93 | Chris Rigg: 3+ 3+ 3.9 | Chris Rigg: 4+ 4+ 8.5 | Chris Rigg: 5+ 5+ 15.5 | Chris Rigg: 6+ 6+ 22
+- **Trai Hume Fouls Won**: Trai Hume: 1+ 1+ 1.33 | Trai Hume: 2+ 2+ 2.5 | Trai Hume: 3+ 3+ 5.9 | Trai Hume: 4+ 4+ 13 | Trai Hume: 5+ 5+ 20
+- **Reinildo Mandava Fouls Won**: Reinildo Mandava: 1+ 1+ 1.26 | Reinildo Mandava: 2+ 2+ 2.22 | Reinildo Mandava: 3+ 3+ 4.85 | Reinildo Mandava: 4+ 4+ 10.75 | Reinildo Mandava: 5+ 5+ 18.5 | Reinildo Mandava: 6+ 6+ 23
+- **Thomas Meunier Fouls Won**: Thomas Meunier: 1+ 1+ 1.57 | Thomas Meunier: 2+ 2+ 3.6 | Thomas Meunier: 3+ 3+ 9.25 | Thomas Meunier: 4+ 4+ 18.5 | Thomas Meunier: 5+ 5+ 23
+- **Nordi Mukiele Fouls Won**: Nordi Mukiele: 1+ 1+ 1.57 | Nordi Mukiele: 2+ 2+ 3.6 | Nordi Mukiele: 3+ 3+ 9.25 | Nordi Mukiele: 4+ 4+ 18.5 | Nordi Mukiele: 5+ 5+ 23
+- **Noah Sadiki Fouls Won**: Noah Sadiki: 1+ 1+ 1.25 | Noah Sadiki: 2+ 2+ 2.18 | Noah Sadiki: 3+ 3+ 4.7 | Noah Sadiki: 4+ 4+ 10.25 | Noah Sadiki: 5+ 5+ 18 | Noah Sadiki: 6+ 6+ 23
+- **Jules Ahoka Fouls Won**: Jules Ahoka: 1+ 1+ 1.17 | Jules Ahoka: 2+ 2+ 1.83 | Jules Ahoka: 3+ 3+ 3.55 | Jules Ahoka: 4+ 4+ 7.6 | Jules Ahoka: 5+ 5+ 14.5 | Jules Ahoka: 6+ 6+ 21
+- **Juan Riquelme Angulo Caicedo Fouls Won**: Juan Riquelme Angulo Caicedo: 1+ 1+ 1.35 | Juan Riquelme Angulo Caicedo: 2+ 2+ 2.57 | Juan Riquelme Angulo Caicedo: 3+ 3+ 6.1 | Juan Riquelme Angulo Caicedo: 4+ 4+ 13.5 | Juan Riquelme Angulo Caicedo: 5+ 5+ 21
+- **Dayann Methalie Fouls Won**: Dayann Methalie: 1+ 1+ 1.53 | Dayann Methalie: 2+ 2+ 3.45 | Dayann Methalie: 3+ 3+ 9 | Dayann Methalie: 4+ 4+ 17.5 | Dayann Methalie: 5+ 5+ 23
+- **Tom Proctor Fouls Won**: Tom Proctor: 1+ 1+ 1.31 | Tom Proctor: 2+ 2+ 2.4 | Tom Proctor: 3+ 3+ 5.5 | Tom Proctor: 4+ 4+ 12 | Tom Proctor: 5+ 5+ 20 | Tom Proctor: 6+ 6+ 24
+- **Finn Geragusyan Fouls Won**: Finn Geragusyan: 1+ 1+ 1.35 | Finn Geragusyan: 2+ 2+ 2.57 | Finn Geragusyan: 3+ 3+ 6.1 | Finn Geragusyan: 4+ 4+ 13.5 | Finn Geragusyan: 5+ 5+ 21
+- **Jaydon Jones Fouls Won**: Jaydon Jones: 1+ 1+ 1.36 | Jaydon Jones: 2+ 2+ 2.62 | Jaydon Jones: 3+ 3+ 6.3 | Jaydon Jones: 4+ 4+ 13.5 | Jaydon Jones: 5+ 5+ 21
+- **Aji Alese Fouls Won**: Aji Alese: 1+ 1+ 1.93 | Aji Alese: 2+ 2+ 5.6 | Aji Alese: 3+ 3+ 14.5 | Aji Alese: 4+ 4+ 23
+- **Abdoullah Ba Fouls Won**: Abdoullah Ba: 1+ 1+ 1.36 | Abdoullah Ba: 2+ 2+ 2.62 | Abdoullah Ba: 3+ 3+ 6.3 | Abdoullah Ba: 4+ 4+ 13.5 | Abdoullah Ba: 5+ 5+ 21
+- **Charlie Dinsdale Fouls Won**: Charlie Dinsdale: 1+ 1+ 1.31 | Charlie Dinsdale: 2+ 2+ 2.4 | Charlie Dinsdale: 3+ 3+ 5.5 | Charlie Dinsdale: 4+ 4+ 12 | Charlie Dinsdale: 5+ 5+ 20 | Charlie Dinsdale: 6+ 6+ 24
+- **Ben Kindon Fouls Won**: Ben Kindon: 1+ 1+ 1.93 | Ben Kindon: 2+ 2+ 5.6 | Ben Kindon: 3+ 3+ 14.5 | Ben Kindon: 4+ 4+ 23
+- **Archie Lightfoot Fouls Won**: Archie Lightfoot: 1+ 1+ 1.53 | Archie Lightfoot: 2+ 2+ 3.45 | Archie Lightfoot: 3+ 3+ 9 | Archie Lightfoot: 4+ 4+ 17.5 | Archie Lightfoot: 5+ 5+ 23
+- **Player to Score in Both Halves**: Alexander Isak: Alexander Isak (Liverpool FC) 7.2 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 14.5 | Victor Munoz: Victor Munoz (Liverpool FC) 17 | Bradley Barcola: Bradley Barcola (Liverpool FC) 24 | Will Wright: Will Wright (Liverpool FC) 24 | Florian Wirtz: Florian Wirtz (Liverpool FC) 29 | Federico Chiesa: Federico Chiesa (Liverpool FC) 33 | Lewis Koumas: Lewis Koumas (Liverpool FC) 33 | Joshua Abe: Joshua Abe (Liverpool FC) 33 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 34 | Enzo Le Fee: Enzo Le Fee (Sunderland) 36 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 38 | Ronald Araújo: Ronald Araújo (Liverpool FC) 49 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 50 | Wilson Isidor: Wilson Isidor (Sunderland) 85 | James McConnell: James McConnell (Liverpool FC) 90 | Trey Nyoni: Trey Nyoni (Liverpool FC) 90 | Timur Tuterov: Timur Tuterov (Sunderland) 90 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 140 | Finn Geragusyan: Finn Geragusyan (Sunderland) 140 | Malick Fofana: Malick Fofana (Sunderland) 150 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 150 | Noah Sadiki: Noah Sadiki (Sunderland) 150 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 200 | Chris Rigg: Chris Rigg (Sunderland) 200 | Trai Hume: Trai Hume (Sunderland) 200 | Tom Proctor: Tom Proctor (Sunderland) 200 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 200 | Nilson Angulo: Nilson Angulo (Sunderland) 225 | Luke O'Nien: Luke O'Nien (Sunderland) 225 | Jules Ahoka: Jules Ahoka (Sunderland) 250 | Joe Gomez: Joe Gomez (Liverpool FC) 325 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 325 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 325 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 325 | Milos Kerkez: Milos Kerkez (Liverpool FC) 350 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 350
+- **Player to Hit the Woodwork**: Alexander Isak: Alexander Isak (Liverpool FC) 7.8 | Bradley Barcola: Bradley Barcola (Liverpool FC) 9.3 | Florian Wirtz: Florian Wirtz (Liverpool FC) 9.5 | Victor Munoz: Victor Munoz (Liverpool FC) 9.6 | Will Wright: Will Wright (Liverpool FC) 9.6 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 10.5 | Federico Chiesa: Federico Chiesa (Liverpool FC) 10.75 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 10.75 | Joshua Abe: Joshua Abe (Liverpool FC) 10.75 | Lewis Koumas: Lewis Koumas (Liverpool FC) 11.25 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 12 | Wilson Isidor: Wilson Isidor (Sunderland) 12.5 | James McConnell: James McConnell (Liverpool FC) 16 | Trey Nyoni: Trey Nyoni (Liverpool FC) 16 | Ronald Araújo: Ronald Araújo (Liverpool FC) 16 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 16 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 17 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 17 | Finn Geragusyan: Finn Geragusyan (Sunderland) 17 | Malick Fofana: Malick Fofana (Sunderland) 18 | Timur Tuterov: Timur Tuterov (Sunderland) 19 | Enzo Le Fee: Enzo Le Fee (Sunderland) 19 | Chris Rigg: Chris Rigg (Sunderland) 19 | Trai Hume: Trai Hume (Sunderland) 19 | Tom Proctor: Tom Proctor (Sunderland) 19 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 19 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 20 | Nilson Angulo: Nilson Angulo (Sunderland) 20 | Jules Ahoka: Jules Ahoka (Sunderland) 21 | Nordi Mukiele: Nordi Mukiele (Sunderland) 24 | Milos Kerkez: Milos Kerkez (Liverpool FC) 26 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 26 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 27 | Joe Gomez: Joe Gomez (Liverpool FC) 28 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 28 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 28 | Noah Sadiki: Noah Sadiki (Sunderland) 29 | Jaydon Jones: Jaydon Jones (Sunderland) 29 | Abdoullah Ba: Abdoullah Ba (Sunderland) 29 | Thomas Meunier: Thomas Meunier (Sunderland) 30 | Luke O'Nien: Luke O'Nien (Sunderland) 43 | Dayann Methalie: Dayann Methalie (Sunderland) 46 | Reinildo Mandava: Reinildo Mandava (Sunderland) 47 | Archie Lightfoot: Archie Lightfoot (Sunderland) 47 | Aji Alese: Aji Alese (Sunderland) 50 | Ben Kindon: Ben Kindon (Sunderland) 50
+- **To Score With A Header**: Ronald Araújo: Ronald Araújo (Liverpool FC) 6.2 | Alexander Isak: Alexander Isak (Liverpool FC) 6.4 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 8 | Will Wright: Will Wright (Liverpool FC) 12.5 | Luke O'Nien: Luke O'Nien (Sunderland) 13.25 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 15 | Enzo Le Fee: Enzo Le Fee (Sunderland) 15 | Joe Gomez: Joe Gomez (Liverpool FC) 16 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 16 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 16 | Victor Munoz: Victor Munoz (Liverpool FC) 18 | Bradley Barcola: Bradley Barcola (Liverpool FC) 21 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 21 | Wilson Isidor: Wilson Isidor (Sunderland) 24 | Lewis Koumas: Lewis Koumas (Liverpool FC) 25 | James McConnell: James McConnell (Liverpool FC) 25 | Trey Nyoni: Trey Nyoni (Liverpool FC) 25 | Federico Chiesa: Federico Chiesa (Liverpool FC) 27 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 27 | Joshua Abe: Joshua Abe (Liverpool FC) 27 | Florian Wirtz: Florian Wirtz (Liverpool FC) 30 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 31 | Finn Geragusyan: Finn Geragusyan (Sunderland) 31 | Noah Sadiki: Noah Sadiki (Sunderland) 33 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 34 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 34 | Jules Ahoka: Jules Ahoka (Sunderland) 36 | Aji Alese: Aji Alese (Sunderland) 39 | Ben Kindon: Ben Kindon (Sunderland) 39 | Timur Tuterov: Timur Tuterov (Sunderland) 42 | Milos Kerkez: Milos Kerkez (Liverpool FC) 55 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 55 | Malick Fofana: Malick Fofana (Sunderland) 55 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 60 | Jaydon Jones: Jaydon Jones (Sunderland) 60 | Abdoullah Ba: Abdoullah Ba (Sunderland) 60
+- **First Home Team Goalscorer**: Alexander Isak: Alexander Isak (Liverpool FC) 2.92 | Dominik Szoboszlai: Dominik Szoboszlai (Liverpool FC) 4.55 | Victor Munoz: Victor Munoz (Liverpool FC) 4.9 | Bradley Barcola: Bradley Barcola (Liverpool FC) 6 | Will Wright: Will Wright (Liverpool FC) 6 | Florian Wirtz: Florian Wirtz (Liverpool FC) 6.7 | No Score 7 | Federico Chiesa: Federico Chiesa (Liverpool FC) 7.2 | Lewis Koumas: Lewis Koumas (Liverpool FC) 7.2 | Joshua Abe: Joshua Abe (Liverpool FC) 7.2 | Alexis Mac Allister: Alexis Mac Allister (Liverpool FC) 7.3 | Rio Ngumoha: Rio Ngumoha (Liverpool FC) 7.8 | Ronald Araújo: Ronald Araújo (Liverpool FC) 9 | James McConnell: James McConnell (Liverpool FC) 12.5 | Trey Nyoni: Trey Nyoni (Liverpool FC) 12.5 | Jeremie Frimpong: Jeremie Frimpong (Liverpool FC) 19.5 | Joe Gomez: Joe Gomez (Liverpool FC) 24 | Jeremy Jacquet: Jeremy Jacquet (Liverpool FC) 24 | Virgil van Dijk: Virgil van Dijk (Liverpool FC) 24 | Talla Ndiaye: Talla Ndiaye (Liverpool FC) 24 | Milos Kerkez: Milos Kerkez (Liverpool FC) 25 | Konstantinos Tsimikas: Konstantinos Tsimikas (Liverpool FC) 25
+- **First Away Team Goalscorer**: No Score 2.05 | Enzo Le Fee: Enzo Le Fee (Sunderland) 4.6 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 5.6 | Wilson Isidor: Wilson Isidor (Sunderland) 7.3 | Timur Tuterov: Timur Tuterov (Sunderland) 7.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 9.5 | Finn Geragusyan: Finn Geragusyan (Sunderland) 9.5 | Malick Fofana: Malick Fofana (Sunderland) 10 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 10.25 | Noah Sadiki: Noah Sadiki (Sunderland) 10.25 | Trai Hume: Trai Hume (Sunderland) 11.25 | Chris Rigg: Chris Rigg (Sunderland) 11.5 | Tom Proctor: Tom Proctor (Sunderland) 11.5 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 11.5 | Nilson Angulo: Nilson Angulo (Sunderland) 12.5 | Luke O'Nien: Luke O'Nien (Sunderland) 12.5 | Jules Ahoka: Jules Ahoka (Sunderland) 13.5 | Jaydon Jones: Jaydon Jones (Sunderland) 19.5 | Abdoullah Ba: Abdoullah Ba (Sunderland) 19.5 | Dayann Methalie: Dayann Methalie (Sunderland) 20 | Nordi Mukiele: Nordi Mukiele (Sunderland) 35 | Reinildo Mandava: Reinildo Mandava (Sunderland) 37 | Aji Alese: Aji Alese (Sunderland) 37 | Ben Kindon: Ben Kindon (Sunderland) 37 | Archie Lightfoot: Archie Lightfoot (Sunderland) 37 | Thomas Meunier: Thomas Meunier (Sunderland) 40
+- **Over/Under 2nd Half Corners**: Over 1.5 1.02 | Under 1.5 11.5 | Over 2.5 1.07 | Under 2.5 7.2 | Over 3.5 1.21 | Under 3.5 4.15 | Over 4.5 1.47 | Under 4.5 2.55 | Over 5.5 1.95 | Under 5.5 1.8 | Over 6.5 2.8 | Under 6.5 1.4 | Over 7.5 4.25 | Under 7.5 1.2 | Over 8.5 6.4 | Under 8.5 1.09 | Over 9.5 9.25 | Under 9.5 1.04
+- **Corners 3-Way**: Over 4 4 1.01 | Exactly 4 4 14 | Under 4 4 20 | Over 5 5 1.03 | Exactly 5 5 12 | Under 5 5 12.5 | Over 6 6 1.08 | Exactly 6 6 11 | Under 6 6 9.75 | Over 7 7 1.16 | Exactly 7 7 9 | Under 7 7 6.9 | Over 8 8 1.31 | Exactly 8 8 7.5 | Under 8 8 4.75 | Over 9 9 1.52 | Exactly 9 9 6.9 | Under 9 9 3.3 | Over 10 10 1.87 | Exactly 10 10 6.4 | Under 10 10 2.42 | Over 11 11 2.42 | Exactly 11 11 6.4 | Under 11 11 1.87 | Over 12 12 3.25 | Exactly 12 12 7.1 | Under 12 12 1.53 | Over 13 13 4.4 | Exactly 13 13 8.5 | Under 13 13 1.31 | Over 14 14 5.9 | Exactly 14 14 10.5 | Under 14 14 1.19 | Over 15 15 7.8 | Exactly 15 15 12 | Under 15 15 1.11 | Over 16 16 9.75 | Exactly 16 16 14 | Under 16 16 1.06 | Over 17 17 11.75 | Exactly 17 17 15.5 | Under 17 17 1.03 | Over 18 18 13 | Exactly 18 18 16.5 | Under 18 18 1.015
+- **First Half Corners 3-Way**: Over 2 2 1.1 | Exactly 2 2 5.7 | Under 2 2 10.75 | Over 3 3 1.27 | Exactly 3 3 4.85 | Under 3 3 6.2 | Over 4 4 1.62 | Exactly 4 4 4.1 | Under 4 4 3.55 | Over 5 5 2.25 | Exactly 5 5 4.2 | Under 5 5 2.2 | Over 6 6 3.35 | Exactly 6 6 4.55 | Under 6 6 1.6 | Over 7 7 5.2 | Exactly 7 7 5.5 | Under 7 7 1.29 | Over 8 8 7.7 | Exactly 8 8 6.9 | Under 8 8 1.14 | Over 9 9 10.5 | Exactly 9 9 7.9 | Under 9 9 1.06 | Over 10 10 9.75 | Exactly 10 10 8.75 | Under 10 10 1.025
+- **Asian (Over/Under) Total Corners**: Over 10.5 1.9 | Under 10.5 1.91
+- **Asian (Over/Under) - First Half Total Corners**: Over 5.0 1.91 | Under 5.0 1.87
+- **Half With Most Corners**: First Half 2.3 | Tie 6.7 | Second Half 1.93
+- **Total Corners**: 0-5 9.75 | 6-8 4 | 9-11 2.5 | 12-14 3.45 | 15+ 15+ 5.9
+- **Corner Ranges**: 0 1250 | 1-3 50 | 4-6 6.2 | 7-9 2.55 | 10-12 2.12 | 13-15 3.4 | 16-18 8 | 19+ 19+ 13
+- **Liverpool FC Total Cards Over/Under**: Over 0.5 1.15 | Under 0.5 4.9 | Over 1.5 1.7 | Under 1.5 2.07 | Over 2.5 3 | Under 2.5 1.36
+- **Sunderland Total Cards Over/Under**: Over 1.5 1.24 | Under 1.5 3.8 | Over 2.5 1.72 | Under 2.5 2.05 | Over 3.5 2.72 | Under 3.5 1.42
+- **Handicap - Cards**: Liverpool FC -0.5 3.95 | Sunderland +0.5 1.23 | Liverpool FC +0.5 2.27 | Sunderland -0.5 1.6 | Liverpool FC +1.5 1.55 | Sunderland -1.5 2.37
+- **Team with Most Cards**: Liverpool FC 3.95 | Draw 4.6 | Sunderland 1.6
+- **Liverpool FC Red Card**: Yes 9 | No 1.04
+- **Sunderland Red Card**: Yes 6.4 | No 1.1
+- **First Card Before 29:00**: Card Before Minute 29 1.82 | No Card Before Minute 29 1.85
+- **Team to Receive Next Booking 1**: Liverpool FC 2.25 | No Bookings 37 | Sunderland 1.57
+- **Liverpool FC First Half Total Cards Over/Under**: Over 0.5 1.88 | Under 0.5 1.85
+- **Sunderland First Half Total Cards Over/Under**: Over 0.5 1.47 | Under 0.5 2.55
+- **Race to X Cards**: Liverpool FC to 2 2 2.7 | Sunderland to 2 2 1.57 | Neither to 2 2 5.7 | Liverpool FC to 3 3 3.9 | Sunderland to 3 3 1.98 | Neither to 3 3 2.4 | Liverpool FC to 4 4 6.2 | Sunderland to 4 4 2.87 | Neither to 4 4 1.5 | Liverpool FC to 5 5 10 | Sunderland to 5 5 4.4 | Neither to 5 5 1.17 | Liverpool FC to 6 6 13.5 | Sunderland to 6 6 6.2 | Neither to 6 6 1.06 | Liverpool FC to 7 7 15.5 | Sunderland to 7 7 7.7 | Neither to 7 7 1.015
+- **Card shown in both halves**: Yes 1.33 | No 3.15
+- **Card/Card on both First Half/Second Half**: Yes 3.8
+- **Liverpool FC Second Half Total Cards Over/Under**: Over 1.5 2.65 | Under 1.5 1.44
+- **Sunderland Second Half Total Cards Over/Under**: Over 1.5 1.72 | Under 1.5 2.05
+- **Asian (Over/Under) Total Cards**: Over 4.5 1.88 | Under 4.5 1.9
+- **Asian (Over/Under) - First Half Total Cards**: Over 1.5 1.91 | Under 1.5 1.87
+- **Red Card First Half**: Yes 11.25 | No 1.02
+- **Red Card and Penalty Awarded**: Yes 10 | No 1.03
+- **Red Card or Penalty Awarded**: Yes 2.4
+- **Straight Red Card**: Yes 6.8
+- **Next Team to get Red Card**: Liverpool FC 11.5 | No Red Cards 1.15 | Sunderland 6.7
+- **Timed Card Over/Under (00:00 - 09:59)**: Over 0.5 5.9 | Under 0.5 1.11
+- **Liverpool FC Total Cards First Half**: 0-1 1.15 | 2+ 2+ 5
+- **Sunderland Total Cards First Half**: 0-1 1.34 | 2+ 2+ 3.1
+- **Last Carded Team**: Liverpool FC 2.25 | No Bookings 37 | Sunderland 1.57
+- **Cards Ranges**: 0 37 | 1-2 3.95 | 3-4 2.37 | 5-6 2.6 | 7-8 4.2 | 9-10 9 | 11+ 11+ 20
+- **Half-Time/Full-Time Cards**: Liverpool FC / Liverpool FC 7.7 | Liverpool FC / Draw 16 | Liverpool FC / Sunderland 16.5 | Draw / Liverpool FC 9.5 | Draw / Draw 7.8 | Draw / Sunderland 4.25 | Sunderland / Liverpool FC 35 | Sunderland / Draw 16 | Sunderland / Sunderland 2.57
+- **Cards Correct Score**: 1 - 0 35 | 2 - 0 50 | 2 - 1 18 | 3 - 1 35 | 3 - 2 21 | 4 - 2 45 | 4 - 3 40 | 0 - 0 37 | 1 - 1 14 | 2 - 2 12 | 3 - 3 19 | 4 - 4 45 | 0 - 1 21 | 0 - 2 18.5 | 1 - 2 10.75 | 0 - 3 23 | 1 - 3 12 | 2 - 3 12.5 | 0 - 4 37 | 1 - 4 18 | 2 - 4 16.5 | 3 - 4 23 | 1 - 5 32 | 2 - 5 28 | 3 - 5 35 | 4 - 5 60 | 2 - 6 55
+- **Liverpool FC Total Shots**: Over 18.5 1.53 | Under 18.5 2.4 | Over 19.5 1.78 | Under 19.5 1.98 | Over 20.5 2.07 | Under 20.5 1.7
+- **Sunderland Total Shots**: Over 8.5 1.44 | Under 8.5 2.67 | Over 9.5 1.75 | Under 9.5 2.02 | Over 10.5 2.2 | Under 10.5 1.62
+- **Shots on target Ranges**: 0 1500 | 1-3 29 | 4-6 4.75 | 7-9 2.27 | 10-12 2.25 | 13-15 3.85 | 16+ 16+ 9.25
+- **Total Fouls Committed**: Over 22.5 1.93 | Under 22.5 1.82
+- **Liverpool FC Total Fouls Committed**: Over 13.5 2.05 | Under 13.5 1.72
+- **Sunderland Total Fouls Committed**: Over 9.5 2.07 | Under 9.5 1.7
+- **Total Offsides**: Over 3.5 2 | Under 3.5 1.75
+- **Liverpool FC Total Offsides**: Over 1.5 2.55 | Under 1.5 1.47
+- **Sunderland Total Offsides**: Over 2.5 2.32 | Under 2.5 1.57
+- **Woodwork Hit**: Over 0.5 1.8 | Under 0.5 1.95 | Over 1.5 3.65 | Under 1.5 1.18
+- **Shots on target Handicap 2-Way**: Liverpool FC -3.5 1.7 | Sunderland +3.5 2.07
+- **First Half Shots On Target**: Over 4.5 1.9 | Under 4.5 1.83
+- **Total Goal Kicks**: Over 14.5 1.75 | Under 14.5 2
+- **Liverpool FC Total Goal Kicks**: Over 5.5 1.83 | Under 5.5 1.91
+- **Sunderland Total Goal Kicks**: Over 9.5 2.07 | Under 9.5 1.7
+- **Total Throw Ins**: Over 38.5 1.95 | Under 38.5 1.78
+- **Liverpool FC Total Throw Ins**: Over 19.5 2.05 | Under 19.5 1.72
+- **Sunderland Total Throw Ins**: Over 18.5 1.75 | Under 18.5 2
+- **Total Passes**: Over 945.5 1.87
+- **Liverpool FC Total Passes**: Over 555.5 1.87
+- **Sunderland Total Passes**: Over 379.5 1.87
+- **Total Tackles**: Over 29.5 1.87 | Under 29.5 1.88
+- **Liverpool FC Total Tackles**: Over 13.5 2 | Under 13.5 1.75
+- **Sunderland Total Tackles**: Over 16.5 1.98 | Under 16.5 1.78
+- **Offsides Handicap 2-Way**: Liverpool FC +0.5 2.3 | Sunderland -0.5 1.57
+- **Goal Kicks Handicap 2-Way**: Liverpool FC +3.5 1.85 | Sunderland -3.5 1.88
+- **First Half Total Goal Kicks**: Over 6.5 1.75 | Under 6.5 2.02
+- **Throw Ins Handicap 2-Way**: Liverpool FC -0.5 1.95 | Sunderland +0.5 1.78
+- **First Half Total Throw Ins**: Over 19.5 1.75 | Under 19.5 2.02
+- **First Shot on target**: Liverpool FC 1.37 | Sunderland 2.92
+- **First Offside**: Liverpool FC 2.5 | Sunderland 1.5
+- **First Goal Kick**: Liverpool FC 2.37 | Sunderland 1.55
+- **First throw-in**: Liverpool FC 1.87 | Sunderland 1.87
+- **Halftime Double Chance**: Liverpool FC or Draw 1.1 | Liverpool FC or Sunderland 1.45 | Sunderland or Draw 2.02
+- **Handicap First Half**: Liverpool FC -2 0 11 | Draw -2 0 5.3 | Sunderland +2 0 1.25 | Liverpool FC -1 0 4.05 | Draw -1 0 2.92 | Sunderland +1 0 2.02 | Liverpool FC +1 0 1.1 | Draw +1 0 7.1 | Sunderland -1 0 32
+- **Win Either Half**: Liverpool FC 1.19 | Sunderland 3.6
+- **Half- or Full-Time Result**: Liverpool FC 1.24 | Draw 2.07 | Sunderland 4.9
+- **Halftime/Full Time - Double Chance**: Liverpool FC or Draw / Liverpool FC or Draw 1.17 | Liverpool FC or Draw / Liverpool FC or Sunderland 1.3 | Liverpool FC or Draw / Sunderland or Draw 4.7 | Liverpool FC or Sunderland / Liverpool FC or Draw 1.62 | Liverpool FC or Sunderland / Liverpool FC or Sunderland 1.67 | Liverpool FC or Sunderland / Sunderland or Draw 6.9 | Sunderland or Draw / Liverpool FC or Draw 2.42 | Sunderland or Draw / Liverpool FC or Sunderland 2.75 | Sunderland or Draw / Sunderland or Draw 4.05
+- **Next Team to Score First Half (Goal 1)**: Liverpool FC 1.67 | No Score 3.35 | Sunderland 5
+- **Both Teams to Score in First Half**: Yes 4.3 | No 1.2
+- **Correct Score in the First Half**: 1 - 0 3.25 | 2 - 0 5.8 | 2 - 1 15 | 3 - 0 15 | 3 - 1 37 | 3 - 2 175 | 4 - 0 50 | 4 - 1 120 | 5 - 0 200 | 5 - 1 500 | 0 - 0 3.35 | 1 - 1 8.25 | 2 - 2 75 | 0 - 1 9.25 | 0 - 2 50 | 1 - 2 45 | 0 - 3 350 | 1 - 3 350
+- **Halftime Draw No Bet**: Liverpool FC 1.17 | Sunderland 4.45
+- **Goal Scored in both Halves**: Yes 1.53 | No 2.4
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 14 | Yes and No 6.1 | No and Yes 3.8 | No and No 1.62
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.88 | Tie 3.65
+- **Liverpool FC to Win Both Halves**: Yes 2.7 | No 1.39
+- **Sunderland to Win Both Halves**: Yes 11.5 | No 1.007
+- **Second-Half Result**: Liverpool FC 1.57 | Draw 3.15 | Sunderland 6.7
+- **Second-Half Double Chance**: Liverpool FC or Draw 1.11 | Liverpool FC or Sunderland 1.32 | Sunderland or Draw 2.2
+- **Both Teams to Score in Second Half**: Yes 3.1 | No 1.34
+- **First Half Liverpool FC Exact Total Goals**: 0 2.55 | 1 2.4 | 2+ 2+ 3.1
+- **First Half Sunderland Exact Total Goals**: 0 1.34 | 1 3.2 | 2+ 2+ 10
+- **Second Half - Over/Under Total Goals Liverpool FC**: Over 0.5 1.29 | Under 0.5 3.4 | Over 1.5 2.27 | Under 1.5 1.6 | Over 2.5 4.75 | Under 2.5 1.16 | Over 3.5 9.25 | Under 3.5 1.04 | Over 4.5 13 | Under 4.5 1.009
+- **Second Half - Over/Under Total Goals Sunderland**: Over 0.5 2.45 | Under 0.5 1.52 | Over 1.5 7.6 | Under 1.5 1.07 | Over 2.5 13.5 | Under 2.5 1.007
+- **First Half Total Goals**: 0 3.35 | 1 2.62 | 2 3.65 | 3 7.5 | 4+ 4+ 10
+- **Total Goals Range First Half**: 0-1 1.6 | 0-2 1.16 | 1-2 1.55 | 2-3 2.37
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 1.5 2.07 | Liverpool FC / Liverpool FC and Under 1.5 18 | Liverpool FC / Draw and Over 1.5 20 | Draw / Liverpool FC and Over 1.5 5.3 | Draw / Liverpool FC and Under 1.5 13 | Draw / Draw and Over 1.5 13 | Draw / Draw and Under 1.5 11.75 | Draw / Sunderland and Over 1.5 32 | Draw / Sunderland and Under 1.5 40 | Sunderland / Draw and Over 1.5 23 | Sunderland / Sunderland and Over 1.5 22 | Sunderland / Sunderland and Under 1.5 50
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 2.5 2.5 | Liverpool FC / Liverpool FC and Under 2.5 7.1 | Liverpool FC / Draw and Over 2.5 45 | Liverpool FC / Draw and Under 2.5 35 | Draw / Liverpool FC and Over 2.5 7 | Draw / Liverpool FC and Under 2.5 8.5 | Draw / Draw and Over 2.5 40 | Draw / Draw and Under 2.5 9.5 | Draw / Sunderland and Over 2.5 40 | Draw / Sunderland and Under 2.5 35 | Sunderland / Draw and Over 2.5 55 | Sunderland / Draw and Under 2.5 40 | Sunderland / Sunderland and Over 2.5 28 | Sunderland / Sunderland and Under 2.5 35
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 3.5 3.6 | Liverpool FC / Liverpool FC and Under 3.5 3.75 | Liverpool FC / Draw and Over 3.5 45 | Liverpool FC / Draw and Under 3.5 35 | Draw / Liverpool FC and Over 3.5 12.5 | Draw / Liverpool FC and Under 3.5 5.6 | Draw / Draw and Over 3.5 40 | Draw / Draw and Under 3.5 9.75 | Draw / Sunderland and Over 3.5 110 | Draw / Sunderland and Under 3.5 23 | Sunderland / Draw and Over 3.5 55 | Sunderland / Draw and Under 3.5 40 | Sunderland / Sunderland and Over 3.5 60 | Sunderland / Sunderland and Under 3.5 21
+- **Match Result with Over/Under (1.5)**: Liverpool FC and Over 1.5 1.47 | Liverpool FC and Under 1.5 7.5 | Sunderland and Over 1.5 11.25 | Sunderland and Under 1.5 20 | Draw and Over 1.5 6 | Draw and Under 1.5 11.75
+- **Match Result with Over/Under (2.5)**: Liverpool FC and Over 2.5 1.78 | Liverpool FC and Under 2.5 3.85 | Sunderland and Over 2.5 14 | Sunderland and Under 2.5 16.5 | Draw and Over 2.5 15 | Draw and Under 2.5 6.3
+- **Match Result with Over/Under (3.5)**: Liverpool FC and Over 3.5 2.67 | Liverpool FC and Under 3.5 2.22 | Sunderland and Over 3.5 32 | Sunderland and Under 3.5 10.25 | Draw and Over 3.5 15 | Draw and Under 3.5 6.3
+- **Match Result with Over/Under (4.5)**: Liverpool FC and Over 4.5 4.1 | Liverpool FC and Under 4.5 1.72 | Sunderland and Over 4.5 45 | Sunderland and Under 4.5 9 | Draw and Over 4.5 60 | Draw and Under 4.5 4.9
+- **Match Result with Over/Under (5.5)**: Liverpool FC and Over 5.5 7.6 | Liverpool FC and Under 5.5 1.47 | Sunderland and Over 5.5 120 | Sunderland and Under 5.5 7.9 | Draw and Over 5.5 55 | Draw and Under 5.5 4.9
+- **Double Chance with Over/Under (1.5)**: Liverpool FC or Sunderland and Over 1.5 1.38 | Liverpool FC or Sunderland and Under 1.5 6.2 | Liverpool FC or Draw and Over 1.5 1.27 | Liverpool FC or Draw and Under 1.5 5.7 | Sunderland or Draw and Over 1.5 4.45 | Sunderland or Draw and Under 1.5 10.25
+- **Double Chance with Over/Under (2.5)**: Liverpool FC or Sunderland and Over 2.5 1.67 | Liverpool FC or Sunderland and Under 2.5 3.45 | Liverpool FC or Draw and Over 2.5 1.67 | Liverpool FC or Draw and Under 2.5 2.67 | Sunderland or Draw and Over 2.5 8.75 | Sunderland or Draw and Under 2.5 5.1
+- **Double Chance with Over/Under (3.5)**: Liverpool FC or Sunderland and Over 3.5 2.62 | Liverpool FC or Sunderland and Under 3.5 1.95 | Liverpool FC or Draw and Over 3.5 2.45 | Liverpool FC or Draw and Under 3.5 1.78 | Sunderland or Draw and Over 3.5 12.5 | Sunderland or Draw and Under 3.5 4.4
+- **Double Chance with Over/Under (4.5)**: Liverpool FC or Sunderland and Over 4.5 4.1 | Liverpool FC or Sunderland and Under 4.5 1.55 | Liverpool FC or Draw and Over 4.5 4.15 | Liverpool FC or Draw and Under 4.5 1.38 | Sunderland or Draw and Over 4.5 30 | Sunderland or Draw and Under 4.5 3.6
+- **Double Chance with Over/Under (5.5)**: Liverpool FC or Sunderland and Over 5.5 7.8 | Liverpool FC or Sunderland and Under 5.5 1.31 | Liverpool FC or Draw and Over 5.5 7.4 | Liverpool FC or Draw and Under 5.5 1.21 | Sunderland or Draw and Over 5.5 50 | Sunderland or Draw and Under 5.5 3.35
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.18 | No and Over 2.5 4.35 | Yes and Under 2.5 10.5 | No and Under 2.5 2.95
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3 | No and Over 3.5 8 | Yes and Under 3.5 4.2 | No and Under 3.5 2.3
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 4.75 | No and Over 4.5 17 | Yes and Under 4.5 2.72 | No and Under 4.5 2.02
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 8.25 | No and Over 5.5 40 | Yes and Under 5.5 2.18 | No and Under 5.5 1.9
+- **Match Result / Both Teams to Score**: Liverpool FC / Yes 2.7 | Liverpool FC / No 2.22 | Draw / Yes 6 | Draw / No 11.75 | Sunderland / Yes 14.5 | Sunderland / No 15.5
+- **Double Chance / Both Teams to Score**: Liverpool FC or Sunderland and Yes 2.45 | Liverpool FC or Sunderland and No 2.07 | Liverpool FC or Draw and Yes 2.07 | Liverpool FC or Draw and No 2.07 | Sunderland or Draw and Yes 4.9 | Sunderland or Draw and No 9.25
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 3.2 | No 1.32
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.2 | Under 27:59 minutes 1.75 | No Score 11.75
+- **Liverpool FC to Score in Both Halves**: Yes 1.93 | No 1.82
+- **Sunderland to Score in Both Halves**: Yes 6.6 | No 1.09
+- **Own Goal**: Yes 9 | No 1.04
+- **Winning Margin**: Liverpool FC to win by exactly 1 goal 3.9 | Liverpool FC to win by exactly 2 goals 4.15 | Liverpool FC to win by 3 or more goals 3.15 | Draw 5.2 | Sunderland to win by exactly 1 goal 9 | Sunderland to win by exactly 2 goals 37 | Sunderland to win by 3 or more goals 120
+- **Penalty Awarded First Half**: Yes 5.7 | No 1.12
+- **Team to Score a Penalty**: Liverpool FC 5.6 | Sunderland 10.25
+- **Team to Miss a Penalty**: Liverpool FC 16 | Sunderland 30
+- **Liverpool FC Penalty Awarded**: Yes 4.25
+- **Sunderland Penalty Awarded**: Yes 6.7
+- **Two Penalties Awarded**: Yes 10
+- **Both teams to win a penalty**: Yes 23
+- **Run of Play**: Liverpool FC to score first and win 1.47 | Liverpool FC to score first and draw 10.5 | Liverpool FC to score first and lose 37 | Sunderland to score first and win 9.75 | Sunderland to score first and draw 12 | Sunderland to score first and lose 9.5 | No Score 11.75
+- **Liverpool FC Wins From Behind**: Yes 6.3 | No 1.08
+- **Sunderland Wins From Behind**: Yes 11.25 | No 1.01
+- **Match Result or Both Teams to Score**: Liverpool FC or GG 1.07 | Liverpool FC or NG 1.16 | Draw or GG 1.57 | Draw or NG 1.44 | Sunderland or GG 1.57 | Sunderland or NG 1.6
+- **Match Result or Over/Under Total Goals 2.5**: Liverpool FC or Over 2.5 1.15 | Liverpool FC or Under 2.5 1.08 | Draw or Over 2.5 1.26 | Draw or Under 2.5 1.9 | Sunderland or Over 2.5 1.37 | Sunderland or Under 2.5 1.88
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 2.9 | (0-1) (0-2) or (0-3) 17 | (4-0) (5-0) or (6-0) 8.5 | (2-1) (3-1) or (4-1) 3.95 | (1-2) (1-3) or (1-4) 20 | (3-2) (4-2) (4-3) or (5-1) 10.25 | (2-3) (2-4) (3-4) or (1-5) 60 | Liverpool FC to win by any other score 20 | Score Draw 6 | No Score 11.75
+- **Anytime Correct Score**: 1 - 0 1.3 | 2 - 0 1.93 | 2 - 1 3.15 | 3 - 0 3.2 | 3 - 1 4.6 | 3 - 2 11.75 | 4 - 0 6 | 4 - 1 8.25 | 4 - 2 20 | 4 - 3 80 | 5 - 0 13 | 5 - 1 17 | 5 - 2 40 | 5 - 3 175 | 6 - 0 32 | 6 - 1 45 | 6 - 2 110 | 7 - 0 90 | 7 - 1 150 | 7 - 2 350 | 8 - 0 350 | 1 - 1 2.75 | 2 - 2 8.75 | 3 - 3 45 | 0 - 1 3.85 | 0 - 2 14.5 | 1 - 2 8.75 | 0 - 3 75 | 1 - 3 40 | 2 - 3 35 | 1 - 4 250 | 2 - 4 200 | 3 - 4 300
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 11.75 | 0 - 0 / 1 - 0 13 | 1 - 0 / 2 - 0 13.5 | 1 - 0 / 1 - 0 18 | 0 - 0 / 2 - 0 18.5 | 1 - 0 / 3 - 0 19 | 2 - 0 / 3 - 0 25 | 1 - 0 / 2 - 1 26 | 0 - 0 / 1 - 1 27 | 2 - 0 / 2 - 0 32 | 1 - 0 / 1 - 1 35 | 1 - 0 / 3 - 1 35 | 1 - 1 / 2 - 1 35 | 2 - 0 / 4 - 0 35 | 0 - 0 / 2 - 1 37 | 0 - 0 / 3 - 0 37 | 0 - 1 / 1 - 1 37 | 1 - 0 / 4 - 0 37 | 0 - 0 / 0 - 1 40 | 1 - 1 / 1 - 1 45 | 2 - 0 / 3 - 1 45 | 0 - 1 / 0 - 1 50 | 1 - 1 / 3 - 1 50 | 0 - 1 / 2 - 1 55 | 2 - 0 / 2 - 1 65 | 2 - 0 / 4 - 1 65 | 2 - 1 / 3 - 1 65 | 3 - 0 / 4 - 0 65 | 1 - 1 / 2 - 2 70 | 2 - 0 / 5 - 0 70 | 0 - 0 / 3 - 1 75 | 1 - 0 / 4 - 1 75 | 0 - 1 / 1 - 2 80 | 2 - 1 / 2 - 1 90 | 2 - 1 / 4 - 1 90 | 3 - 0 / 3 - 0 90 | 3 - 0 / 5 - 0 90 | 0 - 0 / 4 - 0 100 | 1 - 0 / 2 - 2 100 | 1 - 0 / 5 - 0 100 | 1 - 1 / 1 - 2 100 | 1 - 1 / 3 - 2 100 | 1 - 1 / 4 - 1 100 | 0 - 1 / 0 - 2 110 | 0 - 1 / 2 - 2 110 | 0 - 1 / 3 - 1 110 | 0 - 0 / 1 - 2 120 | 1 - 0 / 3 - 2 120 | 2 - 1 / 3 - 2 120 | 3 - 0 / 4 - 1 120 | 0 - 0 / 2 - 2 150 | 1 - 0 / 1 - 2 150 | 2 - 0 / 5 - 1 150 | 2 - 1 / 2 - 2 150 | 0 - 0 / 0 - 2 175 | 1 - 2 / 2 - 2 175 | 2 - 0 / 3 - 2 175 | 2 - 0 / 6 - 0 175 | 2 - 1 / 4 - 2 175 | 2 - 1 / 5 - 1 175 | 3 - 0 / 3 - 1 175 | 3 - 0 / 5 - 1 175 | 3 - 0 / 6 - 0 175 | 3 - 1 / 4 - 1 175 | 0 - 0 / 4 - 1 200 | 0 - 2 / 1 - 2 200 | 1 - 0 / 5 - 1 200 | 1 - 1 / 4 - 2 200 | 2 - 0 / 2 - 2 200 | 4 - 0 / 5 - 0 200 | 0 - 1 / 3 - 2 250 | 0 - 2 / 0 - 2 250 | 1 - 0 / 4 - 2 250 | 1 - 1 / 5 - 1 250 | 1 - 2 / 1 - 2 250 | 1 - 2 / 3 - 2 250 | 2 - 0 / 4 - 2 250 | 3 - 1 / 3 - 1 250 | 3 - 1 / 5 - 1 250 | 0 - 0 / 3 - 2 300 | 0 - 1 / 4 - 1 300 | 0 - 2 / 2 - 2 300 | 1 - 1 / 2 - 3 300 | 2 - 2 / 3 - 2 300 | 3 - 1 / 4 - 2 300 | 4 - 0 / 4 - 0 300 | 4 - 0 / 6 - 0 300 | 0 - 0 / 5 - 0 350 | 0 - 1 / 1 - 3 350 | 1 - 0 / 6 - 0 350 | 2 - 0 / 6 - 1 350 | 2 - 1 / 5 - 2 350 | 3 - 0 / 6 - 1 350 | 1 - 1 / 1 - 3 400 | 1 - 1 / 3 - 3 400 | 1 - 2 / 2 - 3 400 | 2 - 2 / 2 - 2 400 | 4 - 0 / 5 - 1 400 | 0 - 1 / 0 - 3 450 | 0 - 2 / 1 - 3 450 | 2 - 1 / 3 - 3 450 | 2 - 2 / 4 - 2 450 | 3 - 0 / 4 - 2 450 | 3 - 1 / 3 - 2 450 | 3 - 1 / 5 - 2 450 | 2 - 1 / 6 - 1 450 | 3 - 1 / 6 - 1 450 | 0 - 1 / 2 - 3 500 | 3 - 0 / 7 - 0 500 | 2 - 0 / 5 - 2 500
+- **Asian Handicap (Current Score 0 - 0)**: Liverpool FC -2.0 2.55 | Sunderland +2.0 1.55 | Liverpool FC -1.5 1.91 | Sunderland +1.5 1.93 | Liverpool FC -1.0 1.5 | Sunderland +1.0 2.7
+- **Asian (Over/Under) Goals**: Over 2.5 1.57 | Under 2.5 2.47 | Over 3.0 1.9 | Under 3.0 1.95 | Over 3.5 2.4 | Under 3.5 1.6
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Liverpool FC -1.0 2.87 | Sunderland +1.0 1.42 | Liverpool FC -0.5 1.8 | Sunderland +0.5 2.02
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.6 | Under 1.0 2.37 | Over 1.5 2.35 | Under 1.5 1.6
+- **First Goal Before 25:00**: Goal Before Minute 25 1.88 | No Goal Before Minute 25 1.85
+- **Goal Scored After Minute 76:00**: Goal After Minute 76 1.87 | No Goal After Minute 76 1.87
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 3.75 | No Goal Before Minute 10:00 10:00 1.25 | Goal Before Minute 20:00 20:00 2.2 | No Goal Before Minute 20:00 20:00 1.62 | Goal Before Minute 30:00 30:00 1.67 | No Goal Before Minute 30:00 30:00 2.12 | Goal Before Minute 40:00 40:00 1.4 | No Goal Before Minute 40:00 40:00 2.8 | Goal Before Minute 50:00 50:00 1.25 | No Goal Before Minute 50:00 50:00 3.75 | Goal Before Minute 60:00 60:00 1.16 | No Goal Before Minute 60:00 60:00 4.9 | Goal Before Minute 70:00 70:00 1.1 | No Goal Before Minute 70:00 70:00 6.3 | Goal Before Minute 80:00 80:00 1.06 | No Goal Before Minute 80:00 80:00 7.8
+- **Liverpool FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.45 | No Goal Before Minute 10 10:00 1.18 | Goal Before Minute 20 20:00 2.62 | No Goal Before Minute 20 20:00 1.45 | Goal Before Minute 30 30:00 1.95 | No Goal Before Minute 30 30:00 1.78 | Goal Before Minute 40 40:00 1.62 | No Goal Before Minute 40 40:00 2.22 | Goal Before Minute 50 50:00 1.4 | No Goal Before Minute 50 50:00 2.82 | Goal Before Minute 60 60:00 1.27 | No Goal Before Minute 60 60:00 3.55 | Goal Before Minute 70 70:00 1.19 | No Goal Before Minute 70 70:00 4.4 | Goal Before Minute 80 80:00 1.13 | No Goal Before Minute 80 80:00 5.4
+- **Sunderland Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 9 | No Goal Before Minute 10 10:00 1.04 | Goal Before Minute 20 20:00 5.9 | No Goal Before Minute 20 20:00 1.11 | Goal Before Minute 30 30:00 4.4 | No Goal Before Minute 30 30:00 1.19 | Goal Before Minute 40 40:00 3.5 | No Goal Before Minute 40 40:00 1.28 | Goal Before Minute 50 50:00 2.85 | No Goal Before Minute 50 50:00 1.39 | Goal Before Minute 60 60:00 2.45 | No Goal Before Minute 60 60:00 1.52 | Goal Before Minute 70 70:00 2.15 | No Goal Before Minute 70 70:00 1.65 | Goal Before Minute 80 80:00 1.95 | No Goal Before Minute 80 80:00 1.8
+- **Result By Minute 00:00 - 09:59**: Liverpool FC 5.1 | Draw 1.23 | Sunderland 16
+- **Result By Minute 00:00 - 19:59**: Liverpool FC 3 | Draw 1.55 | Sunderland 10.5
+- **Result By Minute 00:00 - 29:59**: Liverpool FC 2.3 | Draw 1.91 | Sunderland 8.75
+- **Result By Minute 00:00 - 39:59**: Liverpool FC 1.95 | Draw 2.32 | Sunderland 8
+- **Result By Minute 00:00 - 49:59**: Liverpool FC 1.72 | Draw 2.8 | Sunderland 7.8
+- **Result By Minute 00:00 - 59:59**: Liverpool FC 1.57 | Draw 3.3 | Sunderland 7.8
+- **Result By Minute 00:00 - 69:59**: Liverpool FC 1.47 | Draw 3.75 | Sunderland 7.9
+- **Result By Minute 00:00 - 79:59**: Liverpool FC 1.4 | Draw 4.3 | Sunderland 8.25
+- **Result per Minute Range (00:00 - 14:59)**: Liverpool FC 3.7 | Draw 1.39 | Sunderland 12.5
+- **Result per Minute Range (15:00 - 29:59)**: Liverpool FC 3.4 | Draw 1.45 | Sunderland 11.5
+- **Result per Minute Range (30:00 - 45:00)**: Liverpool FC 3.05 | Draw 1.53 | Sunderland 10.75
+- **Result per Minute Range (45:00 - 59:59)**: Liverpool FC 3.1 | Draw 1.53 | Sunderland 10.75
+- **Result per Minute Range (60:00 - 74:59)**: Liverpool FC 2.95 | Draw 1.57 | Sunderland 10.5
+- **Result per Minute Range (75:00 - 90:00)**: Liverpool FC 2.5 | Draw 1.78 | Sunderland 9.25
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.72 | Under 0.5 1.42
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.5 | Under 0.5 1.5
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.27 | Under 0.5 1.6
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.3 | Under 0.5 1.57
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.15 | Under 0.5 1.65
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.75 | 10:00 - 19:59 4.65 | 20:00 - 29:59 5.8 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9 | 50:00 - 59:59 12.5 | 60:00 - 69:59 17 | 70:00 - 79:59 24 | 80:00 - 90+ 25 | No Score 11.75
+- **Time of Next Goal Liverpool FC (Goal 1)**: 00:00 - 09:59 4.45 | 10:00 - 19:59 5.4 | 20:00 - 29:59 6.4 | 30:00 - 39:59 7.7 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 14 | 70:00 - 79:59 18 | 80:00 - 90+ 17.5 | No Score 7
+- **Time of Next Goal Sunderland (Goal 1)**: 00:00 - 09:59 9 | 10:00 - 19:59 12.5 | 20:00 - 29:59 13 | 30:00 - 39:59 13 | 40:00 - 49:59 12.5 | 50:00 - 59:59 13.5 | 60:00 - 69:59 14.5 | 70:00 - 79:59 15.5 | 80:00 - 90+ 12 | No Score 2.05
+- **Exact Total Goals**: 0 11.75 | 1 6.5 | 2 4.2 | 3 4 | 4 4.85 | 5 7.3 | 6 13 | 7+ 7+ 11.75
+- **Win Rest of Match [0 - 0]**: Liverpool FC 1.33 | Draw 5.2 | Sunderland 9.25
+- **Corners Odd/Even**: Odd 1.87 | Even 1.87
+- **Second-Half Draw No Bet**: Liverpool FC 1.17 | Sunderland 4.7
+- **Over 1.5 Goals Scored in Both Halves**: Yes 3.8 | No 1.24
+- **Under 1.5 Goals Scored in Both Halves**: Yes 3.15 | No 1.33
+- **First Half Offsides Over/Under**: Over 1.5 1.75 | Under 1.5 2.02
+- **Next Set Piece after min (01:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.4 | Corner Kick 5.6
+- **Next Set Piece after min (02:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.4 | Corner Kick 5.5
+- **Next Set Piece after min (03:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.4 | Corner Kick 5.5
+- **What will happen at (00:00 - 00:59)**: Corner Kick 6.4 | Offside 12 | Booking 28 | Goal 24
+- **What will happen at (01:00 - 01:59)**: Corner Kick 6.5 | Offside 12 | Booking 28 | Goal 19.5
+- **What will happen at (02:00 - 02:59)**: Corner Kick 6.6 | Offside 12 | Booking 28 | Goal 16
+- **What will happen at (00:00 - 04:59)**: Corner Kick 2.12 | Offside 3.85 | Booking 9.25 | Goal 5.8
+- **What will happen at (05:00 - 09:59)**: Corner Kick 1.95 | Offside 3.95 | Booking 7.2 | Goal 5.1
+- **What will happen at (10:00 - 14:59)**: Corner Kick 1.98 | Offside 3.95 | Booking 5.5 | Goal 5
 
 ### Chelsea FC - Liverpool FC · 05/12 09:30
 - **Match Result**: 1 3.05 | X 3.85 | 2 2.15
-
-### Manchester United - Coventry City · 05/12 12:00
-- **Match Result**: 1 1.5 | X 4.65 | 2 6
-
-### Leeds United - Ipswich Town · 05/12 12:00
-- **Match Result**: 1 1.55 | X 4.35 | 2 5.6
-
-### Aston Villa - Crystal Palace FC · 05/12 12:00
-- **Match Result**: 1 1.67 | X 4.15 | 2 4.8
-
-### AFC Bournemouth - Hull City · 05/12 12:00
-- **Match Result**: 1 1.47 | X 4.6 | 2 6.7
-
-### Nottingham Forest - Brighton & Hove Albion · 05/12 14:30
-- **Match Result**: 1 2.85 | X 3.55 | 2 2.4
-
-### Brentford FC - Manchester City · 05/12 17:00
-- **Match Result**: 1 3.5 | X 3.85 | 2 1.98
-
-### Newcastle United - Sunderland · 06/12 11:00
-- **Match Result**: 1 1.95 | X 3.65 | 2 3.8
-
-### Everton FC - Fulham · 06/12 11:00
-- **Match Result**: 1 2.37 | X 3.4 | 2 3
-
-### Tottenham Hotspur - Arsenal FC · 06/12 13:30
-- **Match Result**: 1 3.55 | X 3.65 | 2 2.02
-
-### Fulham - Brentford FC · 12/12 12:00
-- **Match Result**: 1 2.95 | X 3.65 | 2 2.3
+- **Over/Under Total Goals**: Over 0.5 1.03 | Under 0.5 12.5 | Over 1.5 1.16 | Under 1.5 5.2 | Over 2.5 1.5 | Under 2.5 2.6 | Over 3.5 2.22 | Under 3.5 1.67 | Over 4.5 3.7 | Under 4.5 1.28 | Over 5.5 6.4 | Under 5.5 1.12 | Over 6.5 10.75 | Under 6.5 1.04 | Over 7.5 15.5 | Under 7.5 1.015
+- **Double Chance**: Chelsea FC or Draw 1.72 | Chelsea FC or Liverpool FC 1.26 | Liverpool FC or Draw 1.4
+- **Both Teams to Score**: Yes 1.44 | No 2.65
+- **First-Half Result**: Chelsea FC 3.4 | Draw 2.37 | Liverpool FC 2.65
+- **Over/Under First Half Goals**: Over 0.5 1.29 | Under 0.5 3.5 | Over 1.5 2.25 | Under 1.5 1.62 | Over 2.5 4.7 | Under 2.5 1.18 | Over 3.5 9.5 | Under 3.5 1.05 | Over 4.5 14.5 | Under 4.5 1.01
+- **Chelsea FC - Over/Under Total Goals**: Over 0.5 1.24 | Under 0.5 3.8 | Over 1.5 2.07 | Under 1.5 1.7 | Over 2.5 4.25 | Under 2.5 1.2 | Over 3.5 8.5 | Under 3.5 1.05 | Over 4.5 12.5 | Under 4.5 1.01
+- **Liverpool FC - Over/Under Total Goals**: Over 0.5 1.16 | Under 0.5 4.9 | Over 1.5 1.72 | Under 1.5 2.05 | Over 2.5 3.2 | Under 2.5 1.32 | Over 3.5 6.3 | Under 3.5 1.1 | Over 4.5 10.5 | Under 4.5 1.025 | Over 5.5 14 | Under 5.5 1.006
+- **Both Teams to Score or Over 2.5**: Yes 1.29 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 3.35
+- **Draw No Bet**: Chelsea FC 2.25 | Liverpool FC 1.6
+- **Handicap Match Result**: Chelsea FC -2 0 13 | Draw -2 0 8 | Liverpool FC +2 0 1.14 | Chelsea FC -1 0 6 | Draw -1 0 5 | Liverpool FC +1 0 1.4 | Chelsea FC +1 0 1.72 | Draw +1 0 4.2 | Liverpool FC -1 0 3.8 | Chelsea FC +2 0 1.27 | Draw +2 0 6.1 | Liverpool FC -2 0 7.7 | Chelsea FC +3 0 1.09 | Draw +3 0 9.75 | Liverpool FC -3 0 16
+- **Halftime/Full Time**: Chelsea FC / Chelsea FC 5 | Chelsea FC / Draw 13.5 | Chelsea FC / Liverpool FC 22 | Draw / Chelsea FC 7.3 | Draw / Draw 6.4 | Draw / Liverpool FC 5.6 | Liverpool FC / Chelsea FC 28 | Liverpool FC / Draw 13.5 | Liverpool FC / Liverpool FC 3.4
+- **Correct Score**: 1 - 0 14 | 2 - 0 22 | 2 - 1 11.5 | 3 - 0 45 | 3 - 1 23 | 3 - 2 24 | 4 - 0 110 | 4 - 1 60 | 4 - 2 60 | 4 - 3 90 | 5 - 0 350 | 5 - 1 200 | 5 - 2 200 | 5 - 3 300 | 5 - 4 600 | 6 - 1 700 | 6 - 2 800 | 6 - 3 1250 | 0 - 0 12.5 | 1 - 1 8.25 | 2 - 2 11.75 | 3 - 3 35 | 4 - 4 200 | 0 - 1 11.25 | 0 - 2 14.5 | 1 - 2 9.5 | 0 - 3 24 | 1 - 3 15.5 | 2 - 3 19.5 | 0 - 4 50 | 1 - 4 35 | 2 - 4 45 | 3 - 4 80 | 0 - 5 150 | 1 - 5 90 | 2 - 5 110 | 3 - 5 200 | 4 - 5 500 | 0 - 6 450 | 1 - 6 300 | 2 - 6 350 | 3 - 6 700 | 1 - 7 1000
+- **Next Team to Score (Goal 1)**: Chelsea FC 2.12 | No Score 12.5 | Liverpool FC 1.78
+- **Over/Under First Half Goals Chelsea FC**: Over 0.5 1.95 | Under 0.5 1.78 | Over 1.5 5.4 | Under 1.5 1.13 | Over 2.5 11.5 | Under 2.5 1.02
+- **Over/Under First Half Goals Liverpool FC**: Over 0.5 1.72 | Under 0.5 2.05 | Over 1.5 4.4 | Under 1.5 1.19 | Over 2.5 10 | Under 2.5 1.03
+- **Over/Under Second Half Goals**: Over 0.5 1.15 | Under 0.5 5.3 | Over 1.5 1.67 | Under 1.5 2.15 | Over 2.5 3 | Under 2.5 1.38
+- **Goals**: 0-2 2.6 | 0-3 1.67 | 0-4 1.28 | 1-2 2.52 | 1-3 1.65 | 1-4 1.3 | 1-5 1.15 | 2-4 1.5 | 2-5 1.3 | 2-6 1.21 | 3-4 2.1 | 3-5 1.7 | 3-6 1.53 | 5-6 3.9
+- **Goals (extra)**: 0-1 5.2 | 2-3 2.18 | 4-6 2.42 | 7+ 7+ 10.75
+- **Method of Goal Score (Goal 1)**: Shot 1.42 | Header 5.5 | Penalty 6.7 | Own Goal 29 | Free Kick 14.5 | No Score 12.5
+- **Total Goals Odd/Even**: Odd 1.91 | Even 1.87
+- **First Team to Score 2 Goals**: Chelsea FC 2 2.85 | Neither 2 3.35 | Liverpool FC 2 2.18 | Chelsea FC 3 5.2 | Neither 3 1.57 | Liverpool FC 3 3.5
+- **Chelsea FC Goals**: 0 0 3.8 | 0 0 4.9 | 1 0 2.67 | 1 0 3 | 2 0 3.45 | 2 0 3.25 | 3 0 6.6 | 3 0 5.2 | 4+ 4+ 8.5 | 4+ 4+ 6.3
+- **Woodwork Hit**: Over 0.5 1.8 | Under 0.5 1.95 | Over 1.5 3.65 | Under 1.5 1.18
+- **Halftime Double Chance**: Chelsea FC or Draw 1.47 | Chelsea FC or Liverpool FC 1.53 | Liverpool FC or Draw 1.31
+- **Handicap First Half**: Chelsea FC -1 0 11 | Draw -1 0 4.35 | Liverpool FC +1 0 1.31 | Chelsea FC +1 0 1.47 | Draw +1 0 3.7 | Liverpool FC -1 0 7.6 | Chelsea FC +2 0 1.1 | Draw +2 0 8 | Liverpool FC -2 0 22
+- **Win Either Half**: Chelsea FC 1.85 | Liverpool FC 1.53
+- **Half- or Full-Time Result**: Chelsea FC 2.18 | Draw 1.78 | Liverpool FC 1.72
+- **Halftime/Full Time - Double Chance**: Chelsea FC or Draw / Chelsea FC or Draw 2.02 | Chelsea FC or Draw / Chelsea FC or Liverpool FC 2.02 | Chelsea FC or Draw / Liverpool FC or Draw 2.52 | Chelsea FC or Liverpool FC / Chelsea FC or Draw 3 | Chelsea FC or Liverpool FC / Chelsea FC or Liverpool FC 1.93 | Chelsea FC or Liverpool FC / Liverpool FC or Draw 2.3 | Liverpool FC or Draw / Chelsea FC or Draw 2.85 | Liverpool FC or Draw / Chelsea FC or Liverpool FC 1.75 | Liverpool FC or Draw / Liverpool FC or Draw 1.6
+- **Next Team to Score First Half (Goal 1)**: Chelsea FC 2.7 | No Score 3.5 | Liverpool FC 2.27
+- **Both Teams to Score in First Half**: Yes 3.25 | No 1.31
+- **Correct Score in the First Half**: 1 - 0 5.4 | 2 - 0 15 | 2 - 1 18 | 3 - 0 60 | 3 - 1 75 | 3 - 2 150 | 4 - 0 300 | 4 - 1 400 | 0 - 0 3.5 | 1 - 1 6.3 | 2 - 2 40 | 3 - 3 500 | 0 - 1 4.45 | 0 - 2 10.5 | 1 - 2 15 | 0 - 3 37 | 1 - 3 50 | 2 - 3 150 | 0 - 4 150 | 1 - 4 250
+- **Halftime Draw No Bet**: Chelsea FC 2.1 | Liverpool FC 1.65
+- **Goal Scored in both Halves**: Yes 1.5 | No 2.5
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 8 | Yes and No 5.2 | No and Yes 3.15 | No and No 2.05
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.87 | Tie 3.7
+- **Chelsea FC to Win Both Halves**: Yes 7 | No 1.06
+- **Liverpool FC to Win Both Halves**: Yes 5.1 | No 1.12
+- **Second-Half Result**: Chelsea FC 3.1 | Draw 2.82 | Liverpool FC 2.37
+- **Second-Half Double Chance**: Chelsea FC or Draw 1.53 | Chelsea FC or Liverpool FC 1.4 | Liverpool FC or Draw 1.34
+- **Both Teams to Score in Second Half**: Yes 2.37 | No 1.55
+- **First Half Chelsea FC Exact Total Goals**: 0 1.78 | 1 2.52 | 2+ 2+ 5.4
+- **First Half Liverpool FC Exact Total Goals**: 0 2.05 | 1 2.4 | 2+ 2+ 4.4
+- **Second Half - Over/Under Total Goals Chelsea FC**: Over 0.5 1.62 | Under 0.5 2.2 | Over 1.5 3.85 | Under 1.5 1.23 | Over 2.5 9 | Under 2.5 1.04 | Over 3.5 13.5 | Under 3.5 1.007
+- **Second Half - Over/Under Total Goals Liverpool FC**: Over 0.5 1.47 | Under 0.5 2.57 | Over 1.5 3.1 | Under 1.5 1.34 | Over 2.5 7.1 | Under 2.5 1.08 | Over 3.5 12 | Under 3.5 1.015
+- **First Half Total Goals**: 0 3.5 | 1 2.67 | 2 3.55 | 3 7.1 | 4+ 4+ 9.5
+- **Total Goals Range First Half**: 0-1 1.62 | 0-2 1.18 | 1-2 1.55 | 2-3 2.3
+- **Halftime/Full Time and Over/Under Goals**: Chelsea FC / Chelsea FC and Over 1.5 5.8 | Chelsea FC / Chelsea FC and Under 1.5 32 | Chelsea FC / Draw and Over 1.5 14 | Draw / Chelsea FC and Over 1.5 10.25 | Draw / Chelsea FC and Under 1.5 24 | Draw / Draw and Over 1.5 9 | Draw / Draw and Under 1.5 12.5 | Draw / Liverpool FC and Over 1.5 7.5 | Draw / Liverpool FC and Under 1.5 19.5 | Liverpool FC / Draw and Over 1.5 14 | Liverpool FC / Liverpool FC and Over 1.5 3.8 | Liverpool FC / Liverpool FC and Under 1.5 26
+- **Halftime/Full Time and Over/Under Goals**: Chelsea FC / Chelsea FC and Over 2.5 6.9 | Chelsea FC / Chelsea FC and Under 2.5 17.5 | Chelsea FC / Draw and Over 2.5 25 | Chelsea FC / Draw and Under 2.5 32 | Draw / Chelsea FC and Over 2.5 12 | Draw / Chelsea FC and Under 2.5 18.5 | Draw / Draw and Over 2.5 21 | Draw / Draw and Under 2.5 9 | Draw / Liverpool FC and Over 2.5 9 | Draw / Liverpool FC and Under 2.5 14 | Liverpool FC / Draw and Over 2.5 25 | Liverpool FC / Draw and Under 2.5 30 | Liverpool FC / Liverpool FC and Over 2.5 4.5 | Liverpool FC / Liverpool FC and Under 2.5 12.5
+- **Halftime/Full Time and Over/Under Goals**: Chelsea FC / Chelsea FC and Over 3.5 10.75 | Chelsea FC / Chelsea FC and Under 3.5 9 | Chelsea FC / Draw and Over 3.5 25 | Chelsea FC / Draw and Under 3.5 30 | Draw / Chelsea FC and Over 3.5 23 | Draw / Chelsea FC and Under 3.5 10.75 | Draw / Draw and Over 3.5 22 | Draw / Draw and Under 3.5 9.25 | Draw / Liverpool FC and Over 3.5 16.5 | Draw / Liverpool FC and Under 3.5 8.5 | Liverpool FC / Draw and Over 3.5 25 | Liverpool FC / Draw and Under 3.5 30 | Liverpool FC / Liverpool FC and Over 3.5 6.8 | Liverpool FC / Liverpool FC and Under 3.5 6.5
+- **Match Result with Over/Under (1.5)**: Chelsea FC and Over 1.5 3.35 | Chelsea FC and Under 1.5 14 | Liverpool FC and Over 1.5 2.37 | Liverpool FC and Under 1.5 11.25 | Draw and Over 1.5 4.1 | Draw and Under 1.5 12.5
+- **Match Result with Over/Under (2.5)**: Chelsea FC and Over 2.5 3.95 | Chelsea FC and Under 2.5 8.75 | Liverpool FC and Over 2.5 2.77 | Liverpool FC and Under 2.5 6.6 | Draw and Over 2.5 8 | Draw and Under 2.5 5.7
+- **Match Result with Over/Under (3.5)**: Chelsea FC and Over 3.5 6.5 | Chelsea FC and Under 3.5 4.7 | Liverpool FC and Over 3.5 4.35 | Liverpool FC and Under 3.5 3.5 | Draw and Over 3.5 8 | Draw and Under 3.5 5.7
+- **Match Result with Over/Under (4.5)**: Chelsea FC and Over 4.5 9.25 | Chelsea FC and Under 4.5 3.85 | Liverpool FC and Over 4.5 6.3 | Liverpool FC and Under 4.5 2.8 | Draw and Over 4.5 26 | Draw and Under 4.5 3.95
+- **Match Result with Over/Under (5.5)**: Chelsea FC and Over 5.5 19.5 | Chelsea FC and Under 5.5 3.15 | Liverpool FC and Over 5.5 12.5 | Liverpool FC and Under 5.5 2.3 | Draw and Over 5.5 25 | Draw and Under 5.5 3.95
+- **Double Chance with Over/Under (1.5)**: Chelsea FC or Liverpool FC and Over 1.5 1.5 | Chelsea FC or Liverpool FC and Under 1.5 6.9 | Chelsea FC or Draw and Over 1.5 2.02 | Chelsea FC or Draw and Under 1.5 8.75 | Liverpool FC or Draw and Over 1.5 1.62 | Liverpool FC or Draw and Under 1.5 7.7
+- **Double Chance with Over/Under (2.5)**: Chelsea FC or Liverpool FC and Over 2.5 1.75 | Chelsea FC or Liverpool FC and Under 2.5 4.2 | Chelsea FC or Draw and Over 2.5 2.87 | Chelsea FC or Draw and Under 2.5 3.8 | Liverpool FC or Draw and Over 2.5 2.2 | Liverpool FC or Draw and Under 2.5 3.35
+- **Double Chance with Over/Under (3.5)**: Chelsea FC or Liverpool FC and Over 3.5 2.82 | Chelsea FC or Liverpool FC and Under 3.5 2.18 | Chelsea FC or Draw and Over 3.5 3.95 | Chelsea FC or Draw and Under 3.5 2.82 | Liverpool FC or Draw and Over 3.5 3.05 | Liverpool FC or Draw and Under 3.5 2.37
+- **Double Chance with Over/Under (4.5)**: Chelsea FC or Liverpool FC and Over 4.5 4.1 | Chelsea FC or Liverpool FC and Under 4.5 1.75 | Chelsea FC or Draw and Over 4.5 7.4 | Chelsea FC or Draw and Under 4.5 2.12 | Liverpool FC or Draw and Over 4.5 5.5 | Liverpool FC or Draw and Under 4.5 1.78
+- **Double Chance with Over/Under (5.5)**: Chelsea FC or Liverpool FC and Over 5.5 8.5 | Chelsea FC or Liverpool FC and Under 5.5 1.44 | Chelsea FC or Draw and Over 5.5 12 | Chelsea FC or Draw and Under 5.5 1.9 | Liverpool FC or Draw and Over 5.5 9.25 | Liverpool FC or Draw and Under 5.5 1.57
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.67 | No and Over 2.5 9.25 | Yes and Under 2.5 8.25 | No and Under 2.5 3.4
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.32 | No and Over 3.5 22 | Yes and Under 3.5 3.25 | No and Under 3.5 2.9
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 3.7 | No and Over 4.5 60 | Yes and Under 4.5 2.1 | No and Under 4.5 2.72
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 6.6 | No and Over 5.5 175 | Yes and Under 5.5 1.7 | No and Under 5.5 2.62
+- **Match Result / Both Teams to Score**: Chelsea FC / Yes 4.45 | Chelsea FC / No 6.9 | Draw / Yes 4.1 | Draw / No 12.5 | Liverpool FC / Yes 3.3 | Liverpool FC / No 4.7
+- **Double Chance / Both Teams to Score**: Chelsea FC or Liverpool FC and Yes 2.05 | Chelsea FC or Liverpool FC and No 3.05 | Chelsea FC or Draw and Yes 2.35 | Chelsea FC or Draw and No 5.5 | Liverpool FC or Draw and Yes 2 | Liverpool FC or Draw and No 4.05
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 3.15 | No 1.33
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.22 | Under 27:59 minutes 1.7 | No Score 12.5
+- **Chelsea FC to Score in Both Halves**: Yes 3.15 | No 1.33
+- **Liverpool FC to Score in Both Halves**: Yes 2.55 | No 1.47
+- **Own Goal**: Yes 9 | No 1.04
+- **Winning Margin**: Chelsea FC to win by exactly 1 goal 5 | Chelsea FC to win by exactly 2 goals 8 | Chelsea FC to win by 3 or more goals 13 | Draw 3.85 | Liverpool FC to win by exactly 1 goal 4.2 | Liverpool FC to win by exactly 2 goals 6.1 | Liverpool FC to win by 3 or more goals 7.7
+- **Penalty Awarded First Half**: Yes 5.6 | No 1.12
+- **Team to Score a Penalty**: Chelsea FC 7.8 | Liverpool FC 6.3
+- **Team to Miss a Penalty**: Chelsea FC 22 | Liverpool FC 18
+- **Chelsea FC Penalty Awarded**: Yes 5.5
+- **Liverpool FC Penalty Awarded**: Yes 4.7
+- **Two Penalties Awarded**: Yes 10
+- **Both teams to win a penalty**: Yes 21
+- **Run of Play**: Chelsea FC to score first and win 3.55 | Chelsea FC to score first and draw 7.9 | Chelsea FC to score first and lose 9.75 | Liverpool FC to score first and win 2.52 | Liverpool FC to score first and draw 7.9 | Liverpool FC to score first and lose 13 | No Score 12.5
+- **Chelsea FC Wins From Behind**: Yes 7.6 | No 1.05
+- **Liverpool FC Wins From Behind**: Yes 6.6 | No 1.08
+- **Match Result or Both Teams to Score**: Chelsea FC or GG 1.21 | Chelsea FC or NG 1.62 | Draw or GG 1.31 | Draw or NG 1.6 | Liverpool FC or GG 1.14 | Liverpool FC or NG 1.47
+- **Match Result or Over/Under Total Goals 2.5**: Chelsea FC or Over 2.5 1.27 | Chelsea FC or Under 2.5 1.52 | Draw or Over 2.5 1.2 | Draw or Under 2.5 1.82 | Liverpool FC or Over 2.5 1.23 | Liverpool FC or Under 2.5 1.34
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 7.7 | (0-1) (0-2) or (0-3) 5.4 | (4-0) (5-0) or (6-0) 75 | (0-4) (0-5) or (0-6) 32 | (2-1) (3-1) or (4-1) 6.9 | (1-2) (1-3) or (1-4) 5.1 | (3-2) (4-2) (4-3) or (5-1) 13.5 | (2-3) (2-4) (3-4) or (1-5) 10.25 | Chelsea FC to win by any other score 65 | Liverpool FC to win by any other score 37 | Score Draw 4.1 | No Score 12.5
+- **Anytime Correct Score**: 1 - 0 2.12 | 2 - 0 4.8 | 2 - 1 3.75 | 3 - 0 12.5 | 3 - 1 8.75 | 3 - 2 10.25 | 4 - 0 40 | 4 - 1 25 | 4 - 2 28 | 4 - 3 45 | 5 - 0 175 | 5 - 1 100 | 5 - 2 100 | 5 - 3 150 | 5 - 4 350 | 1 - 1 2.07 | 2 - 2 4.8 | 3 - 3 17 | 4 - 4 90 | 0 - 1 1.78 | 0 - 2 3.35 | 1 - 2 3.15 | 0 - 3 7.4 | 1 - 3 6.1 | 2 - 3 8.5 | 0 - 4 18.5 | 1 - 4 14.5 | 2 - 4 19.5 | 3 - 4 37 | 0 - 5 55 | 1 - 5 40 | 2 - 5 55 | 3 - 5 120 | 4 - 5 300 | 0 - 6 200 | 1 - 6 150 | 2 - 6 250
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 12.5 | 0 - 0 / 0 - 1 19.5 | 0 - 0 / 1 - 1 21 | 0 - 0 / 1 - 0 24 | 0 - 1 / 0 - 1 26 | 0 - 1 / 0 - 2 26 | 0 - 1 / 1 - 1 28 | 0 - 1 / 1 - 2 28 | 1 - 0 / 1 - 1 28 | 1 - 0 / 1 - 0 32 | 1 - 0 / 2 - 1 35 | 1 - 1 / 1 - 1 35 | 1 - 1 / 1 - 2 35 | 0 - 0 / 0 - 2 37 | 0 - 0 / 1 - 2 40 | 1 - 0 / 2 - 0 40 | 1 - 1 / 2 - 2 40 | 0 - 0 / 2 - 1 45 | 0 - 1 / 0 - 3 45 | 1 - 1 / 2 - 1 45 | 0 - 1 / 1 - 3 50 | 0 - 0 / 2 - 0 55 | 1 - 0 / 1 - 2 55 | 1 - 0 / 2 - 2 55 | 0 - 1 / 2 - 2 60 | 0 - 2 / 0 - 3 60 | 0 - 1 / 2 - 1 65 | 0 - 2 / 0 - 2 65 | 1 - 1 / 1 - 3 65 | 0 - 2 / 1 - 2 70 | 0 - 2 / 1 - 3 70 | 1 - 1 / 2 - 3 70 | 1 - 0 / 3 - 1 75 | 0 - 0 / 2 - 2 80 | 1 - 0 / 3 - 0 80 | 1 - 1 / 3 - 2 90 | 1 - 2 / 1 - 2 90 | 1 - 2 / 1 - 3 90 | 2 - 0 / 2 - 1 90 | 0 - 0 / 0 - 3 100 | 1 - 1 / 3 - 1 100 | 1 - 2 / 2 - 2 100 | 1 - 2 / 2 - 3 100 | 2 - 0 / 2 - 0 100 | 2 - 0 / 3 - 1 100 | 2 - 1 / 2 - 2 100 | 0 - 0 / 1 - 3 110 | 0 - 1 / 2 - 3 110 | 0 - 2 / 0 - 4 110 | 2 - 0 / 3 - 0 110 | 2 - 1 / 2 - 1 110 | 0 - 1 / 0 - 4 120 | 0 - 2 / 1 - 4 120 | 1 - 0 / 3 - 2 120 | 2 - 1 / 3 - 1 120 | 2 - 1 / 3 - 2 120 | 0 - 0 / 3 - 1 150 | 0 - 1 / 1 - 4 150 | 0 - 2 / 2 - 2 150 | 0 - 2 / 2 - 3 150 | 1 - 0 / 1 - 3 150 | 1 - 0 / 2 - 3 150 | 1 - 1 / 3 - 3 150 | 2 - 0 / 2 - 2 150 | 0 - 0 / 3 - 0 175 | 0 - 1 / 3 - 2 175 | 1 - 1 / 1 - 4 175 | 1 - 2 / 1 - 4 175 | 1 - 2 / 2 - 4 175 | 2 - 0 / 3 - 2 175 | 2 - 1 / 2 - 3 175 | 0 - 0 / 2 - 3 200 | 0 - 1 / 3 - 1 200 | 0 - 3 / 0 - 3 200 | 0 - 3 / 0 - 4 200 | 1 - 1 / 2 - 4 200 | 1 - 2 / 3 - 2 200 | 1 - 2 / 3 - 3 200 | 2 - 0 / 4 - 1 200 | 2 - 1 / 3 - 3 200 | 0 - 0 / 3 - 2 250 | 0 - 2 / 2 - 4 250 | 0 - 3 / 1 - 3 250 | 0 - 3 / 1 - 4 250 | 1 - 0 / 4 - 0 250 | 1 - 0 / 4 - 1 250 | 2 - 0 / 4 - 0 250 | 2 - 1 / 4 - 2 250 | 2 - 2 / 2 - 2 250 | 2 - 2 / 2 - 3 250 | 2 - 2 / 3 - 3 250 | 0 - 1 / 2 - 4 300 | 0 - 1 / 3 - 3 300 | 0 - 2 / 0 - 5 300 | 1 - 0 / 3 - 3 300 | 1 - 1 / 4 - 1 300 | 1 - 1 / 4 - 2 300 | 1 - 3 / 1 - 3 300 | 1 - 3 / 1 - 4 300 | 2 - 1 / 4 - 1 300 | 2 - 2 / 3 - 2 300 | 0 - 0 / 0 - 4 350 | 0 - 2 / 1 - 5 350 | 1 - 2 / 3 - 4 350 | 1 - 3 / 2 - 3 350 | 1 - 3 / 2 - 4 350 | 3 - 0 / 3 - 1 350 | 0 - 0 / 1 - 4 400 | 0 - 2 / 3 - 3 400 | 0 - 3 / 0 - 5 400 | 1 - 0 / 4 - 2 400 | 1 - 1 / 3 - 4 400 | 2 - 0 / 2 - 3 400 | 2 - 0 / 3 - 3 400 | 2 - 0 / 4 - 2 400 | 3 - 0 / 3 - 0 400 | 3 - 0 / 4 - 1 400 | 3 - 1 / 3 - 2 400 | 0 - 1 / 0 - 5 450 | 0 - 2 / 3 - 2 450 | 0 - 3 / 1 - 5 450 | 1 - 2 / 1 - 5 450 | 2 - 1 / 4 - 3 450 | 2 - 2 / 2 - 4 450 | 2 - 2 / 3 - 4 450 | 3 - 0 / 4 - 0 450 | 3 - 1 / 3 - 1 450 | 0 - 1 / 1 - 5 500 | 0 - 3 / 2 - 3 500 | 0 - 3 / 2 - 4 500 | 1 - 0 / 1 - 4 500 | 1 - 1 / 4 - 3 500 | 1 - 2 / 2 - 5 500 | 2 - 1 / 2 - 4 500 | 2 - 1 / 3 - 4 500 | 3 - 1 / 4 - 2 500
+- **Asian Handicap (Current Score 0 - 0)**: Chelsea FC -0.5 3 | Liverpool FC +0.5 1.42 | Chelsea FC 0.0 2.32 | Liverpool FC 0.0 1.65 | Chelsea FC +0.5 1.75 | Liverpool FC -0.5 2.15 | Chelsea FC +1.0 1.39 | Liverpool FC -1.0 3.1
+- **Asian (Over/Under) Goals**: Over 2.5 1.52 | Under 2.5 2.62 | Over 3.0 1.78 | Under 3.0 2.1 | Over 3.5 2.25 | Under 3.5 1.67 | Over 4.0 3.15 | Under 4.0 1.39
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Chelsea FC -0.5 3.4 | Liverpool FC +0.5 1.32 | Chelsea FC 0.0 2.18 | Liverpool FC 0.0 1.7 | Chelsea FC +0.5 1.47 | Liverpool FC -0.5 2.67
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.55 | Under 1.0 2.5 | Over 1.5 2.25 | Under 1.5 1.65
+- **First Goal Before 25:00**: Goal Before Minute 25 1.85 | No Goal Before Minute 25 1.9
+- **Goal Scored After Minute 77:00**: Goal After Minute 77 1.88 | No Goal After Minute 77 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 3.65 | No Goal Before Minute 10:00 10:00 1.26 | Goal Before Minute 20:00 20:00 2.15 | No Goal Before Minute 20:00 20:00 1.65 | Goal Before Minute 30:00 30:00 1.65 | No Goal Before Minute 30:00 30:00 2.15 | Goal Before Minute 40:00 40:00 1.38 | No Goal Before Minute 40:00 40:00 2.87 | Goal Before Minute 50:00 50:00 1.23 | No Goal Before Minute 50:00 50:00 3.9 | Goal Before Minute 60:00 60:00 1.14 | No Goal Before Minute 60:00 60:00 5.1 | Goal Before Minute 70:00 70:00 1.09 | No Goal Before Minute 70:00 70:00 6.6 | Goal Before Minute 80:00 80:00 1.06 | No Goal Before Minute 80:00 80:00 8
+- **Chelsea FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.1 | No Goal Before Minute 10 10:00 1.1 | Goal Before Minute 20 20:00 3.7 | No Goal Before Minute 20 20:00 1.25 | Goal Before Minute 30 30:00 2.72 | No Goal Before Minute 30 30:00 1.42 | Goal Before Minute 40 40:00 2.2 | No Goal Before Minute 40 40:00 1.62 | Goal Before Minute 50 50:00 1.83 | No Goal Before Minute 50 50:00 1.91 | Goal Before Minute 60 60:00 1.6 | No Goal Before Minute 60 60:00 2.25 | Goal Before Minute 70 70:00 1.45 | No Goal Before Minute 70 70:00 2.6 | Goal Before Minute 80 80:00 1.35 | No Goal Before Minute 80 80:00 3.05
+- **Liverpool FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.4 | No Goal Before Minute 10 10:00 1.13 | Goal Before Minute 20 20:00 3.25 | No Goal Before Minute 20 20:00 1.31 | Goal Before Minute 30 30:00 2.37 | No Goal Before Minute 30 30:00 1.55 | Goal Before Minute 40 40:00 1.93 | No Goal Before Minute 40 40:00 1.82 | Goal Before Minute 50 50:00 1.62 | No Goal Before Minute 50 50:00 2.2 | Goal Before Minute 60 60:00 1.44 | No Goal Before Minute 60 60:00 2.65 | Goal Before Minute 70 70:00 1.32 | No Goal Before Minute 70 70:00 3.2 | Goal Before Minute 80 80:00 1.24 | No Goal Before Minute 80 80:00 3.85
+- **Result By Minute 00:00 - 09:59**: Chelsea FC 8.5 | Draw 1.24 | Liverpool FC 7
+- **Result By Minute 00:00 - 19:59**: Chelsea FC 5.3 | Draw 1.55 | Liverpool FC 4.3
+- **Result By Minute 00:00 - 29:59**: Chelsea FC 4.2 | Draw 1.87 | Liverpool FC 3.35
+- **Result By Minute 00:00 - 39:59**: Chelsea FC 3.7 | Draw 2.2 | Liverpool FC 2.9
+- **Result By Minute 00:00 - 49:59**: Chelsea FC 3.4 | Draw 2.55 | Liverpool FC 2.6
+- **Result By Minute 00:00 - 59:59**: Chelsea FC 3.25 | Draw 2.85 | Liverpool FC 2.42
+- **Result By Minute 00:00 - 69:59**: Chelsea FC 3.15 | Draw 3.15 | Liverpool FC 2.32
+- **Result By Minute 00:00 - 79:59**: Chelsea FC 3.05 | Draw 3.4 | Liverpool FC 2.22
+- **Result per Minute Range (00:00 - 14:59)**: Chelsea FC 6.3 | Draw 1.4 | Liverpool FC 5.1
+- **Result per Minute Range (15:00 - 29:59)**: Chelsea FC 5.8 | Draw 1.45 | Liverpool FC 4.75
+- **Result per Minute Range (30:00 - 45:00)**: Chelsea FC 5.3 | Draw 1.53 | Liverpool FC 4.35
+- **Result per Minute Range (45:00 - 59:59)**: Chelsea FC 5.4 | Draw 1.53 | Liverpool FC 4.35
+- **Result per Minute Range (60:00 - 74:59)**: Chelsea FC 5.1 | Draw 1.57 | Liverpool FC 4.15
+- **Result per Minute Range (75:00 - 90:00)**: Chelsea FC 4.45 | Draw 1.75 | Liverpool FC 3.6
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.67 | Under 0.5 1.44
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.45 | Under 0.5 1.5
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.22 | Under 0.5 1.62
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.22 | Under 0.5 1.62
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.12 | Under 0.5 1.67
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.65 | 10:00 - 19:59 4.55 | 20:00 - 29:59 5.8 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9 | 50:00 - 59:59 13 | 60:00 - 69:59 17.5 | 70:00 - 79:59 25 | 80:00 - 90+ 27 | No Score 12.5
+- **Time of Next Goal Chelsea FC (Goal 1)**: 00:00 - 09:59 6.1 | 10:00 - 19:59 7.6 | 20:00 - 29:59 8.25 | 30:00 - 39:59 9 | 40:00 - 49:59 9.25 | 50:00 - 59:59 11 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12.5 | No Score 3.8
+- **Time of Next Goal Liverpool FC (Goal 1)**: 00:00 - 09:59 5.4 | 10:00 - 19:59 6.6 | 20:00 - 29:59 7.4 | 30:00 - 39:59 8.25 | 40:00 - 49:59 8.75 | 50:00 - 59:59 10.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15.5 | 80:00 - 90+ 14 | No Score 4.9
+- **Exact Total Goals**: 0 12.5 | 1 7 | 2 4.35 | 3 4.05 | 4 4.7 | 5 6.9 | 6 11.75 | 7+ 7+ 10.75
+- **Win Rest of Match [0 - 0]**: Chelsea FC 3.05 | Draw 3.85 | Liverpool FC 2.15
+- **Second-Half Draw No Bet**: Chelsea FC 2.15 | Liverpool FC 1.65
+- **Over 1.5 Goals Scored in Both Halves**: Yes 3.55 | No 1.27
+- **Under 1.5 Goals Scored in Both Halves**: Yes 3.35 | No 1.29
 
 ### Liverpool FC - Leeds United · 12/12 12:00
 - **Match Result**: 1 1.83 | X 3.85 | 2 4.1
+- **Over/Under Total Goals**: Over 0.5 1.04 | Under 0.5 11.25 | Over 1.5 1.21 | Under 1.5 4.5 | Over 2.5 1.62 | Under 2.5 2.3 | Over 3.5 2.52 | Under 3.5 1.53 | Over 4.5 4.35 | Under 4.5 1.22 | Over 5.5 7.7 | Under 5.5 1.09 | Over 6.5 12.5 | Under 6.5 1.03
+- **Double Chance**: Liverpool FC or Draw 1.26 | Liverpool FC or Leeds United 1.25 | Leeds United or Draw 2.02
+- **Both Teams to Score**: Yes 1.57 | No 2.3
+- **First-Half Result**: Liverpool FC 2.37 | Draw 2.3 | Leeds United 4.3
+- **Over/Under First Half Goals**: Over 0.5 1.34 | Under 0.5 3.2 | Over 1.5 2.42 | Under 1.5 1.55 | Over 2.5 5.3 | Under 2.5 1.15 | Over 3.5 10.5 | Under 3.5 1.04 | Over 4.5 15 | Under 4.5 1.007
+- **Liverpool FC - Over/Under Total Goals**: Over 0.5 1.15 | Under 0.5 5.1 | Over 1.5 1.67 | Under 1.5 2.12 | Over 2.5 3 | Under 2.5 1.36 | Over 3.5 5.9 | Under 3.5 1.11 | Over 4.5 10 | Under 4.5 1.03 | Over 5.5 13.5 | Under 5.5 1.007
+- **Leeds United - Over/Under Total Goals**: Over 0.5 1.37 | Under 0.5 2.95 | Over 1.5 2.67 | Under 1.5 1.44 | Over 2.5 6 | Under 2.5 1.11 | Over 3.5 11 | Under 3.5 1.02
+- **Both Teams to Score or Over 2.5**: Yes 1.37 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.95
+- **Draw No Bet**: Liverpool FC 1.37 | Leeds United 2.92
+- **Handicap Match Result**: Liverpool FC -3 0 13 | Draw -3 0 8.25 | Leeds United +3 0 1.13 | Liverpool FC -2 0 6.1 | Draw -2 0 5.2 | Leeds United +2 0 1.38 | Liverpool FC -1 0 3.1 | Draw -1 0 3.85 | Leeds United +1 0 2.02 | Liverpool FC +1 0 1.26 | Draw +1 0 5.7 | Leeds United -1 0 9 | Liverpool FC +2 0 1.08 | Draw +2 0 10 | Leeds United -2 0 20
+- **Halftime/Full Time**: Liverpool FC / Liverpool FC 2.82 | Liverpool FC / Draw 14 | Liverpool FC / Leeds United 37 | Draw / Liverpool FC 4.75 | Draw / Draw 6 | Draw / Leeds United 9 | Leeds United / Liverpool FC 22 | Leeds United / Draw 15 | Leeds United / Leeds United 6.9
+- **Correct Score**: 1 - 0 8.75 | 2 - 0 10.75 | 2 - 1 8.75 | 3 - 0 17 | 3 - 1 13.5 | 3 - 2 21 | 4 - 0 35 | 4 - 1 28 | 4 - 2 45 | 4 - 3 100 | 5 - 0 90 | 5 - 1 75 | 5 - 2 110 | 5 - 3 250 | 5 - 4 800 | 6 - 0 300 | 6 - 1 200 | 6 - 2 350 | 6 - 3 800 | 7 - 0 1000 | 7 - 1 800 | 7 - 2 1250 | 0 - 0 11.25 | 1 - 1 7.9 | 2 - 2 13.5 | 3 - 3 50 | 4 - 4 300 | 0 - 1 13.5 | 0 - 2 27 | 1 - 2 14 | 0 - 3 70 | 1 - 3 35 | 2 - 3 35 | 0 - 4 250 | 1 - 4 120 | 2 - 4 120 | 3 - 4 175 | 0 - 5 900 | 1 - 5 500 | 2 - 5 500 | 3 - 5 700
+- **Next Team to Score (Goal 1)**: Liverpool FC 1.6 | No Score 11.25 | Leeds United 2.5
+- **Over/Under First Half Goals Liverpool FC**: Over 0.5 1.7 | Under 0.5 2.07 | Over 1.5 4.15 | Under 1.5 1.2 | Over 2.5 9.5 | Under 2.5 1.04 | Over 3.5 14 | Under 3.5 1.005
+- **Over/Under First Half Goals Leeds United**: Over 0.5 2.3 | Under 0.5 1.57 | Over 1.5 7 | Under 1.5 1.08 | Over 2.5 13 | Under 2.5 1.008
+- **Over/Under Second Half Goals**: Over 0.5 1.18 | Under 0.5 4.75 | Over 1.5 1.8 | Under 1.5 1.98 | Over 2.5 3.35 | Under 2.5 1.31
+- **Goals**: 0-2 2.3 | 0-3 1.53 | 0-4 1.22 | 1-2 2.3 | 1-3 1.55 | 1-4 1.26 | 1-5 1.13 | 2-4 1.5 | 2-5 1.31 | 2-6 1.23 | 3-4 2.12 | 3-5 1.75 | 3-6 1.62 | 5-6 4.4
+- **Goals (extra)**: 0-1 4.5 | 2-3 2.07 | 4-6 2.67 | 7+ 7+ 12.5
+- **Method of Goal Score (Goal 1)**: Shot 1.44 | Header 5.6 | Penalty 6.8 | Own Goal 29 | Free Kick 14.5 | No Score 11.25
+- **Total Goals Odd/Even**: Odd 1.91 | Even 1.87
+- **First Team to Score 2 Goals**: Liverpool FC 2 1.95 | Neither 2 2.95 | Leeds United 2 3.9 | Liverpool FC 3 3.15 | Neither 3 1.5 | Leeds United 3 8.25
+- **Liverpool FC Goals**: 0 0 5.1 | 0 0 2.95 | 1 0 3.1 | 1 0 2.45 | 2 0 3.25 | 2 0 3.9 | 3 0 5 | 3 0 9.25 | 4+ 4+ 5.9 | 4+ 4+ 11
+- **Halftime Double Chance**: Liverpool FC or Draw 1.22 | Liverpool FC or Leeds United 1.57 | Leeds United or Draw 1.57
+- **Handicap First Half**: Liverpool FC -2 0 19.5 | Draw -2 0 7.2 | Leeds United +2 0 1.12 | Liverpool FC -1 0 6.6 | Draw -1 0 3.4 | Leeds United +1 0 1.57 | Liverpool FC +1 0 1.22 | Draw +1 0 5 | Leeds United -1 0 16
+- **Win Either Half**: Liverpool FC 1.4 | Leeds United 2.22
+- **Half- or Full-Time Result**: Liverpool FC 1.53 | Draw 1.78 | Leeds United 2.72
+- **Halftime/Full Time - Double Chance**: Liverpool FC or Draw / Liverpool FC or Draw 1.42 | Liverpool FC or Draw / Liverpool FC or Leeds United 1.6 | Liverpool FC or Draw / Leeds United or Draw 3.1 | Liverpool FC or Leeds United / Liverpool FC or Draw 2.07 | Liverpool FC or Leeds United / Liverpool FC or Leeds United 1.93 | Liverpool FC or Leeds United / Leeds United or Draw 3.7 | Leeds United or Draw / Liverpool FC or Draw 2.35 | Leeds United or Draw / Liverpool FC or Leeds United 2.25 | Leeds United or Draw / Leeds United or Draw 2.37
+- **Next Team to Score First Half (Goal 1)**: Liverpool FC 2.07 | No Score 3.2 | Leeds United 3.3
+- **Both Teams to Score in First Half**: Yes 3.65 | No 1.26
+- **Correct Score in the First Half**: 1 - 0 3.9 | 2 - 0 8.75 | 2 - 1 15.5 | 3 - 0 29 | 3 - 1 50 | 3 - 2 150 | 4 - 0 120 | 4 - 1 200 | 0 - 0 3.2 | 1 - 1 6.7 | 2 - 2 50 | 0 - 1 6 | 0 - 2 21 | 1 - 2 24 | 0 - 3 110 | 1 - 3 120 | 2 - 3 250
+- **Halftime Draw No Bet**: Liverpool FC 1.45 | Leeds United 2.57
+- **Goal Scored in both Halves**: Yes 1.57 | No 2.3
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 10.25 | Yes and No 5.5 | No and Yes 3.4 | No and No 1.83
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.9 | Tie 3.55
+- **Liverpool FC to Win Both Halves**: Yes 4.35 | No 1.16
+- **Leeds United to Win Both Halves**: Yes 8.5 | No 1.03
+- **Second-Half Result**: Liverpool FC 2.1 | Draw 2.75 | Leeds United 3.85
+- **Second-Half Double Chance**: Liverpool FC or Draw 1.25 | Liverpool FC or Leeds United 1.42 | Leeds United or Draw 1.65
+- **Both Teams to Score in Second Half**: Yes 2.65 | No 1.44
+- **First Half Liverpool FC Exact Total Goals**: 0 2.07 | 1 2.4 | 2+ 2+ 4.15
+- **First Half Leeds United Exact Total Goals**: 0 1.57 | 1 2.7 | 2+ 2+ 7
+- **Second Half - Over/Under Total Goals Liverpool FC**: Over 0.5 1.44 | Under 0.5 2.65 | Over 1.5 2.95 | Under 1.5 1.36 | Over 2.5 6.8 | Under 2.5 1.08 | Over 3.5 11.75 | Under 3.5 1.015
+- **Second Half - Over/Under Total Goals Leeds United**: Over 0.5 1.87 | Under 0.5 1.87 | Over 1.5 5 | Under 1.5 1.15 | Over 2.5 11 | Under 2.5 1.02
+- **First Half Total Goals**: 0 3.2 | 1 2.6 | 2 3.75 | 3 7.9 | 4+ 4+ 10.5
+- **Total Goals Range First Half**: 0-1 1.55 | 0-2 1.15 | 1-2 1.55 | 2-3 2.42
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 1.5 3.2 | Liverpool FC / Liverpool FC and Under 1.5 21 | Liverpool FC / Draw and Over 1.5 15 | Draw / Liverpool FC and Over 1.5 6.7 | Draw / Liverpool FC and Under 1.5 15 | Draw / Draw and Over 1.5 9.5 | Draw / Draw and Under 1.5 11.25 | Draw / Leeds United and Over 1.5 14 | Draw / Leeds United and Under 1.5 23 | Leeds United / Draw and Over 1.5 15.5 | Leeds United / Leeds United and Over 1.5 8.5 | Leeds United / Leeds United and Under 1.5 32
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 2.5 3.85 | Liverpool FC / Liverpool FC and Under 2.5 9.5 | Liverpool FC / Draw and Over 2.5 29 | Liverpool FC / Draw and Under 2.5 28 | Draw / Liverpool FC and Over 2.5 8.25 | Draw / Liverpool FC and Under 2.5 10.75 | Draw / Draw and Over 2.5 26 | Draw / Draw and Under 2.5 8 | Draw / Leeds United and Over 2.5 17 | Draw / Leeds United and Under 2.5 19.5 | Leeds United / Draw and Over 2.5 30 | Leeds United / Draw and Under 2.5 30 | Leeds United / Leeds United and Over 2.5 10.5 | Leeds United / Leeds United and Under 2.5 19
+- **Halftime/Full Time and Over/Under Goals**: Liverpool FC / Liverpool FC and Over 3.5 5.9 | Liverpool FC / Liverpool FC and Under 3.5 5.1 | Liverpool FC / Draw and Over 3.5 29 | Liverpool FC / Draw and Under 3.5 29 | Draw / Liverpool FC and Over 3.5 16 | Draw / Liverpool FC and Under 3.5 6.8 | Draw / Draw and Over 3.5 26 | Draw / Draw and Under 3.5 8 | Draw / Leeds United and Over 3.5 37 | Draw / Leeds United and Under 3.5 12 | Leeds United / Draw and Over 3.5 32 | Leeds United / Draw and Under 3.5 30 | Leeds United / Leeds United and Over 3.5 19 | Leeds United / Leeds United and Under 3.5 10.75
+- **Match Result with Over/Under (1.5)**: Liverpool FC and Over 1.5 2.05 | Liverpool FC and Under 1.5 8.75 | Leeds United and Over 1.5 4.75 | Leeds United and Under 1.5 13.5 | Draw and Over 1.5 4.35 | Draw and Under 1.5 11.25
+- **Match Result with Over/Under (2.5)**: Liverpool FC and Over 2.5 2.47 | Liverpool FC and Under 2.5 5 | Leeds United and Over 2.5 5.7 | Leeds United and Under 2.5 9.5 | Draw and Over 2.5 9.5 | Draw and Under 2.5 5.2
+- **Match Result with Over/Under (3.5)**: Liverpool FC and Over 3.5 3.95 | Liverpool FC and Under 3.5 2.85 | Leeds United and Over 3.5 10.75 | Leeds United and Under 3.5 5.4 | Draw and Over 3.5 9.5 | Draw and Under 3.5 5.2
+- **Match Result with Over/Under (4.5)**: Liverpool FC and Over 4.5 6 | Liverpool FC and Under 4.5 2.27 | Leeds United and Over 4.5 15.5 | Leeds United and Under 4.5 4.6 | Draw and Over 4.5 35 | Draw and Under 4.5 3.8
+- **Match Result with Over/Under (5.5)**: Liverpool FC and Over 5.5 12.5 | Liverpool FC and Under 5.5 1.93 | Leeds United and Over 5.5 35 | Leeds United and Under 5.5 3.95 | Draw and Over 5.5 35 | Draw and Under 5.5 3.8
+- **Double Chance with Over/Under (1.5)**: Liverpool FC or Leeds United and Over 1.5 1.55 | Liverpool FC or Leeds United and Under 1.5 6 | Liverpool FC or Draw and Over 1.5 1.5 | Liverpool FC or Draw and Under 1.5 6.1 | Leeds United or Draw and Over 1.5 2.5 | Leeds United or Draw and Under 1.5 7.9
+- **Double Chance with Over/Under (2.5)**: Liverpool FC or Leeds United and Over 2.5 1.87 | Liverpool FC or Leeds United and Under 2.5 3.6 | Liverpool FC or Draw and Over 2.5 2.1 | Liverpool FC or Draw and Under 2.5 2.82 | Leeds United or Draw and Over 2.5 3.95 | Leeds United or Draw and Under 2.5 3.7
+- **Double Chance with Over/Under (3.5)**: Liverpool FC or Leeds United and Over 3.5 3.15 | Liverpool FC or Leeds United and Under 3.5 2 | Liverpool FC or Draw and Over 3.5 3.05 | Liverpool FC or Draw and Under 3.5 1.98 | Leeds United or Draw and Over 3.5 5.6 | Leeds United or Draw and Under 3.5 2.9
+- **Double Chance with Over/Under (4.5)**: Liverpool FC or Leeds United and Over 4.5 4.75 | Liverpool FC or Leeds United and Under 4.5 1.65 | Liverpool FC or Draw and Over 4.5 5.6 | Liverpool FC or Draw and Under 4.5 1.53 | Leeds United or Draw and Over 4.5 12 | Leeds United or Draw and Under 4.5 2.27
+- **Double Chance with Over/Under (5.5)**: Liverpool FC or Leeds United and Over 5.5 10 | Liverpool FC or Leeds United and Under 5.5 1.4 | Liverpool FC or Draw and Over 5.5 9.75 | Liverpool FC or Draw and Under 5.5 1.38 | Leeds United or Draw and Over 5.5 20 | Leeds United or Draw and Under 5.5 2.1
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.88 | No and Over 2.5 8 | Yes and Under 2.5 7.9 | No and Under 2.5 2.95
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.7 | No and Over 3.5 19 | Yes and Under 3.5 3.25 | No and Under 3.5 2.52
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 4.5 | No and Over 4.5 50 | Yes and Under 4.5 2.18 | No and Under 4.5 2.35
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 8.25 | No and Over 5.5 150 | Yes and Under 5.5 1.78 | No and Under 5.5 2.27
+- **Match Result / Both Teams to Score**: Liverpool FC / Yes 3.1 | Liverpool FC / No 3.5 | Draw / Yes 4.35 | Draw / No 11.25 | Leeds United / Yes 6.4 | Leeds United / No 8
+- **Double Chance / Both Teams to Score**: Liverpool FC or Leeds United and Yes 2.27 | Liverpool FC or Leeds United and No 2.65 | Liverpool FC or Draw and Yes 1.98 | Liverpool FC or Draw and No 3.05 | Leeds United or Draw and Yes 2.85 | Leeds United or Draw and No 5.8
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.15 | Under 27:59 minutes 1.8 | No Score 11.25
+- **Liverpool FC to Score in Both Halves**: Yes 2.47 | No 1.5
+- **Leeds United to Score in Both Halves**: Yes 4.15 | No 1.21
+- **Winning Margin**: Liverpool FC to win by exactly 1 goal 3.85 | Liverpool FC to win by exactly 2 goals 5.2 | Liverpool FC to win by 3 or more goals 6.1 | Draw 3.85 | Leeds United to win by exactly 1 goal 5.7 | Leeds United to win by exactly 2 goals 10 | Leeds United to win by 3 or more goals 20
+- **Run of Play**: Liverpool FC to score first and win 2.07 | Liverpool FC to score first and draw 8 | Liverpool FC to score first and lose 17.5 | Leeds United to score first and win 4.65 | Leeds United to score first and draw 8.5 | Leeds United to score first and lose 10 | No Score 11.25
+- **Liverpool FC Wins From Behind**: Yes 6.5 | No 1.08
+- **Leeds United Wins From Behind**: Yes 9 | No 1.03
+- **Match Result or Both Teams to Score**: Liverpool FC or GG 1.13 | Liverpool FC or NG 1.34 | Draw or GG 1.38 | Draw or NG 1.5 | Leeds United or GG 1.31 | Leeds United or NG 1.62
+- **Match Result or Over/Under Total Goals 2.5**: Liverpool FC or Over 2.5 1.24 | Liverpool FC or Under 2.5 1.21 | Draw or Over 2.5 1.24 | Draw or Under 2.5 1.72 | Leeds United or Over 2.5 1.35 | Leeds United or Under 2.5 1.57
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.1 | (0-1) (0-2) or (0-3) 8.75 | (4-0) (5-0) or (6-0) 22 | (0-4) (0-5) or (0-6) 150 | (2-1) (3-1) or (4-1) 4.55 | (1-2) (1-3) or (1-4) 9 | (3-2) (4-2) (4-3) or (5-1) 10.75 | (2-3) (2-4) (3-4) or (1-5) 21 | Liverpool FC to win by any other score 37 | Leeds United to win by any other score 150 | Score Draw 4.35 | No Score 11.25
+- **Anytime Correct Score**: 1 - 0 1.6 | 2 - 0 2.87 | 2 - 1 3.15 | 3 - 0 5.9 | 3 - 1 5.8 | 3 - 2 10 | 4 - 0 14 | 4 - 1 13 | 4 - 2 21 | 4 - 3 55 | 5 - 0 40 | 5 - 1 35 | 5 - 2 60 | 5 - 3 175 | 6 - 0 150 | 6 - 1 120 | 6 - 2 200 | 1 - 1 2.22 | 2 - 2 5.8 | 3 - 3 24 | 4 - 4 200 | 0 - 1 2.5 | 0 - 2 6.6 | 1 - 2 4.8 | 0 - 3 21 | 1 - 3 13.5 | 2 - 3 15.5 | 0 - 4 90 | 1 - 4 50 | 2 - 4 55 | 3 - 4 90 | 1 - 5 250 | 2 - 5 300
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 11.25 | 0 - 0 / 1 - 0 15 | 1 - 0 / 2 - 0 19.5 | 0 - 0 / 1 - 1 20 | 1 - 0 / 1 - 0 21 | 0 - 0 / 0 - 1 23 | 1 - 0 / 2 - 1 25 | 1 - 0 / 1 - 1 26 | 0 - 0 / 2 - 0 27 | 0 - 1 / 1 - 1 27 | 0 - 1 / 0 - 1 32 | 1 - 1 / 2 - 1 32 | 0 - 0 / 2 - 1 35 | 1 - 0 / 3 - 0 35 | 1 - 1 / 1 - 1 35 | 0 - 1 / 1 - 2 40 | 0 - 1 / 0 - 2 45 | 1 - 0 / 3 - 1 45 | 1 - 1 / 2 - 2 45 | 2 - 0 / 3 - 0 45 | 0 - 1 / 2 - 1 50 | 1 - 1 / 1 - 2 50 | 2 - 0 / 2 - 0 50 | 0 - 0 / 1 - 2 55 | 1 - 1 / 3 - 1 60 | 2 - 0 / 3 - 1 60 | 0 - 0 / 0 - 2 65 | 0 - 1 / 2 - 2 65 | 1 - 0 / 2 - 2 65 | 2 - 0 / 2 - 1 65 | 0 - 0 / 3 - 0 70 | 1 - 0 / 1 - 2 75 | 1 - 1 / 3 - 2 80 | 2 - 0 / 4 - 0 80 | 2 - 1 / 2 - 1 80 | 2 - 1 / 3 - 1 80 | 0 - 0 / 2 - 2 90 | 0 - 0 / 3 - 1 90 | 1 - 0 / 4 - 0 90 | 0 - 2 / 1 - 2 100 | 2 - 1 / 3 - 2 100 | 0 - 1 / 1 - 3 110 | 1 - 0 / 3 - 2 110 | 1 - 2 / 2 - 2 110 | 2 - 0 / 4 - 1 110 | 2 - 1 / 2 - 2 110 | 0 - 1 / 0 - 3 120 | 0 - 1 / 3 - 1 120 | 0 - 2 / 0 - 2 120 | 1 - 0 / 4 - 1 120 | 1 - 1 / 2 - 3 120 | 1 - 2 / 1 - 2 120 | 0 - 2 / 1 - 3 150 | 1 - 1 / 1 - 3 150 | 1 - 1 / 4 - 1 150 | 2 - 0 / 2 - 2 150 | 2 - 0 / 3 - 2 150 | 2 - 1 / 4 - 1 150 | 3 - 0 / 3 - 0 150 | 3 - 0 / 4 - 0 150 | 0 - 1 / 3 - 2 175 | 0 - 2 / 0 - 3 175 | 0 - 2 / 2 - 2 175 | 1 - 2 / 2 - 3 175 | 2 - 1 / 4 - 2 175 | 0 - 1 / 2 - 3 200 | 1 - 1 / 3 - 3 200 | 1 - 1 / 4 - 2 200 | 1 - 2 / 1 - 3 200 | 1 - 2 / 3 - 2 200 | 2 - 0 / 5 - 0 200 | 3 - 0 / 3 - 1 200 | 3 - 0 / 4 - 1 200 | 0 - 0 / 0 - 3 250 | 0 - 0 / 1 - 3 250 | 0 - 0 / 3 - 2 250 | 0 - 0 / 4 - 0 250 | 0 - 2 / 2 - 3 250 | 1 - 0 / 2 - 3 250 | 2 - 0 / 4 - 2 250 | 2 - 0 / 5 - 1 250 | 2 - 1 / 3 - 3 250 | 2 - 2 / 2 - 2 250 | 2 - 2 / 3 - 2 250 | 3 - 0 / 5 - 0 250 | 3 - 1 / 4 - 1 250 | 0 - 0 / 4 - 1 300 | 1 - 0 / 1 - 3 300 | 1 - 0 / 4 - 2 300 | 1 - 0 / 5 - 0 300 | 1 - 2 / 3 - 3 300 | 2 - 1 / 2 - 3 300 | 3 - 1 / 3 - 1 300 | 2 - 1 / 5 - 1 350 | 2 - 2 / 3 - 3 350 | 3 - 0 / 5 - 1 350 | 3 - 1 / 3 - 2 350 | 3 - 1 / 4 - 2 350 | 0 - 0 / 2 - 3 400 | 0 - 1 / 4 - 1 400 | 1 - 0 / 3 - 3 400 | 1 - 0 / 5 - 1 400 | 2 - 2 / 2 - 3 400 | 0 - 2 / 1 - 4 400 | 0 - 1 / 3 - 3 450 | 0 - 2 / 3 - 2 450 | 2 - 1 / 4 - 3 450 | 2 - 1 / 5 - 2 450 | 2 - 2 / 4 - 2 450 | 3 - 1 / 5 - 1 450 | 0 - 1 / 1 - 4 450 | 0 - 2 / 0 - 4 450 | 1 - 2 / 2 - 4 450 | 1 - 1 / 5 - 1 500 | 1 - 2 / 4 - 2 500 | 3 - 0 / 4 - 2 500 | 1 - 1 / 2 - 4 500 | 1 - 1 / 4 - 3 500 | 3 - 0 / 3 - 2 500 | 0 - 1 / 0 - 4 500
+- **Asian Handicap (Current Score 0 - 0)**: Liverpool FC -1.5 3.1 | Leeds United +1.5 1.39 | Liverpool FC -1.0 2.42 | Leeds United +1.0 1.6 | Liverpool FC -0.5 1.82 | Leeds United +0.5 2.05 | Liverpool FC 0.0 1.39 | Leeds United 0.0 3.1
+- **Asian (Over/Under) Goals**: Over 2.5 1.65 | Under 2.5 2.32 | Over 3.0 2.02 | Under 3.0 1.83 | Over 3.5 2.55 | Under 3.5 1.55
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Liverpool FC -0.5 2.37 | Leeds United +0.5 1.6 | Liverpool FC 0.0 1.47 | Leeds United 0.0 2.7
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.65 | Under 1.0 2.25 | Over 1.5 2.45 | Under 1.5 1.55
+- **First Goal Before 26:00**: Goal Before Minute 26 1.88 | No Goal Before Minute 26 1.85
+- **Goal Scored After Minute 75:00**: Goal After Minute 75 1.85 | No Goal After Minute 75 1.88
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 10:00 3.85 | No Goal Before Minute 10:00 10:00 1.23 | Goal Before Minute 20:00 20:00 2.27 | No Goal Before Minute 20:00 20:00 1.6 | Goal Before Minute 30:00 30:00 1.72 | No Goal Before Minute 30:00 30:00 2.05 | Goal Before Minute 40:00 40:00 1.44 | No Goal Before Minute 40:00 40:00 2.67 | Goal Before Minute 50:00 50:00 1.27 | No Goal Before Minute 50:00 50:00 3.55 | Goal Before Minute 60:00 60:00 1.17 | No Goal Before Minute 60:00 60:00 4.6 | Goal Before Minute 70:00 70:00 1.11 | No Goal Before Minute 70:00 70:00 5.9 | Goal Before Minute 80:00 80:00 1.07 | No Goal Before Minute 80:00 80:00 7.3
+- **Liverpool FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.3 | No Goal Before Minute 10 10:00 1.14 | Goal Before Minute 20 20:00 3.15 | No Goal Before Minute 20 20:00 1.33 | Goal Before Minute 30 30:00 2.32 | No Goal Before Minute 30 30:00 1.57 | Goal Before Minute 40 40:00 1.88 | No Goal Before Minute 40 40:00 1.87 | Goal Before Minute 50 50:00 1.6 | No Goal Before Minute 50 50:00 2.27 | Goal Before Minute 60 60:00 1.42 | No Goal Before Minute 60 60:00 2.72 | Goal Before Minute 70 70:00 1.3 | No Goal Before Minute 70 70:00 3.3 | Goal Before Minute 80 80:00 1.22 | No Goal Before Minute 80 80:00 3.95
+- **Leeds United Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.1 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.4 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.25 | No Goal Before Minute 30 30:00 1.32 | Goal Before Minute 40 40:00 2.57 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.12 | No Goal Before Minute 50 50:00 1.67 | Goal Before Minute 60 60:00 1.85 | No Goal Before Minute 60 60:00 1.9 | Goal Before Minute 70 70:00 1.65 | No Goal Before Minute 70 70:00 2.15 | Goal Before Minute 80 80:00 1.52 | No Goal Before Minute 80 80:00 2.45
+- **Result By Minute 00:00 - 09:59**: Liverpool FC 6.5 | Draw 1.22 | Leeds United 10.5
+- **Result By Minute 00:00 - 19:59**: Liverpool FC 3.95 | Draw 1.5 | Leeds United 6.6
+- **Result By Minute 00:00 - 29:59**: Liverpool FC 3.05 | Draw 1.82 | Leeds United 5.3
+- **Result By Minute 00:00 - 39:59**: Liverpool FC 2.6 | Draw 2.12 | Leeds United 4.65
+- **Result By Minute 00:00 - 49:59**: Liverpool FC 2.3 | Draw 2.47 | Leeds United 4.3
+- **Result By Minute 00:00 - 59:59**: Liverpool FC 2.12 | Draw 2.8 | Leeds United 4.15
+- **Result By Minute 00:00 - 69:59**: Liverpool FC 2 | Draw 3.1 | Leeds United 4.05
+- **Result By Minute 00:00 - 79:59**: Liverpool FC 1.9 | Draw 3.4 | Leeds United 4
+- **Result per Minute Range (00:00 - 14:59)**: Liverpool FC 4.75 | Draw 1.37 | Leeds United 7.8
+- **Result per Minute Range (15:00 - 29:59)**: Liverpool FC 4.4 | Draw 1.42 | Leeds United 7.3
+- **Result per Minute Range (30:00 - 45:00)**: Liverpool FC 4 | Draw 1.5 | Leeds United 6.7
+- **Result per Minute Range (45:00 - 59:59)**: Liverpool FC 4 | Draw 1.5 | Leeds United 6.7
+- **Result per Minute Range (60:00 - 74:59)**: Liverpool FC 3.85 | Draw 1.53 | Leeds United 6.4
+- **Result per Minute Range (75:00 - 90:00)**: Liverpool FC 3.25 | Draw 1.7 | Leeds United 5.6
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.82 | Under 0.5 1.4
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.57 | Under 0.5 1.47
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.35 | Under 0.5 1.55
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.35 | Under 0.5 1.55
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.22 | Under 0.5 1.62
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.85 | 10:00 - 19:59 4.75 | 20:00 - 29:59 5.9 | 30:00 - 39:59 7.4 | 40:00 - 49:59 8.75 | 50:00 - 59:59 12.5 | 60:00 - 69:59 16.5 | 70:00 - 79:59 22 | 80:00 - 90+ 24 | No Score 11.25
+- **Time of Next Goal Liverpool FC (Goal 1)**: 00:00 - 09:59 5.3 | 10:00 - 19:59 6.4 | 20:00 - 29:59 7.2 | 30:00 - 39:59 8.25 | 40:00 - 49:59 8.75 | 50:00 - 59:59 10.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15.5 | 80:00 - 90+ 14 | No Score 5.1
+- **Time of Next Goal Leeds United (Goal 1)**: 00:00 - 09:59 7.1 | 10:00 - 19:59 9 | 20:00 - 29:59 9.5 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10 | 50:00 - 59:59 11.5 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.95
+- **Exact Total Goals**: 0 11.25 | 1 6 | 2 4 | 3 3.95 | 4 5 | 5 7.8 | 6 14.5 | 7+ 7+ 12.5
+- **Win Rest of Match [0 - 0]**: Liverpool FC 1.83 | Draw 3.85 | Leeds United 4.1
+- **Second-Half Draw No Bet**: Liverpool FC 1.45 | Leeds United 2.65
+- **Over 1.5 Goals Scored in Both Halves**: Yes 4.05 | No 1.22
+- **Under 1.5 Goals Scored in Both Halves**: Yes 3 | No 1.36
 
-### Ipswich Town - Newcastle United · 12/12 12:00
-- **Match Result**: 1 3.05 | X 3.65 | 2 2.22
-
-### Manchester City - Chelsea FC · 12/12 14:30
-- **Match Result**: 1 1.65 | X 4.3 | 2 4.65
-
-### Sunderland - Nottingham Forest · 13/12 11:00
-- **Match Result**: 1 3.05 | X 3.3 | 2 2.37
-
-### Arsenal FC - AFC Bournemouth · 13/12 11:00
-- **Match Result**: 1 1.62 | X 4.05 | 2 5.4
-
-### Brighton & Hove Albion - Everton FC · 13/12 11:00
-- **Match Result**: 1 1.72 | X 3.95 | 2 4.65
-
-### Coventry City - Aston Villa · 13/12 13:30
-- **Match Result**: 1 3.85 | X 3.95 | 2 1.85
-
-### Crystal Palace FC - Manchester United · 13/12 16:00
-- **Match Result**: 1 3.55 | X 4 | 2 1.93
+## Super League (W)
+### Birmingham (W) - Liverpool FC (W) · 13/12 11:00
+- **Match Result**: 1 3.9 | X 3.7 | 2 1.7
+- **Over/Under Total Goals**: Over 3.5 2.18 | Under 3.5 1.55
+- **Double Chance**: Birmingham (W) or Draw 1.91 | Birmingham (W) or Liverpool FC (W) 1.23 | Liverpool FC (W) or Draw 1.21
+- **First-Half Result**: Birmingham (W) 4.1 | Draw 2.3 | Liverpool FC (W) 2.22
+- **Over/Under First Half Goals**: Over 1.5 2.1 | Under 1.5 1.53
+- **Draw No Bet**: Birmingham (W) 2.9 | Liverpool FC (W) 1.33
+- **Halftime/Full Time**: Birmingham (W) / Birmingham (W) 6.8 | Birmingham (W) / Draw 13.5 | Birmingham (W) / Liverpool FC (W) 18.5 | Draw / Birmingham (W) 9 | Draw / Draw 6.2 | Draw / Liverpool FC (W) 4.6 | Liverpool FC (W) / Birmingham (W) 32 | Liverpool FC (W) / Draw 13.5 | Liverpool FC (W) / Liverpool FC (W) 2.65
+- **Correct Score**: 1 - 0 11.25 | 2 - 0 16 | 2 - 1 9.25 | 3 - 0 28 | 3 - 1 18 | 3 - 2 17 | 4 - 0 50 | 4 - 1 35 | 4 - 2 35 | 4 - 3 40 | 5 - 0 65 | 5 - 1 60 | 5 - 2 55 | 5 - 3 60 | 5 - 4 70 | 0 - 0 15.5 | 1 - 1 6.1 | 2 - 2 8.75 | 3 - 3 21 | 4 - 4 50 | 0 - 1 7.4 | 0 - 2 7.5 | 1 - 2 6.2 | 0 - 3 10.25 | 1 - 3 8.75 | 2 - 3 12 | 0 - 4 17 | 1 - 4 14.5 | 2 - 4 19.5 | 3 - 4 32 | 0 - 5 30 | 1 - 5 26 | 2 - 5 32 | 3 - 5 45 | 4 - 5 65 | 0 - 6 50 | 1 - 6 45 | 2 - 6 50 | 3 - 6 65 | 0 - 7 65 | 1 - 7 65 | 2 - 7 65
+- **Next Team to Score (Goal 1)**: Birmingham (W) 2.4 | No Score 15.5 | Liverpool FC (W) 1.57
+- **Total Goals Odd/Even**: Odd 1.83 | Even 1.8
+- **Halftime Double Chance**: Birmingham (W) or Draw 1.53 | Birmingham (W) or Liverpool FC (W) 1.5 | Liverpool FC (W) or Draw 1.2
+- **Correct Score in the First Half**: 1 - 0 4.65 | 2 - 0 13 | 2 - 1 13.5 | 3 - 0 50 | 3 - 1 50 | 3 - 2 90 | 4 - 0 200 | 4 - 1 250 | 0 - 0 2.75 | 1 - 1 4.85 | 2 - 2 24 | 3 - 3 250 | 0 - 1 3.15 | 0 - 2 6 | 1 - 2 9.25 | 0 - 3 15.5 | 1 - 3 24 | 2 - 3 65 | 0 - 4 50 | 1 - 4 80 | 2 - 4 200 | 0 - 5 200
+- **Halftime Draw No Bet**: Birmingham (W) 2.47 | Liverpool FC (W) 1.4
+- **Half With Most Goals**: First Half 3 | Second Half 1.85 | Tie 3.6
+- **Second-Half Result**: Birmingham (W) 3.8 | Draw 2.77 | Liverpool FC (W) 1.98
+- **Asian Handicap (Current Score 0 - 0)**: Birmingham (W) +0.5 1.95 | Liverpool FC (W) -0.5 1.67
+- **Asian (Over/Under) Goals**: Over 3.0 1.78 | Under 3.0 1.87
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Birmingham (W) +0.5 1.53 | Liverpool FC (W) -0.5 2.1
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 2.1 | Under 1.5 1.53
+- **Second-Half Draw No Bet**: Birmingham (W) 2.52 | Liverpool FC (W) 1.38
