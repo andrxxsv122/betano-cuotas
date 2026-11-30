@@ -1,0 +1,15 @@
+{
+  "pais": "CL",
+  "horas_adelante": 36,
+  "ligas": [
+    "Primera División",
+    "Premier League",
+    "LaLiga",
+    "Serie A",
+    "Bundesliga",
+    "Ligue 1"
+  ],
+  "max_partidos_resumen": 60,
+  "max_partidos_completo": 10,
+  "mercados_completo": ["all"]
+}

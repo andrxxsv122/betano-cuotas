@@ -1,0 +1,55 @@
+name: Cuotas Betano
+
+on:
+  schedule:
+    # 09:00 y 17:00 hora Chile (UTC-3)
+    - cron: "0 12 * * *"
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+    inputs:
+      busqueda:
+        description: "Partidos o equipos (separados por coma). Trae TODOS los mercados (córners, tarjetas, jugadores...)"
+        required: false
+        default: ""
+      ligas:
+        description: "Ligas (separadas por coma). Vacío = las de config.json"
+        required: false
+        default: ""
+      modo:
+        description: "resumen (mercados principales) o completo (todos los mercados)"
+        required: false
+        default: "resumen"
+        type: choice
+        options: [resumen, completo]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  cuotas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar cuotas
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          MODE: ${{ inputs.modo || 'resumen' }}
+          BUSQUEDA: ${{ inputs.busqueda }}
+          LIGAS: ${{ inputs.ligas }}
+        run: python scripts/fetch_odds.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Cuotas $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push

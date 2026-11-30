@@ -1,0 +1,138 @@
+"""Descarga cuotas de Betano Chile vía Apify y las guarda en data/.
+
+Variables de entorno:
+  APIFY_TOKEN   token de Apify (secreto de GitHub)
+  MODE          "resumen" (mercados principales, barato) o "completo" (todos los mercados)
+  BUSQUEDA      equipos o partidos separados por coma (opcional, p.ej. "Colo-Colo, Arsenal")
+  LIGAS         ligas separadas por coma (opcional; si no, usa config.json)
+"""
+import json
+import os
+import sys
+import urllib.request
+import urllib.error
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ACTOR = "blackfalcondata~betano-scraper"
+CHILE = timezone(timedelta(hours=-3))
+
+
+def load_config():
+    with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def split_list(value):
+    return [x.strip() for x in (value or "").split(",") if x.strip()]
+
+
+def build_input(cfg, mode, busqueda, ligas):
+    inp = {
+        "country": cfg["pais"],
+        "sport": "football",
+        "hoursAhead": str(cfg["horas_adelante"]),
+        "maxEvents": cfg["max_partidos_completo"] if mode == "completo" else cfg["max_partidos_resumen"],
+        "markets": cfg["mercados_completo"] if mode == "completo" else ["main"],
+    }
+    if busqueda:
+        inp["searchQueries"] = busqueda
+    else:
+        inp["leagues"] = ligas or cfg["ligas"]
+    return inp
+
+
+def run_actor(token, actor_input):
+    url = (
+        f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items"
+        f"?token={token}&timeout=280"
+    )
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(actor_input).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=300) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:2000]
+        print(f"Error HTTP {e.code} de Apify:\n{body}", file=sys.stderr)
+        sys.exit(1)
+
+
+def fmt_time(iso):
+    if not iso:
+        return "?"
+    try:
+        dt = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(CHILE)
+        return dt.strftime("%d/%m %H:%M")
+    except ValueError:
+        return iso
+
+
+def to_markdown(events, mode, generated):
+    lines = [
+        f"# Cuotas Betano Chile — {generated.strftime('%d/%m/%Y %H:%M')} (hora Chile)",
+        f"Modo: {mode} · Partidos: {len(events)}",
+        "",
+    ]
+    by_league = {}
+    for ev in events:
+        by_league.setdefault(ev.get("leagueName") or "Sin liga", []).append(ev)
+    for league, evs in sorted(by_league.items()):
+        lines.append(f"## {league}")
+        for ev in sorted(evs, key=lambda e: e.get("startTime") or ""):
+            name = ev.get("name") or f"{ev.get('homeTeam')} - {ev.get('awayTeam')}"
+            lines.append(f"### {name} · {fmt_time(ev.get('startTime'))}")
+            for m in ev.get("markets") or []:
+                sels = m.get("selections") or []
+                parts = []
+                for s in sels:
+                    label = s.get("name") or "?"
+                    if s.get("line") not in (None, ""):
+                        label = f"{label} {s['line']}"
+                    if s.get("player"):
+                        label = f"{s['player']}: {label}"
+                    parts.append(f"{label} {s.get('price')}")
+                lines.append(f"- **{m.get('name')}**: " + " | ".join(parts))
+            lines.append("")
+    return "\n".join(lines)
+
+
+def main():
+    token = os.environ.get("APIFY_TOKEN")
+    if not token:
+        sys.exit("Falta APIFY_TOKEN")
+    cfg = load_config()
+    mode = (os.environ.get("MODE") or "resumen").strip().lower()
+    busqueda = split_list(os.environ.get("BUSQUEDA"))
+    ligas = split_list(os.environ.get("LIGAS"))
+    if busqueda and mode == "resumen":
+        mode = "completo"  # si pides partidos puntuales, trae todos los mercados
+
+    actor_input = build_input(cfg, mode, busqueda, ligas)
+    print("Input:", json.dumps(actor_input, ensure_ascii=False))
+    events = run_actor(token, actor_input)
+    if isinstance(events, dict):
+        events = events.get("items") or events.get("events") or []
+    print(f"Partidos recibidos: {len(events)}")
+
+    now = datetime.now(CHILE)
+    day_dir = os.path.join(ROOT, "data", now.strftime("%Y-%m-%d"))
+    os.makedirs(day_dir, exist_ok=True)
+    stem = f"{now.strftime('%H%M')}_{mode}"
+    payload = {"generado": now.isoformat(), "modo": mode, "input": actor_input, "partidos": events}
+
+    for path in (os.path.join(day_dir, stem + ".json"), os.path.join(ROOT, "data", "ultimo.json")):
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=1)
+    md = to_markdown(events, mode, now)
+    for path in (os.path.join(day_dir, stem + ".md"), os.path.join(ROOT, "data", "ultimo.md")):
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(md)
+
+
+if __name__ == "__main__":
+    main()
