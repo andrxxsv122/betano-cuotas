@@ -2,8 +2,10 @@
 
 Variables de entorno:
   APIFY_TOKEN   token de Apify (secreto de GitHub)
-  MODE          "resumen" (mercados principales, barato) o "completo" (todos los mercados)
-  BUSQUEDA      equipos o partidos separados por coma (opcional, p.ej. "Colo-Colo, Arsenal")
+  DEPORTE       futbol | nba | basket | tenis (o el nombre en inglés de Betano: football, basketball, tennis...)
+  MODO          "resumen" (mercados principales, barato) o "completo" (todos los mercados)
+  HORAS         ventana de tiempo: 3, 12 o 24 (por defecto 24)
+  BUSQUEDA      equipos/jugadores/partidos separados por coma (opcional; activa modo completo)
   LIGAS         ligas separadas por coma (opcional; si no, usa config.json)
 """
 import json
@@ -16,6 +18,12 @@ from datetime import datetime, timezone, timedelta
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ACTOR = "blackfalcondata~betano-scraper"
 CHILE = timezone(timedelta(hours=-3))
+ALIASES = {
+    "futbol": "futbol", "fútbol": "futbol", "football": "futbol", "soccer": "futbol",
+    "nba": "nba",
+    "basket": "basket", "basquet": "basket", "básquet": "basket", "basketball": "basket",
+    "tenis": "tenis", "tennis": "tenis",
+}
 
 
 def load_config():
@@ -27,18 +35,28 @@ def split_list(value):
     return [x.strip() for x in (value or "").split(",") if x.strip()]
 
 
-def build_input(cfg, mode, busqueda, ligas):
+def resolve_sport(cfg, deporte):
+    key = ALIASES.get(deporte.lower(), deporte.lower())
+    if key in cfg["deportes"]:
+        return key, cfg["deportes"][key]
+    # deporte no configurado: se pasa tal cual a Betano, todas las ligas
+    return key, {"betano": key, "ligas": []}
+
+
+def build_input(cfg, sport_cfg, mode, horas, busqueda, ligas):
     inp = {
         "country": cfg["pais"],
-        "sport": "football",
-        "hoursAhead": str(cfg["horas_adelante"]),
+        "sport": sport_cfg["betano"],
+        "hoursAhead": str(horas),
         "maxEvents": cfg["max_partidos_completo"] if mode == "completo" else cfg["max_partidos_resumen"],
         "markets": cfg["mercados_completo"] if mode == "completo" else ["main"],
     }
     if busqueda:
         inp["searchQueries"] = busqueda
+    elif ligas or sport_cfg["ligas"]:
+        inp["leagues"] = ligas or sport_cfg["ligas"]
     else:
-        inp["leagues"] = ligas or cfg["ligas"]
+        inp["allLeagues"] = True
     return inp
 
 
@@ -62,20 +80,29 @@ def run_actor(token, actor_input):
         sys.exit(1)
 
 
-def fmt_time(iso):
-    if not iso:
-        return "?"
+def parse_time(iso):
     try:
-        dt = datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(CHILE)
-        return dt.strftime("%d/%m %H:%M")
-    except ValueError:
-        return iso
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(CHILE)
+    except (AttributeError, ValueError):
+        return None
 
 
-def to_markdown(events, mode, generated):
+def fmt_time(iso):
+    dt = parse_time(iso)
+    return dt.strftime("%d/%m %H:%M") if dt else "?"
+
+
+def in_window(ev, now, horas):
+    if ev.get("isLive"):
+        return True
+    dt = parse_time(ev.get("startTime"))
+    return dt is None or dt <= now + timedelta(hours=horas)
+
+
+def to_markdown(events, sport, mode, generated):
     lines = [
-        f"# Cuotas Betano Chile — {generated.strftime('%d/%m/%Y %H:%M')} (hora Chile)",
-        f"Modo: {mode} · Partidos: {len(events)}",
+        f"# Cuotas Betano Chile — {sport} — {generated.strftime('%d/%m/%Y %H:%M')} (hora Chile)",
+        f"Modo: {mode} · Eventos: {len(events)}",
         "",
     ]
     by_league = {}
@@ -85,11 +112,11 @@ def to_markdown(events, mode, generated):
         lines.append(f"## {league}")
         for ev in sorted(evs, key=lambda e: e.get("startTime") or ""):
             name = ev.get("name") or f"{ev.get('homeTeam')} - {ev.get('awayTeam')}"
-            lines.append(f"### {name} · {fmt_time(ev.get('startTime'))}")
+            live = " · EN VIVO" if ev.get("isLive") else ""
+            lines.append(f"### {name} · {fmt_time(ev.get('startTime'))}{live}")
             for m in ev.get("markets") or []:
-                sels = m.get("selections") or []
                 parts = []
-                for s in sels:
+                for s in m.get("selections") or []:
                     label = s.get("name") or "?"
                     if s.get("line") not in (None, "") and str(s["line"]) not in label:
                         label = f"{label} {s['line']}"
@@ -106,32 +133,40 @@ def main():
     if not token:
         sys.exit("Falta APIFY_TOKEN")
     cfg = load_config()
-    mode = (os.environ.get("MODE") or "resumen").strip().lower()
+    sport, sport_cfg = resolve_sport(cfg, (os.environ.get("DEPORTE") or "futbol").strip())
+    mode = (os.environ.get("MODO") or "resumen").strip().lower()
+    horas = int((os.environ.get("HORAS") or "24").strip())
+    if horas not in (3, 12, 24):
+        horas = 24
     busqueda = split_list(os.environ.get("BUSQUEDA"))
     ligas = split_list(os.environ.get("LIGAS"))
     if busqueda and mode == "resumen":
-        mode = "completo"  # si pides partidos puntuales, trae todos los mercados
+        mode = "completo"  # partidos puntuales: todos los mercados
 
-    actor_input = build_input(cfg, mode, busqueda, ligas)
+    actor_input = build_input(cfg, sport_cfg, mode, horas, busqueda, ligas)
     print("Input:", json.dumps(actor_input, ensure_ascii=False))
     events = run_actor(token, actor_input)
     if isinstance(events, dict):
         events = events.get("items") or events.get("events") or []
-    events = [e for e in events if not e.get("outright")]
-    print(f"Partidos recibidos: {len(events)}")
-
     now = datetime.now(CHILE)
+    events = [e for e in events if not e.get("outright")]
+    if not busqueda:
+        events = [e for e in events if in_window(e, now, horas)]
+    print(f"Eventos recibidos: {len(events)}")
+
     day_dir = os.path.join(ROOT, "data", now.strftime("%Y-%m-%d"))
     os.makedirs(day_dir, exist_ok=True)
-    stem = f"{now.strftime('%H%M')}_{mode}"
-    payload = {"generado": now.isoformat(), "modo": mode, "input": actor_input, "partidos": events}
+    stem = f"{now.strftime('%H%M')}_{sport}_{mode}"
+    payload = {"generado": now.isoformat(), "deporte": sport, "modo": mode,
+               "input": actor_input, "partidos": events}
+    md = to_markdown(events, sport, mode, now)
 
-    for path in (os.path.join(day_dir, stem + ".json"), os.path.join(ROOT, "data", "ultimo.json")):
-        with open(path, "w", encoding="utf-8") as f:
+    targets = [os.path.join(day_dir, stem), os.path.join(ROOT, "data", f"ultimo_{sport}"),
+               os.path.join(ROOT, "data", "ultimo")]
+    for base in targets:
+        with open(base + ".json", "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)
-    md = to_markdown(events, mode, now)
-    for path in (os.path.join(day_dir, stem + ".md"), os.path.join(ROOT, "data", "ultimo.md")):
-        with open(path, "w", encoding="utf-8") as f:
+        with open(base + ".md", "w", encoding="utf-8") as f:
             f.write(md)
 
 

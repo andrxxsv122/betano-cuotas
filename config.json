@@ -1,15 +1,34 @@
 {
   "pais": "CL",
-  "horas_adelante": 24,
-  "ligas": [
-    "Primera División",
-    "Premier League",
-    "LaLiga",
-    "Serie A",
-    "Bundesliga",
-    "Ligue 1"
-  ],
-  "max_partidos_resumen": 60,
+  "deportes": {
+    "futbol": {
+      "betano": "football",
+      "ligas": [
+        "Primera División",
+        "Premier League",
+        "LaLiga",
+        "Serie A",
+        "Bundesliga",
+        "Ligue 1",
+        "Champions League",
+        "Copa Libertadores",
+        "Copa Sudamericana"
+      ]
+    },
+    "nba": {
+      "betano": "basketball",
+      "ligas": ["NBA"]
+    },
+    "basket": {
+      "betano": "basketball",
+      "ligas": []
+    },
+    "tenis": {
+      "betano": "tennis",
+      "ligas": []
+    }
+  },
+  "max_partidos_resumen": 80,
   "max_partidos_completo": 4,
   "mercados_completo": ["all"]
 }
