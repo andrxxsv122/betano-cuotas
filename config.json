@@ -10,6 +10,6 @@
     "Ligue 1"
   ],
   "max_partidos_resumen": 60,
-  "max_partidos_completo": 10,
+  "max_partidos_completo": 4,
   "mercados_completo": ["all"]
 }

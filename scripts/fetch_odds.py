@@ -91,7 +91,7 @@ def to_markdown(events, mode, generated):
                 parts = []
                 for s in sels:
                     label = s.get("name") or "?"
-                    if s.get("line") not in (None, ""):
+                    if s.get("line") not in (None, "") and str(s["line"]) not in label:
                         label = f"{label} {s['line']}"
                     if s.get("player"):
                         label = f"{s['player']}: {label}"
@@ -117,6 +117,7 @@ def main():
     events = run_actor(token, actor_input)
     if isinstance(events, dict):
         events = events.get("items") or events.get("events") or []
+    events = [e for e in events if not e.get("outright")]
     print(f"Partidos recibidos: {len(events)}")
 
     now = datetime.now(CHILE)
