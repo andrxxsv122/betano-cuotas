@@ -1,11 +1,20 @@
 # Cuotas Betano Chile
 
-Descarga cuotas de Betano Chile (vía Apify) y las guarda en `data/`.
+Descarga cuotas de Betano Chile (vía Apify) y las guarda en `data/`. Se ejecuta a pedido.
 
-- **Automático:** 09:00 y 17:00 (hora Chile), mercados principales de las ligas en `config.json`.
-- **Manual (desde el teléfono):** pestaña *Actions → Cuotas Betano → Run workflow*.
-  - `busqueda`: equipos o partidos, ej. `Colo-Colo, Arsenal` → trae todos los mercados (córners, tarjetas, remates, jugadores). Sé específico (`Liverpool - Sunderland` mejor que `Liverpool`): cada partido con todos los mercados cuesta ~US$0,012 de los US$5 gratis mensuales de Apify.
+## Cómo pedir cuotas
+- **Desde el chat con Claude:** "dame el fútbol de hoy", "la NBA de esta noche", "tenis de hoy",
+  "todos los mercados del Colo-Colo - Cobreloa". Claude lanza la descarga, lee el resultado y analiza.
+- **A mano (teléfono):** pestaña *Actions → Cuotas Betano → Run workflow*.
+  - `deporte`: `futbol`, `nba`, `basket`, `tenis` (u otro en inglés: `volleyball`, `ice-hockey`...).
+  - `horas`: 3, 12 o 24.
+  - `busqueda`: partidos, equipos o jugadores → trae **todos** los mercados (córners, tarjetas, remates, jugadores).
+    Sé específico: cada partido completo cuesta ~US$0,012 de los US$5 gratis mensuales de Apify.
   - `ligas`: para cambiar las ligas solo en esa ejecución.
-- **Resultados:** `data/ultimo.md` (legible) y `data/ultimo.json`; histórico en `data/AAAA-MM-DD/`.
 
-Requiere el secreto `APIFY_TOKEN` en *Settings → Secrets and variables → Actions*.
+## Resultados
+- `data/ultimo_<deporte>.md` / `.json`: la última descarga de cada deporte.
+- `data/ultimo.md` / `.json`: la última descarga de cualquier deporte.
+- Histórico en `data/AAAA-MM-DD/`.
+
+Ligas por defecto en `config.json`. Requiere el secreto `APIFY_TOKEN`.
