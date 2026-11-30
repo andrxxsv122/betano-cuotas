@@ -1,64 +1,26 @@
-# Cuotas Betano Chile — esports — 30/11/2026 12:36 (hora Chile)
-Modo: completo · Eventos: 1
+# Cuotas Betano Chile — esports — 30/11/2026 14:38 (hora Chile)
+Modo: resumen · Eventos: 7
+
+## Journey Winter
+### Alliance - Apogee Esports · 30/11 15:00
+- **Winner**: Alliance 1.65 | Apogee Esports 2.15
+
+### Sangal - Iberian Soul · 01/12 08:00
+- **Winner**: Sangal 1.6 | Iberian Soul 2.27
 
 ## PGL Major Singapore
 ### Nemiga - MIBR · 01/12 03:00
-- **Winner**: Nemiga 1.6 | MIBR 2.25
-- **Map Winner (Map 1)**: Nemiga 1.8 | MIBR 1.95
-- **Map Winner (Map 2)**: Nemiga 1.6 | MIBR 2.27
-- **End of Regulation Result (Map 1)**: Nemiga 1.95 | Draw 6 | MIBR 2.12
-- **End of Regulation Result (Map 2)**: Nemiga 1.72 | Draw 6.1 | MIBR 2.47
-- **End of Regulation Result (Map 3)**: Nemiga 1.83 | Draw 6 | MIBR 2.27
-- **Total Rounds (Map 2)**: Over 21.5 1.88 | Under 21.5 1.8
-- **Rounds Handicap (Map 1)**: Nemiga -4.5 3.1 | MIBR +4.5 1.3 | Nemiga -3.5 2.55 | MIBR +3.5 1.44 | Nemiga +2.5 1.53 | MIBR -2.5 2.27 | Nemiga +3.5 1.37 | MIBR -3.5 2.77 | Nemiga +4.5 1.26 | MIBR -4.5 3.4 | Nemiga +5.5 1.18 | MIBR -5.5 4.1
-- **Rounds Handicap (Map 2)**: Nemiga -6.5 3.9 | MIBR +6.5 1.2 | Nemiga -5.5 3.2 | MIBR +5.5 1.29 | Nemiga -4.5 2.65 | MIBR +4.5 1.4 | Nemiga -3.5 2.2 | MIBR +3.5 1.57 | Nemiga -2.5 1.83 | MIBR +2.5 1.83 | Nemiga +3.5 1.27 | MIBR -3.5 3.3
-- **Rounds Handicap (Map 3)**: Nemiga -6.5 4.25 | MIBR +6.5 1.17 | Nemiga -5.5 3.45 | MIBR +5.5 1.25 | Nemiga -3.5 2.35 | MIBR +3.5 1.5 | Nemiga -2.5 1.95 | MIBR +2.5 1.72 | Nemiga +2.5 1.47 | MIBR -2.5 2.47 | Nemiga +3.5 1.32 | MIBR -3.5 3 | Nemiga +4.5 1.22 | MIBR -4.5 3.7
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 8.5 1.27 | Under 8.5 3.55
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 9.5 1.37 | Under 9.5 2.95
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 10.5 1.47 | Under 10.5 2.55
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 11.5 1.62 | Under 11.5 2.2
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 12.5 1.65 | Under 12.5 2.15
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 9.5 1.27 | Under 9.5 3.55
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 10.5 1.36 | Under 10.5 3
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 11.5 1.47 | Under 11.5 2.57
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 12.5 1.5 | Under 12.5 2.5
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 8.5 1.23 | Under 8.5 3.9
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 9.5 1.31 | Under 9.5 3.25
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 11.5 1.55 | Under 11.5 2.37
-- **MIBR Total Rounds (Map 1)**: Over 8.5 1.32 | Under 8.5 3.25
-- **MIBR Total Rounds (Map 1)**: Over 9.5 1.42 | Under 9.5 2.7
-- **MIBR Total Rounds (Map 1)**: Over 10.5 1.57 | Under 10.5 2.32
-- **MIBR Total Rounds (Map 1)**: Over 11.5 1.72 | Under 11.5 2.05
-- **MIBR Total Rounds (Map 1)**: Over 12.5 1.78 | Under 12.5 1.98
-- **MIBR Total Rounds (Map 2)**: Over 7.5 1.3 | Under 7.5 3.3
-- **MIBR Total Rounds (Map 2)**: Over 8.5 1.42 | Under 8.5 2.75
-- **MIBR Total Rounds (Map 2)**: Over 9.5 1.57 | Under 9.5 2.32
-- **MIBR Total Rounds (Map 2)**: Over 10.5 1.75 | Under 10.5 2
-- **MIBR Total Rounds (Map 2)**: Over 11.5 1.98 | Under 11.5 1.78
-- **MIBR Total Rounds (Map 2)**: Over 12.5 2.05 | Under 12.5 1.72
-- **MIBR Total Rounds (Map 3)**: Over 7.5 1.26 | Under 7.5 3.6
-- **MIBR Total Rounds (Map 3)**: Over 9.5 1.5 | Under 9.5 2.5
-- **MIBR Total Rounds (Map 3)**: Over 12.5 1.88 | Under 12.5 1.85
-- **Correct Map Score (Map 1)**: 12 - 12 5.1 | 13 - 10 7.8 | 13 - 11 7.8 | 13 - 9 8 | 10 - 13 8 | 11 - 13 8 | 13 - 8 8.25 | 9 - 13 8.25 | 8 - 13 8.5 | 13 - 7 8.75 | 7 - 13 9 | 13 - 6 9.25 | 6 - 13 9.75 | 13 - 5 10.25 | 5 - 13 10.75 | 13 - 4 11.25 | 4 - 13 12 | 13 - 3 13 | 3 - 13 13.5 | 13 - 2 15 | 2 - 13 15.5 | 13 - 1 17 | 1 - 13 17.5 | 13 - 0 19 | 0 - 13 19.5
-- **Correct Map Score (Map 2)**: 12 - 12 5.2 | 13 - 9 7.5 | 13 - 10 7.5 | 13 - 8 7.6 | 13 - 11 7.6 | 13 - 7 8 | 13 - 6 8.5 | 10 - 13 8.5 | 11 - 13 8.5 | 9 - 13 9 | 13 - 5 9.25 | 8 - 13 9.5 | 7 - 13 10 | 13 - 4 10.25 | 6 - 13 11 | 13 - 3 11.75 | 5 - 13 12 | 4 - 13 13 | 13 - 2 13.5 | 3 - 13 15 | 13 - 1 16 | 2 - 13 16.5 | 1 - 13 18 | 13 - 0 19 | 0 - 13 19.5
-- **Correct Map Score (Map 3)**: 12 - 12 5.2 | 13 - 10 7.6 | 13 - 9 7.7 | 13 - 11 7.7 | 13 - 8 7.9 | 13 - 7 8.25 | 10 - 13 8.25 | 11 - 13 8.25 | 9 - 13 8.5 | 13 - 6 9 | 8 - 13 9 | 7 - 13 9.5 | 13 - 5 9.75 | 6 - 13 10.5 | 13 - 4 10.75 | 5 - 13 11.25 | 13 - 3 12.5 | 4 - 13 12.5 | 3 - 13 14 | 13 - 2 14.5 | 2 - 13 16 | 13 - 1 16.5 | 1 - 13 18 | 13 - 0 19 | 0 - 13 19.5
-- **Pistol Round Winner (Map 1, Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Pistol Round Winner (Map 1, Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Pistol Round Winner (Map 2, Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Pistol Round Winner (Map 2, Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Pistol Round Winner (Map 3, Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Pistol Round Winner (Map 3, Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 1) (Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 1) (Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 2) (Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 2) (Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 3) (Round 13)**: Nemiga 1.82 | MIBR 1.91
-- **Round Winner (Map 3) (Round 1)**: Nemiga 1.82 | MIBR 1.91
-- **Overtime (Map 2)**: Yes 5.8 | No 1.11
-- **Map Winner & Total Rounds (Map 1)**: Nemiga & Over 17.5 2.02 | Nemiga & Under 17.5 9.75 | MIBR & Over 17.5 2.15 | MIBR & Under 17.5 11 | Nemiga & Over 18.5 2.22 | Nemiga & Under 18.5 7 | MIBR & Over 18.5 2.35 | MIBR & Under 18.5 7.9 | Nemiga & Over 19.5 2.47 | Nemiga & Under 19.5 5.2 | MIBR & Over 19.5 2.6 | MIBR & Under 19.5 5.9 | Nemiga & Over 20.5 2.85 | Nemiga & Under 20.5 4.1 | MIBR & Over 20.5 3 | MIBR & Under 20.5 4.55 | Nemiga & Over 21.5 3.45 | Nemiga & Under 21.5 3.3 | MIBR & Over 21.5 3.55 | MIBR & Under 21.5 3.65 | Nemiga & Over 22.5 4.4 | Nemiga & Under 22.5 2.72 | MIBR & Over 22.5 4.55 | MIBR & Under 22.5 3
-- **Map Winner & Total Rounds (Map 2)**: Nemiga & Over 17.5 1.82 | Nemiga & Under 17.5 7.9 | MIBR & Over 17.5 2.5 | MIBR & Under 17.5 13.5 | Nemiga & Over 18.5 2 | Nemiga & Under 18.5 5.7 | MIBR & Over 18.5 2.7 | MIBR & Under 18.5 9.75 | Nemiga & Over 19.5 2.25 | Nemiga & Under 19.5 4.3 | MIBR & Over 19.5 2.95 | MIBR & Under 19.5 7.3 | Nemiga & Over 20.5 2.62 | Nemiga & Under 20.5 3.4 | MIBR & Over 20.5 3.4 | MIBR & Under 20.5 5.6 | Nemiga & Over 21.5 3.2 | Nemiga & Under 21.5 2.75 | MIBR & Over 21.5 4 | MIBR & Under 21.5 4.45 | Nemiga & Over 22.5 4.1 | Nemiga & Under 22.5 2.32 | MIBR & Over 22.5 5 | MIBR & Under 22.5 3.6
-- **Map Winner & Total Rounds (Map 3)**: Nemiga & Over 17.5 1.91 | Nemiga & Under 17.5 8.75 | MIBR & Over 17.5 2.32 | MIBR & Under 17.5 12 | Nemiga & Over 19.5 2.35 | Nemiga & Under 19.5 4.75 | MIBR & Over 19.5 2.77 | MIBR & Under 19.5 6.6 | Nemiga & Over 20.5 2.72 | Nemiga & Under 20.5 3.7 | MIBR & Over 20.5 3.15 | MIBR & Under 20.5 5.1 | Nemiga & Over 21.5 3.3 | Nemiga & Under 21.5 3 | MIBR & Over 21.5 3.75 | MIBR & Under 21.5 4 | Nemiga & Over 22.5 4.2 | Nemiga & Under 22.5 2.5 | MIBR & Over 22.5 4.75 | MIBR & Under 22.5 3.3
-- **Match Winner & Map Winner (Map 2)**: Nemiga & Nemiga 1.95 | MIBR & MIBR 3.1 | Nemiga & MIBR 6.6 | MIBR & Nemiga 6.2
-- **Map Winner & First Pistol Round Winner (Map 1)**: Nemiga & Nemiga 2.77 | Nemiga & MIBR 4.25 | MIBR & Nemiga 4.4 | MIBR & MIBR 3.05
-- **Map Winner & First Pistol Round Winner (Map 2)**: Nemiga & Nemiga 2.5 | Nemiga & MIBR 3.6 | MIBR & Nemiga 5.4 | MIBR & MIBR 3.5
-- **Map Winner & First Pistol Round Winner (Map 3)**: Nemiga & Nemiga 2.62 | Nemiga & MIBR 3.9 | MIBR & Nemiga 4.85 | MIBR & MIBR 3.25
+- **Winner**: Nemiga 1.67 | MIBR 2.12
+
+### The MongolZ - Natus Vincere · 01/12 05:30
+- **Winner**: The MongolZ 2.8 | Natus Vincere 1.4
+
+### 100 Thieves - FlyQuest · 01/12 08:00
+- **Winner**: 100 Thieves 1.42 | FlyQuest 2.72
+
+## VCT Pacific
+### VARREL - Dplus KIA · 01/12 03:00
+- **Winner**: VARREL 1.55 | Dplus KIA 2.37
+
+### Kiwoom DRX - 30 Attack · 01/12 05:00
+- **Winner**: Kiwoom DRX 1.22 | 30 Attack 4.05
