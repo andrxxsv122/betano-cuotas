@@ -29,6 +29,6 @@
     }
   },
   "max_partidos_resumen": 80,
-  "max_partidos_completo": 4,
+  "max_partidos_completo": 6,
   "mercados_completo": ["all"]
 }
