@@ -1,300 +1,161 @@
-# Cuotas Betano Chile — esports — 01/12/2026 00:20 (hora Chile)
-Modo: completo · Eventos: 3
+# Cuotas Betano Chile — esports — 01/12/2026 00:31 (hora Chile)
+Modo: completo · Eventos: 2
 
 ## PGL Major Singapore
-### Nemiga - MIBR · 01/12 03:00
-- **Winner**: Nemiga 1.67 | MIBR 2.12
-- **Map Winner (Map 1)**: Nemiga 1.83 | MIBR 1.9
-- **Map Winner (Map 2)**: Nemiga 1.62 | MIBR 2.22
-- **Map Winner (Map 3)**: Nemiga 1.75 | MIBR 2
-- **Match Handicap**: Nemiga -1.5 2.87 | MIBR +1.5 1.38 | Nemiga +1.5 1.23 | MIBR -1.5 3.95
-- **Total Maps**: Over 2.5 1.91 | Under 2.5 1.83
-- **Correct Score**: 2 - 0 2.9 | 2 - 1 3.35 | 1 - 2 3.8 | 0 - 2 4.1
-- **[KaiR0N-] Total Kills - Map 1**: 14+ 1.44 | 16+ 1.83 | 18+ 2.45 | 20+ 3.55 | 22+ 5.5 | 24+ 9.5
-- **[Xant3r] Total Kills - Map 1**: 13+ 1.4 | 15+ 1.72 | 17+ 2.25 | 19+ 3.05 | 21+ 4.4 | 23+ 7.5
-- **[Robo] Total Kills - Map 1**: 13+ 1.45 | 15+ 1.86 | 17+ 2.55 | 19+ 3.65 | 21+ 5.8 | 23+ 10.5
-- **[khaN] Total Kills - Map 1**: 13+ 1.37 | 15+ 1.68 | 17+ 2.15 | 19+ 2.95 | 21+ 4.2 | 23+ 7.5
-- **[syph0] Total Kills - Map 1**: 13+ 1.4 | 15+ 1.72 | 17+ 2.25 | 19+ 3.05 | 21+ 4.4 | 23+ 7.5
-- **[LNZ] Total Kills - Map 1**: 10+ 1.42 | 12+ 1.79 | 14+ 2.45 | 16+ 3.35 | 18+ 5.1 | 20+ 8.5
-- **[tomaszin] Total Kills - Map 1**: 11+ 1.45 | 13+ 1.88 | 15+ 2.62 | 17+ 3.8 | 19+ 6.2 | 21+ 7.4
-- **[insani] Total Kills - Map 1**: 15+ 1.38 | 17+ 1.69 | 19+ 2.25 | 21+ 2.95 | 23+ 4.3 | 25+ 7.5
-- **[venomzera] Total Kills - Map 1**: 12+ 1.4 | 14+ 1.75 | 16+ 2.35 | 18+ 3.25 | 20+ 4.8 | 22+ 8.5
-- **[nqz] Total Kills - Map 1**: 12+ 1.4 | 14+ 1.75 | 16+ 2.35 | 18+ 3.25 | 20+ 4.8 | 22+ 8.5
-- **[KaiR0N-] Total Kills - Map 2**: 14+ 1.44 | 16+ 1.83 | 18+ 2.45 | 20+ 3.55 | 22+ 5.5 | 24+ 9.5
-- **[Xant3r] Total Kills - Map 2**: 13+ 1.4 | 15+ 1.72 | 17+ 2.25 | 19+ 3.05 | 21+ 4.4 | 23+ 7.5
-- **[Robo] Total Kills - Map 2**: 13+ 1.45 | 15+ 1.86 | 17+ 2.55 | 19+ 3.65 | 21+ 5.8 | 23+ 10.5
-- **[khaN] Total Kills - Map 2**: 13+ 1.37 | 15+ 1.68 | 17+ 2.15 | 19+ 2.95 | 21+ 4.2 | 23+ 7.5
-- **[syph0] Total Kills - Map 2**: 13+ 1.4 | 15+ 1.72 | 17+ 2.25 | 19+ 3.05 | 21+ 4.4 | 23+ 7.5
-- **[LNZ] Total Kills - Map 2**: 10+ 1.42 | 12+ 1.79 | 14+ 2.45 | 16+ 3.35 | 18+ 5.1 | 20+ 8.5
-- **[tomaszin] Total Kills - Map 2**: 11+ 1.45 | 13+ 1.88 | 15+ 2.62 | 17+ 3.8 | 19+ 6.2 | 21+ 7.4
-- **[insani] Total Kills - Map 2**: 15+ 1.38 | 17+ 1.69 | 19+ 2.25 | 21+ 2.95 | 23+ 4.3 | 25+ 7.5
-- **[venomzera] Total Kills - Map 2**: 12+ 1.4 | 14+ 1.75 | 16+ 2.35 | 18+ 3.25 | 20+ 4.8 | 22+ 8.5
-- **[nqz] Total Kills - Map 2**: 12+ 1.4 | 14+ 1.75 | 16+ 2.35 | 18+ 3.25 | 20+ 4.8 | 22+ 8.5
-- **End of Regulation Result (Map 1)**: Nemiga 2 | Draw 6 | MIBR 2.07
-- **End of Regulation Result (Map 2)**: Nemiga 1.75 | Draw 6.1 | MIBR 2.4
-- **End of Regulation Result (Map 3)**: Nemiga 1.91 | Draw 6 | MIBR 2.18
-- **Total Rounds (Map 1)**: Over 17.5 1.12 | Under 17.5 5.1 | Over 18.5 1.21 | Under 18.5 3.8 | Over 19.5 1.34 | Under 19.5 2.9 | Over 20.5 1.53 | Under 20.5 2.27 | Over 21.5 1.85 | Under 21.5 1.83 | Over 22.5 2.35 | Under 22.5 1.5
-- **Total Rounds (Map 2)**: Over 17.5 1.12 | Under 17.5 5 | Over 18.5 1.22 | Under 18.5 3.75 | Over 19.5 1.35 | Under 19.5 2.85 | Over 20.5 1.55 | Under 20.5 2.25 | Over 21.5 1.9 | Under 21.5 1.83 | Over 22.5 2.37 | Under 22.5 1.5
-- **Total Rounds (Map 3)**: Over 17.5 1.12 | Under 17.5 5.1 | Over 18.5 1.21 | Under 18.5 3.8 | Over 19.5 1.35 | Under 19.5 2.95 | Over 20.5 1.55 | Under 20.5 2.3 | Over 21.5 1.88 | Under 21.5 1.85 | Over 22.5 2.37 | Under 22.5 1.52
-- **Rounds Handicap (Map 1)**: Nemiga -9.5 8.5 | MIBR +9.5 1.025 | Nemiga -8.5 7.1 | MIBR +8.5 1.05 | Nemiga -7.5 5.8 | MIBR +7.5 1.09 | Nemiga -6.5 4.7 | MIBR +6.5 1.14 | Nemiga -5.5 3.8 | MIBR +5.5 1.21 | Nemiga -4.5 3.15 | MIBR +4.5 1.29 | Nemiga -3.5 2.65 | MIBR +3.5 1.42 | Nemiga -2.5 2.2 | MIBR +2.5 1.62 | Nemiga +2.5 1.57 | MIBR -2.5 2.25 | Nemiga +3.5 1.39 | MIBR -3.5 2.77 | Nemiga +4.5 1.27 | MIBR -4.5 3.3 | Nemiga +5.5 1.19 | MIBR -5.5 4 | Nemiga +6.5 1.13 | MIBR -6.5 4.9 | Nemiga +7.5 1.08 | MIBR -7.5 6 | Nemiga +8.5 1.05 | MIBR -8.5 7.4 | Nemiga +9.5 1.025 | MIBR -9.5 8.75
-- **Rounds Handicap (Map 2)**: Nemiga -9.5 7.9 | MIBR +9.5 1.04 | Nemiga -8.5 6.3 | MIBR +8.5 1.07 | Nemiga -7.5 5 | MIBR +7.5 1.12 | Nemiga -6.5 4 | MIBR +6.5 1.19 | Nemiga -5.5 3.25 | MIBR +5.5 1.28 | Nemiga -4.5 2.72 | MIBR +4.5 1.39 | Nemiga -3.5 2.27 | MIBR +3.5 1.57 | Nemiga -2.5 1.9 | MIBR +2.5 1.83 | Nemiga +2.5 1.42 | MIBR -2.5 2.65 | Nemiga +3.5 1.29 | MIBR -3.5 3.2 | Nemiga +4.5 1.2 | MIBR -4.5 3.9 | Nemiga +5.5 1.14 | MIBR -5.5 4.7 | Nemiga +6.5 1.09 | MIBR -6.5 5.7 | Nemiga +7.5 1.06 | MIBR -7.5 6.9 | Nemiga +8.5 1.03 | MIBR -8.5 8.25
-- **Rounds Handicap (Map 3)**: Nemiga -9.5 8.25 | MIBR +9.5 1.03 | Nemiga -8.5 6.9 | MIBR +8.5 1.06 | Nemiga -7.5 5.5 | MIBR +7.5 1.1 | Nemiga -6.5 4.45 | MIBR +6.5 1.16 | Nemiga -5.5 3.6 | MIBR +5.5 1.23 | Nemiga -4.5 3 | MIBR +4.5 1.32 | Nemiga -3.5 2.5 | MIBR +3.5 1.47 | Nemiga -2.5 2.07 | MIBR +2.5 1.7 | Nemiga +2.5 1.52 | MIBR -2.5 2.37 | Nemiga +3.5 1.36 | MIBR -3.5 2.92 | Nemiga +4.5 1.24 | MIBR -4.5 3.5 | Nemiga +5.5 1.17 | MIBR -5.5 4.2 | Nemiga +6.5 1.12 | MIBR -6.5 5.2 | Nemiga +7.5 1.07 | MIBR -7.5 6.3 | Nemiga +8.5 1.04 | MIBR -8.5 7.6 | Nemiga +9.5 1.02 | MIBR -9.5 9
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 8.5 1.28 | Under 8.5 3.45
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 9.5 1.38 | Under 9.5 2.9
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 10.5 1.5 | Under 10.5 2.47
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 11.5 1.65 | Under 11.5 2.15
-- **Nemiga Gaming Total Rounds (Map 1)**: Over 12.5 1.7 | Under 12.5 2.07
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 9.5 1.28 | Under 9.5 3.45
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 10.5 1.38 | Under 10.5 2.9
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 11.5 1.5 | Under 11.5 2.5
-- **Nemiga Gaming Total Rounds (Map 2)**: Over 12.5 1.52 | Under 12.5 2.45
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 8.5 1.25 | Under 8.5 3.65
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 9.5 1.35 | Under 9.5 3.05
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 10.5 1.45 | Under 10.5 2.6
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 11.5 1.6 | Under 11.5 2.25
-- **Nemiga Gaming Total Rounds (Map 3)**: Over 12.5 1.62 | Under 12.5 2.2
-- **MIBR Total Rounds (Map 1)**: Over 8.5 1.3 | Under 8.5 3.3
-- **MIBR Total Rounds (Map 1)**: Over 9.5 1.42 | Under 9.5 2.77
-- **MIBR Total Rounds (Map 1)**: Over 10.5 1.55 | Under 10.5 2.37
-- **MIBR Total Rounds (Map 1)**: Over 11.5 1.7 | Under 11.5 2.07
-- **MIBR Total Rounds (Map 1)**: Over 12.5 1.75 | Under 12.5 2.02
-- **MIBR Total Rounds (Map 2)**: Over 7.5 1.29 | Under 7.5 3.4
-- **MIBR Total Rounds (Map 2)**: Over 8.5 1.4 | Under 8.5 2.8
-- **MIBR Total Rounds (Map 2)**: Over 9.5 1.55 | Under 9.5 2.37
-- **MIBR Total Rounds (Map 2)**: Over 10.5 1.72 | Under 10.5 2.05
-- **MIBR Total Rounds (Map 2)**: Over 11.5 1.93 | Under 11.5 1.8
-- **MIBR Total Rounds (Map 2)**: Over 12.5 1.98 | Under 12.5 1.78
-- **MIBR Total Rounds (Map 3)**: Over 7.5 1.24 | Under 7.5 3.8
-- **MIBR Total Rounds (Map 3)**: Over 8.5 1.33 | Under 8.5 3.1
-- **MIBR Total Rounds (Map 3)**: Over 9.5 1.45 | Under 9.5 2.62
-- **MIBR Total Rounds (Map 3)**: Over 10.5 1.6 | Under 10.5 2.25
-- **MIBR Total Rounds (Map 3)**: Over 11.5 1.78 | Under 11.5 1.98
-- **MIBR Total Rounds (Map 3)**: Over 12.5 1.82 | Under 12.5 1.93
-- **Correct Map Score (Map 1)**: 12 - 12 5.1 | 13 - 10 7.9 | 13 - 11 7.9 | 11 - 13 7.9 | 13 - 9 8 | 10 - 13 8 | 13 - 8 8.25 | 9 - 13 8.25 | 8 - 13 8.5 | 13 - 7 8.75 | 7 - 13 9 | 13 - 6 9.5 | 6 - 13 9.75 | 13 - 5 10.25 | 5 - 13 10.75 | 13 - 4 11.5 | 4 - 13 11.75 | 13 - 3 13 | 3 - 13 13.5 | 13 - 2 15 | 2 - 13 15.5 | 13 - 1 17 | 1 - 13 17.5 | 13 - 0 19 | 0 - 13 19.5
-- **Correct Map Score (Map 2)**: 12 - 12 5.2 | 13 - 10 7.5 | 13 - 9 7.6 | 13 - 11 7.6 | 13 - 8 7.7 | 13 - 7 8 | 11 - 13 8.25 | 13 - 6 8.5 | 10 - 13 8.5 | 9 - 13 8.75 | 13 - 5 9.25 | 8 - 13 9.25 | 7 - 13 10 | 13 - 4 10.5 | 6 - 13 10.75 | 5 - 13 11.75 | 13 - 3 12 | 4 - 13 13 | 13 - 2 14 | 3 - 13 14.5 | 13 - 1 16.5 | 2 - 13 16.5 | 1 - 13 18 | 13 - 0 19 | 0 - 13 19.5
-- **Correct Map Score (Map 3)**: 12 - 12 5.1 | 13 - 10 7.7 | 13 - 11 7.8 | 13 - 9 7.9 | 13 - 8 8 | 11 - 13 8 | 10 - 13 8.25 | 13 - 7 8.5 | 9 - 13 8.5 | 8 - 13 8.75 | 13 - 6 9.25 | 7 - 13 9.25 | 13 - 5 10 | 6 - 13 10 | 5 - 13 11 | 13 - 4 11.25 | 4 - 13 12 | 13 - 3 12.5 | 3 - 13 14 | 13 - 2 14.5 | 2 - 13 15.5 | 13 - 1 17 | 1 - 13 17.5 | 13 - 0 19 | 0 - 13 19.5
-- **Pistol Round Winner (Map 1, Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Pistol Round Winner (Map 1, Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Pistol Round Winner (Map 2, Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Pistol Round Winner (Map 2, Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Pistol Round Winner (Map 3, Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Pistol Round Winner (Map 3, Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 1) (Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 1) (Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 2) (Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 2) (Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 3) (Round 13)**: Nemiga 1.83 | MIBR 1.9
-- **Round Winner (Map 3) (Round 1)**: Nemiga 1.83 | MIBR 1.9
-- **Total Rounds Odd/Even (Map 1)**: Odd 2.05 | Even 1.72
-- **Total Rounds Odd/Even (Map 2)**: Odd 2.05 | Even 1.72
-- **Total Rounds Odd/Even (Map 3)**: Odd 2.05 | Even 1.72
-- **Number of Maps Odd/Even**: Odd 1.91 | Even 1.83
-- **Overtime (Map 1)**: Yes 5.7 | No 1.12
-- **Overtime (Map 2)**: Yes 5.8 | No 1.12
-- **Overtime (Map 3)**: Yes 5.7 | No 1.12
-- **Map Winner & Total Rounds (Map 1)**: Nemiga & Over 17.5 2.07 | Nemiga & Under 17.5 10 | MIBR & Over 17.5 2.12 | MIBR & Under 17.5 10.5 | Nemiga & Over 18.5 2.25 | Nemiga & Under 18.5 7.2 | MIBR & Over 18.5 2.3 | MIBR & Under 18.5 7.6 | Nemiga & Over 19.5 2.5 | Nemiga & Under 19.5 5.4 | MIBR & Over 19.5 2.57 | MIBR & Under 19.5 5.7 | Nemiga & Over 20.5 2.87 | Nemiga & Under 20.5 4.2 | MIBR & Over 20.5 2.95 | MIBR & Under 20.5 4.45 | Nemiga & Over 21.5 3.45 | Nemiga & Under 21.5 3.4 | MIBR & Over 21.5 3.5 | MIBR & Under 21.5 3.55 | Nemiga & Over 22.5 4.4 | Nemiga & Under 22.5 2.8 | MIBR & Over 22.5 4.5 | MIBR & Under 22.5 2.92
-- **Map Winner & Total Rounds (Map 2)**: Nemiga & Over 17.5 1.85 | Nemiga & Under 17.5 8.25 | MIBR & Over 17.5 2.45 | MIBR & Under 17.5 13 | Nemiga & Over 18.5 2.02 | Nemiga & Under 18.5 5.9 | MIBR & Over 18.5 2.62 | MIBR & Under 18.5 9.5 | Nemiga & Over 19.5 2.27 | Nemiga & Under 19.5 4.45 | MIBR & Over 19.5 2.9 | MIBR & Under 19.5 7.1 | Nemiga & Over 20.5 2.65 | Nemiga & Under 20.5 3.5 | MIBR & Over 20.5 3.3 | MIBR & Under 20.5 5.4 | Nemiga & Over 21.5 3.2 | Nemiga & Under 21.5 2.82 | MIBR & Over 21.5 3.95 | MIBR & Under 21.5 4.3 | Nemiga & Over 22.5 4.15 | Nemiga & Under 22.5 2.37 | MIBR & Over 22.5 5 | MIBR & Under 22.5 3.5
-- **Map Winner & Total Rounds (Map 3)**: Nemiga & Over 17.5 1.98 | Nemiga & Under 17.5 9.25 | MIBR & Over 17.5 2.22 | MIBR & Under 17.5 11.25 | Nemiga & Over 18.5 2.15 | Nemiga & Under 18.5 6.7 | MIBR & Over 18.5 2.4 | MIBR & Under 18.5 8.25 | Nemiga & Over 19.5 2.42 | Nemiga & Under 19.5 5 | MIBR & Over 19.5 2.67 | MIBR & Under 19.5 6.1 | Nemiga & Over 20.5 2.8 | Nemiga & Under 20.5 3.95 | MIBR & Over 20.5 3.05 | MIBR & Under 20.5 4.75 | Nemiga & Over 21.5 3.35 | Nemiga & Under 21.5 3.15 | MIBR & Over 21.5 3.65 | MIBR & Under 21.5 3.8 | Nemiga & Over 22.5 4.3 | Nemiga & Under 22.5 2.65 | MIBR & Over 22.5 4.65 | MIBR & Under 22.5 3.1
-- **Match Winner & Map Winner (Map 1)**: Nemiga & Nemiga 2.2 | MIBR & MIBR 2.65 | Nemiga & MIBR 5.3 | MIBR & Nemiga 7.8
-- **Match Winner & Map Winner (Map 2)**: Nemiga & Nemiga 2.02 | MIBR & MIBR 2.92 | Nemiga & MIBR 6.9 | MIBR & Nemiga 6
-- **Map Winner & First Pistol Round Winner (Map 1)**: Nemiga & Nemiga 2.82 | Nemiga & MIBR 4.3 | MIBR & Nemiga 4.35 | MIBR & MIBR 3
-- **Map Winner & First Pistol Round Winner (Map 2)**: Nemiga & Nemiga 2.55 | Nemiga & MIBR 3.65 | MIBR & Nemiga 5.3 | MIBR & MIBR 3.4
-- **Map Winner & First Pistol Round Winner (Map 3)**: Nemiga & Nemiga 2.72 | Nemiga & MIBR 4.1 | MIBR & Nemiga 4.6 | MIBR & MIBR 3.1
-
-### 100 Thieves - FlyQuest · 01/12 05:30
-- **Winner**: 100 Thieves 1.4 | FlyQuest 2.8
-- **Map Winner (Map 1)**: 100 Thieves 1.6 | FlyQuest 2.25
-- **Map Winner (Map 2)**: 100 Thieves 1.44 | FlyQuest 2.67
-- **Map Winner (Map 3)**: 100 Thieves 1.53 | FlyQuest 2.4
-- **Match Handicap**: 100 Thieves -1.5 2.3 | FlyQuest +1.5 1.57 | 100 Thieves +1.5 1.14 | FlyQuest -1.5 5.3
-- **Total Maps**: Over 2.5 2.02 | Under 2.5 1.75
-- **Correct Score**: 2 - 0 2.27 | 2 - 1 3.05 | 1 - 2 4.75 | 0 - 2 5.8
-- **[device] Total Kills - Map 1**: 15+ 1.42 | 17+ 1.77 | 19+ 2.35 | 21+ 3.25 | 23+ 4.9 | 25+ 8.5
-- **[rain] Total Kills - Map 1**: 13+ 1.43 | 15+ 1.81 | 17+ 2.45 | 19+ 3.45 | 21+ 5.3 | 23+ 9.5
-- **[Gizmy] Total Kills - Map 1**: 12+ 1.4 | 14+ 1.74 | 16+ 2.35 | 18+ 3.15 | 20+ 4.7 | 22+ 8.5
-- **[sirah] Total Kills - Map 1**: 13+ 1.41 | 15+ 1.76 | 17+ 2.35 | 19+ 3.25 | 21+ 4.9 | 23+ 8.5
-- **[poiii] Total Kills - Map 1**: 14+ 1.41 | 16+ 1.74 | 18+ 2.35 | 20+ 3.15 | 22+ 4.7 | 24+ 7.5
-- **[jks] Total Kills - Map 1**: 12+ 1.36 | 14+ 1.66 | 16+ 2.15 | 18+ 2.95 | 20+ 4.2 | 22+ 7.5
-- **[INS] Total Kills - Map 1**: 13+ 1.44 | 15+ 1.82 | 17+ 2.45 | 19+ 3.45 | 21+ 5.4 | 23+ 9.5
-- **[Vexite] Total Kills - Map 1**: 12+ 1.36 | 14+ 1.66 | 16+ 2.15 | 18+ 2.95 | 20+ 4.2 | 22+ 7.5
-- **[nettik] Total Kills - Map 1**: 11+ 1.42 | 13+ 1.77 | 15+ 2.35 | 17+ 3.25 | 19+ 4.9 | 21+ 8.5
-- **[aliStair] Total Kills - Map 1**: 10+ 1.44 | 12+ 1.84 | 14+ 2.55 | 16+ 3.65 | 18+ 5.7 | 20+ 10.5
-- **[device] Total Kills - Map 2**: 15+ 1.42 | 17+ 1.77 | 19+ 2.35 | 21+ 3.25 | 23+ 4.9 | 25+ 8.5
-- **[rain] Total Kills - Map 2**: 13+ 1.43 | 15+ 1.81 | 17+ 2.45 | 19+ 3.45 | 21+ 5.3 | 23+ 9.5
-- **[Gizmy] Total Kills - Map 2**: 12+ 1.4 | 14+ 1.74 | 16+ 2.35 | 18+ 3.15 | 20+ 4.7 | 22+ 8.5
-- **[sirah] Total Kills - Map 2**: 13+ 1.41 | 15+ 1.76 | 17+ 2.35 | 19+ 3.25 | 21+ 4.9 | 23+ 8.5
-- **[poiii] Total Kills - Map 2**: 14+ 1.41 | 16+ 1.74 | 18+ 2.35 | 20+ 3.15 | 22+ 4.7 | 24+ 7.5
-- **[jks] Total Kills - Map 2**: 12+ 1.36 | 14+ 1.66 | 16+ 2.15 | 18+ 2.95 | 20+ 4.2 | 22+ 7.5
-- **[INS] Total Kills - Map 2**: 13+ 1.44 | 15+ 1.82 | 17+ 2.45 | 19+ 3.45 | 21+ 5.4 | 23+ 9.5
-- **[Vexite] Total Kills - Map 2**: 12+ 1.36 | 14+ 1.66 | 16+ 2.15 | 18+ 2.95 | 20+ 4.2 | 22+ 7.5
-- **[nettik] Total Kills - Map 2**: 11+ 1.42 | 13+ 1.77 | 15+ 2.35 | 17+ 3.25 | 19+ 4.9 | 21+ 8.5
-- **[aliStair] Total Kills - Map 2**: 10+ 1.44 | 12+ 1.84 | 14+ 2.55 | 16+ 3.65 | 18+ 5.7 | 20+ 10.5
-- **End of Regulation Result (Map 1)**: 100 Thieves 1.75 | Draw 6 | FlyQuest 2.45
-- **End of Regulation Result (Map 2)**: 100 Thieves 1.55 | Draw 6.3 | FlyQuest 2.87
-- **End of Regulation Result (Map 3)**: 100 Thieves 1.67 | Draw 6.1 | FlyQuest 2.57
-- **Total Rounds (Map 1)**: Over 17.5 1.13 | Under 17.5 4.9 | Over 18.5 1.22 | Under 18.5 3.7 | Over 19.5 1.36 | Under 19.5 2.9 | Over 20.5 1.57 | Under 20.5 2.25 | Over 21.5 1.91 | Under 21.5 1.83 | Over 22.5 2.42 | Under 22.5 1.5
-- **Total Rounds (Map 2)**: Over 17.5 1.14 | Under 17.5 4.7 | Over 18.5 1.24 | Under 18.5 3.5 | Over 19.5 1.4 | Under 19.5 2.75 | Over 20.5 1.62 | Under 20.5 2.15 | Over 21.5 1.98 | Under 21.5 1.78 | Over 22.5 2.5 | Under 22.5 1.47
+### MOUZ - FUT Esports · 02/12 01:00
+- **Winner**: MOUZ 1.42 | FUT Esports 2.72
+- **Map Winner (Map 1)**: MOUZ 1.65 | FUT Esports 2.15
+- **Map Winner (Map 2)**: MOUZ 1.47 | FUT Esports 2.57
+- **Map Winner (Map 3)**: MOUZ 1.55 | FUT Esports 2.37
+- **Match Handicap**: MOUZ -1.5 2.4 | FUT Esports +1.5 1.53 | MOUZ +1.5 1.14 | FUT Esports -1.5 5.1
+- **Total Maps**: Over 2.5 1.95 | Under 2.5 1.78
+- **Correct Score**: 2 - 0 2.37 | 2 - 1 3 | 1 - 2 4.6 | 0 - 2 5.6
+- **End of Regulation Result (Map 1)**: MOUZ 1.78 | Draw 6 | FUT Esports 2.37
+- **End of Regulation Result (Map 2)**: MOUZ 1.57 | Draw 6.3 | FUT Esports 2.8
+- **End of Regulation Result (Map 3)**: MOUZ 1.67 | Draw 6.1 | FUT Esports 2.57
+- **Total Rounds (Map 1)**: Over 17.5 1.12 | Under 17.5 5 | Over 18.5 1.22 | Under 18.5 3.75 | Over 19.5 1.36 | Under 19.5 2.9 | Over 20.5 1.57 | Under 20.5 2.27 | Over 21.5 1.9 | Under 21.5 1.83 | Over 22.5 2.4 | Under 22.5 1.5
+- **Total Rounds (Map 2)**: Over 17.5 1.14 | Under 17.5 4.75 | Over 18.5 1.24 | Under 18.5 3.55 | Over 19.5 1.39 | Under 19.5 2.77 | Over 20.5 1.6 | Under 20.5 2.18 | Over 21.5 1.95 | Under 21.5 1.78 | Over 22.5 2.5 | Under 22.5 1.47
 - **Total Rounds (Map 3)**: Over 17.5 1.13 | Under 17.5 4.9 | Over 18.5 1.23 | Under 18.5 3.65 | Over 19.5 1.37 | Under 19.5 2.85 | Over 20.5 1.57 | Under 20.5 2.25 | Over 21.5 1.93 | Under 21.5 1.82 | Over 22.5 2.42 | Under 22.5 1.5
-- **Rounds Handicap (Map 1)**: 100 Thieves -9.5 7.8 | FlyQuest +9.5 1.04 | 100 Thieves -8.5 6.2 | FlyQuest +8.5 1.08 | 100 Thieves -7.5 4.9 | FlyQuest +7.5 1.13 | 100 Thieves -6.5 3.95 | FlyQuest +6.5 1.2 | 100 Thieves -5.5 3.2 | FlyQuest +5.5 1.28 | 100 Thieves -4.5 2.67 | FlyQuest +4.5 1.39 | 100 Thieves -3.5 2.25 | FlyQuest +3.5 1.57 | 100 Thieves -2.5 1.88 | FlyQuest +2.5 1.85 | 100 Thieves +2.5 1.42 | FlyQuest -2.5 2.67 | 100 Thieves +3.5 1.28 | FlyQuest -3.5 3.25 | 100 Thieves +4.5 1.19 | FlyQuest -4.5 3.95 | 100 Thieves +5.5 1.14 | FlyQuest -5.5 4.75 | 100 Thieves +6.5 1.09 | FlyQuest -6.5 5.8 | 100 Thieves +7.5 1.06 | FlyQuest -7.5 7 | 100 Thieves +8.5 1.03 | FlyQuest -8.5 8.25
-- **Rounds Handicap (Map 2)**: 100 Thieves -9.5 7.1 | FlyQuest +9.5 1.05 | 100 Thieves -8.5 5.5 | FlyQuest +8.5 1.1 | 100 Thieves -7.5 4.25 | FlyQuest +7.5 1.17 | 100 Thieves -6.5 3.4 | FlyQuest +6.5 1.26 | 100 Thieves -5.5 2.77 | FlyQuest +5.5 1.37 | 100 Thieves -4.5 2.3 | FlyQuest +4.5 1.53 | 100 Thieves -3.5 1.98 | FlyQuest +3.5 1.78 | 100 Thieves -2.5 1.65 | FlyQuest +2.5 2.1 | 100 Thieves +2.5 1.3 | FlyQuest -2.5 3.2 | 100 Thieves +3.5 1.21 | FlyQuest -3.5 3.95 | 100 Thieves +4.5 1.14 | FlyQuest -4.5 4.85 | 100 Thieves +5.5 1.1 | FlyQuest -5.5 5.6 | 100 Thieves +6.5 1.06 | FlyQuest -6.5 6.7 | 100 Thieves +7.5 1.04 | FlyQuest -7.5 7.8 | 100 Thieves +8.5 1.02 | FlyQuest -8.5 9
-- **Rounds Handicap (Map 3)**: 100 Thieves -9.5 7.5 | FlyQuest +9.5 1.04 | 100 Thieves -8.5 6 | FlyQuest +8.5 1.08 | 100 Thieves -7.5 4.65 | FlyQuest +7.5 1.14 | 100 Thieves -6.5 3.75 | FlyQuest +6.5 1.22 | 100 Thieves -5.5 3.05 | FlyQuest +5.5 1.31 | 100 Thieves -4.5 2.55 | FlyQuest +4.5 1.44 | 100 Thieves -3.5 2.15 | FlyQuest +3.5 1.62 | 100 Thieves -2.5 1.8 | FlyQuest +2.5 1.95 | 100 Thieves +2.5 1.37 | FlyQuest -2.5 2.85 | 100 Thieves +3.5 1.26 | FlyQuest -3.5 3.5 | 100 Thieves +4.5 1.17 | FlyQuest -4.5 4.2 | 100 Thieves +5.5 1.12 | FlyQuest -5.5 5 | 100 Thieves +6.5 1.08 | FlyQuest -6.5 6.1 | 100 Thieves +7.5 1.05 | FlyQuest -7.5 7.3 | 100 Thieves +8.5 1.03 | FlyQuest -8.5 8.5
-- **100 Thieves Total Rounds (Map 1)**: Over 9.5 1.28 | Under 9.5 3.5
-- **100 Thieves Total Rounds (Map 1)**: Over 10.5 1.37 | Under 10.5 2.95
-- **100 Thieves Total Rounds (Map 1)**: Over 11.5 1.47 | Under 11.5 2.55
-- **100 Thieves Total Rounds (Map 1)**: Over 12.5 1.5 | Under 12.5 2.5
-- **100 Thieves Total Rounds (Map 2)**: Over 10.5 1.27 | Under 10.5 3.55
-- **100 Thieves Total Rounds (Map 2)**: Over 11.5 1.35 | Under 11.5 3
-- **100 Thieves Total Rounds (Map 2)**: Over 12.5 1.37 | Under 12.5 2.95
-- **100 Thieves Total Rounds (Map 3)**: Over 9.5 1.25 | Under 9.5 3.7
-- **100 Thieves Total Rounds (Map 3)**: Over 10.5 1.33 | Under 10.5 3.15
-- **100 Thieves Total Rounds (Map 3)**: Over 11.5 1.44 | Under 11.5 2.67
-- **100 Thieves Total Rounds (Map 3)**: Over 12.5 1.45 | Under 12.5 2.62
-- **FlyQuest Total Rounds (Map 1)**: Over 7.5 1.29 | Under 7.5 3.35
-- **FlyQuest Total Rounds (Map 1)**: Over 8.5 1.42 | Under 8.5 2.77
-- **FlyQuest Total Rounds (Map 1)**: Over 9.5 1.55 | Under 9.5 2.35
-- **FlyQuest Total Rounds (Map 1)**: Over 10.5 1.72 | Under 10.5 2.05
-- **FlyQuest Total Rounds (Map 1)**: Over 11.5 1.95 | Under 11.5 1.8
-- **FlyQuest Total Rounds (Map 1)**: Over 12.5 2 | Under 12.5 1.75
-- **FlyQuest Total Rounds (Map 2)**: Over 6.5 1.27 | Under 6.5 3.55
-- **FlyQuest Total Rounds (Map 2)**: Over 7.5 1.39 | Under 7.5 2.87
-- **FlyQuest Total Rounds (Map 2)**: Over 8.5 1.55 | Under 8.5 2.35
-- **FlyQuest Total Rounds (Map 2)**: Over 9.5 1.72 | Under 9.5 2.05
-- **FlyQuest Total Rounds (Map 2)**: Over 10.5 1.98 | Under 10.5 1.78
-- **FlyQuest Total Rounds (Map 2)**: Over 11.5 2.25 | Under 11.5 1.6
-- **FlyQuest Total Rounds (Map 2)**: Over 12.5 2.32 | Under 12.5 1.57
-- **FlyQuest Total Rounds (Map 3)**: Over 6.5 1.23 | Under 6.5 3.95
-- **FlyQuest Total Rounds (Map 3)**: Over 7.5 1.33 | Under 7.5 3.15
-- **FlyQuest Total Rounds (Map 3)**: Over 8.5 1.45 | Under 8.5 2.62
-- **FlyQuest Total Rounds (Map 3)**: Over 9.5 1.62 | Under 9.5 2.22
-- **FlyQuest Total Rounds (Map 3)**: Over 10.5 1.8 | Under 10.5 1.93
-- **FlyQuest Total Rounds (Map 3)**: Over 11.5 2.05 | Under 11.5 1.72
-- **FlyQuest Total Rounds (Map 3)**: Over 12.5 2.1 | Under 12.5 1.67
-- **Correct Map Score (Map 1)**: 12 - 12 5.2 | 13 - 10 7.5 | 13 - 9 7.6 | 13 - 11 7.6 | 13 - 8 7.7 | 13 - 7 8 | 11 - 13 8.25 | 13 - 6 8.5 | 10 - 13 8.5 | 9 - 13 8.75 | 13 - 5 9.25 | 8 - 13 9.25 | 7 - 13 10 | 13 - 4 10.25 | 6 - 13 10.75 | 13 - 3 11.75 | 5 - 13 11.75 | 4 - 13 13 | 13 - 2 14 | 3 - 13 14.5 | 13 - 1 16 | 2 - 13 16.5 | 1 - 13 18 | 13 - 0 19 | 0 - 13 19.5
-- **Correct Map Score (Map 2)**: 12 - 12 5.4 | 13 - 8 7.2 | 13 - 9 7.2 | 13 - 10 7.3 | 13 - 7 7.4 | 13 - 11 7.6 | 13 - 6 7.8 | 13 - 5 8.5 | 11 - 13 9 | 13 - 4 9.25 | 10 - 13 9.25 | 9 - 13 9.75 | 8 - 13 10.25 | 13 - 3 10.75 | 7 - 13 11 | 6 - 13 12 | 13 - 2 12.5 | 5 - 13 13 | 4 - 13 14.5 | 13 - 1 15.5 | 3 - 13 16 | 2 - 13 17 | 13 - 0 18.5 | 1 - 13 18.5 | 0 - 13 19.5
-- **Correct Map Score (Map 3)**: 12 - 12 5.3 | 13 - 9 7.4 | 13 - 10 7.4 | 13 - 8 7.5 | 13 - 11 7.6 | 13 - 7 7.8 | 13 - 6 8.25 | 11 - 13 8.5 | 10 - 13 8.75 | 13 - 5 9 | 9 - 13 9.25 | 8 - 13 9.75 | 13 - 4 10 | 7 - 13 10.25 | 6 - 13 11.25 | 13 - 3 11.5 | 5 - 13 12.5 | 13 - 2 13.5 | 4 - 13 13.5 | 3 - 13 15 | 13 - 1 16 | 2 - 13 16.5 | 13 - 0 18.5 | 1 - 13 18.5 | 0 - 13 19.5
-- **Pistol Round Winner (Map 1, Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Pistol Round Winner (Map 1, Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Pistol Round Winner (Map 2, Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Pistol Round Winner (Map 2, Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Pistol Round Winner (Map 3, Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Pistol Round Winner (Map 3, Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 1) (Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 1) (Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 2) (Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 2) (Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 3) (Round 1)**: 100 Thieves 1.78 | FlyQuest 1.98
-- **Round Winner (Map 3) (Round 13)**: 100 Thieves 1.78 | FlyQuest 1.98
+- **Rounds Handicap (Map 1)**: MOUZ -9.5 7.9 | FUT Esports +9.5 1.04 | MOUZ -8.5 6.4 | FUT Esports +8.5 1.07 | MOUZ -7.5 5.1 | FUT Esports +7.5 1.12 | MOUZ -6.5 4.05 | FUT Esports +6.5 1.19 | MOUZ -5.5 3.3 | FUT Esports +5.5 1.27 | MOUZ -4.5 2.75 | FUT Esports +4.5 1.38 | MOUZ -3.5 2.3 | FUT Esports +3.5 1.55 | MOUZ -2.5 1.93 | FUT Esports +2.5 1.82 | MOUZ +2.5 1.44 | FUT Esports -2.5 2.6 | MOUZ +3.5 1.3 | FUT Esports -3.5 3.2 | MOUZ +4.5 1.2 | FUT Esports -4.5 3.85 | MOUZ +5.5 1.14 | FUT Esports -5.5 4.65 | MOUZ +6.5 1.1 | FUT Esports -6.5 5.6 | MOUZ +7.5 1.06 | FUT Esports -7.5 6.8 | MOUZ +8.5 1.03 | FUT Esports -8.5 8.25
+- **Rounds Handicap (Map 2)**: MOUZ -9.5 7.2 | FUT Esports +9.5 1.05 | MOUZ -8.5 5.6 | FUT Esports +8.5 1.1 | MOUZ -7.5 4.35 | FUT Esports +7.5 1.16 | MOUZ -6.5 3.45 | FUT Esports +6.5 1.25 | MOUZ -5.5 2.82 | FUT Esports +5.5 1.36 | MOUZ -4.5 2.4 | FUT Esports +4.5 1.5 | MOUZ -3.5 2.02 | FUT Esports +3.5 1.75 | MOUZ -2.5 1.67 | FUT Esports +2.5 2.07 | MOUZ +2.5 1.32 | FUT Esports -2.5 3.1 | MOUZ +3.5 1.22 | FUT Esports -3.5 3.85 | MOUZ +4.5 1.15 | FUT Esports -4.5 4.55 | MOUZ +5.5 1.1 | FUT Esports -5.5 5.4 | MOUZ +6.5 1.07 | FUT Esports -6.5 6.5 | MOUZ +7.5 1.04 | FUT Esports -7.5 7.7 | MOUZ +8.5 1.025 | FUT Esports -8.5 8.75
+- **Rounds Handicap (Map 3)**: MOUZ -9.5 7.5 | FUT Esports +9.5 1.04 | MOUZ -8.5 6 | FUT Esports +8.5 1.08 | MOUZ -7.5 4.7 | FUT Esports +7.5 1.14 | MOUZ -6.5 3.75 | FUT Esports +6.5 1.21 | MOUZ -5.5 3.05 | FUT Esports +5.5 1.31 | MOUZ -4.5 2.55 | FUT Esports +4.5 1.44 | MOUZ -3.5 2.15 | FUT Esports +3.5 1.62 | MOUZ -2.5 1.8 | FUT Esports +2.5 1.93 | MOUZ +2.5 1.37 | FUT Esports -2.5 2.85 | MOUZ +3.5 1.25 | FUT Esports -3.5 3.45 | MOUZ +4.5 1.17 | FUT Esports -4.5 4.2 | MOUZ +5.5 1.12 | FUT Esports -5.5 5 | MOUZ +6.5 1.08 | FUT Esports -6.5 6.1 | MOUZ +7.5 1.05 | FUT Esports -7.5 7.2 | MOUZ +8.5 1.03 | FUT Esports -8.5 8.5
+- **MOUZ Total Rounds (Map 1)**: Over 9.5 1.29 | Under 9.5 3.4
+- **MOUZ Total Rounds (Map 1)**: Over 10.5 1.39 | Under 10.5 2.87
+- **MOUZ Total Rounds (Map 1)**: Over 11.5 1.5 | Under 11.5 2.47
+- **MOUZ Total Rounds (Map 1)**: Over 12.5 1.53 | Under 12.5 2.42
+- **MOUZ Total Rounds (Map 2)**: Over 10.5 1.29 | Under 10.5 3.4
+- **MOUZ Total Rounds (Map 2)**: Over 11.5 1.37 | Under 11.5 2.92
+- **MOUZ Total Rounds (Map 2)**: Over 12.5 1.39 | Under 12.5 2.87
+- **MOUZ Total Rounds (Map 3)**: Over 9.5 1.25 | Under 9.5 3.7
+- **MOUZ Total Rounds (Map 3)**: Over 10.5 1.33 | Under 10.5 3.1
+- **MOUZ Total Rounds (Map 3)**: Over 11.5 1.44 | Under 11.5 2.67
+- **MOUZ Total Rounds (Map 3)**: Over 12.5 1.45 | Under 12.5 2.62
+- **FUT Esports Total Rounds (Map 1)**: Over 7.5 1.28 | Under 7.5 3.45
+- **FUT Esports Total Rounds (Map 1)**: Over 8.5 1.39 | Under 8.5 2.85
+- **FUT Esports Total Rounds (Map 1)**: Over 9.5 1.53 | Under 9.5 2.4
+- **FUT Esports Total Rounds (Map 1)**: Over 10.5 1.7 | Under 10.5 2.07
+- **FUT Esports Total Rounds (Map 1)**: Over 11.5 1.91 | Under 11.5 1.83
+- **FUT Esports Total Rounds (Map 1)**: Over 12.5 1.95 | Under 12.5 1.8
+- **FUT Esports Total Rounds (Map 2)**: Over 6.5 1.26 | Under 6.5 3.65
+- **FUT Esports Total Rounds (Map 2)**: Over 7.5 1.37 | Under 7.5 2.95
+- **FUT Esports Total Rounds (Map 2)**: Over 8.5 1.52 | Under 8.5 2.45
+- **FUT Esports Total Rounds (Map 2)**: Over 9.5 1.7 | Under 9.5 2.07
+- **FUT Esports Total Rounds (Map 2)**: Over 10.5 1.93 | Under 10.5 1.82
+- **FUT Esports Total Rounds (Map 2)**: Over 11.5 2.2 | Under 11.5 1.62
+- **FUT Esports Total Rounds (Map 2)**: Over 12.5 2.27 | Under 12.5 1.6
+- **FUT Esports Total Rounds (Map 3)**: Over 6.5 1.22 | Under 6.5 3.95
+- **FUT Esports Total Rounds (Map 3)**: Over 7.5 1.32 | Under 7.5 3.2
+- **FUT Esports Total Rounds (Map 3)**: Over 8.5 1.45 | Under 8.5 2.62
+- **FUT Esports Total Rounds (Map 3)**: Over 9.5 1.6 | Under 9.5 2.25
+- **FUT Esports Total Rounds (Map 3)**: Over 10.5 1.8 | Under 10.5 1.93
+- **FUT Esports Total Rounds (Map 3)**: Over 11.5 2.05 | Under 11.5 1.72
+- **FUT Esports Total Rounds (Map 3)**: Over 12.5 2.1 | Under 12.5 1.67
+- **Correct Map Score (Map 1)**: 12 - 12 5.2 | 13 - 9 7.6 | 13 - 10 7.6 | 13 - 11 7.7 | 13 - 8 7.8 | 13 - 7 8.25 | 11 - 13 8.25 | 10 - 13 8.5 | 13 - 6 8.75 | 9 - 13 8.75 | 8 - 13 9.25 | 13 - 5 9.5 | 7 - 13 9.75 | 13 - 4 10.5 | 6 - 13 10.75 | 5 - 13 11.75 | 13 - 3 12 | 4 - 13 13 | 13 - 2 14 | 3 - 13 14.5 | 13 - 1 16.5 | 2 - 13 16.5 | 1 - 13 18 | 13 - 0 19 | 0 - 13 19.5
+- **Correct Map Score (Map 2)**: 12 - 12 5.4 | 13 - 8 7.3 | 13 - 9 7.3 | 13 - 10 7.3 | 13 - 7 7.5 | 13 - 11 7.6 | 13 - 6 7.9 | 13 - 5 8.5 | 11 - 13 8.75 | 10 - 13 9 | 13 - 4 9.5 | 9 - 13 9.5 | 8 - 13 10 | 7 - 13 10.75 | 13 - 3 11 | 6 - 13 11.75 | 13 - 2 13 | 5 - 13 13 | 4 - 13 14 | 13 - 1 15.5 | 3 - 13 15.5 | 2 - 13 17 | 13 - 0 18.5 | 1 - 13 18.5 | 0 - 13 19.5
+- **Correct Map Score (Map 3)**: 12 - 12 5.3 | 13 - 9 7.4 | 13 - 10 7.4 | 13 - 8 7.5 | 13 - 11 7.6 | 13 - 7 7.8 | 13 - 6 8.25 | 11 - 13 8.5 | 10 - 13 8.75 | 13 - 5 9 | 9 - 13 9.25 | 8 - 13 9.75 | 13 - 4 10 | 7 - 13 10.25 | 6 - 13 11.25 | 13 - 3 11.5 | 5 - 13 12 | 13 - 2 13.5 | 4 - 13 13.5 | 3 - 13 15 | 13 - 1 16 | 2 - 13 16.5 | 1 - 13 18.5 | 13 - 0 19 | 0 - 13 19.5
+- **Pistol Round Winner (Map 1, Round 1)**: MOUZ 1.78 | FUT Esports 1.98
+- **Pistol Round Winner (Map 1, Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Pistol Round Winner (Map 2, Round 1)**: MOUZ 1.78 | FUT Esports 1.98
+- **Pistol Round Winner (Map 2, Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Pistol Round Winner (Map 3, Round 1)**: MOUZ 1.78 | FUT Esports 1.98
+- **Pistol Round Winner (Map 3, Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 1) (Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 1) (Round 1)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 2) (Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 2) (Round 1)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 3) (Round 13)**: MOUZ 1.78 | FUT Esports 1.98
+- **Round Winner (Map 3) (Round 1)**: MOUZ 1.78 | FUT Esports 1.98
 - **Total Rounds Odd/Even (Map 1)**: Odd 2.05 | Even 1.72
 - **Total Rounds Odd/Even (Map 2)**: Odd 2.05 | Even 1.72
 - **Total Rounds Odd/Even (Map 3)**: Odd 2.05 | Even 1.72
-- **Number of Maps Odd/Even**: Odd 2.02 | Even 1.75
-- **Overtime (Map 1)**: Yes 5.8 | No 1.11
-- **Overtime (Map 2)**: Yes 6 | No 1.11
+- **Number of Maps Odd/Even**: Odd 1.95 | Even 1.78
+- **Overtime (Map 1)**: Yes 5.8 | No 1.12
+- **Overtime (Map 2)**: Yes 5.9 | No 1.11
 - **Overtime (Map 3)**: Yes 5.8 | No 1.11
-- **Map Winner & Total Rounds (Map 1)**: 100 Thieves & Over 17.5 1.85 | 100 Thieves & Under 17.5 7.9 | FlyQuest & Over 17.5 2.45 | FlyQuest & Under 17.5 13.5 | 100 Thieves & Over 18.5 2.02 | 100 Thieves & Under 18.5 5.7 | FlyQuest & Over 18.5 2.65 | FlyQuest & Under 18.5 9.75 | 100 Thieves & Over 19.5 2.27 | 100 Thieves & Under 19.5 4.35 | FlyQuest & Over 19.5 2.92 | FlyQuest & Under 19.5 7.2 | 100 Thieves & Over 20.5 2.65 | 100 Thieves & Under 20.5 3.4 | FlyQuest & Over 20.5 3.35 | FlyQuest & Under 20.5 5.6 | 100 Thieves & Over 21.5 3.2 | 100 Thieves & Under 21.5 2.8 | FlyQuest & Over 21.5 3.95 | FlyQuest & Under 21.5 4.4 | 100 Thieves & Over 22.5 4.15 | 100 Thieves & Under 22.5 2.35 | FlyQuest & Over 22.5 5 | FlyQuest & Under 22.5 3.55
-- **Map Winner & Total Rounds (Map 2)**: 100 Thieves & Over 17.5 1.7 | 100 Thieves & Under 17.5 6.5 | FlyQuest & Over 17.5 2.9 | FlyQuest & Under 17.5 16.5 | 100 Thieves & Over 18.5 1.87 | 100 Thieves & Under 18.5 4.75 | FlyQuest & Over 18.5 3.1 | FlyQuest & Under 18.5 12 | 100 Thieves & Over 19.5 2.12 | 100 Thieves & Under 19.5 3.6 | FlyQuest & Over 19.5 3.4 | FlyQuest & Under 19.5 9 | 100 Thieves & Over 20.5 2.5 | 100 Thieves & Under 20.5 2.87 | FlyQuest & Over 20.5 3.85 | FlyQuest & Under 20.5 6.9 | 100 Thieves & Over 21.5 3.05 | 100 Thieves & Under 21.5 2.35 | FlyQuest & Over 21.5 4.6 | FlyQuest & Under 21.5 5.5 | 100 Thieves & Over 22.5 4 | 100 Thieves & Under 22.5 2.02 | FlyQuest & Over 22.5 5.7 | FlyQuest & Under 22.5 4.35
-- **Map Winner & Total Rounds (Map 3)**: 100 Thieves & Over 17.5 1.78 | 100 Thieves & Under 17.5 7.3 | FlyQuest & Over 17.5 2.62 | FlyQuest & Under 17.5 14.5 | 100 Thieves & Over 18.5 1.95 | 100 Thieves & Under 18.5 5.3 | FlyQuest & Over 18.5 2.8 | FlyQuest & Under 18.5 10.5 | 100 Thieves & Over 19.5 2.22 | 100 Thieves & Under 19.5 4.05 | FlyQuest & Over 19.5 3.1 | FlyQuest & Under 19.5 7.8 | 100 Thieves & Over 20.5 2.6 | 100 Thieves & Under 20.5 3.2 | FlyQuest & Over 20.5 3.5 | FlyQuest & Under 20.5 6 | 100 Thieves & Over 21.5 3.15 | 100 Thieves & Under 21.5 2.62 | FlyQuest & Over 21.5 4.15 | FlyQuest & Under 21.5 4.75 | 100 Thieves & Over 22.5 4.1 | 100 Thieves & Under 22.5 2.22 | FlyQuest & Over 22.5 5.2 | FlyQuest & Under 22.5 3.85
-- **Match Winner & Map Winner (Map 1)**: 100 Thieves & 100 Thieves 1.78 | FlyQuest & FlyQuest 3.55 | 100 Thieves & FlyQuest 4.9 | FlyQuest & 100 Thieves 9.5
-- **Match Winner & Map Winner (Map 2)**: 100 Thieves & 100 Thieves 1.65 | FlyQuest & FlyQuest 3.95 | 100 Thieves & FlyQuest 6.4 | FlyQuest & 100 Thieves 7.3
-- **Map Winner & First Pistol Round Winner (Map 1)**: 100 Thieves & 100 Thieves 2.47 | 100 Thieves & FlyQuest 3.8 | FlyQuest & 100 Thieves 5.1 | FlyQuest & FlyQuest 3.5
-- **Map Winner & First Pistol Round Winner (Map 2)**: 100 Thieves & 100 Thieves 2.25 | 100 Thieves & FlyQuest 3.25 | FlyQuest & 100 Thieves 6.4 | FlyQuest & FlyQuest 4.1
-- **Map Winner & First Pistol Round Winner (Map 3)**: 100 Thieves & 100 Thieves 2.37 | 100 Thieves & FlyQuest 3.6 | FlyQuest & 100 Thieves 5.5 | FlyQuest & FlyQuest 3.7
+- **Map Winner & Total Rounds (Map 1)**: MOUZ & Over 17.5 1.87 | MOUZ & Under 17.5 8.25 | FUT Esports & Over 17.5 2.4 | FUT Esports & Under 17.5 13 | MOUZ & Over 18.5 2.05 | MOUZ & Under 18.5 5.9 | FUT Esports & Over 18.5 2.6 | FUT Esports & Under 18.5 9.25 | MOUZ & Over 19.5 2.3 | MOUZ & Under 19.5 4.5 | FUT Esports & Over 19.5 2.85 | FUT Esports & Under 19.5 7 | MOUZ & Over 20.5 2.67 | MOUZ & Under 20.5 3.55 | FUT Esports & Over 20.5 3.25 | FUT Esports & Under 20.5 5.4 | MOUZ & Over 21.5 3.25 | MOUZ & Under 21.5 2.87 | FUT Esports & Over 21.5 3.85 | FUT Esports & Under 21.5 4.25 | MOUZ & Over 22.5 4.2 | MOUZ & Under 22.5 2.4 | FUT Esports & Over 22.5 4.85 | FUT Esports & Under 22.5 3.45
+- **Map Winner & Total Rounds (Map 2)**: MOUZ & Over 17.5 1.72 | MOUZ & Under 17.5 6.7 | FUT Esports & Over 17.5 2.82 | FUT Esports & Under 17.5 16 | MOUZ & Over 18.5 1.9 | MOUZ & Under 18.5 4.9 | FUT Esports & Over 18.5 3.05 | FUT Esports & Under 18.5 11.5 | MOUZ & Over 19.5 2.15 | MOUZ & Under 19.5 3.75 | FUT Esports & Over 19.5 3.3 | FUT Esports & Under 19.5 8.75 | MOUZ & Over 20.5 2.52 | MOUZ & Under 20.5 2.95 | FUT Esports & Over 20.5 3.75 | FUT Esports & Under 20.5 6.6 | MOUZ & Over 21.5 3.1 | MOUZ & Under 21.5 2.45 | FUT Esports & Over 21.5 4.45 | FUT Esports & Under 21.5 5.2 | MOUZ & Over 22.5 4 | MOUZ & Under 22.5 2.07 | FUT Esports & Over 22.5 5.5 | FUT Esports & Under 22.5 4.2
+- **Map Winner & Total Rounds (Map 3)**: MOUZ & Over 17.5 1.78 | MOUZ & Under 17.5 7.4 | FUT Esports & Over 17.5 2.6 | FUT Esports & Under 17.5 14.5 | MOUZ & Over 18.5 1.95 | MOUZ & Under 18.5 5.4 | FUT Esports & Over 18.5 2.8 | FUT Esports & Under 18.5 10.5 | MOUZ & Over 19.5 2.22 | MOUZ & Under 19.5 4.1 | FUT Esports & Over 19.5 3.05 | FUT Esports & Under 19.5 7.8 | MOUZ & Over 20.5 2.6 | MOUZ & Under 20.5 3.25 | FUT Esports & Over 20.5 3.5 | FUT Esports & Under 20.5 6 | MOUZ & Over 21.5 3.15 | MOUZ & Under 21.5 2.65 | FUT Esports & Over 21.5 4.1 | FUT Esports & Under 21.5 4.7 | MOUZ & Over 22.5 4.1 | MOUZ & Under 22.5 2.22 | FUT Esports & Over 22.5 5.2 | FUT Esports & Under 22.5 3.8
+- **Match Winner & Map Winner (Map 1)**: MOUZ & MOUZ 1.85 | FUT Esports & FUT Esports 3.45 | MOUZ & FUT Esports 4.8 | FUT Esports & MOUZ 9.25
+- **Match Winner & Map Winner (Map 2)**: MOUZ & MOUZ 1.7 | FUT Esports & FUT Esports 3.8 | MOUZ & FUT Esports 6.3 | FUT Esports & MOUZ 7.1
+- **Map Winner & First Pistol Round Winner (Map 1)**: MOUZ & MOUZ 2.5 | MOUZ & FUT Esports 3.9 | FUT Esports & MOUZ 4.9 | FUT Esports & FUT Esports 3.45
+- **Map Winner & First Pistol Round Winner (Map 2)**: MOUZ & MOUZ 2.3 | MOUZ & FUT Esports 3.35 | FUT Esports & MOUZ 6.1 | FUT Esports & FUT Esports 4
+- **Map Winner & First Pistol Round Winner (Map 3)**: MOUZ & MOUZ 2.4 | MOUZ & FUT Esports 3.6 | FUT Esports & MOUZ 5.5 | FUT Esports & FUT Esports 3.7
 
-### The MongolZ - Natus Vincere · 01/12 08:00
-- **Winner**: The MongolZ 2.82 | Natus Vincere 1.4
-- **Map Winner (Map 1)**: The MongolZ 2.67 | Natus Vincere 1.44
-- **Map Winner (Map 2)**: The MongolZ 2.25 | Natus Vincere 1.6
-- **Map Winner (Map 3)**: The MongolZ 2.4 | Natus Vincere 1.53
-- **Match Handicap**: The MongolZ -1.5 5.3 | Natus Vincere +1.5 1.13 | The MongolZ +1.5 1.55 | Natus Vincere -1.5 2.37
-- **Total Maps**: Over 2.5 2.02 | Under 2.5 1.75
-- **Correct Score**: 0 - 2 2.25 | 1 - 2 3.05 | 2 - 1 4.75 | 2 - 0 5.9
-- **[910] Total Kills - Map 1**: 14+ 1.45 | 16+ 1.85 | 18+ 2.55 | 20+ 3.65 | 22+ 5.8 | 24+ 10.5
-- **[bLitz] Total Kills - Map 1**: 12+ 1.43 | 14+ 1.8 | 16+ 2.45 | 18+ 3.35 | 20+ 5.2 | 22+ 8.5
-- **[Techno] Total Kills - Map 1**: 12+ 1.45 | 14+ 1.85 | 16+ 2.55 | 18+ 3.65 | 20+ 5.7 | 22+ 10.5
-- **[nin9] Total Kills - Map 1**: 11+ 1.38 | 13+ 1.69 | 15+ 2.25 | 17+ 2.95 | 19+ 4.3 | 21+ 7.5
-- **[cobrazera] Total Kills - Map 1**: 10+ 1.38 | 12+ 1.7 | 14+ 2.25 | 16+ 3.05 | 18+ 4.5 | 20+ 7.5
-- **[Aleksib] Total Kills - Map 1**: 10+ 1.37 | 12+ 1.68 | 14+ 2.15 | 16+ 2.95 | 18+ 4.3 | 20+ 7.5
-- **[iM] Total Kills - Map 1**: 13+ 1.43 | 15+ 1.79 | 17+ 2.45 | 19+ 3.35 | 21+ 5.2 | 23+ 9.5
-- **[b1t] Total Kills - Map 1**: 15+ 1.46 | 17+ 1.85 | 19+ 2.55 | 21+ 3.65 | 23+ 5.7 | 25+ 10.5
-- **[w0nderful] Total Kills - Map 1**: 17+ 1.39 | 19+ 1.72 | 21+ 2.25 | 23+ 3.05 | 25+ 4.5 | 27+ 7.5
-- **[makazze] Total Kills - Map 1**: 13+ 1.37 | 15+ 1.67 | 17+ 2.15 | 19+ 2.85 | 21+ 4.2 | 23+ 6.5
-- **[910] Total Kills - Map 2**: 14+ 1.45 | 16+ 1.85 | 18+ 2.55 | 20+ 3.65 | 22+ 5.8 | 24+ 10.5
-- **[bLitz] Total Kills - Map 2**: 12+ 1.43 | 14+ 1.8 | 16+ 2.45 | 18+ 3.35 | 20+ 5.2 | 22+ 8.5
-- **[Techno] Total Kills - Map 2**: 12+ 1.45 | 14+ 1.85 | 16+ 2.55 | 18+ 3.65 | 20+ 5.7 | 22+ 10.5
-- **[nin9] Total Kills - Map 2**: 11+ 1.38 | 13+ 1.69 | 15+ 2.25 | 17+ 2.95 | 19+ 4.3 | 21+ 7.5
-- **[cobrazera] Total Kills - Map 2**: 10+ 1.38 | 12+ 1.7 | 14+ 2.25 | 16+ 3.05 | 18+ 4.5 | 20+ 7.5
-- **[Aleksib] Total Kills - Map 2**: 10+ 1.37 | 12+ 1.68 | 14+ 2.15 | 16+ 2.95 | 18+ 4.3 | 20+ 7.5
-- **[iM] Total Kills - Map 2**: 13+ 1.43 | 15+ 1.79 | 17+ 2.45 | 19+ 3.35 | 21+ 5.2 | 23+ 9.5
-- **[b1t] Total Kills - Map 2**: 15+ 1.46 | 17+ 1.85 | 19+ 2.55 | 21+ 3.65 | 23+ 5.7 | 25+ 10.5
-- **[w0nderful] Total Kills - Map 2**: 17+ 1.39 | 19+ 1.72 | 21+ 2.25 | 23+ 3.05 | 25+ 4.5 | 27+ 7.5
-- **[makazze] Total Kills - Map 2**: 13+ 1.37 | 15+ 1.67 | 17+ 2.15 | 19+ 2.85 | 21+ 4.2 | 23+ 6.5
-- **End of Regulation Result (Map 1)**: The MongolZ 2.9 | Draw 6.3 | Natus Vincere 1.55
-- **End of Regulation Result (Map 2)**: The MongolZ 2.45 | Draw 6 | Natus Vincere 1.75
-- **End of Regulation Result (Map 3)**: The MongolZ 2.57 | Draw 6.1 | Natus Vincere 1.67
-- **Total Rounds (Map 1)**: Over 17.5 1.13 | Under 17.5 4.9 | Over 18.5 1.22 | Under 18.5 3.75 | Over 19.5 1.35 | Under 19.5 2.85 | Over 20.5 1.57 | Under 20.5 2.25 | Over 21.5 1.93 | Under 21.5 1.82 | Over 22.5 2.42 | Under 22.5 1.5
-- **Total Rounds (Map 2)**: Over 17.5 1.13 | Under 17.5 4.9 | Over 18.5 1.22 | Under 18.5 3.7 | Over 19.5 1.36 | Under 19.5 2.87 | Over 20.5 1.57 | Under 20.5 2.25 | Over 21.5 1.91 | Under 21.5 1.83 | Over 22.5 2.42 | Under 22.5 1.5
-- **Total Rounds (Map 3)**: Over 17.5 1.13 | Under 17.5 4.85 | Over 18.5 1.23 | Under 18.5 3.65 | Over 19.5 1.37 | Under 19.5 2.85 | Over 20.5 1.6 | Under 20.5 2.22 | Over 21.5 1.93 | Under 21.5 1.82 | Over 22.5 2.42 | Under 22.5 1.5
-- **Rounds Handicap (Map 1)**: The MongolZ -8.5 9 | Natus Vincere +8.5 1.02 | The MongolZ -7.5 8 | Natus Vincere +7.5 1.04 | The MongolZ -6.5 6.8 | Natus Vincere +6.5 1.06 | The MongolZ -5.5 5.6 | Natus Vincere +5.5 1.1 | The MongolZ -4.5 4.7 | Natus Vincere +4.5 1.14 | The MongolZ -3.5 3.85 | Natus Vincere +3.5 1.2 | The MongolZ -2.5 3.2 | Natus Vincere +2.5 1.31 | The MongolZ +2.5 2.07 | Natus Vincere -2.5 1.7 | The MongolZ +3.5 1.72 | Natus Vincere -3.5 2 | The MongolZ +4.5 1.5 | Natus Vincere -4.5 2.37 | The MongolZ +5.5 1.34 | Natus Vincere -5.5 2.9 | The MongolZ +6.5 1.23 | Natus Vincere -6.5 3.6 | The MongolZ +7.5 1.15 | Natus Vincere -7.5 4.55 | The MongolZ +8.5 1.09 | Natus Vincere -8.5 5.8 | The MongolZ +9.5 1.05 | Natus Vincere -9.5 7.3
-- **Rounds Handicap (Map 2)**: The MongolZ -8.5 8.25 | Natus Vincere +8.5 1.03 | The MongolZ -7.5 7 | Natus Vincere +7.5 1.06 | The MongolZ -6.5 5.8 | Natus Vincere +6.5 1.09 | The MongolZ -5.5 4.8 | Natus Vincere +5.5 1.13 | The MongolZ -4.5 4 | Natus Vincere +4.5 1.19 | The MongolZ -3.5 3.35 | Natus Vincere +3.5 1.28 | The MongolZ -2.5 2.67 | Natus Vincere +2.5 1.42 | The MongolZ +2.5 1.87 | Natus Vincere -2.5 1.88 | The MongolZ +3.5 1.57 | Natus Vincere -3.5 2.25 | The MongolZ +4.5 1.4 | Natus Vincere -4.5 2.67 | The MongolZ +5.5 1.29 | Natus Vincere -5.5 3.2 | The MongolZ +6.5 1.2 | Natus Vincere -6.5 3.95 | The MongolZ +7.5 1.13 | Natus Vincere -7.5 4.9 | The MongolZ +8.5 1.08 | Natus Vincere -8.5 6.2 | The MongolZ +9.5 1.04 | Natus Vincere -9.5 7.8
-- **Rounds Handicap (Map 3)**: The MongolZ -8.5 8.5 | Natus Vincere +8.5 1.03 | The MongolZ -7.5 7.3 | Natus Vincere +7.5 1.05 | The MongolZ -6.5 6.1 | Natus Vincere +6.5 1.08 | The MongolZ -5.5 5.1 | Natus Vincere +5.5 1.12 | The MongolZ -4.5 4.2 | Natus Vincere +4.5 1.17 | The MongolZ -3.5 3.45 | Natus Vincere +3.5 1.25 | The MongolZ -2.5 2.85 | Natus Vincere +2.5 1.37 | The MongolZ +2.5 1.95 | Natus Vincere -2.5 1.8 | The MongolZ +3.5 1.65 | Natus Vincere -3.5 2.12 | The MongolZ +4.5 1.44 | Natus Vincere -4.5 2.55 | The MongolZ +5.5 1.31 | Natus Vincere -5.5 3.05 | The MongolZ +6.5 1.22 | Natus Vincere -6.5 3.75 | The MongolZ +7.5 1.14 | Natus Vincere -7.5 4.65 | The MongolZ +8.5 1.09 | Natus Vincere -8.5 5.9 | The MongolZ +9.5 1.04 | Natus Vincere -9.5 7.5
-- **The MongolZ Total Rounds (Map 1)**: Over 6.5 1.24 | Under 6.5 3.75
-- **The MongolZ Total Rounds (Map 1)**: Over 7.5 1.36 | Under 7.5 3
-- **The MongolZ Total Rounds (Map 1)**: Over 8.5 1.5 | Under 8.5 2.47
-- **The MongolZ Total Rounds (Map 1)**: Over 9.5 1.7 | Under 9.5 2.07
-- **The MongolZ Total Rounds (Map 1)**: Over 10.5 1.93 | Under 10.5 1.82
-- **The MongolZ Total Rounds (Map 1)**: Over 11.5 2.22 | Under 11.5 1.62
-- **The MongolZ Total Rounds (Map 1)**: Over 12.5 2.3 | Under 12.5 1.57
-- **The MongolZ Total Rounds (Map 2)**: Over 7.5 1.3 | Under 7.5 3.35
-- **The MongolZ Total Rounds (Map 2)**: Over 8.5 1.42 | Under 8.5 2.75
-- **The MongolZ Total Rounds (Map 2)**: Over 9.5 1.55 | Under 9.5 2.35
-- **The MongolZ Total Rounds (Map 2)**: Over 10.5 1.75 | Under 10.5 2.02
-- **The MongolZ Total Rounds (Map 2)**: Over 11.5 1.95 | Under 11.5 1.78
-- **The MongolZ Total Rounds (Map 2)**: Over 12.5 2.02 | Under 12.5 1.75
-- **The MongolZ Total Rounds (Map 3)**: Over 6.5 1.23 | Under 6.5 3.95
-- **The MongolZ Total Rounds (Map 3)**: Over 7.5 1.33 | Under 7.5 3.15
-- **The MongolZ Total Rounds (Map 3)**: Over 8.5 1.45 | Under 8.5 2.62
-- **The MongolZ Total Rounds (Map 3)**: Over 9.5 1.62 | Under 9.5 2.22
-- **The MongolZ Total Rounds (Map 3)**: Over 10.5 1.82 | Under 10.5 1.93
-- **The MongolZ Total Rounds (Map 3)**: Over 11.5 2.05 | Under 11.5 1.72
-- **The MongolZ Total Rounds (Map 3)**: Over 12.5 2.12 | Under 12.5 1.67
-- **Natus Vincere Total Rounds (Map 1)**: Over 10.5 1.27 | Under 10.5 3.5
-- **Natus Vincere Total Rounds (Map 1)**: Over 11.5 1.36 | Under 11.5 3
-- **Natus Vincere Total Rounds (Map 1)**: Over 12.5 1.37 | Under 12.5 2.92
-- **Natus Vincere Total Rounds (Map 2)**: Over 9.5 1.27 | Under 9.5 3.5
-- **Natus Vincere Total Rounds (Map 2)**: Over 10.5 1.37 | Under 10.5 2.95
-- **Natus Vincere Total Rounds (Map 2)**: Over 11.5 1.47 | Under 11.5 2.55
-- **Natus Vincere Total Rounds (Map 2)**: Over 12.5 1.5 | Under 12.5 2.5
-- **Natus Vincere Total Rounds (Map 3)**: Over 9.5 1.25 | Under 9.5 3.7
-- **Natus Vincere Total Rounds (Map 3)**: Over 10.5 1.33 | Under 10.5 3.15
-- **Natus Vincere Total Rounds (Map 3)**: Over 11.5 1.44 | Under 11.5 2.67
-- **Natus Vincere Total Rounds (Map 3)**: Over 12.5 1.45 | Under 12.5 2.65
-- **Correct Map Score (Map 1)**: 12 - 12 5.3 | 8 - 13 7.1 | 9 - 13 7.1 | 10 - 13 7.2 | 11 - 13 7.4 | 7 - 13 7.5 | 6 - 13 7.9 | 13 - 11 8.75 | 5 - 13 8.75 | 13 - 10 9 | 13 - 9 9.5 | 4 - 13 9.75 | 13 - 8 10.25 | 13 - 7 11 | 3 - 13 11.25 | 13 - 6 11.75 | 2 - 13 13 | 13 - 5 13.5 | 13 - 4 14.5 | 1 - 13 15.5 | 13 - 3 16 | 13 - 2 17.5 | 13 - 1 18.5 | 0 - 13 18.5 | 13 - 0 19.5
-- **Correct Map Score (Map 2)**: 12 - 12 5.2 | 9 - 13 7.5 | 10 - 13 7.5 | 11 - 13 7.6 | 8 - 13 7.7 | 7 - 13 8 | 13 - 11 8.25 | 13 - 10 8.5 | 6 - 13 8.5 | 13 - 9 9 | 13 - 8 9.25 | 5 - 13 9.25 | 13 - 7 10 | 4 - 13 10.25 | 13 - 6 10.75 | 13 - 5 11.75 | 3 - 13 11.75 | 13 - 4 13 | 2 - 13 13.5 | 13 - 3 14.5 | 1 - 13 16 | 13 - 2 16.5 | 13 - 1 18 | 0 - 13 19 | 13 - 0 19.5
-- **Correct Map Score (Map 3)**: 12 - 12 5.3 | 9 - 13 7.4 | 10 - 13 7.4 | 8 - 13 7.5 | 11 - 13 7.6 | 7 - 13 7.8 | 6 - 13 8.25 | 13 - 11 8.5 | 13 - 10 8.75 | 5 - 13 9 | 13 - 9 9.25 | 13 - 8 9.75 | 4 - 13 10 | 13 - 7 10.25 | 13 - 6 11.25 | 3 - 13 11.5 | 13 - 5 12.5 | 13 - 4 13.5 | 2 - 13 13.5 | 13 - 3 15 | 1 - 13 16 | 13 - 2 16.5 | 13 - 1 18.5 | 0 - 13 18.5 | 13 - 0 19.5
-- **Pistol Round Winner (Map 1, Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Pistol Round Winner (Map 1, Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Pistol Round Winner (Map 2, Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Pistol Round Winner (Map 2, Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Pistol Round Winner (Map 3, Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Pistol Round Winner (Map 3, Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 1) (Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 1) (Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 2) (Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 2) (Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 3) (Round 1)**: The MongolZ 1.98 | Natus Vincere 1.78
-- **Round Winner (Map 3) (Round 13)**: The MongolZ 1.98 | Natus Vincere 1.78
+### Team Vitality - G2 Esports · 02/12 01:00
+- **Winner**: Team Vitality 1.31 | G2 Esports 3.25
+- **Map Winner (Map 1)**: Team Vitality 1.5 | G2 Esports 2.5
+- **Map Winner (Map 2)**: Team Vitality 1.36 | G2 Esports 3
+- **Map Winner (Map 3)**: Team Vitality 1.47 | G2 Esports 2.57
+- **Match Handicap**: Team Vitality -1.5 2.02 | G2 Esports +1.5 1.75 | Team Vitality +1.5 1.1 | G2 Esports -1.5 6.1
+- **Total Maps**: Over 2.5 2.15 | Under 2.5 1.65
+- **Correct Score**: 2 - 0 2 | 2 - 1 3.1 | 1 - 2 5.4 | 0 - 2 6.9
+- **End of Regulation Result (Map 1)**: Team Vitality 1.62 | Draw 6.2 | G2 Esports 2.7
+- **End of Regulation Result (Map 2)**: Team Vitality 1.47 | Draw 6.5 | G2 Esports 3.2
+- **End of Regulation Result (Map 3)**: Team Vitality 1.6 | Draw 6.2 | G2 Esports 2.77
+- **Total Rounds (Map 1)**: Over 17.5 1.13 | Under 17.5 4.8 | Over 18.5 1.23 | Under 18.5 3.6 | Over 19.5 1.38 | Under 19.5 2.8 | Over 20.5 1.6 | Under 20.5 2.2 | Over 21.5 1.95 | Under 21.5 1.8 | Over 22.5 2.5 | Under 22.5 1.47
+- **Total Rounds (Map 2)**: Over 17.5 1.15 | Under 17.5 4.45 | Over 18.5 1.26 | Under 18.5 3.35 | Over 19.5 1.42 | Under 19.5 2.65 | Over 20.5 1.67 | Under 20.5 2.07 | Over 21.5 2.05 | Under 21.5 1.72 | Over 22.5 2.6 | Under 22.5 1.44
+- **Total Rounds (Map 3)**: Over 17.5 1.14 | Under 17.5 4.75 | Over 18.5 1.24 | Under 18.5 3.55 | Over 19.5 1.39 | Under 19.5 2.77 | Over 20.5 1.6 | Under 20.5 2.18 | Over 21.5 1.95 | Under 21.5 1.78 | Over 22.5 2.5 | Under 22.5 1.47
+- **Rounds Handicap (Map 1)**: Team Vitality -9.5 7.3 | G2 Esports +9.5 1.05 | Team Vitality -8.5 5.7 | G2 Esports +8.5 1.09 | Team Vitality -7.5 4.5 | G2 Esports +7.5 1.15 | Team Vitality -6.5 3.6 | G2 Esports +6.5 1.23 | Team Vitality -5.5 2.92 | G2 Esports +5.5 1.34 | Team Vitality -4.5 2.45 | G2 Esports +4.5 1.47 | Team Vitality -3.5 2.07 | G2 Esports +3.5 1.67 | Team Vitality -2.5 1.75 | G2 Esports +2.5 2.02 | Team Vitality +2.5 1.34 | G2 Esports -2.5 3 | Team Vitality +3.5 1.24 | G2 Esports -3.5 3.7 | Team Vitality +4.5 1.16 | G2 Esports -4.5 4.4 | Team Vitality +5.5 1.11 | G2 Esports -5.5 5.3 | Team Vitality +6.5 1.07 | G2 Esports -6.5 6.3 | Team Vitality +7.5 1.05 | G2 Esports -7.5 7.5 | Team Vitality +8.5 1.025 | G2 Esports -8.5 8.75
+- **Rounds Handicap (Map 2)**: Team Vitality -9.5 6.6 | G2 Esports +9.5 1.07 | Team Vitality -8.5 5 | G2 Esports +8.5 1.12 | Team Vitality -7.5 3.9 | G2 Esports +7.5 1.2 | Team Vitality -6.5 3.1 | G2 Esports +6.5 1.3 | Team Vitality -5.5 2.55 | G2 Esports +5.5 1.44 | Team Vitality -4.5 2.15 | G2 Esports +4.5 1.62 | Team Vitality -3.5 1.83 | G2 Esports +3.5 1.9 | Team Vitality -2.5 1.53 | G2 Esports +2.5 2.27 | Team Vitality +2.5 1.25 | G2 Esports -2.5 3.6 | Team Vitality +3.5 1.17 | G2 Esports -3.5 4.4 | Team Vitality +4.5 1.12 | G2 Esports -4.5 5.4 | Team Vitality +5.5 1.08 | G2 Esports -5.5 6.1 | Team Vitality +6.5 1.05 | G2 Esports -6.5 7.2 | Team Vitality +7.5 1.03 | G2 Esports -7.5 8.25
+- **Rounds Handicap (Map 3)**: Team Vitality -9.5 7.2 | G2 Esports +9.5 1.05 | Team Vitality -8.5 5.6 | G2 Esports +8.5 1.1 | Team Vitality -7.5 4.4 | G2 Esports +7.5 1.16 | Team Vitality -6.5 3.5 | G2 Esports +6.5 1.24 | Team Vitality -5.5 2.85 | G2 Esports +5.5 1.35 | Team Vitality -4.5 2.37 | G2 Esports +4.5 1.5 | Team Vitality -3.5 2.02 | G2 Esports +3.5 1.72 | Team Vitality -2.5 1.7 | G2 Esports +2.5 2.07 | Team Vitality +2.5 1.32 | G2 Esports -2.5 3.1 | Team Vitality +3.5 1.22 | G2 Esports -3.5 3.8 | Team Vitality +4.5 1.15 | G2 Esports -4.5 4.55 | Team Vitality +5.5 1.1 | G2 Esports -5.5 5.4 | Team Vitality +6.5 1.07 | G2 Esports -6.5 6.5 | Team Vitality +7.5 1.04 | G2 Esports -7.5 7.6 | Team Vitality +8.5 1.025 | G2 Esports -8.5 8.75
+- **Team Vitality Total Rounds (Map 1)**: Over 9.5 1.23 | Under 9.5 3.9
+- **Team Vitality Total Rounds (Map 1)**: Over 10.5 1.31 | Under 10.5 3.3
+- **Team Vitality Total Rounds (Map 1)**: Over 11.5 1.4 | Under 11.5 2.82
+- **Team Vitality Total Rounds (Map 1)**: Over 12.5 1.42 | Under 12.5 2.75
+- **Team Vitality Total Rounds (Map 2)**: Over 10.5 1.23 | Under 10.5 3.95
+- **Team Vitality Total Rounds (Map 2)**: Over 11.5 1.3 | Under 11.5 3.35
+- **Team Vitality Total Rounds (Map 2)**: Over 12.5 1.31 | Under 12.5 3.3
+- **Team Vitality Total Rounds (Map 3)**: Over 10.5 1.29 | Under 10.5 3.4
+- **Team Vitality Total Rounds (Map 3)**: Over 11.5 1.38 | Under 11.5 2.9
+- **Team Vitality Total Rounds (Map 3)**: Over 12.5 1.39 | Under 12.5 2.85
+- **G2 Esports Total Rounds (Map 1)**: Over 6.5 1.24 | Under 6.5 3.75
+- **G2 Esports Total Rounds (Map 1)**: Over 7.5 1.35 | Under 7.5 3.05
+- **G2 Esports Total Rounds (Map 1)**: Over 8.5 1.5 | Under 8.5 2.5
+- **G2 Esports Total Rounds (Map 1)**: Over 9.5 1.65 | Under 9.5 2.15
+- **G2 Esports Total Rounds (Map 1)**: Over 10.5 1.87 | Under 10.5 1.87
+- **G2 Esports Total Rounds (Map 1)**: Over 11.5 2.12 | Under 11.5 1.67
+- **G2 Esports Total Rounds (Map 1)**: Over 12.5 2.2 | Under 12.5 1.62
+- **G2 Esports Total Rounds (Map 2)**: Over 6.5 1.32 | Under 6.5 3.25
+- **G2 Esports Total Rounds (Map 2)**: Over 7.5 1.45 | Under 7.5 2.62
+- **G2 Esports Total Rounds (Map 2)**: Over 8.5 1.62 | Under 8.5 2.2
+- **G2 Esports Total Rounds (Map 2)**: Over 9.5 1.85 | Under 9.5 1.88
+- **G2 Esports Total Rounds (Map 2)**: Over 10.5 2.12 | Under 10.5 1.67
+- **G2 Esports Total Rounds (Map 2)**: Over 11.5 2.47 | Under 11.5 1.5
+- **G2 Esports Total Rounds (Map 2)**: Over 12.5 2.57 | Under 12.5 1.47
+- **G2 Esports Total Rounds (Map 3)**: Over 6.5 1.26 | Under 6.5 3.65
+- **G2 Esports Total Rounds (Map 3)**: Over 7.5 1.37 | Under 7.5 2.95
+- **G2 Esports Total Rounds (Map 3)**: Over 8.5 1.52 | Under 8.5 2.45
+- **G2 Esports Total Rounds (Map 3)**: Over 9.5 1.7 | Under 9.5 2.07
+- **G2 Esports Total Rounds (Map 3)**: Over 10.5 1.91 | Under 10.5 1.83
+- **G2 Esports Total Rounds (Map 3)**: Over 11.5 2.2 | Under 11.5 1.62
+- **G2 Esports Total Rounds (Map 3)**: Over 12.5 2.25 | Under 12.5 1.6
+- **Correct Map Score (Map 1)**: 12 - 12 5.3 | 13 - 9 7.3 | 13 - 8 7.4 | 13 - 10 7.4 | 13 - 7 7.6 | 13 - 11 7.6 | 13 - 6 8 | 13 - 5 8.75 | 11 - 13 8.75 | 10 - 13 9 | 9 - 13 9.25 | 13 - 4 9.75 | 8 - 13 10 | 7 - 13 10.5 | 13 - 3 11.25 | 6 - 13 11.5 | 5 - 13 12.5 | 13 - 2 13 | 4 - 13 14 | 13 - 1 15.5 | 3 - 13 15.5 | 2 - 13 17 | 13 - 0 18.5 | 1 - 13 18.5 | 0 - 13 19.5
+- **Correct Map Score (Map 2)**: 12 - 12 5.6 | 13 - 8 7 | 13 - 7 7.1 | 13 - 9 7.1 | 13 - 10 7.3 | 13 - 6 7.4 | 13 - 11 7.6 | 13 - 5 7.9 | 13 - 4 8.75 | 11 - 13 9.25 | 10 - 13 9.75 | 13 - 3 10 | 9 - 13 10.25 | 8 - 13 10.75 | 7 - 13 11.75 | 13 - 2 12 | 6 - 13 12.5 | 5 - 13 13.5 | 13 - 1 14.5 | 4 - 13 15 | 3 - 13 16.5 | 2 - 13 17.5 | 13 - 0 18 | 1 - 13 19 | 0 - 13 19.5
+- **Correct Map Score (Map 3)**: 12 - 12 5.4 | 13 - 8 7.3 | 13 - 9 7.3 | 13 - 10 7.4 | 13 - 7 7.5 | 13 - 11 7.6 | 13 - 6 8 | 13 - 5 8.5 | 11 - 13 8.75 | 10 - 13 9 | 13 - 4 9.5 | 9 - 13 9.5 | 8 - 13 10 | 7 - 13 10.75 | 13 - 3 11 | 6 - 13 11.75 | 13 - 2 13 | 5 - 13 13 | 4 - 13 14 | 13 - 1 15.5 | 3 - 13 15.5 | 2 - 13 17 | 13 - 0 18.5 | 1 - 13 18.5 | 0 - 13 19.5
+- **Pistol Round Winner (Map 1, Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Pistol Round Winner (Map 1, Round 1)**: Team Vitality 1.75 | G2 Esports 2
+- **Pistol Round Winner (Map 2, Round 1)**: Team Vitality 1.75 | G2 Esports 2
+- **Pistol Round Winner (Map 2, Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Pistol Round Winner (Map 3, Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Pistol Round Winner (Map 3, Round 1)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 1) (Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 1) (Round 1)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 2) (Round 1)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 2) (Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 3) (Round 13)**: Team Vitality 1.75 | G2 Esports 2
+- **Round Winner (Map 3) (Round 1)**: Team Vitality 1.75 | G2 Esports 2
 - **Total Rounds Odd/Even (Map 1)**: Odd 2.05 | Even 1.72
 - **Total Rounds Odd/Even (Map 2)**: Odd 2.05 | Even 1.72
 - **Total Rounds Odd/Even (Map 3)**: Odd 2.05 | Even 1.72
-- **Number of Maps Odd/Even**: Odd 2.02 | Even 1.75
+- **Number of Maps Odd/Even**: Odd 2.15 | Even 1.65
 - **Overtime (Map 1)**: Yes 5.9 | No 1.11
-- **Overtime (Map 2)**: Yes 5.8 | No 1.11
-- **Overtime (Map 3)**: Yes 5.8 | No 1.11
-- **Map Winner & Total Rounds (Map 1)**: The MongolZ & Over 17.5 2.85 | The MongolZ & Under 17.5 17 | Natus Vincere & Over 17.5 1.67 | Natus Vincere & Under 17.5 7 | The MongolZ & Over 18.5 3.05 | The MongolZ & Under 18.5 12.5 | Natus Vincere & Over 18.5 1.83 | Natus Vincere & Under 18.5 5.1 | The MongolZ & Over 19.5 3.35 | The MongolZ & Under 19.5 9.25 | Natus Vincere & Over 19.5 2.07 | Natus Vincere & Under 19.5 3.85 | The MongolZ & Over 20.5 3.75 | The MongolZ & Under 20.5 7 | Natus Vincere & Over 20.5 2.42 | Natus Vincere & Under 20.5 3.05 | The MongolZ & Over 21.5 4.45 | The MongolZ & Under 21.5 5.4 | Natus Vincere & Over 21.5 3 | Natus Vincere & Under 21.5 2.47 | The MongolZ & Over 22.5 5.5 | The MongolZ & Under 22.5 4.35 | Natus Vincere & Over 22.5 3.9 | Natus Vincere & Under 22.5 2.07
-- **Map Winner & Total Rounds (Map 2)**: The MongolZ & Over 17.5 2.47 | The MongolZ & Under 17.5 13.5 | Natus Vincere & Over 17.5 1.83 | Natus Vincere & Under 17.5 7.9 | The MongolZ & Over 18.5 2.67 | The MongolZ & Under 18.5 9.75 | Natus Vincere & Over 18.5 2.02 | Natus Vincere & Under 18.5 5.7 | The MongolZ & Over 19.5 2.92 | The MongolZ & Under 19.5 7.3 | Natus Vincere & Over 19.5 2.27 | Natus Vincere & Under 19.5 4.3 | The MongolZ & Over 20.5 3.35 | The MongolZ & Under 20.5 5.6 | Natus Vincere & Over 20.5 2.65 | Natus Vincere & Under 20.5 3.4 | The MongolZ & Over 21.5 3.95 | The MongolZ & Under 21.5 4.4 | Natus Vincere & Over 21.5 3.2 | Natus Vincere & Under 21.5 2.77 | The MongolZ & Over 22.5 5 | The MongolZ & Under 22.5 3.6 | Natus Vincere & Over 22.5 4.15 | Natus Vincere & Under 22.5 2.32
-- **Map Winner & Total Rounds (Map 3)**: The MongolZ & Over 17.5 2.6 | The MongolZ & Under 17.5 14.5 | Natus Vincere & Over 17.5 1.78 | Natus Vincere & Under 17.5 7.4 | The MongolZ & Over 18.5 2.8 | The MongolZ & Under 18.5 10.5 | Natus Vincere & Over 18.5 1.95 | Natus Vincere & Under 18.5 5.3 | The MongolZ & Over 19.5 3.1 | The MongolZ & Under 19.5 7.8 | Natus Vincere & Over 19.5 2.22 | Natus Vincere & Under 19.5 4.05 | The MongolZ & Over 20.5 3.5 | The MongolZ & Under 20.5 6 | Natus Vincere & Over 20.5 2.6 | Natus Vincere & Under 20.5 3.2 | The MongolZ & Over 21.5 4.15 | The MongolZ & Under 21.5 4.75 | Natus Vincere & Over 21.5 3.15 | Natus Vincere & Under 21.5 2.62 | The MongolZ & Over 22.5 5.2 | The MongolZ & Under 22.5 3.85 | Natus Vincere & Over 22.5 4.1 | Natus Vincere & Under 22.5 2.22
-- **Match Winner & Map Winner (Map 1)**: The MongolZ & The MongolZ 3.95 | Natus Vincere & Natus Vincere 1.65 | The MongolZ & Natus Vincere 7.3 | Natus Vincere & The MongolZ 6.4
-- **Match Winner & Map Winner (Map 2)**: The MongolZ & The MongolZ 3.55 | Natus Vincere & Natus Vincere 1.78 | The MongolZ & Natus Vincere 9.5 | Natus Vincere & The MongolZ 4.9
-- **Map Winner & First Pistol Round Winner (Map 1)**: The MongolZ & The MongolZ 4.1 | The MongolZ & Natus Vincere 6.4 | Natus Vincere & The MongolZ 3.25 | Natus Vincere & Natus Vincere 2.25
-- **Map Winner & First Pistol Round Winner (Map 2)**: The MongolZ & The MongolZ 3.55 | The MongolZ & Natus Vincere 5.1 | Natus Vincere & The MongolZ 3.75 | Natus Vincere & Natus Vincere 2.45
-- **Map Winner & First Pistol Round Winner (Map 3)**: The MongolZ & The MongolZ 3.7 | The MongolZ & Natus Vincere 5.5 | Natus Vincere & The MongolZ 3.6 | Natus Vincere & Natus Vincere 2.37
+- **Overtime (Map 2)**: Yes 6.2 | No 1.1
+- **Overtime (Map 3)**: Yes 5.9 | No 1.11
+- **Map Winner & Total Rounds (Map 1)**: Team Vitality & Over 17.5 1.75 | Team Vitality & Under 17.5 7 | G2 Esports & Over 17.5 2.72 | G2 Esports & Under 17.5 15 | Team Vitality & Over 18.5 1.93 | Team Vitality & Under 18.5 5.1 | G2 Esports & Over 18.5 2.92 | G2 Esports & Under 18.5 11 | Team Vitality & Over 19.5 2.18 | Team Vitality & Under 19.5 3.85 | G2 Esports & Over 19.5 3.2 | G2 Esports & Under 19.5 8.25 | Team Vitality & Over 20.5 2.57 | Team Vitality & Under 20.5 3.05 | G2 Esports & Over 20.5 3.6 | G2 Esports & Under 20.5 6.3 | Team Vitality & Over 21.5 3.15 | Team Vitality & Under 21.5 2.52 | G2 Esports & Over 21.5 4.25 | G2 Esports & Under 21.5 5 | Team Vitality & Over 22.5 4.05 | Team Vitality & Under 22.5 2.15 | G2 Esports & Over 22.5 5.4 | G2 Esports & Under 22.5 4.05
+- **Map Winner & Total Rounds (Map 2)**: Team Vitality & Over 17.5 1.62 | Team Vitality & Under 17.5 5.8 | G2 Esports & Over 17.5 3.25 | G2 Esports & Under 17.5 18.5 | Team Vitality & Over 18.5 1.82 | Team Vitality & Under 18.5 4.25 | G2 Esports & Over 18.5 3.45 | G2 Esports & Under 18.5 13.5 | Team Vitality & Over 19.5 2.07 | Team Vitality & Under 19.5 3.25 | G2 Esports & Over 19.5 3.8 | G2 Esports & Under 19.5 10.25 | Team Vitality & Over 20.5 2.47 | Team Vitality & Under 20.5 2.62 | G2 Esports & Over 20.5 4.25 | G2 Esports & Under 20.5 7.9 | Team Vitality & Over 21.5 3.05 | Team Vitality & Under 21.5 2.18 | G2 Esports & Over 21.5 5 | G2 Esports & Under 21.5 6.2 | Team Vitality & Over 22.5 4 | Team Vitality & Under 22.5 1.87 | G2 Esports & Over 22.5 6.2 | G2 Esports & Under 22.5 4.9
+- **Map Winner & Total Rounds (Map 3)**: Team Vitality & Over 17.5 1.72 | Team Vitality & Under 17.5 6.8 | G2 Esports & Over 17.5 2.8 | G2 Esports & Under 17.5 15.5 | Team Vitality & Over 18.5 1.9 | Team Vitality & Under 18.5 4.9 | G2 Esports & Over 18.5 3 | G2 Esports & Under 18.5 11.5 | Team Vitality & Over 19.5 2.15 | Team Vitality & Under 19.5 3.75 | G2 Esports & Over 19.5 3.3 | G2 Esports & Under 19.5 8.5 | Team Vitality & Over 20.5 2.55 | Team Vitality & Under 20.5 3 | G2 Esports & Over 20.5 3.7 | G2 Esports & Under 20.5 6.6 | Team Vitality & Over 21.5 3.1 | Team Vitality & Under 21.5 2.45 | G2 Esports & Over 21.5 4.4 | G2 Esports & Under 21.5 5.2 | Team Vitality & Over 22.5 4.05 | Team Vitality & Under 22.5 2.07 | G2 Esports & Over 22.5 5.5 | G2 Esports & Under 22.5 4.2
+- **Match Winner & Map Winner (Map 1)**: Team Vitality & Team Vitality 1.62 | G2 Esports & G2 Esports 4.15 | Team Vitality & G2 Esports 5 | G2 Esports & Team Vitality 10.75
+- **Match Winner & Map Winner (Map 2)**: Team Vitality & Team Vitality 1.52 | G2 Esports & G2 Esports 4.65 | Team Vitality & G2 Esports 6.5 | G2 Esports & Team Vitality 8.25
+- **Map Winner & First Pistol Round Winner (Map 1)**: Team Vitality & Team Vitality 2.3 | Team Vitality & G2 Esports 3.5 | G2 Esports & Team Vitality 5.7 | G2 Esports & G2 Esports 3.9
+- **Map Winner & First Pistol Round Winner (Map 2)**: Team Vitality & Team Vitality 2.15 | Team Vitality & G2 Esports 3.1 | G2 Esports & Team Vitality 7.2 | G2 Esports & G2 Esports 4.55
+- **Map Winner & First Pistol Round Winner (Map 3)**: Team Vitality & Team Vitality 2.27 | Team Vitality & G2 Esports 3.45 | G2 Esports & Team Vitality 6 | G2 Esports & G2 Esports 4
