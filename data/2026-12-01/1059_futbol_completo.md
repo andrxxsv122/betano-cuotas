@@ -1,0 +1,292 @@
+# Cuotas Betano Chile — futbol — 01/12/2026 10:59 (hora Chile)
+Modo: completo · Eventos: 6
+
+## Copa del Rey
+### Antequera FC - Levante UD · 01/12 15:00
+- **Match Result**: 1 3.85 | X 3.6 | 2 1.8
+- **To Qualify**: Antequera FC 2.67 | Levante UD 1.44
+- **Method Of Qualification**: Antequera FC in Regular Time 3.85 | Levante UD in Regular Time 1.8 | Antequera FC in Extra Time 16 | Levante UD in Extra Time 9.5 | Antequera FC on Penalties 12.5 | Levante UD on Penalties 12.5
+- **Over/Under Total Goals**: Over 1.5 1.22 | Under 1.5 3.7 | Over 2.5 1.67 | Under 2.5 2.05 | Over 3.5 2.57 | Under 3.5 1.42 | Over 4.5 4.3 | Under 4.5 1.17 | Over 5.5 6.8 | Under 5.5 1.06
+- **Double Chance**: Antequera FC or Draw 1.95 | Antequera FC or Levante UD 1.25 | Levante UD or Draw 1.23
+- **Both Teams to Score**: Yes 1.62 | No 2.1
+- **Over/Under Corners**: Over 9.5 1.93 | Under 9.5 1.82
+- **Antequera FC Over/Under Corners**: Over 3.5 1.88
+- **Levante UD Over/Under Corners**: Over 5.5 1.75
+- **First-Half Result**: Antequera FC 4.05 | Draw 2.3 | Levante UD 2.3
+- **Over/Under First Half Goals**: Over 0.5 1.28 | Under 0.5 2.95 | Over 1.5 2.18 | Under 1.5 1.52 | Over 2.5 4.15 | Under 2.5 1.14
+- **Over/Under 1st Half Corners**: Over 4.5 1.91 | Under 4.5 1.82
+- **Antequera FC - Over/Under Total Goals**: Over 0.5 1.4 | Under 0.5 2.72
+- **Levante UD - Over/Under Total Goals**: Over 1.5 1.75 | Under 1.5 1.98
+- **Draw No Bet**: Antequera FC 2.77 | Levante UD 1.37
+- **Handicap Match Result**: Antequera FC +1 0 1.95 | Draw +1 0 3.65 | Levante UD -1 0 3.1
+- **Halftime/Full Time**: Antequera FC / Antequera FC 6.2 | Antequera FC / Draw 13.5 | Antequera FC / Levante UD 22 | Draw / Antequera FC 8.75 | Draw / Draw 5.6 | Draw / Levante UD 4.9 | Levante UD / Antequera FC 37 | Levante UD / Draw 13.5 | Levante UD / Levante UD 2.67
+- **Correct Score**: 1 - 0 9.5 | 2 - 0 14.5 | 2 - 1 9 | 3 - 0 27 | 3 - 1 18 | 3 - 2 18.5 | 4 - 0 50 | 4 - 1 37 | 4 - 2 37 | 4 - 3 45 | 5 - 0 65 | 5 - 1 60 | 5 - 2 60 | 5 - 3 65 | 0 - 0 12.5 | 1 - 1 5.6 | 2 - 2 9.25 | 3 - 3 25 | 4 - 4 55 | 0 - 1 6.4 | 0 - 2 7 | 1 - 2 6.2 | 0 - 3 10.5 | 1 - 3 9.5 | 2 - 3 13.5 | 0 - 4 18.5 | 1 - 4 17 | 2 - 4 24 | 3 - 4 37 | 0 - 5 35 | 1 - 5 32 | 2 - 5 40 | 3 - 5 55 | 4 - 5 70 | 0 - 6 55 | 1 - 6 50 | 2 - 6 60 | 3 - 6 70 | 0 - 7 70 | 1 - 7 70
+- **Match to be decided in Extra Time**: Yes 5.6 | No 1.12
+- **Match to go to Penalties**: Yes 5.9 | No 1.11
+- **Next Team to Score (Goal 1)**: Antequera FC 2.42 | No Score 12.5 | Levante UD 1.62
+- **Over/Under First Half Goals Antequera FC**: Over 0.5 2.22 | Under 0.5 1.6
+- **Over/Under First Half Goals Levante UD**: Over 0.5 1.65 | Under 0.5 2.1
+- **Over/Under Second Half Goals**: Over 1.5 1.95 | Under 1.5 1.72
+- **Goals**: 0-1 3.7 | 2-3 1.98 | 4-6 2.77 | 7+ 21
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.83
+- **Antequera FC Goals**: 0 2.72 | 0 5.4 | 1 0 2.5 | 1 0 3 | 2 0 4.2 | 2 0 3.3 | 3 0 10.25 | 3 0 5.4 | 4+ 27 | 4+ 8.25
+- **Corners 3-Way**: Over 9 1.93 | Exactly 9 5.6 | Under 9 2.3
+- **First Half Corners 3-Way**: Over 4 1.91 | Exactly 4 3.7 | Under 4 2.42
+- **Team With Most Corners**: Antequera FC 4 | Tie 6.8 | Levante UD 1.33
+- **Race to X Corners**: Antequera FC to 3 2.52 | Levante UD to 3 1.27 | Neither to 3 15.5 | Antequera FC to 5 3.85 | Levante UD to 5 1.44 | Neither to 5 3.4 | Antequera FC to 7 8 | Levante UD to 7 2.15 | Neither to 7 1.52
+- **Next Corner Team (Corner 1)**: Antequera FC 2.5 | Levante UD 1.47
+- **Corners Handicap (2-Way)**: Antequera FC +2.5 1.67 | Levante UD -2.5 1.91
+- **Corners Handicap 3-Way**: Antequera FC +2 2.15 | Tie +2 5.9 | Levante UD -2 1.91
+- **Halftime Double Chance**: Antequera FC or Draw 1.57 | Antequera FC or Levante UD 1.5 | Levante UD or Draw 1.21
+- **Handicap First Half**: Antequera FC +1 0 1.57 | Draw +1 0 3.35 | Levante UD -1 0 6.3
+- **Correct Score in the First Half**: 1 - 0 6 | 2 - 0 20 | 2 - 1 22 | 3 - 0 90 | 3 - 1 100 | 3 - 2 200 | 0 - 0 2.95 | 1 - 1 6.6 | 2 - 2 45 | 0 - 1 3.9 | 0 - 2 8.5 | 1 - 2 14.5 | 0 - 3 27 | 1 - 3 45 | 2 - 3 150 | 0 - 4 110 | 1 - 4 200
+- **Halftime Draw No Bet**: Antequera FC 2.45 | Levante UD 1.42
+- **Goal Scored in both Halves**: Yes 1.6 | No 2.18
+- **Half With Most Goals**: First Half 2.72 | Second Half 2.12 | Tie 3.45
+- **Second-Half Result**: Antequera FC 3.85 | Draw 2.55 | Levante UD 2.15
+- **First Half Antequera FC Exact Total Goals**: 0 1.6 | 1 2.7 | 2+ 7.2
+- **First Half Levante UD Exact Total Goals**: 0 2.1 | 1 2.4 | 2+ 4.05
+- **Asian Handicap (Current Score 0 - 0)**: Antequera FC +0.5 1.93 | Levante UD -0.5 1.78
+- **Asian (Over/Under) Goals**: Over 2.5 1.67 | Under 2.5 2.07
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Antequera FC +0.5 1.55 | Levante UD -0.5 2.25
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.57 | Under 1.0 2.22
+- **Second-Half Draw No Bet**: Antequera FC 2.47 | Levante UD 1.42
+
+### FC Reddis - Racing Santander · 01/12 15:00
+- **Match Result**: 1 5.4 | X 4.55 | 2 1.45
+- **To Qualify**: FC Reddis 3.75 | Racing Santander 1.25
+- **Method Of Qualification**: FC Reddis in Regular Time 5.4 | Racing Santander in Regular Time 1.45 | FC Reddis in Extra Time 23 | Racing Santander in Extra Time 9.25 | FC Reddis on Penalties 16.5 | Racing Santander on Penalties 16.5
+- **Over/Under Total Goals**: Over 1.5 1.16 | Under 1.5 4.45 | Over 2.5 1.5 | Under 2.5 2.37 | Over 3.5 2.15 | Under 3.5 1.6 | Over 4.5 3.45 | Under 4.5 1.25 | Over 5.5 5.6 | Under 5.5 1.1
+- **Double Chance**: FC Reddis or Draw 2.62 | FC Reddis or Racing Santander 1.17 | Racing Santander or Draw 1.13
+- **Both Teams to Score**: Yes 1.65 | No 2.07
+- **Over/Under Corners**: Over 9.5 1.67 | Under 9.5 2.1
+- **FC Reddis Over/Under Corners**: Over 3.5 2.05
+- **Racing Santander Over/Under Corners**: Over 6.5 1.85
+- **First-Half Result**: FC Reddis 5.1 | Draw 2.5 | Racing Santander 1.91
+- **Over/Under First Half Goals**: Over 0.5 1.25 | Under 0.5 3.1 | Over 1.5 2.1 | Under 1.5 1.55 | Over 2.5 4 | Under 2.5 1.15
+- **Over/Under 1st Half Corners**: Over 4.5 1.75 | Under 4.5 2
+- **FC Reddis - Over/Under Total Goals**: Over 0.5 1.5 | Under 0.5 2.42
+- **Racing Santander - Over/Under Total Goals**: Over 2.5 2.3 | Under 2.5 1.55
+- **Draw No Bet**: FC Reddis 4 | Racing Santander 1.19
+- **Handicap Match Result**: FC Reddis +1 0 2.62 | Draw +1 0 3.8 | Racing Santander -1 0 2.15
+- **Halftime/Full Time**: FC Reddis / FC Reddis 9 | FC Reddis / Draw 16 | FC Reddis / Racing Santander 18 | Draw / FC Reddis 11.75 | Draw / Draw 7.2 | Draw / Racing Santander 4.15 | Racing Santander / FC Reddis 45 | Racing Santander / Draw 16 | Racing Santander / Racing Santander 2.12
+- **Correct Score**: 1 - 0 12.5 | 2 - 0 20 | 2 - 1 11.5 | 3 - 0 37 | 3 - 1 24 | 3 - 2 22 | 4 - 0 60 | 4 - 1 45 | 4 - 2 45 | 4 - 3 50 | 5 - 1 65 | 5 - 2 65 | 5 - 3 70 | 0 - 0 17 | 1 - 1 7 | 2 - 2 10.5 | 3 - 3 26 | 4 - 4 55 | 0 - 1 7 | 0 - 2 6.3 | 1 - 2 6.3 | 0 - 3 7.8 | 1 - 3 7.8 | 2 - 3 13 | 0 - 4 11.75 | 1 - 4 11.75 | 2 - 4 19 | 3 - 4 35 | 0 - 5 20 | 1 - 5 20 | 2 - 5 30 | 3 - 5 50 | 4 - 5 65 | 0 - 6 35 | 1 - 6 35 | 2 - 6 45 | 3 - 6 60 | 0 - 7 55 | 1 - 7 55 | 2 - 7 60 | 0 - 8 70 | 1 - 8 70
+- **Match to be decided in Extra Time**: Yes 6.3 | No 1.1
+- **Match to go to Penalties**: Yes 7.4 | No 1.07
+- **Next Team to Score (Goal 1)**: FC Reddis 2.87 | No Score 17 | Racing Santander 1.42
+- **Over/Under First Half Goals FC Reddis**: Over 0.5 2.52 | Under 0.5 1.47
+- **Over/Under First Half Goals Racing Santander**: Over 0.5 1.52 | Under 0.5 2.37
+- **Over/Under Second Half Goals**: Over 1.5 1.67 | Under 1.5 2.05
+- **Goals**: 0-1 4.45 | 2-3 2.07 | 4-6 2.4 | 7+ 13.5
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **FC Reddis Goals**: 0 2.42 | 0 8 | 1 0 2.47 | 1 0 3.8 | 2 0 4.65 | 2 0 3.4 | 3 0 12.5 | 3 0 4.4 | 4+ 37 | 4+ 4.55
+- **Corners 3-Way**: Over 10 2.12 | Exactly 10 5.7 | Under 10 2.1
+- **First Half Corners 3-Way**: Over 5 2.25 | Exactly 5 3.9 | Under 5 2
+- **Team With Most Corners**: FC Reddis 5.3 | Tie 7.9 | Racing Santander 1.2
+- **Race to X Corners**: FC Reddis to 5 4.7 | Racing Santander to 5 1.26 | Neither to 5 4.15 | FC Reddis to 7 10 | Racing Santander to 7 1.7 | Neither to 7 1.78 | FC Reddis to 9 24 | Racing Santander to 9 2.67 | Neither to 9 1.2
+- **Next Corner Team (Corner 1)**: FC Reddis 2.77 | Racing Santander 1.39
+- **Corners Handicap (2-Way)**: FC Reddis +3.5 1.67 | Racing Santander -3.5 1.91
+- **Corners Handicap 3-Way**: FC Reddis +3 2.12 | Tie +3 6.1 | Racing Santander -3 1.91
+- **Halftime Double Chance**: FC Reddis or Draw 1.82 | FC Reddis or Racing Santander 1.44 | Racing Santander or Draw 1.15
+- **Handicap First Half**: FC Reddis +1 0 1.82 | Draw +1 0 3.05 | Racing Santander -1 0 4.65
+- **Correct Score in the First Half**: 1 - 0 7.2 | 2 - 0 28 | 2 - 1 28 | 3 - 0 150 | 3 - 1 150 | 3 - 2 300 | 0 - 0 3.1 | 1 - 1 7.3 | 2 - 2 55 | 0 - 1 3.5 | 0 - 2 6.6 | 1 - 2 14 | 0 - 3 18 | 1 - 3 37 | 2 - 3 150 | 0 - 4 60 | 1 - 4 120 | 2 - 4 500 | 0 - 5 250
+- **Halftime Draw No Bet**: FC Reddis 3.1 | Racing Santander 1.27
+- **Goal Scored in both Halves**: Yes 1.47 | No 2.5
+- **Half With Most Goals**: First Half 3 | Second Half 1.88 | Tie 3.75
+- **Second-Half Result**: FC Reddis 4.9 | Draw 3 | Racing Santander 1.72
+- **First Half FC Reddis Exact Total Goals**: 0 1.47 | 1 2.9 | 2+ 9.25
+- **First Half Racing Santander Exact Total Goals**: 0 2.37 | 1 2.4 | 2+ 3.3
+- **Asian Handicap (Current Score 0 - 0)**: FC Reddis +1.0 2.07 | Racing Santander -1.0 1.67
+- **Asian (Over/Under) Goals**: Over 3.0 1.75 | Under 3.0 1.95
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: FC Reddis +0.5 1.78 | Racing Santander -0.5 1.9
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 2.15 | Under 1.5 1.6
+- **Second-Half Draw No Bet**: FC Reddis 3.3 | Racing Santander 1.24
+
+### SD Huesca - Girona FC · 01/12 15:30
+- **Match Result**: 1 3.5 | X 3.25 | 2 2.02
+- **To Qualify**: SD Huesca 2.4 | Girona FC 1.53
+- **Method Of Qualification**: SD Huesca in Regular Time 3.5 | Girona FC in Regular Time 2.02 | SD Huesca in Extra Time 14.5 | Girona FC in Extra Time 9.5 | SD Huesca on Penalties 10.5 | Girona FC on Penalties 10.5
+- **Over/Under Total Goals**: Over 0.5 1.06 | Under 0.5 6.7 | Over 1.5 1.3 | Under 1.5 3.1 | Over 2.5 1.9 | Under 2.5 1.78 | Over 3.5 3.1 | Under 3.5 1.31 | Over 4.5 5.2 | Under 4.5 1.11
+- **Double Chance**: SD Huesca or Draw 1.75 | SD Huesca or Girona FC 1.3 | Girona FC or Draw 1.26
+- **Both Teams to Score**: Yes 1.72 | No 1.95
+- **Over/Under Corners**: Over 9.5 1.87 | Under 9.5 1.87
+- **SD Huesca Over/Under Corners**: Over 3.5 1.82
+- **Girona FC Over/Under Corners**: Over 5.5 1.72
+- **First-Half Result**: SD Huesca 3.95 | Draw 2.1 | Girona FC 2.57
+- **Over/Under First Half Goals**: Over 0.5 1.37 | Under 0.5 2.57 | Over 1.5 2.5 | Under 1.5 1.39 | Over 2.5 4.85 | Under 2.5 1.09
+- **Over/Under 1st Half Corners**: Over 4.5 1.88 | Under 4.5 1.85
+- **SD Huesca - Over/Under Total Goals**: Over 0.5 1.42 | Under 0.5 2.67
+- **Girona FC - Over/Under Total Goals**: Over 1.5 2.02 | Under 1.5 1.7
+- **Draw No Bet**: SD Huesca 2.47 | Girona FC 1.47
+- **Handicap Match Result**: SD Huesca +1 0 1.75 | Draw +1 0 3.65 | Girona FC -1 0 3.75
+- **Halftime/Full Time**: SD Huesca / SD Huesca 5.8 | SD Huesca / Draw 14 | SD Huesca / Girona FC 27 | Draw / SD Huesca 7.7 | Draw / Draw 4.75 | Draw / Girona FC 4.9 | Girona FC / SD Huesca 37 | Girona FC / Draw 13 | Girona FC / Girona FC 3.15
+- **Correct Score**: 1 - 0 7.5 | 2 - 0 12.5 | 2 - 1 8.5 | 3 - 0 25 | 3 - 1 18.5 | 3 - 2 21 | 4 - 0 45 | 4 - 1 40 | 4 - 2 45 | 4 - 3 50 | 5 - 0 70 | 5 - 1 65 | 5 - 2 65 | 0 - 0 6.7 | 1 - 1 5 | 2 - 2 9.75 | 3 - 3 28 | 4 - 4 65 | 0 - 1 5.8 | 0 - 2 7.4 | 1 - 2 6.4 | 0 - 3 12.5 | 1 - 3 10.75 | 2 - 3 15.5 | 0 - 4 23 | 1 - 4 21 | 2 - 4 28 | 3 - 4 45 | 0 - 5 45 | 1 - 5 40 | 2 - 5 50 | 3 - 5 60 | 0 - 6 65 | 1 - 6 60 | 2 - 6 65
+- **Match to be decided in Extra Time**: Yes 5.4 | No 1.13
+- **Match to go to Penalties**: Yes 5.1 | No 1.14
+- **Next Team to Score (Goal 1)**: SD Huesca 2.42 | No Score 6.7 | Girona FC 1.7
+- **Over/Under First Half Goals SD Huesca**: Over 0.5 2.32 | Under 0.5 1.53
+- **Over/Under First Half Goals Girona FC**: Over 0.5 1.85 | Under 0.5 1.85
+- **Over/Under Second Half Goals**: Over 1.5 2.12 | Under 1.5 1.62
+- **Goals**: 0-1 3.1 | 2-3 1.93 | 4-6 3.3 | 7+ 30
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.82
+- **SD Huesca Goals**: 0 2.67 | 0 4.1 | 1 0 2.42 | 1 0 2.72 | 2 0 4.25 | 2 0 3.5 | 3 0 11.5 | 3 0 6.6 | 4+ 32 | 4+ 12
+- **Corners 3-Way**: Over 9 1.87 | Exactly 9 5.8 | Under 9 2.35
+- **First Half Corners 3-Way**: Over 4 1.88 | Exactly 4 3.7 | Under 4 2.5
+- **Team With Most Corners**: SD Huesca 3.95 | Tie 6.7 | Girona FC 1.34
+- **Race to X Corners**: SD Huesca to 3 2.47 | Girona FC to 3 1.27 | Neither to 3 16 | SD Huesca to 5 3.75 | Girona FC to 5 1.44 | Neither to 5 3.55 | SD Huesca to 7 7.7 | Girona FC to 7 2.12 | Neither to 7 1.55
+- **Next Corner Team (Corner 1)**: SD Huesca 2.42 | Girona FC 1.5
+- **Corners Handicap (2-Way)**: SD Huesca +2.5 1.67 | Girona FC -2.5 1.91
+- **Corners Handicap 3-Way**: SD Huesca +2 2.12 | Tie +2 5.9 | Girona FC -2 1.91
+- **Halftime Double Chance**: SD Huesca or Draw 1.47 | SD Huesca or Girona FC 1.6 | Girona FC or Draw 1.22
+- **Handicap First Half**: SD Huesca +1 0 1.47 | Draw +1 0 3.5 | Girona FC -1 0 8
+- **Correct Score in the First Half**: 1 - 0 5.4 | 2 - 0 19.5 | 2 - 1 25 | 3 - 0 100 | 3 - 1 120 | 3 - 2 300 | 0 - 0 2.57 | 1 - 1 6.8 | 2 - 2 55 | 0 - 1 3.9 | 0 - 2 10 | 1 - 2 17.5 | 0 - 3 37 | 1 - 3 65 | 2 - 3 200 | 0 - 4 175 | 1 - 4 300
+- **Halftime Draw No Bet**: SD Huesca 2.27 | Girona FC 1.5
+- **Goal Scored in both Halves**: Yes 1.78 | No 1.93
+- **Half With Most Goals**: First Half 2.9 | Second Half 2.1 | Tie 3.25
+- **Second-Half Result**: SD Huesca 3.6 | Draw 2.37 | Girona FC 2.37
+- **First Half SD Huesca Exact Total Goals**: 0 1.53 | 1 2.75 | 2+ 8.25
+- **First Half Girona FC Exact Total Goals**: 0 1.85 | 1 2.47 | 2+ 5.1
+- **Asian Handicap (Current Score 0 - 0)**: SD Huesca +0.5 1.75 | Girona FC -0.5 1.98
+- **Asian (Over/Under) Goals**: Over 2.5 1.91 | Under 2.5 1.8
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: SD Huesca 0.0 2.32 | Girona FC 0.0 1.52
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.8 | Under 1.0 1.87
+- **Second-Half Draw No Bet**: SD Huesca 2.22 | Girona FC 1.52
+
+### SD Ponferradina - FC Andorra · 01/12 16:00
+- **Match Result**: 1 2.57 | X 2.82 | 2 2.87
+- **To Qualify**: SD Ponferradina 1.8 | FC Andorra 1.95
+- **Method Of Qualification**: SD Ponferradina in Regular Time 2.57 | FC Andorra in Regular Time 2.87 | SD Ponferradina in Extra Time 11 | FC Andorra in Extra Time 12 | SD Ponferradina on Penalties 8.5 | FC Andorra on Penalties 8.5
+- **Over/Under Total Goals**: Over 0.5 1.12 | Under 0.5 5.1 | Over 1.5 1.53 | Under 1.5 2.3 | Over 2.5 2.52 | Under 2.5 1.44 | Over 3.5 4.5 | Under 3.5 1.15 | Over 4.5 7.5 | Under 4.5 1.05
+- **Double Chance**: SD Ponferradina or Draw 1.35 | SD Ponferradina or FC Andorra 1.36 | FC Andorra or Draw 1.47
+- **Both Teams to Score**: Yes 2.07 | No 1.65
+- **First-Half Result**: SD Ponferradina 3.35 | Draw 1.82 | FC Andorra 3.65
+- **Over/Under First Half Goals**: Over 0.5 1.57 | Under 0.5 2.07 | Over 1.5 3.3 | Under 1.5 1.23 | Over 2.5 6.2 | Under 2.5 1.04
+- **SD Ponferradina - Over/Under Total Goals**: Over 0.5 1.44 | Under 0.5 2.6
+- **FC Andorra - Over/Under Total Goals**: Over 0.5 1.47 | Under 0.5 2.5
+- **Draw No Bet**: SD Ponferradina 1.75 | FC Andorra 1.93
+- **Handicap Match Result**: SD Ponferradina -1 0 5.9 | Draw -1 0 3.8 | FC Andorra +1 0 1.47
+- **Halftime/Full Time**: SD Ponferradina / SD Ponferradina 4.35 | SD Ponferradina / Draw 14 | SD Ponferradina / FC Andorra 45 | Draw / SD Ponferradina 5.3 | Draw / Draw 3.75 | Draw / FC Andorra 5.8 | FC Andorra / SD Ponferradina 37 | FC Andorra / Draw 14.5 | FC Andorra / FC Andorra 4.85
+- **Correct Score**: 1 - 0 5.1 | 2 - 0 8.5 | 2 - 1 7.8 | 3 - 0 17.5 | 3 - 1 16.5 | 3 - 2 24 | 4 - 0 37 | 4 - 1 35 | 4 - 2 45 | 4 - 3 60 | 5 - 0 60 | 5 - 1 60 | 5 - 2 65 | 0 - 0 5.1 | 1 - 1 4.65 | 2 - 2 12 | 3 - 3 40 | 0 - 1 5.3 | 0 - 2 9.25 | 1 - 2 8.25 | 0 - 3 20 | 1 - 3 18.5 | 2 - 3 26 | 0 - 4 40 | 1 - 4 40 | 2 - 4 50 | 3 - 4 60 | 0 - 5 65 | 1 - 5 65 | 2 - 5 70
+- **Match to be decided in Extra Time**: Yes 5.4 | No 1.13
+- **Match to go to Penalties**: Yes 4.25 | No 1.2
+- **Next Team to Score (Goal 1)**: SD Ponferradina 2.02 | No Score 5.1 | FC Andorra 2.2
+- **Over/Under First Half Goals SD Ponferradina**: Over 0.5 2.42 | Under 0.5 1.5
+- **Over/Under First Half Goals FC Andorra**: Over 0.5 2.55 | Under 0.5 1.45
+- **Over/Under Second Half Goals**: Over 1.5 2.57 | Under 1.5 1.42
+- **Goals**: 0-1 2.3 | 2-3 1.95 | 4-6 4.85 | 7+ 80
+- **Total Goals Odd/Even**: Odd 1.91 | Even 1.8
+- **SD Ponferradina Goals**: 0 2.6 | 0 2.5 | 1 0 2.45 | 1 0 2.42 | 2 0 4.35 | 2 0 4.6 | 3 0 11.25 | 3 0 13 | 4+ 32 | 4+ 40
+- **Halftime Double Chance**: SD Ponferradina or Draw 1.24 | SD Ponferradina or FC Andorra 1.8 | FC Andorra or Draw 1.3
+- **Handicap First Half**: SD Ponferradina -1 0 13.5 | Draw -1 0 4.05 | FC Andorra +1 0 1.3
+- **Correct Score in the First Half**: 1 - 0 4.2 | 2 - 0 15 | 2 - 1 29 | 3 - 0 75 | 3 - 1 150 | 3 - 2 500 | 4 - 0 500 | 0 - 0 2.07 | 1 - 1 8 | 2 - 2 100 | 0 - 1 4.5 | 0 - 2 17.5 | 1 - 2 32 | 0 - 3 100 | 1 - 3 175
+- **Halftime Draw No Bet**: SD Ponferradina 1.72 | FC Andorra 1.88
+- **Goal Scored in both Halves**: Yes 2.22 | No 1.6
+- **Half With Most Goals**: First Half 3.25 | Second Half 2.1 | Tie 2.87
+- **Second-Half Result**: SD Ponferradina 2.95 | Draw 2.15 | FC Andorra 3.2
+- **First Half SD Ponferradina Exact Total Goals**: 0 1.5 | 1 2.82 | 2+ 8.5
+- **First Half FC Andorra Exact Total Goals**: 0 1.45 | 1 2.9 | 2+ 9.5
+- **Asian Handicap (Current Score 0 - 0)**: SD Ponferradina 0.0 1.75 | FC Andorra 0.0 1.95
+- **Asian (Over/Under) Goals**: Over 2.0 1.93 | Under 2.0 1.78
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: SD Ponferradina 0.0 1.75 | FC Andorra 0.0 1.91
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.6 | Under 0.5 2.15
+- **Second-Half Draw No Bet**: SD Ponferradina 1.75 | FC Andorra 1.87
+
+### FC Cartagena - Elche CF · 01/12 17:00
+- **Match Result**: 1 3.05 | X 3.45 | 2 2.12
+- **To Qualify**: FC Cartagena 2.2 | Elche CF 1.62
+- **Method Of Qualification**: FC Cartagena in Regular Time 3.05 | Elche CF in Regular Time 2.12 | FC Cartagena in Extra Time 12.5 | Elche CF in Extra Time 10 | FC Cartagena on Penalties 12 | Elche CF on Penalties 12
+- **Over/Under Total Goals**: Over 1.5 1.19 | Under 1.5 3.95 | Over 2.5 1.6 | Under 2.5 2.15 | Over 3.5 2.37 | Under 3.5 1.5 | Over 4.5 3.95 | Under 4.5 1.2 | Over 5.5 6.3 | Under 5.5 1.07
+- **Double Chance**: FC Cartagena or Draw 1.67 | FC Cartagena or Elche CF 1.27 | Elche CF or Draw 1.32
+- **Both Teams to Score**: Yes 1.5 | No 2.35
+- **Over/Under Corners**: Over 9.5 2.12 | Under 9.5 1.67
+- **FC Cartagena Over/Under Corners**: Over 4.5 1.93
+- **Elche CF Over/Under Corners**: Over 4.5 1.91
+- **First-Half Result**: FC Cartagena 3.45 | Draw 2.2 | Elche CF 2.67
+- **Over/Under First Half Goals**: Over 0.5 1.31 | Under 0.5 2.82 | Over 1.5 2.25 | Under 1.5 1.47 | Over 2.5 4.35 | Under 2.5 1.12
+- **Over/Under 1st Half Corners**: Over 4.5 2.07 | Under 4.5 1.7
+- **FC Cartagena - Over/Under Total Goals**: Over 1.5 2.27 | Under 1.5 1.57
+- **Elche CF - Over/Under Total Goals**: Over 1.5 1.83 | Under 1.5 1.87
+- **Draw No Bet**: FC Cartagena 2.22 | Elche CF 1.57
+- **Handicap Match Result**: FC Cartagena +1 0 1.67 | Draw +1 0 3.9 | Elche CF -1 0 3.85
+- **Halftime/Full Time**: FC Cartagena / FC Cartagena 5.1 | FC Cartagena / Draw 12.5 | FC Cartagena / Elche CF 21 | Draw / FC Cartagena 6.9 | Draw / Draw 5.5 | Draw / Elche CF 5.2 | Elche CF / FC Cartagena 29 | Elche CF / Draw 13 | Elche CF / Elche CF 3.4
+- **Correct Score**: 1 - 0 9.25 | 2 - 0 12.5 | 2 - 1 7.8 | 3 - 0 22 | 3 - 1 14 | 3 - 2 15 | 4 - 0 40 | 4 - 1 28 | 4 - 2 29 | 4 - 3 37 | 5 - 0 60 | 5 - 1 50 | 5 - 2 50 | 5 - 3 60 | 5 - 4 65 | 6 - 1 70 | 6 - 2 70 | 0 - 0 13.5 | 1 - 1 5.5 | 2 - 2 8.25 | 3 - 3 20 | 4 - 4 50 | 0 - 1 7.3 | 0 - 2 8.75 | 1 - 2 6.5 | 0 - 3 13.5 | 1 - 3 10.5 | 2 - 3 13 | 0 - 4 24 | 1 - 4 19.5 | 2 - 4 24 | 3 - 4 35 | 0 - 5 40 | 1 - 5 37 | 2 - 5 40 | 3 - 5 55 | 4 - 5 65 | 0 - 6 60 | 1 - 6 55 | 2 - 6 60 | 3 - 6 70
+- **Match to be decided in Extra Time**: Yes 5.4 | No 1.13
+- **Match to go to Penalties**: Yes 5.6 | No 1.12
+- **Next Team to Score (Goal 1)**: FC Cartagena 2.1 | No Score 13.5 | Elche CF 1.8
+- **Over/Under First Half Goals FC Cartagena**: Over 0.5 2.05 | Under 0.5 1.7
+- **Over/Under First Half Goals Elche CF**: Over 0.5 1.8 | Under 0.5 1.9
+- **Over/Under Second Half Goals**: Over 1.5 1.75 | Under 1.5 1.91
+- **Goals**: 0-1 3.95 | 2-3 2.02 | 4-6 2.6 | 7+ 17.5
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.82
+- **FC Cartagena Goals**: 0 3.55 | 0 5 | 1 0 2.6 | 1 0 2.85 | 2 0 3.7 | 2 0 3.3 | 3 0 7.7 | 3 0 5.8 | 4+ 16 | 4+ 9.75
+- **Corners 3-Way**: Over 9 2.12 | Exactly 9 5.7 | Under 9 2.07
+- **First Half Corners 3-Way**: Over 4 2.07 | Exactly 4 3.6 | Under 4 2.25
+- **Team With Most Corners**: FC Cartagena 2 | Tie 5.8 | Elche CF 2
+- **Race to X Corners**: FC Cartagena to 3 1.7 | Elche CF to 3 1.67 | Neither to 3 14 | FC Cartagena to 5 2.22 | Elche CF to 5 2.18 | Neither to 5 2.95 | FC Cartagena to 7 3.9 | Elche CF to 7 3.9 | Neither to 7 1.36
+- **Next Corner Team (Corner 1)**: FC Cartagena 1.87 | Elche CF 1.83
+- **Corners Handicap (2-Way)**: FC Cartagena -0.5 2 | Elche CF +0.5 1.62
+- **Corners Handicap 3-Way**: FC Cartagena -1 2.7 | Tie -1 6 | Elche CF +1 1.62
+- **Halftime Double Chance**: FC Cartagena or Draw 1.44 | FC Cartagena or Elche CF 1.55 | Elche CF or Draw 1.27
+- **Handicap First Half**: FC Cartagena +1 0 1.44 | Draw +1 0 3.65 | Elche CF -1 0 8.25
+- **Correct Score in the First Half**: 1 - 0 5.2 | 2 - 0 15.5 | 2 - 1 19 | 3 - 0 70 | 3 - 1 80 | 3 - 2 175 | 4 - 0 350 | 4 - 1 450 | 0 - 0 2.82 | 1 - 1 6.3 | 2 - 2 45 | 0 - 1 4.25 | 0 - 2 10.75 | 1 - 2 16.5 | 0 - 3 40 | 1 - 3 60 | 2 - 3 175 | 0 - 4 175 | 1 - 4 300
+- **Halftime Draw No Bet**: FC Cartagena 2.05 | Elche CF 1.62
+- **Goal Scored in both Halves**: Yes 1.57 | No 2.25
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.9 | Tie 3.55
+- **Second-Half Result**: FC Cartagena 3.15 | Draw 2.65 | Elche CF 2.35
+- **First Half FC Cartagena Exact Total Goals**: 0 1.7 | 1 2.6 | 2+ 6.3
+- **First Half Elche CF Exact Total Goals**: 0 1.9 | 1 2.42 | 2+ 4.9
+- **Asian Handicap (Current Score 0 - 0)**: FC Cartagena +0.5 1.67 | Elche CF -0.5 2.07
+- **Asian (Over/Under) Goals**: Over 3.0 1.95 | Under 3.0 1.75
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: FC Cartagena 0.0 2.1 | Elche CF 0.0 1.62
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.62 | Under 1.0 2.1
+- **Second-Half Draw No Bet**: FC Cartagena 2.1 | Elche CF 1.57
+
+### CE Europa - Rayo Vallecano · 01/12 17:00
+- **Match Result**: 1 4.45 | X 3.8 | 2 1.65
+- **To Qualify**: CE Europa 3.05 | Rayo Vallecano 1.35
+- **Method Of Qualification**: CE Europa in Regular Time 4.45 | Rayo Vallecano in Regular Time 1.65 | CE Europa in Extra Time 17.5 | Rayo Vallecano in Extra Time 9 | CE Europa on Penalties 13.5 | Rayo Vallecano on Penalties 13.5
+- **Over/Under Total Goals**: Over 1.5 1.19 | Under 1.5 4 | Over 2.5 1.57 | Under 2.5 2.2 | Over 3.5 2.37 | Under 3.5 1.5 | Over 4.5 3.9 | Under 4.5 1.2 | Over 5.5 6.2 | Under 5.5 1.08
+- **Double Chance**: CE Europa or Draw 2.15 | CE Europa or Rayo Vallecano 1.22 | Rayo Vallecano or Draw 1.18
+- **Both Teams to Score**: Yes 1.6 | No 2.15
+- **Over/Under Corners**: Over 9.5 1.75 | Under 9.5 2.02
+- **CE Europa Over/Under Corners**: Over 4.5 2
+- **Rayo Vallecano Over/Under Corners**: Over 5.5 2
+- **First-Half Result**: CE Europa 4.55 | Draw 2.27 | Rayo Vallecano 2.18
+- **Over/Under First Half Goals**: Over 0.5 1.3 | Under 0.5 2.87 | Over 1.5 2.22 | Under 1.5 1.5 | Over 2.5 4.3 | Under 2.5 1.13
+- **Over/Under 1st Half Corners**: Over 4.5 1.8 | Under 4.5 1.93
+- **CE Europa - Over/Under Total Goals**: Over 0.5 1.42 | Under 0.5 2.67
+- **Rayo Vallecano - Over/Under Total Goals**: Over 1.5 1.6 | Under 1.5 2.2
+- **Draw No Bet**: CE Europa 3.2 | Rayo Vallecano 1.28
+- **Handicap Match Result**: CE Europa +1 0 2.15 | Draw +1 0 3.65 | Rayo Vallecano -1 0 2.7
+- **Halftime/Full Time**: CE Europa / CE Europa 7.5 | CE Europa / Draw 14.5 | CE Europa / Rayo Vallecano 19.5 | Draw / CE Europa 9.5 | Draw / Draw 5.9 | Draw / Rayo Vallecano 4.35 | Rayo Vallecano / CE Europa 40 | Rayo Vallecano / Draw 14 | Rayo Vallecano / Rayo Vallecano 2.52
+- **Correct Score**: 1 - 0 10.75 | 2 - 0 17 | 2 - 1 10 | 3 - 0 32 | 3 - 1 20 | 3 - 2 19.5 | 4 - 0 55 | 4 - 1 40 | 4 - 2 40 | 4 - 3 45 | 5 - 1 65 | 5 - 2 65 | 5 - 3 65 | 0 - 0 14 | 1 - 1 5.9 | 2 - 2 9.25 | 3 - 3 24 | 4 - 4 55 | 0 - 1 6.7 | 0 - 2 6.9 | 1 - 2 6.1 | 0 - 3 9.5 | 1 - 3 8.5 | 2 - 3 13 | 0 - 4 16 | 1 - 4 14.5 | 2 - 4 21 | 3 - 4 35 | 0 - 5 28 | 1 - 5 26 | 2 - 5 35 | 3 - 5 50 | 4 - 5 65 | 0 - 6 45 | 1 - 6 45 | 2 - 6 55 | 3 - 6 65 | 0 - 7 65 | 1 - 7 65 | 2 - 7 70
+- **Match to be decided in Extra Time**: Yes 5.8 | No 1.12
+- **Match to go to Penalties**: Yes 6.3 | No 1.1
+- **Next Team to Score (Goal 1)**: CE Europa 2.6 | No Score 14 | Rayo Vallecano 1.53
+- **Over/Under First Half Goals CE Europa**: Over 0.5 2.37 | Under 0.5 1.52
+- **Over/Under First Half Goals Rayo Vallecano**: Over 0.5 1.65 | Under 0.5 2.12
+- **Over/Under Second Half Goals**: Over 1.5 1.75 | Under 1.5 1.93
+- **Goals**: 0-1 4 | 2-3 2.02 | 4-6 2.57 | 7+ 17
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.83
+- **CE Europa Goals**: 0 2.67 | 0 6.4 | 1 0 2.45 | 1 0 3.25 | 2 0 4.25 | 2 0 3.3 | 3 0 11 | 3 0 4.9 | 4+ 30 | 4+ 6.4
+- **Corners 3-Way**: Over 10 2.15 | Exactly 10 5.8 | Under 10 2.02
+- **First Half Corners 3-Way**: Over 5 2.35 | Exactly 5 3.8 | Under 5 1.93
+- **Team With Most Corners**: CE Europa 2.57 | Tie 6.3 | Rayo Vallecano 1.62
+- **Race to X Corners**: CE Europa to 3 2 | Rayo Vallecano to 3 1.44 | Neither to 3 18.5 | CE Europa to 5 2.55 | Rayo Vallecano to 5 1.7 | Neither to 5 3.7 | CE Europa to 7 4.45 | Rayo Vallecano to 7 2.62 | Neither to 7 1.55
+- **Next Corner Team (Corner 1)**: CE Europa 2.15 | Rayo Vallecano 1.62
+- **Corners Handicap (2-Way)**: CE Europa +0.5 1.98 | Rayo Vallecano -0.5 1.62
+- **Corners Handicap 3-Way**: CE Europa +1 1.98 | Tie +1 6.2 | Rayo Vallecano -1 2
+- **Halftime Double Chance**: CE Europa or Draw 1.65 | CE Europa or Rayo Vallecano 1.52 | Rayo Vallecano or Draw 1.18
+- **Handicap First Half**: CE Europa +1 0 1.65 | Draw +1 0 3.25 | Rayo Vallecano -1 0 5.8
+- **Correct Score in the First Half**: 1 - 0 6.4 | 2 - 0 24 | 2 - 1 26 | 3 - 0 120 | 3 - 1 150 | 3 - 2 300 | 0 - 0 2.87 | 1 - 1 6.8 | 2 - 2 50 | 0 - 1 3.7 | 0 - 2 7.9 | 1 - 2 15 | 0 - 3 25 | 1 - 3 45 | 2 - 3 150 | 0 - 4 100 | 1 - 4 175 | 0 - 5 500
+- **Halftime Draw No Bet**: CE Europa 2.7 | Rayo Vallecano 1.35
+- **Goal Scored in both Halves**: Yes 1.57 | No 2.27
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.9 | Tie 3.55
+- **Second-Half Result**: CE Europa 4.15 | Draw 2.75 | Rayo Vallecano 1.95
+- **First Half CE Europa Exact Total Goals**: 0 1.52 | 1 2.8 | 2+ 8.75
+- **First Half Rayo Vallecano Exact Total Goals**: 0 2.12 | 1 2.4 | 2+ 3.95
+- **Asian Handicap (Current Score 0 - 0)**: CE Europa +1.0 1.67 | Rayo Vallecano -1.0 2.07
+- **Asian (Over/Under) Goals**: Over 3.0 1.93 | Under 3.0 1.78
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: CE Europa +0.5 1.6 | Rayo Vallecano -0.5 2.15
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.6 | Under 1.0 2.15
+- **Second-Half Draw No Bet**: CE Europa 2.75 | Rayo Vallecano 1.34
