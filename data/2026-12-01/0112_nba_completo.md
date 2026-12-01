@@ -1,0 +1,352 @@
+# Cuotas Betano Chile — nba — 01/12/2026 01:12 (hora Chile)
+Modo: completo · Eventos: 1
+
+## NBA
+### Sacramento Kings - New Orleans Pelicans · 01/12 00:00 · EN VIVO
+- **Winner**: Sacramento Kings 3.9 | New Orleans Pelicans 1.23
+- **Darius Acuff Jr. Total Points**: 29+ 1.3 | 30+ 1.42 | 31+ 1.57 | 32+ 1.75 | 33+ 2 | 34+ 2.27 | 35+ 2.65 | 36+ 3.1 | 37+ 3.65
+- **Zion Williamson Total Points**: 28+ 1.27 | 29+ 1.39 | 30+ 1.57 | 31+ 1.8 | 32+ 2.1 | 33+ 2.45 | 34+ 2.92 | 35+ 3.55 | 36+ 4.35
+- **Jeremiah Fears Total Points**: 16+ 1.29 | 17+ 1.45 | 18+ 1.65 | 19+ 1.91 | 20+ 2.25 | 21+ 2.7 | 22+ 3.25 | 23+ 4 | 24+ 4.85
+- **Jordan Poole Total Points**: 14+ 1.22 | 15+ 1.36 | 16+ 1.57 | 17+ 1.87 | 18+ 2.25 | 19+ 2.77 | 20+ 3.45 | 21+ 4.3 | 22+ 5.4
+- **Keegan Murray Total Points**: 12+ 1.12 | 13+ 1.21 | 14+ 1.36 | 15+ 1.57 | 16+ 1.85 | 17+ 2.22 | 18+ 2.72 | 19+ 3.35 | 20+ 4.25
+- **Precious Achiuwa Total Points**: 11+ 1.24 | 12+ 1.33 | 13+ 1.7 | 14+ 1.98 | 15+ 2.6 | 16+ 3.2 | 17+ 4.3 | 18+ 5.5
+- **Saddiq Bey Total Points**: 9+ 1.32 | 10+ 1.55 | 11+ 1.8 | 12+ 2.15 | 13+ 2.62 | 14+ 3.2 | 15+ 4 | 16+ 5 | 17+ 6.3
+- **De'Andre Hunter Total Points**: 7+ 1.47 | 8+ 1.7 | 9+ 1.98 | 10+ 2.35 | 11+ 2.85 | 12+ 3.45 | 13+ 4.25 | 14+ 5.2
+- **Domantas Sabonis Total Points**: 6+ 1.55 | 7+ 1.93 | 8+ 2.27 | 9+ 2.95 | 10+ 3.7 | 11+ 4.8 | 12+ 6.1 | 13+ 7.8
+- **Trendon Watford Total Points**: 5+ 1.18 | 6+ 1.22 | 7+ 1.72 | 8+ 2.05 | 9+ 2.95 | 10+ 3.9
+- **Malik Monk Total Points**: 3+ 1.5 | 4+ 1.95 | 5+ 2.32 | 6+ 3.15 | 7+ 4.15 | 8+ 5.4
+- **Zion Williamson Total Rebounds**: 10+ 1.24 | 11+ 1.72 | 12+ 2.75 | 13+ 4.75 | 14+ 8 | 15+ 12.5 | 16+ 16 | 17+ 18.5
+- **Domantas Sabonis Total Rebounds**: 9+ 1.06 | 10+ 1.22 | 11+ 1.52 | 12+ 2.02 | 13+ 2.87 | 14+ 4.3 | 15+ 6.4 | 16+ 9.25
+- **Precious Achiuwa Total Rebounds**: 7+ 1.19 | 8+ 1.62 | 9+ 2.47 | 10+ 4.15 | 11+ 7.1 | 12+ 11.25
+- **Keegan Murray Total Rebounds**: 6+ 1.08 | 7+ 1.47 | 8+ 2.4 | 9+ 4.4 | 10+ 8 | 11+ 13
+- **DeAndre Jordan Total Rebounds**: 6+ 1.23 | 7+ 1.7 | 8+ 2.7 | 9+ 4.55 | 10+ 7.8 | 11+ 12
+- **Derik Queen Total Rebounds**: 6+ 1.39 | 7+ 1.95 | 8+ 3 | 9+ 4.9 | 10+ 7.9 | 11+ 12 | 12+ 15.5 | 13+ 18
+- **Saddiq Bey Total Rebounds**: 4+ 1.09 | 5+ 1.52 | 6+ 2.5 | 7+ 4.65 | 8+ 8.5 | 9+ 13.5
+- **Jordan Poole Total Rebounds**: 3+ 1.57 | 4+ 3.65 | 5+ 9 | 6+ 15.5
+- **De'Andre Hunter Total Rebounds**: 2+ 1.1 | 3+ 1.55 | 4+ 2.62 | 5+ 4.8
+- **Trendon Watford Total Rebounds**: 2+ 1.12 | 3+ 1.62 | 4+ 2.85 | 5+ 5.5
+- **Jeremiah Fears Total Rebounds**: 2+ 1.12 | 3+ 1.62 | 4+ 2.8 | 5+ 5.3
+- **Bryce McGowens Total Rebounds**: 2+ 1.6 | 3+ 3.8 | 4+ 9 | 5+ 15.5
+- **Darius Acuff Jr. Total Rebounds**: 1+ 1.24 | 2+ 2.12 | 3+ 4.35 | 4+ 8.75
+- **Jeremiah Fears Total Assists**: 5+ 1.18 | 6+ 1.62 | 7+ 2.65 | 8+ 4.65 | 9+ 8.25 | 10+ 13
+- **Darius Acuff Jr. Total Assists**: 5+ 1.2 | 6+ 1.57 | 7+ 2.35 | 8+ 3.85 | 9+ 6.5 | 10+ 10.5
+- **De'Andre Hunter Total Assists**: 4+ 1.35 | 5+ 2.67 | 6+ 6.2 | 7+ 12.5 | 8+ 18
+- **Domantas Sabonis Total Assists**: 4+ 1.39 | 5+ 2.2 | 6+ 4.05 | 7+ 7.6 | 8+ 12.5 | 9+ 17
+- **Zion Williamson Total Assists**: 4+ 2.42 | 5+ 5.4 | 6+ 11.25 | 7+ 17
+- **Derik Queen Total Assists**: 3+ 1.34 | 4+ 2.6 | 5+ 5.9 | 6+ 12
+- **Jordan Poole Total Assists**: 2+ 1.21 | 3+ 2.02 | 4+ 4.15 | 5+ 8.75
+- **Keegan Murray Total Assists**: 2+ 1.67 | 3+ 4.15 | 4+ 10.25
+- **Precious Achiuwa Total Assists**: 2+ 1.98 | 3+ 5.7 | 4+ 13.5
+- **Bryce McGowens Total Assists**: 2+ 2.05 | 3+ 6.1 | 4+ 14
+- **Malik Monk Total Assists**: 1+ 1.27 | 2+ 2.32 | 3+ 5 | 4+ 10.5
+- **Trendon Watford Total Assists**: 1+ 1.32 | 2+ 2.52 | 3+ 5.6 | 4+ 11.25
+- **Saddiq Bey Total Assists**: 1+ 1.57 | 2+ 3.65 | 3+ 9 | 4+ 16
+- **DeAndre Jordan Total Assists**: 1+ 2.32 | 2+ 7.5 | 3+ 16.5
+- **Emanuel Sharp Total Assists**: 1+ 2.87 | 2+ 10 | 3+ 18
+- **Darius Acuff Jr. Total Three Point Shots Scored**: 3+ 1.18 | 4+ 1.91 | 5+ 3.8 | 6+ 7.8
+- **Jordan Poole Total Three Point Shots Scored**: 3+ 1.5 | 4+ 3.35 | 5+ 8.25 | 6+ 15
+- **Derik Queen Total Three Point Shots Scored**: 2+ 3.65 | 3+ 13
+- **De'Andre Hunter Total Three Point Shots Scored**: 1+ 1.37 | 2+ 2.72 | 3+ 6.4 | 4+ 12.5
+- **Saddiq Bey Total Three Point Shots Scored**: 1+ 1.45 | 2+ 3.1 | 3+ 7.6 | 4+ 14
+- **Jeremiah Fears Total Three Point Shots Scored**: 1+ 1.57 | 2+ 3.65 | 3+ 9 | 4+ 16
+- **Keegan Murray Total Three Point Shots Scored**: 1+ 1.6 | 2+ 3.85 | 3+ 9.25 | 4+ 16.5
+- **Malik Monk Total Three Point Shots Scored**: 1+ 1.95 | 2+ 5.5 | 3+ 13 | 4+ 18.5
+- **Emanuel Sharp Total Three Point Shots Scored**: 1+ 2.42 | 2+ 7.9 | 3+ 16
+- **Bryce McGowens Total Three Point Shots Scored**: 1+ 3 | 2+ 10.25 | 3+ 18
+- **Precious Achiuwa Total Three Point Shots Scored**: 1+ 3.8 | 2+ 13.5
+- **Trendon Watford Total Three Point Shots Scored**: 1+ 4.35 | 2+ 15
+- **End of Regulation Result**: Sacramento Kings 4.15 | Draw 11.5 | New Orleans Pelicans 1.25
+- **Handicap**: Sacramento Kings +6.5 2.18 | New Orleans Pelicans -6.5 1.65
+- **Handicap**: Sacramento Kings +7.5 2 | New Orleans Pelicans -7.5 1.75
+- **Handicap**: Sacramento Kings +8.5 1.83 | New Orleans Pelicans -8.5 1.9
+- **Handicap**: Sacramento Kings +9.5 1.7 | New Orleans Pelicans -9.5 2.07
+- **Handicap**: Sacramento Kings +10.5 1.6 | New Orleans Pelicans -10.5 2.27
+- **Total Points**: Over 205.5 1.7 | Under 205.5 2.07
+- **Total Points**: Over 206.5 1.8 | Under 206.5 1.95
+- **Total Points**: Over 207.5 1.91 | Under 207.5 1.83
+- **Total Points**: Over 208.5 2.02 | Under 208.5 1.75
+- **Total Points**: Over 209.5 2.15 | Under 209.5 1.65
+- **Team With Most Two Points Shots Scored**: Sacramento Kings 1.45
+- **Zion Williamson Total Points**: 27+ 1.28
+- **Jeremiah Fears Total Points**: 22+ 3.6
+- **Darius Acuff Jr. Total Points**: 30+ 1.57
+- **De'Andre Hunter Total Points**: 19+ 14.5
+- **Team Total Three Point Shots Scored - New Orleans Pelicans**: Over 11.5 7.5
+- **Total Points Sacramento Kings**: Over 98.5 1.7 | Under 98.5 2
+- **Total Points Sacramento Kings**: Over 99.5 1.85 | Under 99.5 1.82
+- **Total Points Sacramento Kings**: Over 100.5 2.02 | Under 100.5 1.67
+- **Total Points New Orleans Pelicans**: Over 106.5 1.65 | Under 106.5 2.07
+- **Total Points New Orleans Pelicans**: Over 107.5 1.8 | Under 107.5 1.87
+- **Total Points New Orleans Pelicans**: Over 108.5 1.98 | Under 108.5 1.72
+- **Winner and Over/Under**: Sacramento Kings and Over 206.5 6.7 | Sacramento Kings and Under 206.5 8 | New Orleans Pelicans and Over 206.5 2.27 | New Orleans Pelicans and Under 206.5 2.35
+- **Race to X Points (Point X)**: Sacramento Kings to 70 5.4 | New Orleans Pelicans to 70 1.12
+- **Race to X Points (Point X)**: Sacramento Kings to 80 4.6 | New Orleans Pelicans to 80 1.16
+- **Winning Margin 14-Way**: Sacramento Kings Win by 1-2 13.5 | Sacramento Kings Win by 3-6 10.25 | Sacramento Kings Win by 7-9 16 | Sacramento Kings Win by 10-13 19 | Sacramento Kings Win by 14-16 25 | Sacramento Kings Win by 17-20 27 | Sacramento Kings Win by 21+ 29 | New Orleans Pelicans Win by 1-2 11.75 | New Orleans Pelicans Win by 3-6 6.1 | New Orleans Pelicans Win by 7-9 7 | New Orleans Pelicans Win by 10-13 6.1 | New Orleans Pelicans Win by 14-16 9 | New Orleans Pelicans Win by 17-20 9.25 | New Orleans Pelicans Win by 21+ 6.8
+- **Winning Margin 12-Way**: Sacramento Kings Win by 1-5 7.3 | Sacramento Kings Win by 6-10 11.75 | Sacramento Kings Win by 11-15 21 | Sacramento Kings Win by 16-20 35 | Sacramento Kings Win by 21-25 45 | Sacramento Kings Win by 26+ 50 | New Orleans Pelicans Win by 1-5 5 | New Orleans Pelicans Win by 6-10 4.25 | New Orleans Pelicans Win by 11-15 5 | New Orleans Pelicans Win by 16-20 6.9 | New Orleans Pelicans Win by 21-25 10.75 | New Orleans Pelicans Win by 26+ 15.5
+- **Winning Margin 7-Way**: 1-5 3.05 | 6-10 3.45 | 11-15 4.55 | 16-20 6.5 | 21-25 9.5 | 26-30 14 | 31+ 17
+- **Total Points - Odd/Even**: Odd 1.85 | Even 1.9
+- **Total Points Sacramento Kings - Odd/Even**: Odd 1.88 | Even 1.87
+- **Total Points New Orleans Pelicans - Odd/Even**: Odd 1.87 | Even 1.87
+- **Second Half - Winner**: Sacramento Kings 1.75 | New Orleans Pelicans 2
+- **Second Half - Result**: Sacramento Kings 1.82 | Draw 17.5 | New Orleans Pelicans 2.07
+- **Second Half - Handicap**: Sacramento Kings -1.5 1.98 | New Orleans Pelicans +1.5 1.78
+- **Second Half - Total Points**: Over 111.5 1.8 | Under 111.5 1.87
+- **Second Half - Total Points Sacramento Kings**: Over 56.5 1.87 | Under 56.5 1.8
+- **Second Half - Total Points New Orleans Pelicans**: Over 55.5 1.85 | Under 55.5 1.82
+- **3rd Quarter - Winner**: Sacramento Kings 1.7 | New Orleans Pelicans 2.1
+- **3rd Quarter - Result**: Sacramento Kings 1.78 | Draw 15.5 | New Orleans Pelicans 2.18
+- **3rd Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 2.15 | Neither Team Wins by 3+ 3.65 | New Orleans Pelicans Wins by 3+ 2.75
+- **3rd Quarter - Handicap**: Sacramento Kings -3.5 2.4 | New Orleans Pelicans +3.5 1.53
+- **3rd Quarter - Handicap**: Sacramento Kings -2.5 2.15 | New Orleans Pelicans +2.5 1.65
+- **3rd Quarter - Handicap**: Sacramento Kings -1.5 1.95 | New Orleans Pelicans +1.5 1.8
+- **3rd Quarter - Total Points**: Over 55.5 1.7 | Under 55.5 2
+- **3rd Quarter - Total Points**: Over 56.5 1.85 | Under 56.5 1.83
+- **3rd Quarter - Total Points**: Over 57.5 2.02 | Under 57.5 1.67
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 10 1.67 | New Orleans Pelicans to 10 2.02
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 15 1.7 | Neither to 15 100 | New Orleans Pelicans to 15 2
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 20 1.7 | Neither to 20 50 | New Orleans Pelicans to 20 2.02
+- **3rd Quarter - Total Points Sacramento Kings**: Over 27.5 1.6 | Under 27.5 2.15
+- **3rd Quarter - Total Points Sacramento Kings**: Over 28.5 1.78 | Under 28.5 1.9
+- **3rd Quarter - Total Points Sacramento Kings**: Over 29.5 2.02 | Under 29.5 1.67
+- **3rd Quarter - Total Points New Orleans Pelicans**: Over 26.5 1.6 | Under 26.5 2.15
+- **3rd Quarter - Total Points New Orleans Pelicans**: Over 27.5 1.8 | Under 27.5 1.88
+- **3rd Quarter - Total Points New Orleans Pelicans**: Over 28.5 2.05 | Under 28.5 1.67
+- **3rd Quarter - Total Points Odd/Even**: Odd 1.85 | Even 1.9
+- **4th Quarter - Winner**: Sacramento Kings 1.9 | New Orleans Pelicans 1.83
+- **4th Quarter - Result**: Sacramento Kings 1.98 | Draw 15.5 | New Orleans Pelicans 1.91
+- **4th Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 2.47 | Neither Team Wins by 3+ 3.65 | New Orleans Pelicans Wins by 3+ 2.37
+- **4th Quarter - Handicap**: Sacramento Kings +1.5 1.67 | New Orleans Pelicans -1.5 2.12
+- **4th Quarter - Total Points**: Over 55.5 1.87 | Under 55.5 1.8
+- **4th Quarter - Race to X Points**: Sacramento Kings to 10 1.9 | New Orleans Pelicans to 10 1.78
+- **4th Quarter - Race to X Points**: Sacramento Kings to 15 1.87 | Neither to 15 100 | New Orleans Pelicans to 15 1.8
+- **4th Quarter - Race to X Points**: Sacramento Kings to 20 1.88 | Neither to 20 40 | New Orleans Pelicans to 20 1.85
+- **4th Quarter - Total Points Sacramento Kings**: Over 27.5 1.85 | Under 27.5 1.83
+- **4th Quarter - Total Points New Orleans Pelicans**: Over 27.5 1.8 | Under 27.5 1.88
+- **4th Quarter - Total Points Odd/Even**: Odd 1.88 | Even 1.85
+- **Total Points [Darius Acuff Jr.]**: Over 32.5 1.98 | Under 32.5 1.78
+- **Total Points [Zion Williamson]**: Over 30.5 1.8 | Under 30.5 1.95
+- **Total Points [Jeremiah Fears]**: Over 18.5 1.91 | Under 18.5 1.82
+- **Total Points [Jordan Poole]**: Over 16.5 1.87 | Under 16.5 1.87
+- **Total Points [Keegan Murray]**: Over 15.5 1.85 | Under 15.5 1.9
+- **Total Points [Precious Achiuwa]**: Over 13.5 1.95 | Under 13.5 1.78
+- **Total Points [Saddiq Bey]**: Over 10.5 1.8 | Under 10.5 1.95
+- **Total Points [De'Andre Hunter]**: Over 8.5 1.98 | Under 8.5 1.78
+- **Total Points [Domantas Sabonis]**: Over 6.5 1.93 | Under 6.5 1.8
+- **Total Points [Trendon Watford]**: Over 6.5 1.72 | Under 6.5 2.05
+- **Total Points [Malik Monk]**: Over 3.5 1.93 | Under 3.5 1.8
+- **Total Rebounds [Domantas Sabonis]**: Over 11.5 2.02 | Under 11.5 1.75
+- **Total Rebounds [Zion Williamson]**: Over 10.5 1.75 | Under 10.5 2.02
+- **Total Rebounds [Precious Achiuwa]**: Over 7.5 1.62 | Under 7.5 2.2
+- **Total Rebounds [Keegan Murray]**: Over 7.5 2.4 | Under 7.5 1.53
+- **Total Rebounds [Derik Queen]**: Over 6.5 1.95 | Under 6.5 1.8
+- **Total Rebounds [DeAndre Jordan]**: Over 6.5 1.72 | Under 6.5 2.05
+- **Total Rebounds [Saddiq Bey]**: Over 4.5 1.53 | Under 4.5 2.4
+- **Total Rebounds [Trendon Watford]**: Over 2.5 1.65 | Under 2.5 2.15
+- **Total Rebounds [Jeremiah Fears]**: Over 2.5 1.62 | Under 2.5 2.2
+- **Total Rebounds [Jordan Poole]**: Over 2.5 1.6 | Under 2.5 2.27
+- **Total Rebounds [De'Andre Hunter]**: Over 2.5 1.57 | Under 2.5 2.3
+- **Total Rebounds [Darius Acuff Jr.]**: Over 1.5 2.12 | Under 1.5 1.67
+- **Total Rebounds [Bryce McGowens]**: Over 1.5 1.6 | Under 1.5 2.25
+- **Total Assists [Jeremiah Fears]**: Over 5.5 1.65 | Under 5.5 2.15
+- **Total Assists [Darius Acuff Jr.]**: Over 5.5 1.6 | Under 5.5 2.27
+- **Total Assists [Domantas Sabonis]**: Over 4.5 2.15 | Under 4.5 1.65
+- **Total Assists [De'Andre Hunter]**: Over 4.5 2.62 | Under 4.5 1.45
+- **Total Assists [Zion Williamson]**: Over 3.5 2.4 | Under 3.5 1.53
+- **Total Assists [Derik Queen]**: Over 3.5 2.57 | Under 3.5 1.47
+- **Total Assists [Jordan Poole]**: Over 2.5 2.02 | Under 2.5 1.75
+- **Total Assists [Precious Achiuwa]**: Over 1.5 1.98 | Under 1.5 1.78
+- **Total Assists [Bryce McGowens]**: Over 1.5 2.05 | Under 1.5 1.72
+- **Total Assists [Keegan Murray]**: Over 1.5 1.67 | Under 1.5 2.12
+- **Total Assists [Malik Monk]**: Over 1.5 2.3 | Under 1.5 1.57
+- **Total Assists [Trendon Watford]**: Over 1.5 2.5 | Under 1.5 1.5
+- **Total Assists [DeAndre Jordan]**: Over 0.5 2.3 | Under 0.5 1.57
+- **Total Assists [Saddiq Bey]**: Over 0.5 1.57 | Under 0.5 2.3
+- **Total Assists [Emanuel Sharp]**: Over 0.5 2.82 | Under 0.5 1.4
+- **Total Three Point Shots Scored [Darius Acuff Jr.]**: Over 3.5 1.91 | Under 3.5 1.83
+- **Total Three Point Shots Scored [Jordan Poole]**: Over 2.5 1.52 | Under 2.5 2.45
+- **Total Three Point Shots Scored [De'Andre Hunter]**: Over 1.5 2.67 | Under 1.5 1.44
+- **Total Three Point Shots Scored [Derik Queen]**: Over 1.5 3.55 | Under 1.5 1.27
+- **Total Three Point Shots Scored [Malik Monk]**: Over 0.5 1.95 | Under 0.5 1.78
+- **Total Three Point Shots Scored [Keegan Murray]**: Over 0.5 1.6 | Under 0.5 2.25
+- **Total Three Point Shots Scored [Jeremiah Fears]**: Over 0.5 1.57 | Under 0.5 2.3
+- **Total Three Point Shots Scored [Emanuel Sharp]**: Over 0.5 2.4 | Under 0.5 1.53
+- **Total Three Point Shots Scored [Saddiq Bey]**: Over 0.5 1.47 | Under 0.5 2.57
+- **Total Three Point Shots Scored [Bryce McGowens]**: Over 0.5 2.92 | Under 0.5 1.38
+- **Total Three Point Shots Scored [Precious Achiuwa]**: Over 0.5 3.65 | Under 0.5 1.26
+- **Total Three Point Shots Scored [Trendon Watford]**: Over 0.5 4.15 | Under 0.5 1.2
+- **Total Two Point Shots Scored [Zion Williamson]**: Over 10.5 1.62 | Under 10.5 2.22
+- **Total Two Point Shots Scored [Darius Acuff Jr.]**: Over 9.5 2.05 | Under 9.5 1.72
+- **Total Two Point Shots Scored [Jeremiah Fears]**: Over 6.5 1.98 | Under 6.5 1.78
+- **Total Two Point Shots Scored [Keegan Murray]**: Over 5.5 1.87 | Under 5.5 1.87
+- **Total Two Point Shots Scored [Precious Achiuwa]**: Over 4.5 1.65 | Under 4.5 2.15
+- **Total Two Point Shots Scored [Domantas Sabonis]**: Over 2.5 2.05 | Under 2.5 1.72
+- **Total Two Point Shots Scored [Saddiq Bey]**: Over 2.5 2.35 | Under 2.5 1.55
+- **Total Two Point Shots Scored [Bryce McGowens]**: Over 1.5 1.88 | Under 1.5 1.85
+- **Total Two Point Shots Scored [Derik Queen]**: Over 1.5 1.82 | Under 1.5 1.93
+- **Total Two Point Shots Scored [De'Andre Hunter]**: Over 1.5 2 | Under 1.5 1.75
+- **Total Two Point Shots Scored [Jordan Poole]**: Over 1.5 1.52 | Under 1.5 2.42
+- **Total Two Point Shots Scored [Malik Monk]**: Over 0.5 1.91 | Under 0.5 1.82
+- **Total Two Point Shots Scored [DeAndre Jordan]**: Over 0.5 1.6 | Under 0.5 2.25
+- **Total Two Point Shots Scored [Trendon Watford]**: Over 0.5 1.47 | Under 0.5 2.57
+- **Total Steals [De'Andre Hunter]**: Over 2.5 2.77 | Under 2.5 1.39
+- **Total Steals [Darius Acuff Jr.]**: Over 1.5 2.6 | Under 1.5 1.44
+- **Total Steals [Jeremiah Fears]**: Over 0.5 1.75 | Under 0.5 1.98
+- **Total Steals [Bryce McGowens]**: Over 0.5 2.42 | Under 0.5 1.5
+- **Total Steals [Saddiq Bey]**: Over 0.5 2.5 | Under 0.5 1.47
+- **Total Steals [Precious Achiuwa]**: Over 0.5 2.57 | Under 0.5 1.45
+- **Total Steals [Jordan Poole]**: Over 0.5 2.6 | Under 0.5 1.44
+- **Total Steals [Domantas Sabonis]**: Over 0.5 3.35 | Under 0.5 1.28
+- **Total Steals [Emanuel Sharp]**: Over 0.5 3.7 | Under 0.5 1.24
+- **Total Steals [Malik Monk]**: Over 0.5 4.35 | Under 0.5 1.18
+- **Total Blocks [Emanuel Sharp]**: Over 1.5 7 | Under 1.5 1.07
+- **Total Blocks [Precious Achiuwa]**: Over 0.5 2.07 | Under 0.5 1.67
+- **Total Blocks [DeAndre Jordan]**: Over 0.5 3.05 | Under 0.5 1.33
+- **Total Blocks [Zion Williamson]**: Over 0.5 3.25 | Under 0.5 1.29
+- **Total Blocks [Jeremiah Fears]**: Over 0.5 3.5 | Under 0.5 1.26
+- **Total Blocks [Trendon Watford]**: Over 0.5 3.85 | Under 0.5 1.22
+- **Total Blocks [De'Andre Hunter]**: Over 0.5 4.1 | Under 0.5 1.2
+- **Total Blocks [Darius Acuff Jr.]**: Over 0.5 4.65 | Under 0.5 1.16
+- **Total Blocks [Jordan Poole]**: Over 0.5 4.9 | Under 0.5 1.14
+- **Total Blocks [Bryce McGowens]**: Over 0.5 5.1 | Under 0.5 1.13
+- **Total Blocks [Saddiq Bey]**: Over 0.5 5.4 | Under 0.5 1.12
+- **Total Blocks [Domantas Sabonis]**: Over 0.5 5.6 | Under 0.5 1.11
+- **Total Blocks [Malik Monk]**: Over 0.5 6.1 | Under 0.5 1.09
+- **Total Turnovers [Darius Acuff Jr.]**: Over 3.5 1.6 | Under 3.5 2.22
+- **Total Turnovers [Jeremiah Fears]**: Over 3.5 2.32 | Under 3.5 1.55
+- **Total Turnovers [Keegan Murray]**: Over 2.5 1.93 | Under 2.5 1.78
+- **Total Turnovers [Saddiq Bey]**: Over 1.5 2.15 | Under 1.5 1.62
+- **Total Turnovers [Zion Williamson]**: Over 1.5 1.55 | Under 1.5 2.3
+- **Total Turnovers [Domantas Sabonis]**: Over 1.5 1.5 | Under 1.5 2.42
+- **Total Turnovers [Derik Queen]**: Over 1.5 1.5 | Under 1.5 2.42
+- **Total Turnovers [Bryce McGowens]**: Over 1.5 3.4 | Under 1.5 1.27
+- **Total Turnovers [Jordan Poole]**: Over 0.5 1.85 | Under 0.5 1.85
+- **Total Turnovers [Precious Achiuwa]**: Over 0.5 2.15 | Under 0.5 1.62
+- **Total Turnovers [Malik Monk]**: Over 0.5 2.2 | Under 0.5 1.6
+- **Total Turnovers [Trendon Watford]**: Over 0.5 2.27 | Under 0.5 1.57
+- **Total Turnovers [DeAndre Jordan]**: Over 0.5 2.87 | Under 0.5 1.37
+- **Total Turnovers [Emanuel Sharp]**: Over 0.5 3.65 | Under 0.5 1.24
+- **Total Points, Rebounds and Assists [Zion Williamson]**: Over 44.5 1.75 | Under 44.5 2
+- **Total Points, Rebounds and Assists [Darius Acuff Jr.]**: Over 39.5 1.83 | Under 39.5 1.91
+- **Total Points, Rebounds and Assists [Jeremiah Fears]**: Over 27.5 1.9 | Under 27.5 1.83
+- **Total Points, Rebounds and Assists [Keegan Murray]**: Over 24.5 1.83 | Under 24.5 1.9
+- **Total Points, Rebounds and Assists [Domantas Sabonis]**: Over 22.5 1.93 | Under 22.5 1.82
+- **Total Points, Rebounds and Assists [Precious Achiuwa]**: Over 22.5 1.75 | Under 22.5 2
+- **Total Points, Rebounds and Assists [Jordan Poole]**: Over 22.5 2.02 | Under 22.5 1.75
+- **Total Points, Rebounds and Assists [Saddiq Bey]**: Over 16.5 1.78 | Under 16.5 1.95
+- **Total Points, Rebounds and Assists [De'Andre Hunter]**: Over 15.5 1.88 | Under 15.5 1.87
+- **Total Points, Rebounds and Assists [Trendon Watford]**: Over 11.5 1.95 | Under 11.5 1.8
+- **Total Points and Rebounds [Zion Williamson]**: Over 41.5 1.83 | Under 41.5 1.91
+- **Total Points and Rebounds [Darius Acuff Jr.]**: Over 33.5 1.87 | Under 33.5 1.87
+- **Total Points and Rebounds [Keegan Murray]**: Over 22.5 1.8 | Under 22.5 1.95
+- **Total Points and Rebounds [Jeremiah Fears]**: Over 21.5 1.91 | Under 21.5 1.83
+- **Total Points and Rebounds [Precious Achiuwa]**: Over 21.5 1.98 | Under 21.5 1.78
+- **Total Points and Rebounds [Jordan Poole]**: Over 19.5 1.9 | Under 19.5 1.85
+- **Total Points and Rebounds [Domantas Sabonis]**: Over 17.5 1.75 | Under 17.5 2
+- **Total Points and Rebounds [Saddiq Bey]**: Over 15.5 1.75 | Under 15.5 2
+- **Total Points and Rebounds [De'Andre Hunter]**: Over 11.5 1.93 | Under 11.5 1.8
+- **Total Points and Rebounds [Trendon Watford]**: Over 10.5 2.07 | Under 10.5 1.7
+- **Total Points and Assists [Darius Acuff Jr.]**: Over 38.5 1.93 | Under 38.5 1.8
+- **Total Points and Assists [Zion Williamson]**: Over 34.5 1.98 | Under 34.5 1.78
+- **Total Points and Assists [Jeremiah Fears]**: Over 24.5 1.9 | Under 24.5 1.83
+- **Total Points and Assists [Jordan Poole]**: Over 19.5 2 | Under 19.5 1.75
+- **Total Points and Assists [Keegan Murray]**: Over 17.5 1.9 | Under 17.5 1.83
+- **Total Points and Assists [Precious Achiuwa]**: Over 14.5 1.75 | Under 14.5 2
+- **Total Points and Assists [De'Andre Hunter]**: Over 12.5 1.9 | Under 12.5 1.83
+- **Total Points and Assists [Saddiq Bey]**: Over 11.5 1.82 | Under 11.5 1.93
+- **Total Points and Assists [Domantas Sabonis]**: Over 10.5 1.78 | Under 10.5 1.98
+- **Total Points and Assists [Trendon Watford]**: Over 8.5 1.95 | Under 8.5 1.8
+- **Total Points and Assists [Malik Monk]**: Over 4.5 1.75 | Under 4.5 2.02
+- **Total Rebounds and Assists [Domantas Sabonis]**: Over 15.5 1.83 | Under 15.5 1.91
+- **Total Rebounds and Assists [Zion Williamson]**: Over 14.5 2.22 | Under 14.5 1.62
+- **Total Rebounds and Assists [Precious Achiuwa]**: Over 9.5 1.87 | Under 9.5 1.87
+- **Total Rebounds and Assists [Derik Queen]**: Over 9.5 1.8 | Under 9.5 1.95
+- **Total Rebounds and Assists [Jeremiah Fears]**: Over 8.5 1.72 | Under 8.5 2.05
+- **Total Rebounds and Assists [Keegan Murray]**: Over 8.5 1.65 | Under 8.5 2.15
+- **Total Rebounds and Assists [Darius Acuff Jr.]**: Over 7.5 1.9 | Under 7.5 1.83
+- **Total Rebounds and Assists [DeAndre Jordan]**: Over 7.5 2.07 | Under 7.5 1.7
+- **Total Rebounds and Assists [De'Andre Hunter]**: Over 7.5 2.2 | Under 7.5 1.62
+- **Total Rebounds and Assists [Jordan Poole]**: Over 5.5 2.07 | Under 5.5 1.7
+- **Total Rebounds and Assists [Saddiq Bey]**: Over 5.5 1.62 | Under 5.5 2.2
+- **Total Rebounds and Assists [Trendon Watford]**: Over 4.5 2.25 | Under 4.5 1.6
+- **Total Rebounds and Assists [Bryce McGowens]**: Over 3.5 2.1 | Under 3.5 1.67
+- **Total Steals and Blocks [De'Andre Hunter]**: Over 2.5 2.07 | Under 2.5 1.7
+- **Total Steals and Blocks [Darius Acuff Jr.]**: Over 1.5 2.07 | Under 1.5 1.7
+- **Total Steals and Blocks [Emanuel Sharp]**: Over 1.5 3.1 | Under 1.5 1.34
+- **Total Steals and Blocks [Bryce McGowens]**: Over 0.5 2.05 | Under 0.5 1.72
+- **Total Steals and Blocks [Jordan Poole]**: Over 0.5 2.12 | Under 0.5 1.67
+- **Total Steals and Blocks [Saddiq Bey]**: Over 0.5 2.12 | Under 0.5 1.67
+- **Total Steals and Blocks [Precious Achiuwa]**: Over 0.5 1.5 | Under 0.5 2.45
+- **Total Steals and Blocks [Jeremiah Fears]**: Over 0.5 1.5 | Under 0.5 2.5
+- **Total Steals and Blocks [Domantas Sabonis]**: Over 0.5 2.62 | Under 0.5 1.45
+- **Total Steals and Blocks [Malik Monk]**: Over 0.5 3.25 | Under 0.5 1.31
+- **Double-double [Zion Williamson]**: Yes 1.26 | No 3.6
+- **Double-double [Domantas Sabonis]**: Yes 4.1 | No 1.21
+- **Double-double [Precious Achiuwa]**: Yes 4.25 | No 1.2
+- **Double-double [Keegan Murray]**: Yes 7.5 | No 1.07
+- **Double-double [Darius Acuff Jr.]**: Yes 9 | No 1.04
+- **Double-double [Jeremiah Fears]**: Yes 11 | No 1.02
+- **De'Andre Hunter Total Steals**: 3+ 2.82 | 4+ 10 | 5+ 18
+- **Darius Acuff Jr. Total Steals**: 2+ 2.67 | 3+ 9.25 | 4+ 17.5
+- **Jeremiah Fears Total Steals**: 1+ 1.75 | 2+ 4.5 | 3+ 10.75 | 4+ 17.5
+- **Bryce McGowens Total Steals**: 1+ 2.45 | 2+ 8 | 3+ 16
+- **Saddiq Bey Total Steals**: 1+ 2.55 | 2+ 8.75 | 3+ 17.5
+- **Precious Achiuwa Total Steals**: 1+ 2.62 | 2+ 8.75 | 3+ 17
+- **Jordan Poole Total Steals**: 1+ 2.65 | 2+ 9 | 3+ 17
+- **Domantas Sabonis Total Steals**: 1+ 3.45 | 2+ 12.5
+- **Emanuel Sharp Total Steals**: 1+ 3.85 | 2+ 13.5
+- **Malik Monk Total Steals**: 1+ 4.6 | 2+ 15.5
+- **Emanuel Sharp Total Blocks**: 2+ 8
+- **Precious Achiuwa Total Blocks**: 1+ 2.07 | 2+ 6.1 | 3+ 14
+- **DeAndre Jordan Total Blocks**: 1+ 3.15 | 2+ 11
+- **Zion Williamson Total Blocks**: 1+ 3.4 | 2+ 12
+- **Jeremiah Fears Total Blocks**: 1+ 3.65 | 2+ 12.5
+- **Trendon Watford Total Blocks**: 1+ 4.05 | 2+ 14.5
+- **De'Andre Hunter Total Blocks**: 1+ 4.3 | 2+ 14.5
+- **Darius Acuff Jr. Total Blocks**: 1+ 5 | 2+ 16.5
+- **Jordan Poole Total Blocks**: 1+ 5.3 | 2+ 16.5
+- **Bryce McGowens Total Blocks**: 1+ 5.5 | 2+ 16.5
+- **Saddiq Bey Total Blocks**: 1+ 6 | 2+ 17.5
+- **Domantas Sabonis Total Blocks**: 1+ 6.1 | 2+ 17.5
+- **Malik Monk Total Blocks**: 1+ 6.7 | 2+ 18
+- **Zion Williamson Total Points, Rebounds and Assists**: 42+ 1.29 | 43+ 1.42 | 44+ 1.57 | 45+ 1.75 | 46+ 2 | 47+ 2.32 | 48+ 2.7 | 49+ 3.2 | 50+ 3.75
+- **Darius Acuff Jr. Total Points, Rebounds and Assists**: 36+ 1.27 | 37+ 1.37 | 38+ 1.5 | 39+ 1.65 | 40+ 1.83 | 41+ 2.07 | 42+ 2.37 | 43+ 2.72 | 44+ 3.15
+- **Jeremiah Fears Total Points, Rebounds and Assists**: 25+ 1.34 | 26+ 1.47 | 27+ 1.67 | 28+ 1.9 | 29+ 2.2 | 30+ 2.57 | 31+ 3.05 | 32+ 3.65 | 33+ 4.35
+- **Keegan Murray Total Points, Rebounds and Assists**: 22+ 1.26 | 23+ 1.4 | 24+ 1.6 | 25+ 1.83 | 26+ 2.15 | 27+ 2.6 | 28+ 3.1 | 29+ 3.85 | 30+ 4.7
+- **Precious Achiuwa Total Points, Rebounds and Assists**: 20+ 1.18 | 21+ 1.31 | 22+ 1.5 | 23+ 1.75 | 24+ 2.1 | 25+ 2.55 | 26+ 3.15 | 27+ 3.95 | 28+ 5
+- **Jordan Poole Total Points, Rebounds and Assists**: 19+ 1.19 | 20+ 1.32 | 21+ 1.5 | 22+ 1.72 | 23+ 2.02 | 24+ 2.42 | 25+ 2.95 | 26+ 3.65 | 27+ 4.5
+- **Domantas Sabonis Total Points, Rebounds and Assists**: 19+ 1.22 | 20+ 1.33 | 21+ 1.47 | 22+ 1.67 | 23+ 1.93 | 24+ 2.25 | 25+ 2.7 | 26+ 3.25 | 27+ 3.95
+- **Saddiq Bey Total Points, Rebounds and Assists**: 15+ 1.36 | 16+ 1.55 | 17+ 1.78 | 18+ 2.07 | 19+ 2.47 | 20+ 3 | 21+ 3.6 | 22+ 4.45 | 23+ 5.5
+- **De'Andre Hunter Total Points, Rebounds and Assists**: 14+ 1.45 | 15+ 1.62 | 16+ 1.88 | 17+ 2.18 | 18+ 2.57 | 19+ 3.05 | 20+ 3.7 | 21+ 4.45 | 22+ 5.3
+- **Trendon Watford Total Points, Rebounds and Assists**: 9+ 1.16 | 10+ 1.33 | 11+ 1.57 | 12+ 1.95 | 13+ 2.47 | 14+ 3.2 | 15+ 4.2 | 16+ 5.5 | 17+ 7.1
+- **Domantas Sabonis Total Rebounds and Assists**: 13+ 1.09 | 14+ 1.23 | 15+ 1.47 | 16+ 1.83 | 17+ 2.37 | 18+ 3.25 | 19+ 4.55 | 20+ 6.4 | 21+ 8.75
+- **Zion Williamson Total Rebounds and Assists**: 13+ 1.23 | 14+ 1.6 | 15+ 2.25 | 16+ 3.45 | 17+ 5.5 | 18+ 8.5 | 19+ 12 | 20+ 15.5 | 21+ 18
+- **Derik Queen Total Rebounds and Assists**: 9+ 1.37 | 10+ 1.8 | 11+ 2.57 | 12+ 3.85 | 13+ 5.9 | 14+ 8.75 | 15+ 12.5 | 16+ 15.5
+- **Precious Achiuwa Total Rebounds and Assists**: 8+ 1.1 | 9+ 1.35 | 10+ 1.87 | 11+ 2.82 | 12+ 4.6 | 13+ 7.4 | 14+ 11.25 | 15+ 15
+- **Keegan Murray Total Rebounds and Assists**: 8+ 1.2 | 9+ 1.62 | 10+ 2.52 | 11+ 4.2 | 12+ 7.1 | 13+ 11 | 14+ 15.5 | 15+ 18
+- **Jeremiah Fears Total Rebounds and Assists**: 8+ 1.31 | 9+ 1.7 | 10+ 2.42 | 11+ 3.65 | 12+ 5.6 | 13+ 8.75 | 14+ 12.5 | 15+ 16
+- **Darius Acuff Jr. Total Rebounds and Assists**: 7+ 1.42 | 8+ 1.9 | 9+ 2.75 | 10+ 4.2 | 11+ 6.5 | 12+ 9.75 | 13+ 13.5 | 14+ 16.5
+- **DeAndre Jordan Total Rebounds and Assists**: 7+ 1.45 | 8+ 2.1 | 9+ 3.3 | 10+ 5.4 | 11+ 8.75 | 12+ 13 | 13+ 16.5 | 14+ 18.5
+- **De'Andre Hunter Total Rebounds and Assists**: 6+ 1.15 | 7+ 1.5 | 8+ 2.22 | 9+ 3.55 | 10+ 5.9 | 11+ 9.5 | 12+ 13.5 | 13+ 17
+- **Saddiq Bey Total Rebounds and Assists**: 5+ 1.19 | 6+ 1.62 | 7+ 2.47 | 8+ 4.15 | 9+ 7.1 | 10+ 11.25
+- **Jordan Poole Total Rebounds and Assists**: 5+ 1.35 | 6+ 2.07 | 7+ 3.65 | 8+ 6.7 | 9+ 11.5 | 10+ 15.5
+- **Trendon Watford Total Rebounds and Assists**: 3+ 1.16 | 4+ 1.53 | 5+ 2.27 | 6+ 3.7 | 7+ 6.3 | 8+ 10
+- **Bryce McGowens Total Rebounds and Assists**: 3+ 1.23 | 4+ 2.12 | 5+ 4.3 | 6+ 8.75 | 7+ 14.5 | 8+ 18
+- **Match Total Three Point Shots Scored**: Over 16.5 1.7 | Under 16.5 1.95
+- **Team Total Three Point Shots Scored - Sacramento Kings**: Over 7.5 1.6 | Under 7.5 2.1
+- **Team Total Three Point Shots Scored - New Orleans Pelicans**: Over 8.5 1.67 | Under 8.5 2
+- **Team With Most Three Pointers Scored**: Sacramento Kings 2.55 | Draw 5.1 | New Orleans Pelicans 1.62
+- **Match Total Two Point Shots Scored**: Over 60.5 1.85 | Under 60.5 1.8
+- **Team Total Two Point Shots Scored - Sacramento Kings**: Over 31.5 1.82 | Under 31.5 1.82
+- **Team Total Two Point Shots Scored - New Orleans Pelicans**: Over 28.5 1.7 | Under 28.5 1.95
+- **Team With Most Two Points Shots Scored**: Sacramento Kings 1.35 | Draw 8.25 | New Orleans Pelicans 3.6
+- **Match to go to Overtime**: Yes 11.5 | No 1.015
+- **Sacramento Kings Next Basket made after 12:00 of Period 3**: 2-pointer 1.5 | 3-pointer 4.6 | Free Throw 5.5
+- **New Orleans Pelicans Next Basket made after 12:00 of Period 3**: 2-pointer 1.5 | 3-pointer 4.5 | Free Throw 5.6
+- **New Orleans Pelicans Next Field Goal made after  12:00 of Period 3**: 2-pointer 1.26 | 3-pointer 3.6
+- **Sacramento Kings Next Field Goal made after  12:00 of Period 3**: 2-pointer 1.25 | 3-pointer 3.65
+- **De'Andre Hunter Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.55 | 3-pointer 2.35
+- **Trendon Watford Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.18 | 3-pointer 4.55
+- **Domantas Sabonis Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.009 | 3-pointer 12.5
+- **Bryce McGowens Next Field Goal made after 08:36 of Period 2**: 2-pointer 1.29 | 3-pointer 3.35
+- **Keegan Murray Next Field Goal made after 04:56 of Period 2**: 2-pointer 1.25 | 3-pointer 3.65
+- **Jeremiah Fears Next Field Goal made after 01:21 of Period 2**: 2-pointer 1.24 | 3-pointer 3.75
