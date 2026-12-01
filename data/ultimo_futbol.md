@@ -1,4 +1,4 @@
-# Cuotas Betano Chile — futbol — 01/12/2026 10:15 (hora Chile)
+# Cuotas Betano Chile — futbol — 01/12/2026 10:18 (hora Chile)
 Modo: resumen · Eventos: 1
 
 ## Premier League

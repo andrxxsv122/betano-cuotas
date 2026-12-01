@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T10:15:48.937662-03:00",
+ "generado": "2026-12-01T10:18:45.689721-03:00",
  "deporte": "futbol",
  "modo": "resumen",
  "input": {
@@ -143,8 +143,8 @@
     }
    ],
    "priceHash": "ee7ec2a9ffe47593524b3cd4186ce641cfc432cacd7dcad0861709321ed15752",
-   "scrapedAt": "2026-12-01T13:15:43.446Z",
-   "fetchedAt": "2026-12-01T13:15:48.071Z",
+   "scrapedAt": "2026-12-01T13:18:38.938Z",
+   "fetchedAt": "2026-12-01T13:18:44.812Z",
    "changeType": null
   }
  ]

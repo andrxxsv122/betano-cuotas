@@ -1,0 +1,151 @@
+{
+ "generado": "2026-12-01T10:18:45.689721-03:00",
+ "deporte": "futbol",
+ "modo": "resumen",
+ "input": {
+  "country": "CL",
+  "sport": "football",
+  "hoursAhead": "24",
+  "maxEvents": 80,
+  "markets": [
+   "main"
+  ],
+  "leagues": [
+   "Primera División",
+   "Premier League",
+   "LaLiga",
+   "Serie A",
+   "Bundesliga",
+   "Ligue 1",
+   "Champions League",
+   "Copa Libertadores",
+   "Copa Sudamericana"
+  ]
+ },
+ "partidos": [
+  {
+   "eventId": "95904463",
+   "bookmaker": "betano",
+   "country": "CL",
+   "sport": "football",
+   "sportId": "FOOT",
+   "leagueId": "1",
+   "leagueName": "Premier League",
+   "regionId": "1",
+   "regionName": "England",
+   "name": "Coventry City - Ipswich Town",
+   "homeTeam": "Coventry City",
+   "awayTeam": "Ipswich Town",
+   "participants": [
+    {
+     "id": "109638",
+     "name": "Coventry City"
+    },
+    {
+     "id": "106315",
+     "name": "Ipswich Town"
+    }
+   ],
+   "startTime": "2026-12-01T20:00:00.000Z",
+   "startTimeMs": 1796155200000,
+   "isLive": false,
+   "willGoLive": true,
+   "streamingAvailable": false,
+   "hasLineups": true,
+   "liveScore": null,
+   "liveClock": null,
+   "livePeriod": null,
+   "liveSets": null,
+   "liveSetsWon": null,
+   "suspended": null,
+   "totalMarketsAvailable": 888,
+   "betRadarId": 72221444,
+   "statsUrl": "https://statshub.sportradar.com/betano/en/match/72221444",
+   "url": "https://www.betanosports.com/match-odds/coventry-city-ipswich-town/95904463/",
+   "outright": false,
+   "marketsCount": 1,
+   "markets": [
+    {
+     "marketId": "3072796908",
+     "name": "Match Result",
+     "type": "MRES",
+     "typeId": 1,
+     "handicap": 0,
+     "closeTime": "2026-12-01T20:00:00.000Z",
+     "group": null,
+     "qualifier": null,
+     "instance": null,
+     "playerId": null,
+     "teamId": null,
+     "suspended": null,
+     "selections": [
+      {
+       "selectionId": "10856263512",
+       "name": "1",
+       "fullName": "Coventry City",
+       "price": 2.47,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.4049,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": "109638",
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      },
+      {
+       "selectionId": "10856263513",
+       "name": "X",
+       "fullName": "Draw",
+       "price": 3.45,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.2899,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": null,
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      },
+      {
+       "selectionId": "10856263514",
+       "name": "2",
+       "fullName": "Ipswich Town",
+       "price": 2.8,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.3571,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": "106315",
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      }
+     ]
+    }
+   ],
+   "priceHash": "ee7ec2a9ffe47593524b3cd4186ce641cfc432cacd7dcad0861709321ed15752",
+   "scrapedAt": "2026-12-01T13:18:38.938Z",
+   "fetchedAt": "2026-12-01T13:18:44.812Z",
+   "changeType": null
+  }
+ ]
+}
