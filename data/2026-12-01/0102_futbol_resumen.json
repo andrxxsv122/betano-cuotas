@@ -1,0 +1,26 @@
+{
+ "generado": "2026-12-01T01:02:24.696297-03:00",
+ "deporte": "futbol",
+ "modo": "resumen",
+ "input": {
+  "country": "CL",
+  "sport": "football",
+  "hoursAhead": "3",
+  "maxEvents": 80,
+  "markets": [
+   "main"
+  ],
+  "leagues": [
+   "Primera División",
+   "Premier League",
+   "LaLiga",
+   "Serie A",
+   "Bundesliga",
+   "Ligue 1",
+   "Champions League",
+   "Copa Libertadores",
+   "Copa Sudamericana"
+  ]
+ },
+ "partidos": []
+}
