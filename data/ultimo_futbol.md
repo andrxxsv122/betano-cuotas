@@ -1,326 +1,73 @@
-# Cuotas Betano Chile — futbol — 01/12/2026 11:00 (hora Chile)
-Modo: completo · Eventos: 4
+# Cuotas Betano Chile — futbol — 02/12/2026 08:39 (hora Chile)
+Modo: resumen · Eventos: 22
 
-## Copa del Rey
-### Albacete Balompie - UD Las Palmas · 01/12 16:00
-- **Match Result**: 1 2.05 | X 3.3 | 2 3.5
-- **To Qualify**: Albacete Balompie 1.55 | UD Las Palmas 2.37
-- **Method Of Qualification**: Albacete Balompie in Regular Time 2.05 | UD Las Palmas in Regular Time 3.5 | Albacete Balompie in Extra Time 9.25 | UD Las Palmas in Extra Time 14 | Albacete Balompie on Penalties 11.25 | UD Las Palmas on Penalties 11.25
-- **Over/Under Total Goals**: Over 0.5 1.04 | Under 0.5 8.25 | Over 1.5 1.2 | Under 1.5 4.05 | Over 2.5 1.62 | Under 2.5 2.18 | Over 3.5 2.42 | Under 3.5 1.5 | Over 4.5 4 | Under 4.5 1.2 | Over 5.5 6.5 | Under 5.5 1.08 | Over 6.5 9.5 | Under 6.5 1.025
-- **Double Chance**: Albacete Balompie or Draw 1.31 | Albacete Balompie or UD Las Palmas 1.3 | UD Las Palmas or Draw 1.78
-- **Both Teams to Score**: Yes 1.5 | No 2.42
-- **Over/Under Corners**: Over 8.5 1.39 | Under 8.5 2.75 | Over 9.5 1.67 | Under 9.5 2.07 | Over 10.5 2.1 | Under 10.5 1.65
-- **Albacete Balompie Over/Under Corners**: Over 5.5 1.91
-- **UD Las Palmas Over/Under Corners**: Over 4.5 1.93
-- **Total Cards Over/Under**: Over 4.5 1.75 | Under 4.5 1.95
-- **Score Anytime**: Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 0 2.55 | Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 0 5.8 | Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 0 5.8 | Alex Rubio: Alex Rubio (Albacete Balompie) 0 2.55 | Alex Rubio: Alex Rubio (Albacete Balompie) 0 5.8 | Alex Rubio: Alex Rubio (Albacete Balompie) 0 5.8 | Munir: Munir (Albacete Balompie) 0 2.6 | Munir: Munir (Albacete Balompie) 0 6 | Munir: Munir (Albacete Balompie) 0 6 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 0 2.7 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 0 6.9 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 0 6.9 | Jese: Jese (UD Las Palmas) 0 2.77 | Jese: Jese (UD Las Palmas) 0 7.1 | Jese: Jese (UD Las Palmas) 0 7.1 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 0 2.95 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 0 7 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 0 7 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 0 2.95 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 0 7 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 0 7 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 0 3.1 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 0 8 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 0 8 | Victor Valverde: Victor Valverde (Albacete Balompie) 0 3.2 | Victor Valverde: Victor Valverde (Albacete Balompie) 0 7.7 | Victor Valverde: Victor Valverde (Albacete Balompie) 0 7.7 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 0 3.2 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 0 8.25 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 0 8.25 | Agus Medina: Agus Medina (Albacete Balompie) 0 3.35 | Agus Medina: Agus Medina (Albacete Balompie) 0 8 | Agus Medina: Agus Medina (Albacete Balompie) 0 8.25 | Jose Corpas: Jose Corpas (Albacete Balompie) 0 3.35 | Jose Corpas: Jose Corpas (Albacete Balompie) 0 8 | Jose Corpas: Jose Corpas (Albacete Balompie) 0 8.25 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 0 3.5 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 0 8.5 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 0 8.5 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 0 3.65 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 0 9.75 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 0 9.75 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 0 3.75 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 0 10 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 0 10.25 | Ale Garcia: Ale Garcia (UD Las Palmas) 0 3.9 | Ale Garcia: Ale Garcia (UD Las Palmas) 0 10.5 | Ale Garcia: Ale Garcia (UD Las Palmas) 0 10.5 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 0 3.9 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 0 10.5 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 0 10.5 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 0 4.25 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 0 10.75 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 0 10.75 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 0 5 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 0 14 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 0 14 | Ivan Medina: Ivan Medina (UD Las Palmas) 0 5 | Ivan Medina: Ivan Medina (UD Las Palmas) 0 14 | Ivan Medina: Ivan Medina (UD Las Palmas) 0 14 | Antonio David: Antonio David (Albacete Balompie) 0 5.4 | Antonio David: Antonio David (Albacete Balompie) 0 14 | Antonio David: Antonio David (Albacete Balompie) 0 14 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 0 5.7 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 0 15 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 0 15 | Capi: Capi (Albacete Balompie) 0 5.7 | Capi: Capi (Albacete Balompie) 0 15 | Capi: Capi (Albacete Balompie) 0 15 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 0 6.1 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 0 17 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 0 17.5 | Kirian: Kirian (UD Las Palmas) 0 6.1 | Kirian: Kirian (UD Las Palmas) 0 17 | Kirian: Kirian (UD Las Palmas) 0 17.5 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 0 6.5 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 0 18.5 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 0 18.5 | Javi Villar: Javi Villar (Albacete Balompie) 0 6.8 | Javi Villar: Javi Villar (Albacete Balompie) 0 18 | Javi Villar: Javi Villar (Albacete Balompie) 0 18 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 0 7.5 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 0 21 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 0 22 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 0 7.8 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 0 21 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 0 21 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 0 7.8 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 0 22 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 0 23 | Viti Rozada: Viti Rozada (UD Las Palmas) 0 8.5 | Viti Rozada: Viti Rozada (UD Las Palmas) 0 24 | Viti Rozada: Viti Rozada (UD Las Palmas) 0 25 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 0 9.25 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 0 24 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 0 25 | Jota Domingo: Jota Domingo (Albacete Balompie) 0 9.25 | Jota Domingo: Jota Domingo (Albacete Balompie) 0 24 | Jota Domingo: Jota Domingo (Albacete Balompie) 0 25 | Carlos Neva: Carlos Neva (Albacete Balompie) 0 9.75 | Carlos Neva: Carlos Neva (Albacete Balompie) 0 26 | Carlos Neva: Carlos Neva (Albacete Balompie) 0 27 | Marvin Park: Marvin Park (UD Las Palmas) 0 9.75 | Marvin Park: Marvin Park (UD Las Palmas) 0 28 | Marvin Park: Marvin Park (UD Las Palmas) 0 30 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 0 11 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 0 30 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 0 32 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 0 11 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 0 30 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 0 32 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 0 11 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 0 32 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 0 35 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 0 11 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 0 32 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 0 35 | Alex Suarez: Alex Suarez (UD Las Palmas) 0 11 | Alex Suarez: Alex Suarez (UD Las Palmas) 0 32 | Alex Suarez: Alex Suarez (UD Las Palmas) 0 35 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 0 12 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 0 32 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 0 35 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 0 12 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 0 37 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 0 37 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 0 12 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 0 37 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 0 37 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 0 17 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 0 50 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 0 55 | No Score 0 8.25 | No Score 0 8.25
-- **First-Half Result**: Albacete Balompie 2.57 | Draw 2.15 | UD Las Palmas 3.9
-- **Over/Under First Half Goals**: Over 0.5 1.35 | Under 0.5 2.95 | Over 1.5 2.37 | Under 1.5 1.52 | Over 2.5 5 | Under 2.5 1.14 | Over 3.5 9 | Under 3.5 1.03
-- **Over/Under 1st Half Corners**: Over 4.5 1.72 | Under 4.5 2
-- **Total Cards (Over/Under) First Half**: Over 1.5 1.82 | Under 1.5 1.88
-- **Albacete Balompie - Over/Under Total Goals**: Over 0.5 1.17 | Under 0.5 4.65 | Over 1.5 1.8 | Under 1.5 1.95 | Over 2.5 3.35 | Under 2.5 1.29 | Over 3.5 6.7 | Under 3.5 1.09 | Over 4.5 11 | Under 4.5 1.02
-- **UD Las Palmas - Over/Under Total Goals**: Over 0.5 1.3 | Under 0.5 3.35 | Over 1.5 2.42 | Under 1.5 1.53 | Over 2.5 5.5 | Under 2.5 1.13 | Over 3.5 10.5 | Under 3.5 1.025
-- **Both Teams to Score or Over 2.5**: Yes 1.35 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.95
-- **Draw No Bet**: Albacete Balompie 1.47 | UD Las Palmas 2.5
-- **Handicap Match Result**: Albacete Balompie -2 0 7.8 | Draw -2 0 5.8 | UD Las Palmas +2 0 1.27 | Albacete Balompie -1 0 3.75 | Draw -1 0 3.85 | UD Las Palmas +1 0 1.78 | Albacete Balompie +1 0 1.31 | Draw +1 0 5.1 | UD Las Palmas -1 0 7.9
-- **Halftime/Full Time**: Albacete Balompie / Albacete Balompie 3.3 | Albacete Balompie / Draw 11.75 | Albacete Balompie / UD Las Palmas 29 | Draw / Albacete Balompie 4.9 | Draw / Draw 5.2 | Draw / UD Las Palmas 7.6 | UD Las Palmas / Albacete Balompie 22 | UD Las Palmas / Draw 13.5 | UD Las Palmas / UD Las Palmas 6
-- **Correct Score**: 1 - 0 10.25 | 2 - 0 12.5 | 2 - 1 8.25 | 3 - 0 21 | 3 - 1 14.5 | 3 - 2 18.5 | 4 - 0 45 | 4 - 1 32 | 4 - 2 40 | 4 - 3 80 | 5 - 0 120 | 5 - 1 90 | 5 - 2 110 | 5 - 3 200 | 5 - 4 500 | 6 - 0 400 | 6 - 1 300 | 6 - 2 350 | 6 - 3 700 | 7 - 1 1000 | 0 - 0 8.25 | 1 - 1 6.7 | 2 - 2 10.75 | 3 - 3 37 | 4 - 4 200 | 0 - 1 13 | 0 - 2 22 | 1 - 2 11.5 | 0 - 3 55 | 1 - 3 28 | 2 - 3 27 | 0 - 4 175 | 1 - 4 90 | 2 - 4 90 | 3 - 4 120 | 0 - 5 600 | 1 - 5 350 | 2 - 5 350 | 3 - 5 500 | 4 - 5 900
-- **Match to be decided in Extra Time**: Yes 5.3 | No 1.14
-- **Match to go to Penalties**: Yes 5.4 | No 1.13
-- **Next Team to Score (Goal 1)**: Albacete Balompie 1.67 | No Score 8.25 | UD Las Palmas 2.35
-- **Over/Under First Half Goals Albacete Balompie**: Over 0.5 1.75 | Under 0.5 1.95 | Over 1.5 4.45 | Under 1.5 1.17 | Over 2.5 9.25 | Under 2.5 1.03
-- **Over/Under First Half Goals UD Las Palmas**: Over 0.5 2.15 | Under 0.5 1.62 | Over 1.5 6.3 | Under 1.5 1.09
-- **Over/Under Second Half Goals**: Over 0.5 1.17 | Under 0.5 4.4 | Over 1.5 1.78 | Under 1.5 1.93 | Over 2.5 3.2 | Under 2.5 1.3
-- **Goals**: 0-2 2.18 | 0-3 1.5 | 0-4 1.2 | 1-2 2.27 | 1-3 1.57 | 1-4 1.26 | 1-5 1.14 | 2-4 1.5 | 2-5 1.32 | 2-6 1.24 | 3-4 2.15 | 3-5 1.78 | 3-6 1.65 | 5-6 4.45
-- **Goals (extra)**: 0-1 4.05 | 2-3 2.07 | 4-6 2.67 | 7+ 9.5
-- **Total Goals Odd/Even**: Odd 1.9 | Even 1.8
-- **Total Red Cards**: Over 0.5 3.45 | Under 0.5 1.27 | Over 1.5 10.25 | Under 1.5 1.02
-- **To score 2+ Goals**: Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 10 | Alex Rubio: Alex Rubio (Albacete Balompie) 10 | Munir: Munir (Albacete Balompie) 10.5 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 11.75 | Jese: Jese (UD Las Palmas) 12.5 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 13.5 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 13.5 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 15 | Victor Valverde: Victor Valverde (Albacete Balompie) 15.5 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 16 | Agus Medina: Agus Medina (Albacete Balompie) 17 | Jose Corpas: Jose Corpas (Albacete Balompie) 17 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 18 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 20 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 21 | Ale Garcia: Ale Garcia (UD Las Palmas) 23 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 23 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 25 | Antonio David: Antonio David (Albacete Balompie) 35 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 35 | Ivan Medina: Ivan Medina (UD Las Palmas) 35 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 40 | Capi: Capi (Albacete Balompie) 40 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 45 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 45 | Kirian: Kirian (UD Las Palmas) 45 | Javi Villar: Javi Villar (Albacete Balompie) 50 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 55 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 55 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 55 | Viti Rozada: Viti Rozada (UD Las Palmas) 60 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 65 | Carlos Neva: Carlos Neva (Albacete Balompie) 65 | Jota Domingo: Jota Domingo (Albacete Balompie) 65 | Marvin Park: Marvin Park (UD Las Palmas) 70 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 75 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 75 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 75 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 75 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 75 | Alex Suarez: Alex Suarez (UD Las Palmas) 75 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 80 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 80 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 90
-- **Player Hat-Trick**: Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 40 | Alex Rubio: Alex Rubio (Albacete Balompie) 40 | Munir: Munir (Albacete Balompie) 45 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 50 | Jese: Jese (UD Las Palmas) 50 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 55 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 55 | Victor Valverde: Victor Valverde (Albacete Balompie) 60 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 60 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 60 | Agus Medina: Agus Medina (Albacete Balompie) 65 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 65 | Jose Corpas: Jose Corpas (Albacete Balompie) 65 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 70 | Ale Garcia: Ale Garcia (UD Las Palmas) 75 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 75 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 75 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 80 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 90 | Javi Villar: Javi Villar (Albacete Balompie) 90 | Antonio David: Antonio David (Albacete Balompie) 90 | Capi: Capi (Albacete Balompie) 90 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 90 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 90 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 90 | Kirian: Kirian (UD Las Palmas) 90 | Ivan Medina: Ivan Medina (UD Las Palmas) 90 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 100 | Carlos Neva: Carlos Neva (Albacete Balompie) 100 | Jota Domingo: Jota Domingo (Albacete Balompie) 100 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 100 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 100 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 100 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 100 | Marvin Park: Marvin Park (UD Las Palmas) 100 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 100 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 100 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 100 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 100 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 100 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 100 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 100 | Viti Rozada: Viti Rozada (UD Las Palmas) 100 | Alex Suarez: Alex Suarez (UD Las Palmas) 100
-- **Player to Score in Both Halves**: Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 17 | Alex Rubio: Alex Rubio (Albacete Balompie) 17 | Munir: Munir (Albacete Balompie) 19 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 19 | Jese: Jese (UD Las Palmas) 21 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 23 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 23 | Victor Valverde: Victor Valverde (Albacete Balompie) 26 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 26 | Agus Medina: Agus Medina (Albacete Balompie) 29 | Jose Corpas: Jose Corpas (Albacete Balompie) 29 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 29 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 35 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 35 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 40 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 40 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 50 | Ale Garcia: Ale Garcia (UD Las Palmas) 50 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 100 | Ivan Medina: Ivan Medina (UD Las Palmas) 100 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 120 | Antonio David: Antonio David (Albacete Balompie) 120 | Capi: Capi (Albacete Balompie) 120 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 150 | Kirian: Kirian (UD Las Palmas) 150 | Javi Villar: Javi Villar (Albacete Balompie) 200 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 200 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 300 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 300 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 300
-- **First Home Team Goalscorer**: Mario Soberon Gutierrez: Mario Soberon Gutierrez (Albacete Balompie) 4.1 | Alex Rubio: Alex Rubio (Albacete Balompie) 4.1 | Munir: Munir (Albacete Balompie) 4.2 | No Score 4.65 | Fabio Garcia: Fabio Garcia (Albacete Balompie) 4.9 | Rober Gonzalez: Rober Gonzalez (Albacete Balompie) 4.9 | Victor Valverde: Victor Valverde (Albacete Balompie) 5.4 | Agus Medina: Agus Medina (Albacete Balompie) 5.7 | Jose Corpas: Jose Corpas (Albacete Balompie) 5.7 | Víctor San Bartolomé: Víctor San Bartolomé (Albacete Balompie) 6 | Sergio Ortuno Diaz: Sergio Ortuno Diaz (Albacete Balompie) 7.5 | Antonio David: Antonio David (Albacete Balompie) 9.75 | Antonio Pacheco: Antonio Pacheco (Albacete Balompie) 10.5 | Capi: Capi (Albacete Balompie) 10.5 | Javi Villar: Javi Villar (Albacete Balompie) 12.5 | Pepe Sanchez: Pepe Sanchez (Albacete Balompie) 14.5 | Lorenzo Aguado: Lorenzo Aguado (Albacete Balompie) 17.5 | Jota Domingo: Jota Domingo (Albacete Balompie) 17.5 | Carlos Neva: Carlos Neva (Albacete Balompie) 18.5 | Jesus Vallejo: Jesus Vallejo (Albacete Balompie) 21 | Daniel Bernabeu Garcia: Daniel Bernabeu Garcia (Albacete Balompie) 21 | Lluis Lopez: Lluis Lopez (Albacete Balompie) 24
-- **First Away Team Goalscorer**: No Score 3.35 | Jefte Betancor: Jefte Betancor (UD Las Palmas) 3.75 | Jese: Jese (UD Las Palmas) 3.9 | Sandro Ramirez: Sandro Ramirez (UD Las Palmas) 4.45 | Manuel Fuster Lazaro: Manuel Fuster Lazaro (UD Las Palmas) 4.6 | Taisei Miyashiro: Taisei Miyashiro (UD Las Palmas) 5.4 | Jeremia Recoba: Jeremia Recoba (UD Las Palmas) 5.5 | Ale Garcia: Ale Garcia (UD Las Palmas) 5.8 | Ivan Jaime: Ivan Jaime (UD Las Palmas) 5.8 | Aboubacar Bassinga: Aboubacar Bassinga (UD Las Palmas) 7.7 | Ivan Medina: Ivan Medina (UD Las Palmas) 7.7 | Inaki Gonzalez: Inaki Gonzalez (UD Las Palmas) 9.5 | Kirian: Kirian (UD Las Palmas) 9.5 | Sergio Ruiz: Sergio Ruiz (UD Las Palmas) 10 | Valentin Pezzolesi: Valentin Pezzolesi (UD Las Palmas) 12 | Enzo Loiodice: Enzo Loiodice (UD Las Palmas) 12.5 | Viti Rozada: Viti Rozada (UD Las Palmas) 13.5 | Marvin Park: Marvin Park (UD Las Palmas) 16 | Adrian Rodriguez: Adrian Rodriguez (UD Las Palmas) 18 | Juanma Herzog: Juanma Herzog (UD Las Palmas) 18 | Alex Suarez: Alex Suarez (UD Las Palmas) 18 | Giovanni Bonfanti: Giovanni Bonfanti (UD Las Palmas) 20 | Andres Rodriguez Martinez: Andres Rodriguez Martinez (UD Las Palmas) 20 | Nicholas Opoku: Nicholas Opoku (UD Las Palmas) 30
-- **Corners 3-Way**: Over 9 1.67 | Exactly 9 6.5 | Under 9 2.75 | Over 10 2.1 | Exactly 10 6.1 | Under 10 2.07 | Over 11 2.77 | Exactly 11 6.5 | Under 11 1.65
-- **First Half Albacete Balompie Over/Under Corners**: Over 2.5 1.82 | Under 2.5 1.88
-- **First Half UD Las Palmas Over/Under Corners**: Over 1.5 1.5 | Under 1.5 2.42
-- **First Half Corners 3-Way**: Over 5 2.27 | Exactly 5 4.05 | Under 5 2
-- **Team With Most Corners**: Albacete Balompie 1.62 | Tie 6.5 | UD Las Palmas 2.62
-- **Race to X Corners**: Albacete Balompie to 3 1.5 | UD Las Palmas to 3 2.07 | Neither to 3 24 | Albacete Balompie to 5 1.7 | UD Las Palmas to 5 2.67 | Neither to 5 4.2 | Albacete Balompie to 7 2.67 | UD Las Palmas to 7 4.7 | Neither to 7 1.62 | Albacete Balompie to 9 4.8 | UD Las Palmas to 9 10 | Neither to 9 1.12 | Albacete Balompie to 11 6.8 | UD Las Palmas to 11 15.5 | Neither to 11 1.01
-- **Next Corner Team (Corner 1)**: Albacete Balompie 1.65 | UD Las Palmas 2.12
-- **Corners Handicap (2-Way)**: Albacete Balompie -1.5 1.98 | UD Las Palmas +1.5 1.62
-- **Corners Handicap 3-Way**: Albacete Balompie -1 1.98 | Tie -1 6.1 | UD Las Palmas +1 2
-- **Total Corners**: 0-5 12 | 6-8 3.35 | 9-11 2.42 | 12-14 3.75 | 15+ 8.5
-- **Albacete Balompie Total Cards Over/Under**: Over 2.5 2.22 | Under 2.5 1.6
-- **UD Las Palmas Total Cards Over/Under**: Over 2.5 1.9 | Under 2.5 1.82
-- **Handicap - Cards**: Albacete Balompie +0.5 1.72 | UD Las Palmas -0.5 2.02
-- **Team with Most Cards**: Albacete Balompie 2.82 | Draw 4.1 | UD Las Palmas 2.02
-- **Albacete Balompie Red Card**: Yes 5.6 | No 1.11
-- **UD Las Palmas Red Card**: Yes 5 | No 1.14
-- **First Card Before 28:00**: Card Before Minute 28 1.85 | No Card Before Minute 28 1.82
-- **Team to Receive Next Booking 1**: Albacete Balompie 1.9 | No Bookings 35 | UD Las Palmas 1.72
-- **Red Card First Half**: Yes 9 | No 1.03
-- **Red Card and Penalty Awarded**: Yes 7.6 | No 1.05
-- **Albacete Balompie Total Cards First Half**: 0-1 1.22 | 2+ 3.85
-- **UD Las Palmas Total Cards First Half**: 0-1 1.28 | 2+ 3.35
-- **Last Carded Team**: Albacete Balompie 1.95 | No Bookings 35 | UD Las Palmas 1.75
-- **Woodwork Hit**: Over 0.5 1.9 | Under 0.5 1.85 | Over 1.5 4 | Under 1.5 1.15
-- **Halftime Double Chance**: Albacete Balompie or Draw 1.24 | Albacete Balompie or UD Las Palmas 1.6 | UD Las Palmas or Draw 1.47
-- **Handicap First Half**: Albacete Balompie -1 0 7.6 | Draw -1 0 3.55 | UD Las Palmas +1 0 1.47
-- **Win Either Half**: Albacete Balompie 1.47 | UD Las Palmas 1.95
-- **Half- or Full-Time Result**: Albacete Balompie 1.67 | Draw 1.67 | UD Las Palmas 2.47
-- **Halftime/Full Time - Double Chance**: Albacete Balompie or Draw / Albacete Balompie or Draw 1.5 | Albacete Balompie or Draw / Albacete Balompie or UD Las Palmas 1.72 | Albacete Balompie or Draw / UD Las Palmas or Draw 2.67 | Albacete Balompie or UD Las Palmas / Albacete Balompie or Draw 2.27 | Albacete Balompie or UD Las Palmas / Albacete Balompie or UD Las Palmas 2.1 | Albacete Balompie or UD Las Palmas / UD Las Palmas or Draw 3.3 | UD Las Palmas or Draw / Albacete Balompie or Draw 2.27 | UD Las Palmas or Draw / Albacete Balompie or UD Las Palmas 2.15 | UD Las Palmas or Draw / UD Las Palmas or Draw 2.1
-- **Next Team to Score First Half (Goal 1)**: Albacete Balompie 2.18 | No Score 2.95 | UD Las Palmas 3.1
-- **Both Teams to Score in First Half**: Yes 3.4 | No 1.27
-- **Correct Score in the First Half**: 1 - 0 4.2 | 2 - 0 10.5 | 2 - 1 15.5 | 3 - 0 37 | 3 - 1 55 | 3 - 2 150 | 4 - 0 175 | 4 - 1 250 | 0 - 0 2.95 | 1 - 1 6.2 | 2 - 2 45 | 0 - 1 5.7 | 0 - 2 19.5 | 1 - 2 22 | 0 - 3 100 | 1 - 3 110 | 2 - 3 250
-- **Halftime Draw No Bet**: Albacete Balompie 1.53 | UD Las Palmas 2.32
-- **Goal Scored in both Halves**: Yes 1.6 | No 2.2
-- **Half With Most Goals**: First Half 3.15 | Second Half 1.88 | Tie 3.55
-- **Albacete Balompie to Win Both Halves**: Yes 5 | No 1.11
-- **UD Las Palmas to Win Both Halves**: Yes 7.5 | No 1.03
-- **Second-Half Result**: Albacete Balompie 2.35 | Draw 2.65 | UD Las Palmas 3.4
-- **Second-Half Double Chance**: Albacete Balompie or Draw 1.3 | Albacete Balompie or UD Las Palmas 1.44 | UD Las Palmas or Draw 1.55
-- **First Half Albacete Balompie Exact Total Goals**: 0 1.95 | 1 2.42 | 2+ 4.45
-- **First Half UD Las Palmas Exact Total Goals**: 0 1.62 | 1 2.6 | 2+ 6.3
-- **Second Half - Over/Under Total Goals Albacete Balompie**: Over 0.5 1.5 | Under 0.5 2.42 | Over 1.5 3.15 | Under 1.5 1.31 | Over 2.5 7 | Under 2.5 1.07
-- **Second Half - Over/Under Total Goals UD Las Palmas**: Over 0.5 1.72 | Under 0.5 2.02 | Over 1.5 4.35 | Under 1.5 1.18 | Over 2.5 9.5 | Under 2.5 1.025
-- **First Half Total Goals**: 0 2.95 | 1 2.67 | 2 3.75 | 3 8.25 | 4+ 9
-- **Halftime/Full Time and Over/Under Goals**: Albacete Balompie / Albacete Balompie and Over 2.5 4.5 | Albacete Balompie / Albacete Balompie and Under 2.5 11.5 | Albacete Balompie / Draw and Over 2.5 23 | Albacete Balompie / Draw and Under 2.5 25 | Draw / Albacete Balompie and Over 2.5 8.5 | Draw / Albacete Balompie and Under 2.5 11.25 | Draw / Draw and Over 2.5 21 | Draw / Draw and Under 2.5 6.9 | Draw / UD Las Palmas and Over 2.5 14 | Draw / UD Las Palmas and Under 2.5 16.5 | UD Las Palmas / Draw and Over 2.5 28 | UD Las Palmas / Draw and Under 2.5 27 | UD Las Palmas / UD Las Palmas and Over 2.5 9.25 | UD Las Palmas / UD Las Palmas and Under 2.5 16.5
-- **Halftime/Full Time and Over/Under Goals**: Albacete Balompie / Albacete Balompie and Over 3.5 6.9 | Albacete Balompie / Albacete Balompie and Under 3.5 6 | Albacete Balompie / Draw and Over 3.5 23 | Albacete Balompie / Draw and Under 3.5 25 | Draw / Albacete Balompie and Over 3.5 16 | Draw / Albacete Balompie and Under 3.5 7 | Draw / Draw and Over 3.5 21 | Draw / Draw and Under 3.5 6.9 | Draw / UD Las Palmas and Over 3.5 30 | Draw / UD Las Palmas and Under 3.5 10.25 | UD Las Palmas / Draw and Over 3.5 28 | UD Las Palmas / Draw and Under 3.5 27 | UD Las Palmas / UD Las Palmas and Over 3.5 16.5 | UD Las Palmas / UD Las Palmas and Under 3.5 9.5
-- **Match Result with Over/Under (2.5)**: Albacete Balompie and Over 2.5 2.8 | Albacete Balompie and Under 2.5 5.8 | UD Las Palmas and Over 2.5 5.1 | UD Las Palmas and Under 2.5 8.5 | Draw and Over 2.5 8.25 | Draw and Under 2.5 4.7
-- **Match Result with Over/Under (3.5)**: Albacete Balompie and Over 3.5 4.55 | Albacete Balompie and Under 3.5 3.2 | UD Las Palmas and Over 3.5 9.5 | UD Las Palmas and Under 3.5 4.8 | Draw and Over 3.5 8.25 | Draw and Under 3.5 4.7
-- **Double Chance with Over/Under (1.5)**: Albacete Balompie or UD Las Palmas and Over 1.5 1.62 | Albacete Balompie or UD Las Palmas and Under 1.5 5.9 | Albacete Balompie or Draw and Over 1.5 1.57 | Albacete Balompie or Draw and Under 1.5 6 | UD Las Palmas or Draw and Over 1.5 2.18 | UD Las Palmas or Draw and Under 1.5 6.8
-- **Double Chance with Over/Under (2.5)**: Albacete Balompie or UD Las Palmas and Over 2.5 1.93 | Albacete Balompie or UD Las Palmas and Under 2.5 3.7 | Albacete Balompie or Draw and Over 2.5 2.22 | Albacete Balompie or Draw and Under 2.5 2.8 | UD Las Palmas or Draw and Over 2.5 3.4 | UD Las Palmas or Draw and Under 2.5 3.25
-- **Double Chance with Over/Under (3.5)**: Albacete Balompie or UD Las Palmas and Over 3.5 3.3 | Albacete Balompie or UD Las Palmas and Under 3.5 2.07 | Albacete Balompie or Draw and Over 3.5 3.15 | Albacete Balompie or Draw and Under 3.5 2.05 | UD Las Palmas or Draw and Over 3.5 4.7 | UD Las Palmas or Draw and Under 3.5 2.55
-- **Double Chance with Over/Under (4.5)**: Albacete Balompie or UD Las Palmas and Over 4.5 4.8 | Albacete Balompie or UD Las Palmas and Under 4.5 1.7 | Albacete Balompie or Draw and Over 4.5 5.7 | Albacete Balompie or Draw and Under 4.5 1.57 | UD Las Palmas or Draw and Over 4.5 10 | UD Las Palmas or Draw and Under 4.5 2.02
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.83 | No and Over 2.5 10.25 | Yes and Under 2.5 6.7 | No and Under 2.5 3
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.62 | No and Over 3.5 27 | Yes and Under 3.5 3 | No and Under 3.5 2.62
-- **Match Result / Both Teams to Score**: Albacete Balompie / Yes 3.3 | Albacete Balompie / No 4.3 | Draw / Yes 3.9 | Draw / No 8.25 | UD Las Palmas / Yes 5.6 | UD Las Palmas / No 7.2
-- **Double Chance / Both Teams to Score**: Albacete Balompie or UD Las Palmas and Yes 2.25 | Albacete Balompie or UD Las Palmas and No 2.92 | Albacete Balompie or Draw and Yes 1.93 | Albacete Balompie or Draw and No 3.5 | UD Las Palmas or Draw and Yes 2.5 | UD Las Palmas or Draw and No 5.2
-- **Penalty Awarded**: Yes 3.05 | No 1.33
-- **Albacete Balompie to Score in Both Halves**: Yes 2.62 | No 1.44
-- **UD Las Palmas to Score in Both Halves**: Yes 3.65 | No 1.24
-- **Own Goal**: Yes 10 | No 1.03
-- **Winning Margin**: Albacete Balompie to win by exactly 1 goal 3.85 | Albacete Balompie to win by exactly 2 goals 5.8 | Albacete Balompie to win by 3 or more goals 7.8 | Draw 3.3 | UD Las Palmas to win by exactly 1 goal 5.1 | UD Las Palmas to win by exactly 2 goals 11.75 | UD Las Palmas to win by 3 or more goals 25
-- **Penalty Awarded First Half**: Yes 5.3 | No 1.12
-- **Team to Score a Penalty**: Albacete Balompie 6.3 | UD Las Palmas 7.3
-- **Team to Miss a Penalty**: Albacete Balompie 18 | UD Las Palmas 21
-- **Two Penalties Awarded**: Yes 9
-- **Run of Play**: Albacete Balompie to score first and win 2.37 | Albacete Balompie to score first and draw 6.9 | Albacete Balompie to score first and lose 14.5 | UD Las Palmas to score first and win 4.2 | UD Las Palmas to score first and draw 7.9 | UD Las Palmas to score first and lose 11 | No Score 8.25
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.85 | (0-1) (0-2) or (0-3) 7.7 | (4-0) (5-0) or (6-0) 35 | (0-4) (0-5) or (0-6) 120 | (2-1) (3-1) or (4-1) 4.9 | (1-2) (1-3) or (1-4) 8 | (3-2) (4-2) (4-3) or (5-1) 10.75 | (2-3) (2-4) (3-4) or (1-5) 18.5 | Albacete Balompie to win by any other score 45 | UD Las Palmas to win by any other score 150 | Score Draw 3.9 | No Score 8.25
-- **Anytime Correct Score**: 1 - 0 1.67 | 2 - 0 3.35 | 2 - 1 3.2 | 3 - 0 7.5 | 3 - 1 6.3 | 3 - 2 9.25 | 4 - 0 19.5 | 4 - 1 15.5 | 4 - 2 22 | 4 - 3 45 | 5 - 0 60 | 5 - 1 45 | 5 - 2 65 | 5 - 3 150 | 5 - 4 400 | 6 - 0 250 | 6 - 1 175 | 6 - 2 250 | 1 - 1 2.1 | 2 - 2 5.2 | 3 - 3 20 | 4 - 4 120 | 0 - 1 2.35 | 0 - 2 5.8 | 1 - 2 4.25 | 0 - 3 18.5 | 1 - 3 12 | 2 - 3 13 | 0 - 4 75 | 1 - 4 40 | 2 - 4 45 | 3 - 4 65 | 1 - 5 200 | 2 - 5 200 | 3 - 5 350
-- **Asian Handicap (Current Score 0 - 0)**: Albacete Balompie -1.0 2.87 | UD Las Palmas +1.0 1.38 | Albacete Balompie -0.5 2 | UD Las Palmas +0.5 1.75 | Albacete Balompie 0.0 1.5 | UD Las Palmas 0.0 2.5
-- **Asian (Over/Under) Goals**: Over 2.5 1.62 | Under 2.5 2.2 | Over 3.0 1.98 | Under 3.0 1.78 | Over 3.5 2.45 | Under 3.5 1.5
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Albacete Balompie -0.5 2.57 | UD Las Palmas +0.5 1.47 | Albacete Balompie 0.0 1.55 | UD Las Palmas 0.0 2.35
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.67 | Under 1.0 2.12 | Over 1.5 2.42 | Under 1.5 1.52
-- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.85 | No Goal Before Minute 10:00 1.22 | Goal Before Minute 20:00 2.3 | No Goal Before Minute 20:00 1.55 | Goal Before Minute 30:00 1.75 | No Goal Before Minute 30:00 1.98 | Goal Before Minute 40:00 1.45 | No Goal Before Minute 40:00 2.55 | Goal Before Minute 50:00 1.28 | No Goal Before Minute 50:00 3.3 | Goal Before Minute 60:00 1.18 | No Goal Before Minute 60:00 4.25 | Goal Before Minute 70:00 1.12 | No Goal Before Minute 70:00 5.3 | Goal Before Minute 80:00 1.08 | No Goal Before Minute 80:00 6.6
-- **Albacete Balompie Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.3 | No Goal Before Minute 10 10:00 1.12 | Goal Before Minute 20 20:00 3.25 | No Goal Before Minute 20 20:00 1.29 | Goal Before Minute 30 30:00 2.4 | No Goal Before Minute 30 30:00 1.5 | Goal Before Minute 40 40:00 1.95 | No Goal Before Minute 40 40:00 1.75 | Goal Before Minute 50 50:00 1.65 | No Goal Before Minute 50 50:00 2.12 | Goal Before Minute 60 60:00 1.47 | No Goal Before Minute 60 60:00 2.52 | Goal Before Minute 70 70:00 1.34 | No Goal Before Minute 70 70:00 3 | Goal Before Minute 80 80:00 1.25 | No Goal Before Minute 80 80:00 3.55
-- **UD Las Palmas Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.6 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.15 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.05 | No Goal Before Minute 30 30:00 1.33 | Goal Before Minute 40 40:00 2.4 | No Goal Before Minute 40 40:00 1.5 | Goal Before Minute 50 50:00 2 | No Goal Before Minute 50 50:00 1.72 | Goal Before Minute 60 60:00 1.72 | No Goal Before Minute 60 60:00 2 | Goal Before Minute 70 70:00 1.55 | No Goal Before Minute 70 70:00 2.3 | Goal Before Minute 80 80:00 1.42 | No Goal Before Minute 80 80:00 2.67
-- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.85 | 10:00 - 19:59 4.9 | 20:00 - 29:59 6 | 30:00 - 39:59 7.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 12 | 60:00 - 69:59 16 | 70:00 - 79:59 21 | 80:00 - 90+ 22 | No Score 8.25
-- **Time of Next Goal Albacete Balompie (Goal 1)**: 00:00 - 09:59 5.3 | 10:00 - 19:59 6.8 | 20:00 - 29:59 7.5 | 30:00 - 39:59 8.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 10.75 | 60:00 - 69:59 12.5 | 70:00 - 79:59 15 | 80:00 - 90+ 13.5 | No Score 4.65
-- **Time of Next Goal UD Las Palmas (Goal 1)**: 00:00 - 09:59 6.6 | 10:00 - 19:59 8.25 | 20:00 - 29:59 9 | 30:00 - 39:59 9.5 | 40:00 - 49:59 9.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 3.35
-- **Exact Total Goals**: 0 8.25 | 1 6.1 | 2 3.95 | 3 4.05 | 4 5 | 5 8 | 6 14 | 7+ 9.5
-- **Win Rest of Match [0 - 0]**: Albacete Balompie 2.05 | Draw 3.3 | UD Las Palmas 3.5
-- **Second-Half Draw No Bet**: Albacete Balompie 1.57 | UD Las Palmas 2.25
+## Brasileirao - Serie A
+### Athletico PR - Sao Paulo SP · 02/12 18:30
+- **Match Result SuperOdds**: 1 1.55 | X 4.2 | 2 6.9
 
-### CD Extremadura - Real Betis Balompie · 01/12 17:00
-- **Match Result**: 1 8.5 | X 5.3 | 2 1.28
-- **To Qualify**: CD Extremadura 5.3 | Real Betis Balompie 1.13
-- **Method Of Qualification**: CD Extremadura in Regular Time 8.5 | Real Betis Balompie in Regular Time 1.28 | CD Extremadura in Extra Time 32 | Real Betis Balompie in Extra Time 9.25 | CD Extremadura on Penalties 19.5 | Real Betis Balompie on Penalties 19.5
-- **Over/Under Total Goals**: Over 1.5 1.14 | Under 1.5 4.75 | Over 2.5 1.44 | Under 2.5 2.55 | Over 3.5 2.05 | Under 3.5 1.65 | Over 4.5 3.25 | Under 4.5 1.28 | Over 5.5 5.2 | Under 5.5 1.11
-- **Double Chance**: CD Extremadura or Draw 3.6 | CD Extremadura or Real Betis Balompie 1.13 | Real Betis Balompie or Draw 1.07
-- **Both Teams to Score**: Yes 1.8 | No 1.87
-- **Over/Under Corners**: Over 9.5 1.75 | Under 9.5 2.02
-- **CD Extremadura Over/Under Corners**: Over 3.5 1.72
-- **Real Betis Balompie Over/Under Corners**: Over 5.5 1.67
-- **First-Half Result**: CD Extremadura 6.9 | Draw 2.65 | Real Betis Balompie 1.67
-- **Over/Under First Half Goals**: Over 0.5 1.24 | Under 0.5 3.2 | Over 1.5 2.02 | Under 1.5 1.6 | Over 2.5 3.8 | Under 2.5 1.17
-- **Over/Under 1st Half Corners**: Over 4.5 1.82 | Under 4.5 1.93
-- **CD Extremadura - Over/Under Total Goals**: Over 0.5 1.7 | Under 0.5 2.02
-- **Real Betis Balompie - Over/Under Total Goals**: Over 2.5 1.93 | Under 2.5 1.78
-- **Draw No Bet**: CD Extremadura 5.8 | Real Betis Balompie 1.09
-- **Handicap Match Result**: CD Extremadura +2 0 2.02 | Draw +2 0 4 | Real Betis Balompie -2 0 2.72
-- **Halftime/Full Time**: CD Extremadura / CD Extremadura 14 | CD Extremadura / Draw 19.5 | CD Extremadura / Real Betis Balompie 18 | Draw / CD Extremadura 17 | Draw / Draw 8.25 | Draw / Real Betis Balompie 3.85 | Real Betis Balompie / CD Extremadura 70 | Real Betis Balompie / Draw 19.5 | Real Betis Balompie / Real Betis Balompie 1.78
-- **Correct Score**: 1 - 0 16.5 | 2 - 0 29 | 2 - 1 16 | 3 - 0 50 | 3 - 1 35 | 3 - 2 30 | 4 - 0 70 | 4 - 1 60 | 4 - 2 55 | 4 - 3 55 | 0 - 0 18 | 1 - 1 8.25 | 2 - 2 13 | 3 - 3 32 | 4 - 4 65 | 0 - 1 6.9 | 0 - 2 5.7 | 1 - 2 6.7 | 0 - 3 6.3 | 1 - 3 7.5 | 2 - 3 14.5 | 0 - 4 8.75 | 1 - 4 10.25 | 2 - 4 19.5 | 3 - 4 40 | 0 - 5 14 | 1 - 5 16.5 | 2 - 5 29 | 3 - 5 50 | 4 - 5 70 | 0 - 6 24 | 1 - 6 28 | 2 - 6 45 | 3 - 6 60 | 0 - 7 40 | 1 - 7 45 | 2 - 7 60 | 0 - 8 60 | 1 - 8 60 | 2 - 8 70
-- **Match to be decided in Extra Time**: Yes 7 | No 1.08
-- **Match to go to Penalties**: Yes 8.5 | No 1.05
-- **Next Team to Score (Goal 1)**: CD Extremadura 3.55 | No Score 18 | Real Betis Balompie 1.3
-- **Over/Under First Half Goals CD Extremadura**: Over 0.5 2.95 | Under 0.5 1.35
-- **Over/Under First Half Goals Real Betis Balompie**: Over 0.5 1.42 | Under 0.5 2.67
-- **Over/Under Second Half Goals**: Over 1.5 1.62 | Under 1.5 2.12
-- **Goals**: 0-1 4.75 | 2-3 2.15 | 4-6 2.3 | 7+ 12
-- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
-- **CD Extremadura Goals**: 0 2.02 | 0 11 | 1 0 2.5 | 1 0 4.5 | 2 0 5.7 | 2 0 3.55 | 3 0 19 | 3 0 4.05 | 4+ 70 | 4+ 3.45
-- **Corners 3-Way**: Over 10 2.18 | Exactly 10 5.7 | Under 10 2.02
-- **First Half Corners 3-Way**: Over 5 2.32 | Exactly 5 3.9 | Under 5 1.93
-- **Team With Most Corners**: CD Extremadura 3.85 | Tie 6.7 | Real Betis Balompie 1.35
-- **Race to X Corners**: CD Extremadura to 3 2.47 | Real Betis Balompie to 3 1.27 | Neither to 3 18 | CD Extremadura to 5 3.6 | Real Betis Balompie to 5 1.42 | Neither to 5 3.8 | CD Extremadura to 7 7.1 | Real Betis Balompie to 7 2.05 | Neither to 7 1.62
-- **Next Corner Team (Corner 1)**: CD Extremadura 2.5 | Real Betis Balompie 1.47
-- **Corners Handicap (2-Way)**: CD Extremadura +2.5 1.67 | Real Betis Balompie -2.5 1.93
-- **Corners Handicap 3-Way**: CD Extremadura +2 2.12 | Tie +2 6 | Real Betis Balompie -2 1.93
-- **Halftime Double Chance**: CD Extremadura or Draw 2.1 | CD Extremadura or Real Betis Balompie 1.39 | Real Betis Balompie or Draw 1.1
-- **Handicap First Half**: CD Extremadura +1 0 2.1 | Draw +1 0 2.9 | Real Betis Balompie -1 0 3.7
-- **Correct Score in the First Half**: 1 - 0 9.25 | 2 - 0 45 | 2 - 1 40 | 3 - 0 300 | 3 - 1 250 | 3 - 2 450 | 0 - 0 3.2 | 1 - 1 8.25 | 2 - 2 65 | 0 - 1 3.25 | 0 - 2 5.5 | 1 - 2 14 | 0 - 3 13 | 1 - 3 35 | 2 - 3 150 | 0 - 4 40 | 1 - 4 110 | 2 - 4 500 | 0 - 5 150 | 1 - 5 400
-- **Halftime Draw No Bet**: CD Extremadura 4.1 | Real Betis Balompie 1.16
-- **Goal Scored in both Halves**: Yes 1.45 | No 2.57
-- **Half With Most Goals**: First Half 3 | Second Half 1.87 | Tie 3.8
-- **Second-Half Result**: CD Extremadura 6.7 | Draw 3.25 | Real Betis Balompie 1.5
-- **First Half CD Extremadura Exact Total Goals**: 0 1.35 | 1 3.2 | 2+ 12.5
-- **First Half Real Betis Balompie Exact Total Goals**: 0 2.67 | 1 2.4 | 2+ 2.82
-- **Asian Handicap (Current Score 0 - 0)**: CD Extremadura +1.5 2 | Real Betis Balompie -1.5 1.72
-- **Asian (Over/Under) Goals**: Over 3.5 2.07 | Under 3.5 1.67
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: CD Extremadura +0.5 2.02 | Real Betis Balompie -0.5 1.67
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 2.1 | Under 1.5 1.62
-- **Second-Half Draw No Bet**: CD Extremadura 4.35 | Real Betis Balompie 1.14
+### Remo PA - Corinthians SP · 02/12 18:30
+- **Match Result SuperOdds**: 1 5.1 | X 3.6 | 2 1.82
 
-### Gimnastica de Torrelavega - Deportivo Alaves · 01/12 17:00
-- **Match Result**: 1 7.1 | X 4.65 | 2 1.36
-- **To Qualify**: Gimnastica de Torrelavega 4.55 | Deportivo Alaves 1.18
-- **Method Of Qualification**: Gimnastica de Torrelavega in Regular Time 7.1 | Deportivo Alaves in Regular Time 1.36 | Gimnastica de Torrelavega in Extra Time 28 | Deportivo Alaves in Extra Time 9 | Gimnastica de Torrelavega on Penalties 16.5 | Deportivo Alaves on Penalties 16.5
-- **Over/Under Total Goals**: Over 1.5 1.18 | Under 1.5 4.1 | Over 2.5 1.55 | Under 2.5 2.25 | Over 3.5 2.32 | Under 3.5 1.52 | Over 4.5 3.8 | Under 4.5 1.21 | Over 5.5 6.1 | Under 5.5 1.08
-- **Double Chance**: Gimnastica de Torrelavega or Draw 3.05 | Gimnastica de Torrelavega or Deportivo Alaves 1.16 | Deportivo Alaves or Draw 1.09
-- **Both Teams to Score**: Yes 1.82 | No 1.85
-- **Over/Under Corners**: Over 9.5 1.87 | Under 9.5 1.87
-- **Gimnastica de Torrelavega Over/Under Corners**: Over 3.5 1.7
-- **Deportivo Alaves Over/Under Corners**: Over 5.5 1.83
-- **First-Half Result**: Gimnastica de Torrelavega 6.3 | Draw 2.45 | Deportivo Alaves 1.82
-- **Over/Under First Half Goals**: Over 0.5 1.28 | Under 0.5 2.95 | Over 1.5 2.2 | Under 1.5 1.5 | Over 2.5 4.2 | Under 2.5 1.13
-- **Over/Under 1st Half Corners**: Over 4.5 1.9 | Under 4.5 1.85
-- **Gimnastica de Torrelavega - Over/Under Total Goals**: Over 0.5 1.67 | Under 0.5 2.07
-- **Deportivo Alaves - Over/Under Total Goals**: Over 2.5 2.25 | Under 2.5 1.57
-- **Draw No Bet**: Gimnastica de Torrelavega 4.9 | Deportivo Alaves 1.13
-- **Handicap Match Result**: Gimnastica de Torrelavega +1 0 3.05 | Draw +1 0 3.7 | Deportivo Alaves -1 0 1.95
-- **Halftime/Full Time**: Gimnastica de Torrelavega / Gimnastica de Torrelavega 12 | Gimnastica de Torrelavega / Draw 18 | Gimnastica de Torrelavega / Deportivo Alaves 19.5 | Draw / Gimnastica de Torrelavega 14.5 | Draw / Draw 7 | Draw / Deportivo Alaves 3.85 | Deportivo Alaves / Gimnastica de Torrelavega 60 | Deportivo Alaves / Draw 17.5 | Deportivo Alaves / Deportivo Alaves 1.95
-- **Correct Score**: 1 - 0 13.5 | 2 - 0 24 | 2 - 1 14 | 3 - 0 45 | 3 - 1 32 | 3 - 2 28 | 4 - 0 65 | 4 - 1 55 | 4 - 2 55 | 4 - 3 60 | 0 - 0 14.5 | 1 - 1 7.1 | 2 - 2 12 | 3 - 3 32 | 4 - 4 65 | 0 - 1 6.1 | 0 - 2 5.5 | 1 - 2 6.4 | 0 - 3 6.8 | 1 - 3 7.8 | 2 - 3 15 | 0 - 4 10.25 | 1 - 4 11.75 | 2 - 4 21 | 3 - 4 40 | 0 - 5 17.5 | 1 - 5 20 | 2 - 5 32 | 3 - 5 55 | 0 - 6 32 | 1 - 6 35 | 2 - 6 50 | 3 - 6 65 | 0 - 7 50 | 1 - 7 55 | 2 - 7 65 | 0 - 8 65 | 1 - 8 70
-- **Match to be decided in Extra Time**: Yes 6.5 | No 1.09
-- **Match to go to Penalties**: Yes 7.5 | No 1.07
-- **Next Team to Score (Goal 1)**: Gimnastica de Torrelavega 3.35 | No Score 14.5 | Deportivo Alaves 1.35
-- **Over/Under First Half Goals Gimnastica de Torrelavega**: Over 0.5 2.92 | Under 0.5 1.36
-- **Over/Under First Half Goals Deportivo Alaves**: Over 0.5 1.5 | Under 0.5 2.4
-- **Over/Under Second Half Goals**: Over 1.5 1.72 | Under 1.5 1.95
-- **Goals**: 0-1 4.1 | 2-3 2.02 | 4-6 2.52 | 7+ 16.5
-- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
-- **Gimnastica de Torrelavega Goals**: 0 2.07 | 0 8.5 | 1 0 2.5 | 1 0 3.85 | 2 0 5.5 | 2 0 3.4 | 3 0 18.5 | 3 0 4.3 | 4+ 70 | 4+ 4.45
-- **Corners 3-Way**: Over 9 1.87 | Exactly 9 5.8 | Under 9 2.35
-- **First Half Corners 3-Way**: Over 4 1.9 | Exactly 4 3.65 | Under 4 2.47
-- **Team With Most Corners**: Gimnastica de Torrelavega 3.4 | Tie 6.4 | Deportivo Alaves 1.42
-- **Race to X Corners**: Gimnastica de Torrelavega to 3 2.32 | Deportivo Alaves to 3 1.32 | Neither to 3 16 | Gimnastica de Torrelavega to 5 3.35 | Deportivo Alaves to 5 1.52 | Neither to 5 3.45 | Gimnastica de Torrelavega to 7 6.5 | Deportivo Alaves to 7 2.3 | Neither to 7 1.52
-- **Next Corner Team (Corner 1)**: Gimnastica de Torrelavega 2.37 | Deportivo Alaves 1.52
-- **Corners Handicap (2-Way)**: Gimnastica de Torrelavega +1.5 1.88 | Deportivo Alaves -1.5 1.7
-- **Corners Handicap 3-Way**: Gimnastica de Torrelavega +2 1.88 | Tie +2 6 | Deportivo Alaves -2 2.18
-- **Halftime Double Chance**: Gimnastica de Torrelavega or Draw 1.93 | Gimnastica de Torrelavega or Deportivo Alaves 1.44 | Deportivo Alaves or Draw 1.12
-- **Handicap First Half**: Gimnastica de Torrelavega +1 0 1.93 | Draw +1 0 2.95 | Deportivo Alaves -1 0 4.35
-- **Correct Score in the First Half**: 1 - 0 8.25 | 2 - 0 40 | 2 - 1 37 | 3 - 0 250 | 3 - 1 250 | 3 - 2 450 | 0 - 0 2.95 | 1 - 1 8 | 2 - 2 70 | 0 - 1 3.25 | 0 - 2 6 | 1 - 2 15 | 0 - 3 16 | 1 - 3 40 | 2 - 3 175 | 0 - 4 55 | 1 - 4 150 | 0 - 5 250
-- **Halftime Draw No Bet**: Gimnastica de Torrelavega 3.65 | Deportivo Alaves 1.19
-- **Goal Scored in both Halves**: Yes 1.55 | No 2.32
-- **Half With Most Goals**: First Half 3.05 | Second Half 1.9 | Tie 3.6
-- **Second-Half Result**: Gimnastica de Torrelavega 6 | Draw 3 | Deportivo Alaves 1.62
-- **First Half Gimnastica de Torrelavega Exact Total Goals**: 0 1.36 | 1 3.15 | 2+ 12
-- **First Half Deportivo Alaves Exact Total Goals**: 0 2.4 | 1 2.37 | 2+ 3.25
-- **Asian Handicap (Current Score 0 - 0)**: Gimnastica de Torrelavega +1.5 1.78 | Deportivo Alaves -1.5 1.93
-- **Asian (Over/Under) Goals**: Over 3.0 1.9 | Under 3.0 1.82
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Gimnastica de Torrelavega +0.5 1.87 | Deportivo Alaves -0.5 1.8
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.57 | Under 1.0 2.2
-- **Second-Half Draw No Bet**: Gimnastica de Torrelavega 3.85 | Deportivo Alaves 1.18
+### EC Bahia BA - Clube Atletico MG · 02/12 18:30
+- **Match Result SuperOdds**: 1 1.91 | X 4.05 | 2 3.9
 
-### CD Numancia - Athletic Bilbao · 01/12 17:00
-- **Match Result**: 1 8 | X 4.55 | 2 1.36
-- **To Qualify**: CD Numancia 4.7 | Athletic Bilbao 1.17
-- **Method Of Qualification**: CD Numancia in Regular Time 8 | Athletic Bilbao in Regular Time 1.36 | CD Numancia in Extra Time 32 | Athletic Bilbao in Extra Time 9 | CD Numancia on Penalties 15.5 | Athletic Bilbao on Penalties 15.5
-- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 7.9 | Over 1.5 1.26 | Under 1.5 3.55 | Over 2.5 1.75 | Under 2.5 1.95 | Over 3.5 2.82 | Under 3.5 1.38 | Over 4.5 4.85 | Under 4.5 1.14 | Over 5.5 7.8 | Under 5.5 1.05 | Over 6.5 10.5 | Under 6.5 1.015
-- **Double Chance**: CD Numancia or Draw 3.15 | CD Numancia or Athletic Bilbao 1.17 | Athletic Bilbao or Draw 1.08
-- **Both Teams to Score**: Yes 2.1 | No 1.65
-- **Over/Under Corners**: Over 9.5 1.6 | Under 9.5 2.2 | Over 10.5 2 | Under 10.5 1.72 | Over 11.5 2.57 | Under 11.5 1.45
-- **CD Numancia Over/Under Corners**: Over 3.5 1.93
-- **Athletic Bilbao Over/Under Corners**: Over 6.5 1.78
-- **Score Anytime**: Álex Berenguer: Álex Berenguer (Athletic Bilbao) 0 2.1 | Álex Berenguer: Álex Berenguer (Athletic Bilbao) 0 4.35 | Álex Berenguer: Álex Berenguer (Athletic Bilbao) 0 4.35 | Robert Navarro: Robert Navarro (Athletic Bilbao) 0 2.1 | Robert Navarro: Robert Navarro (Athletic Bilbao) 0 4.35 | Robert Navarro: Robert Navarro (Athletic Bilbao) 0 4.35 | Inaki Williams: Inaki Williams (Athletic Bilbao) 0 2.42 | Inaki Williams: Inaki Williams (Athletic Bilbao) 0 5.3 | Inaki Williams: Inaki Williams (Athletic Bilbao) 0 5.3 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 0 2.72 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 0 6.1 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 0 6.1 | Nico Williams: Nico Williams (Athletic Bilbao) 0 2.85 | Nico Williams: Nico Williams (Athletic Bilbao) 0 6.4 | Nico Williams: Nico Williams (Athletic Bilbao) 0 6.4 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 0 3.1 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 0 7.1 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 0 7.1 | Peio Canales: Peio Canales (Athletic Bilbao) 0 3.7 | Peio Canales: Peio Canales (Athletic Bilbao) 0 8.75 | Peio Canales: Peio Canales (Athletic Bilbao) 0 8.75 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 0 3.8 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 0 9 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 0 9 | Christian Imga: Christian Imga (Athletic Bilbao) 0 3.8 | Christian Imga: Christian Imga (Athletic Bilbao) 0 9 | Christian Imga: Christian Imga (Athletic Bilbao) 0 9 | Nico Serrano: Nico Serrano (Athletic Bilbao) 0 3.8 | Nico Serrano: Nico Serrano (Athletic Bilbao) 0 9 | Nico Serrano: Nico Serrano (Athletic Bilbao) 0 9 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 0 4.15 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 0 10 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 0 10 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 0 4.4 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 0 10.75 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 0 10.75 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 0 4.4 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 0 10.75 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 0 10.75 | Iker Leon: Iker Leon (CD Numancia) 0 4.4 | Iker Leon: Iker Leon (CD Numancia) 0 10.75 | Iker Leon: Iker Leon (CD Numancia) 0 10.75 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 0 7.2 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 0 18 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 0 18.5 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 0 7.3 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 0 18.5 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 0 19 | Hugo Torondel: Hugo Torondel (CD Numancia) 0 7.3 | Hugo Torondel: Hugo Torondel (CD Numancia) 0 18.5 | Hugo Torondel: Hugo Torondel (CD Numancia) 0 19 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 0 7.5 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 0 19 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 0 19.5 | Benat Prados: Benat Prados (Athletic Bilbao) 0 7.5 | Benat Prados: Benat Prados (Athletic Bilbao) 0 19 | Benat Prados: Benat Prados (Athletic Bilbao) 0 19.5 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 0 7.5 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 0 19 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 0 19.5 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 0 7.5 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 0 19 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 0 19.5 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 0 7.5 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 0 19 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 0 19.5 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 0 7.5 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 0 19 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 0 19.5 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 0 7.7 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 0 19.5 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 0 20 | Victor Charlez: Victor Charlez (CD Numancia) 0 7.7 | Victor Charlez: Victor Charlez (CD Numancia) 0 19.5 | Victor Charlez: Victor Charlez (CD Numancia) 0 20 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 0 7.9 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 0 20 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 0 20 | Ivan Moreno: Ivan Moreno (CD Numancia) 0 7.9 | Ivan Moreno: Ivan Moreno (CD Numancia) 0 20 | Ivan Moreno: Ivan Moreno (CD Numancia) 0 20 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 0 11 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 0 29 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 0 30 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 0 11 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 0 29 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 0 30 | Dani Vivian: Dani Vivian (Athletic Bilbao) 0 11 | Dani Vivian: Dani Vivian (Athletic Bilbao) 0 29 | Dani Vivian: Dani Vivian (Athletic Bilbao) 0 30 | Iker Monreal: Iker Monreal (Athletic Bilbao) 0 11 | Iker Monreal: Iker Monreal (Athletic Bilbao) 0 29 | Iker Monreal: Iker Monreal (Athletic Bilbao) 0 30 | Jesús Areso: Jesús Areso (Athletic Bilbao) 0 13.5 | Jesús Areso: Jesús Areso (Athletic Bilbao) 0 35 | Jesús Areso: Jesús Areso (Athletic Bilbao) 0 37 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 0 13.5 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 0 35 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 0 37 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 0 13.5 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 0 35 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 0 37 | Moustapha: Moustapha (CD Numancia) 0 17.5 | Moustapha: Moustapha (CD Numancia) 0 45 | Moustapha: Moustapha (CD Numancia) 0 50 | Cesar Moreno: Cesar Moreno (CD Numancia) 0 17.5 | Cesar Moreno: Cesar Moreno (CD Numancia) 0 45 | Cesar Moreno: Cesar Moreno (CD Numancia) 0 50 | Christian Matesanz: Christian Matesanz (CD Numancia) 0 25 | Christian Matesanz: Christian Matesanz (CD Numancia) 0 70 | Christian Matesanz: Christian Matesanz (CD Numancia) 0 80 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 0 25 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 0 70 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 0 80 | Marcos Lopes: Marcos Lopes (CD Numancia) 0 30 | Marcos Lopes: Marcos Lopes (CD Numancia) 0 90 | Marcos Lopes: Marcos Lopes (CD Numancia) 0 100 | Rafa Roldan: Rafa Roldan (CD Numancia) 0 30 | Rafa Roldan: Rafa Roldan (CD Numancia) 0 90 | Rafa Roldan: Rafa Roldan (CD Numancia) 0 100 | Sebastian Flores: Sebastian Flores (CD Numancia) 0 32 | Sebastian Flores: Sebastian Flores (CD Numancia) 0 90 | Sebastian Flores: Sebastian Flores (CD Numancia) 0 110 | No Score 0 7.9 | No Score 0 7.9
-- **First-Half Result**: CD Numancia 7.1 | Draw 2.32 | Athletic Bilbao 1.85
-- **Over/Under First Half Goals**: Over 0.5 1.37 | Under 0.5 2.85 | Over 1.5 2.6 | Under 1.5 1.44 | Over 2.5 5.6 | Under 2.5 1.11 | Over 3.5 9.75 | Under 3.5 1.025
-- **Over/Under 1st Half Corners**: Over 4.5 1.67 | Under 4.5 2.07
-- **CD Numancia - Over/Under Total Goals**: Over 0.5 1.91 | Under 0.5 1.83 | Over 1.5 5.2 | Under 1.5 1.14 | Over 2.5 11 | Under 2.5 1.02
-- **Athletic Bilbao - Over/Under Total Goals**: Over 0.5 1.11 | Under 0.5 5.9 | Over 1.5 1.52 | Under 1.5 2.42 | Over 2.5 2.55 | Under 2.5 1.47 | Over 3.5 4.75 | Under 3.5 1.16 | Over 4.5 8.5 | Under 4.5 1.05
-- **Both Teams to Score or Over 2.5**: Yes 1.53 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.35
-- **Draw No Bet**: CD Numancia 5.5 | Athletic Bilbao 1.11
-- **Handicap Match Result**: CD Numancia +1 0 3.15 | Draw +1 0 3.6 | Athletic Bilbao -1 0 2.02 | CD Numancia +2 0 1.75 | Draw +2 0 4.05 | Athletic Bilbao -2 0 3.65 | CD Numancia +3 0 1.28 | Draw +3 0 5.8 | Athletic Bilbao -3 0 7.2
-- **Halftime/Full Time**: CD Numancia / CD Numancia 13.5 | CD Numancia / Draw 19.5 | CD Numancia / Athletic Bilbao 22 | Draw / CD Numancia 15 | Draw / Draw 6.3 | Draw / Athletic Bilbao 3.7 | Athletic Bilbao / CD Numancia 80 | Athletic Bilbao / Draw 19.5 | Athletic Bilbao / Athletic Bilbao 1.98
-- **Correct Score**: 1 - 0 19 | 2 - 0 50 | 2 - 1 25 | 3 - 0 200 | 3 - 1 100 | 3 - 2 90 | 4 - 1 500 | 4 - 2 450 | 4 - 3 600 | 0 - 0 7.9 | 1 - 1 9 | 2 - 2 23 | 3 - 3 120 | 0 - 1 6.3 | 0 - 2 6 | 1 - 2 8.5 | 0 - 3 8.25 | 1 - 3 11.75 | 2 - 3 32 | 0 - 4 14.5 | 1 - 4 21 | 2 - 4 55 | 3 - 4 200 | 0 - 5 32 | 1 - 5 45 | 2 - 5 120 | 3 - 5 500 | 0 - 6 80 | 1 - 6 120 | 2 - 6 350 | 0 - 7 250 | 1 - 7 350 | 0 - 8 900
-- **Match to be decided in Extra Time**: Yes 6.5 | No 1.09
-- **Match to go to Penalties**: Yes 7.1 | No 1.08
-- **Next Team to Score (Goal 1)**: CD Numancia 3.7 | No Score 7.9 | Athletic Bilbao 1.35
-- **Over/Under First Half Goals CD Numancia**: Over 0.5 3.35 | Under 0.5 1.28 | Over 1.5 9.75 | Under 1.5 1.025
-- **Over/Under First Half Goals Athletic Bilbao**: Over 0.5 1.57 | Under 0.5 2.25 | Over 1.5 3.55 | Under 1.5 1.25 | Over 2.5 7.8 | Under 2.5 1.05
-- **Over/Under Second Half Goals**: Over 0.5 1.21 | Under 0.5 3.95 | Over 1.5 1.93 | Under 1.5 1.78 | Over 2.5 3.75 | Under 2.5 1.23
-- **Goals**: 0-2 1.95 | 0-3 1.38 | 0-4 1.14 | 1-2 2.07 | 1-3 1.45 | 1-4 1.21 | 1-5 1.11 | 2-4 1.47 | 2-5 1.33 | 2-6 1.27 | 3-4 2.2 | 3-5 1.87 | 3-6 1.75 | 5-6 5.4
-- **Goals (extra)**: 0-1 3.55 | 2-3 1.98 | 4-6 3.05 | 7+ 10.5
-- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
-- **To score 2+ Goals**: Álex Berenguer: Álex Berenguer (Athletic Bilbao) 6.7 | Robert Navarro: Robert Navarro (Athletic Bilbao) 6.7 | Inaki Williams: Inaki Williams (Athletic Bilbao) 9 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 11.5 | Nico Williams: Nico Williams (Athletic Bilbao) 12.5 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 14.5 | Peio Canales: Peio Canales (Athletic Bilbao) 20 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 21 | Christian Imga: Christian Imga (Athletic Bilbao) 21 | Nico Serrano: Nico Serrano (Athletic Bilbao) 21 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 24 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 27 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 27 | Iker Leon: Iker Leon (CD Numancia) 27 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 50 | Hugo Torondel: Hugo Torondel (CD Numancia) 50 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 50 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 55 | Victor Charlez: Victor Charlez (CD Numancia) 55 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 55 | Ivan Moreno: Ivan Moreno (CD Numancia) 55 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 55 | Benat Prados: Benat Prados (Athletic Bilbao) 55 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 55 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 55 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 55 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 55 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 75 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 75 | Dani Vivian: Dani Vivian (Athletic Bilbao) 75 | Iker Monreal: Iker Monreal (Athletic Bilbao) 75 | Jesús Areso: Jesús Areso (Athletic Bilbao) 80 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 80 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 80 | Moustapha: Moustapha (CD Numancia) 90 | Cesar Moreno: Cesar Moreno (CD Numancia) 90 | Sebastian Flores: Sebastian Flores (CD Numancia) 100 | Marcos Lopes: Marcos Lopes (CD Numancia) 100 | Christian Matesanz: Christian Matesanz (CD Numancia) 100 | Rafa Roldan: Rafa Roldan (CD Numancia) 100 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 100
-- **Player Hat-Trick**: Robert Navarro: Robert Navarro (Athletic Bilbao) 25 | Álex Berenguer: Álex Berenguer (Athletic Bilbao) 26 | Inaki Williams: Inaki Williams (Athletic Bilbao) 37 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 45 | Nico Williams: Nico Williams (Athletic Bilbao) 50 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 55 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 70 | Christian Imga: Christian Imga (Athletic Bilbao) 70 | Nico Serrano: Nico Serrano (Athletic Bilbao) 70 | Peio Canales: Peio Canales (Athletic Bilbao) 70 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 75 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 80 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 80 | Iker Leon: Iker Leon (CD Numancia) 80 | Sebastian Flores: Sebastian Flores (CD Numancia) 100 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 100 | Victor Charlez: Victor Charlez (CD Numancia) 100 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 100 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 100 | Marcos Lopes: Marcos Lopes (CD Numancia) 100 | Christian Matesanz: Christian Matesanz (CD Numancia) 100 | Ivan Moreno: Ivan Moreno (CD Numancia) 100 | Moustapha: Moustapha (CD Numancia) 100 | Rafa Roldan: Rafa Roldan (CD Numancia) 100 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 100 | Hugo Torondel: Hugo Torondel (CD Numancia) 100 | Cesar Moreno: Cesar Moreno (CD Numancia) 100 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 100 | Benat Prados: Benat Prados (Athletic Bilbao) 100 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 100 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 100 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 100 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 100 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 100 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 100 | Jesús Areso: Jesús Areso (Athletic Bilbao) 100 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 100 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 100 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 100 | Dani Vivian: Dani Vivian (Athletic Bilbao) 100 | Iker Monreal: Iker Monreal (Athletic Bilbao) 100
-- **Player to Score in Both Halves**: Robert Navarro: Robert Navarro (Athletic Bilbao) 9.5 | Álex Berenguer: Álex Berenguer (Athletic Bilbao) 9.6 | Inaki Williams: Inaki Williams (Athletic Bilbao) 13.25 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 17 | Nico Williams: Nico Williams (Athletic Bilbao) 18 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 22 | Peio Canales: Peio Canales (Athletic Bilbao) 32 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 34 | Christian Imga: Christian Imga (Athletic Bilbao) 34 | Nico Serrano: Nico Serrano (Athletic Bilbao) 34 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 40 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 48 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 48 | Iker Leon: Iker Leon (CD Numancia) 48 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 120 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 130 | Hugo Torondel: Hugo Torondel (CD Numancia) 130 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 140 | Benat Prados: Benat Prados (Athletic Bilbao) 140 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 140 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 140 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 140 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 140 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 150 | Victor Charlez: Victor Charlez (CD Numancia) 150 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 150 | Ivan Moreno: Ivan Moreno (CD Numancia) 150 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 300 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 300 | Dani Vivian: Dani Vivian (Athletic Bilbao) 300 | Iker Monreal: Iker Monreal (Athletic Bilbao) 300 | Jesús Areso: Jesús Areso (Athletic Bilbao) 450 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 450 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 450
-- **First Home Team Goalscorer**: No Score 1.83 | Amin Bouzaig: Amin Bouzaig (CD Numancia) 5.3 | Jonatan Gonzalez: Jonatan Gonzalez (CD Numancia) 5.3 | Iker Leon: Iker Leon (CD Numancia) 5.3 | Jaime Lafuente: Jaime Lafuente (CD Numancia) 9.25 | Hugo Torondel: Hugo Torondel (CD Numancia) 9.25 | Aitor Aranzabe: Aitor Aranzabe (CD Numancia) 9.75 | Victor Charlez: Victor Charlez (CD Numancia) 9.75 | Jorge Dominguez: Jorge Dominguez (CD Numancia) 10 | Ivan Moreno: Ivan Moreno (CD Numancia) 10 | Moustapha: Moustapha (CD Numancia) 24 | Cesar Moreno: Cesar Moreno (CD Numancia) 24 | Christian Matesanz: Christian Matesanz (CD Numancia) 37 | Sebastien Lauture: Sebastien Lauture (CD Numancia) 37 | Marcos Lopes: Marcos Lopes (CD Numancia) 45 | Rafa Roldan: Rafa Roldan (CD Numancia) 45 | Sebastian Flores: Sebastian Flores (CD Numancia) 50
-- **First Away Team Goalscorer**: Álex Berenguer: Álex Berenguer (Athletic Bilbao) 3.6 | Robert Navarro: Robert Navarro (Athletic Bilbao) 3.6 | Inaki Williams: Inaki Williams (Athletic Bilbao) 4.35 | Oihan Sancet: Oihan Sancet (Athletic Bilbao) 5 | Nico Williams: Nico Williams (Athletic Bilbao) 5.3 | Txus Vizcay: Txus Vizcay (Athletic Bilbao) 5.8 | No Score 5.9 | Peio Canales: Peio Canales (Athletic Bilbao) 7.2 | Alvaro Djalo: Alvaro Djalo (Athletic Bilbao) 7.5 | Christian Imga: Christian Imga (Athletic Bilbao) 7.5 | Nico Serrano: Nico Serrano (Athletic Bilbao) 7.5 | Aitor Paredes: Aitor Paredes (Athletic Bilbao) 8.25 | Yuri Berchiche: Yuri Berchiche (Athletic Bilbao) 15 | Mikel Jauregizar: Mikel Jauregizar (Athletic Bilbao) 16 | Benat Prados: Benat Prados (Athletic Bilbao) 16 | Alejandro Rego: Alejandro Rego (Athletic Bilbao) 16 | Inigo Ruiz De Galarreta: Inigo Ruiz De Galarreta (Athletic Bilbao) 16 | Selton Sanchez: Selton Sanchez (Athletic Bilbao) 16 | Benat Gerenabarrena: Benat Gerenabarrena (Athletic Bilbao) 16 | Aymeric Laporte: Aymeric Laporte (Athletic Bilbao) 24 | Yeray Alvarez: Yeray Alvarez (Athletic Bilbao) 24 | Dani Vivian: Dani Vivian (Athletic Bilbao) 24 | Iker Monreal: Iker Monreal (Athletic Bilbao) 24 | Jesús Areso: Jesús Areso (Athletic Bilbao) 29 | Johaneko Louis Jean: Johaneko Louis Jean (Athletic Bilbao) 29 | Hugo Rincón: Hugo Rincón (Athletic Bilbao) 29
-- **Corners 3-Way**: Over 9 1.6 | Exactly 9 6.3 | Under 9 3 | Over 10 2 | Exactly 10 6.1 | Under 10 2.2 | Over 11 2.57 | Exactly 11 6.5 | Under 11 1.72
-- **First Half CD Numancia Over/Under Corners**: Over 1.5 1.91 | Under 1.5 1.8
-- **First Half Athletic Bilbao Over/Under Corners**: Over 3.5 2.1 | Under 3.5 1.65
-- **First Half Corners 3-Way**: Over 5 2.18 | Exactly 5 4.05 | Under 5 2.07
-- **Team With Most Corners**: CD Numancia 5.3 | Tie 7.9 | Athletic Bilbao 1.2
-- **Race to X Corners**: CD Numancia to 3 3.2 | Athletic Bilbao to 3 1.19 | Neither to 3 24 | CD Numancia to 5 5 | Athletic Bilbao to 5 1.27 | Neither to 5 4.8 | CD Numancia to 7 10.75 | Athletic Bilbao to 7 1.72 | Neither to 7 1.91 | CD Numancia to 9 26 | Athletic Bilbao to 9 2.82 | Neither to 9 1.24 | CD Numancia to 11 40 | Athletic Bilbao to 11 4.45 | Neither to 11 1.05
-- **Next Corner Team (Corner 1)**: CD Numancia 2.77 | Athletic Bilbao 1.39
-- **Corners Handicap (2-Way)**: CD Numancia +3.5 1.67 | Athletic Bilbao -3.5 1.91
-- **Corners Handicap 3-Way**: CD Numancia +3 2.12 | Tie +3 6.1 | Athletic Bilbao -3 1.91
-- **Total Corners**: 0-5 13.5 | 6-8 3.6 | 9-11 2.42 | 12-14 3.55 | 15+ 7.5
-- **Woodwork Hit**: Over 0.5 1.8 | Under 0.5 1.95 | Over 1.5 3.65 | Under 1.5 1.18
-- **Halftime Double Chance**: CD Numancia or Draw 1.88 | CD Numancia or Athletic Bilbao 1.52 | Athletic Bilbao or Draw 1.1
-- **Handicap First Half**: CD Numancia +1 0 1.88 | Draw +1 0 2.9 | Athletic Bilbao -1 0 4.65
-- **Win Either Half**: CD Numancia 3.45 | Athletic Bilbao 1.21
-- **Half- or Full-Time Result**: CD Numancia 4.7 | Draw 1.95 | Athletic Bilbao 1.28
-- **Halftime/Full Time - Double Chance**: CD Numancia or Draw / CD Numancia or Draw 3.6 | CD Numancia or Draw / CD Numancia or Athletic Bilbao 2.65 | CD Numancia or Draw / Athletic Bilbao or Draw 2.3 | CD Numancia or Athletic Bilbao / CD Numancia or Draw 6.9 | CD Numancia or Athletic Bilbao / CD Numancia or Athletic Bilbao 1.75 | CD Numancia or Athletic Bilbao / Athletic Bilbao or Draw 1.72 | Athletic Bilbao or Draw / CD Numancia or Draw 4.3 | Athletic Bilbao or Draw / CD Numancia or Athletic Bilbao 1.33 | Athletic Bilbao or Draw / Athletic Bilbao or Draw 1.18
-- **Next Team to Score First Half (Goal 1)**: CD Numancia 4.9 | No Score 2.85 | Athletic Bilbao 1.78
-- **Both Teams to Score in First Half**: Yes 4.8 | No 1.15
-- **Correct Score in the First Half**: 1 - 0 8.75 | 2 - 0 50 | 2 - 1 50 | 3 - 0 400 | 3 - 1 400 | 0 - 0 2.85 | 1 - 1 9 | 2 - 2 100 | 0 - 1 3.1 | 0 - 2 6.2 | 1 - 2 18 | 0 - 3 17.5 | 1 - 3 50 | 2 - 3 300 | 0 - 4 65 | 1 - 4 200 | 0 - 5 300
-- **Halftime Draw No Bet**: CD Numancia 4.25 | Athletic Bilbao 1.19
-- **Goal Scored in both Halves**: Yes 1.67 | No 2.07
-- **Half With Most Goals**: First Half 3.05 | Second Half 1.95 | Tie 3.4
-- **Athletic Bilbao to Win Both Halves**: Yes 2.87 | No 1.33
-- **Second-Half Result**: CD Numancia 6.9 | Draw 2.87 | Athletic Bilbao 1.65
-- **Second-Half Double Chance**: CD Numancia or Draw 2.1 | CD Numancia or Athletic Bilbao 1.37 | Athletic Bilbao or Draw 1.11
-- **First Half CD Numancia Exact Total Goals**: 0 1.28 | 1 3.45 | 2+ 9.75
-- **First Half Athletic Bilbao Exact Total Goals**: 0 2.25 | 1 2.37 | 2+ 3.55
-- **Second Half - Over/Under Total Goals CD Numancia**: Over 0.5 2.72 | Under 0.5 1.4 | Over 1.5 8.25 | Under 1.5 1.04
-- **Second Half - Over/Under Total Goals Athletic Bilbao**: Over 0.5 1.36 | Under 0.5 2.92 | Over 1.5 2.57 | Under 1.5 1.45 | Over 2.5 5.5 | Under 2.5 1.11
-- **First Half Total Goals**: 0 2.85 | 1 2.5 | 2 3.95 | 3 9 | 4+ 9.75
-- **Halftime/Full Time and Over/Under Goals**: CD Numancia / CD Numancia and Over 2.5 28 | CD Numancia / CD Numancia and Under 2.5 29 | CD Numancia / Draw and Over 2.5 55 | CD Numancia / Draw and Under 2.5 32 | Draw / CD Numancia and Over 2.5 40 | Draw / CD Numancia and Under 2.5 26 | Draw / Draw and Over 2.5 45 | Draw / Draw and Under 2.5 7.5 | Draw / Athletic Bilbao and Over 2.5 7.7 | Draw / Athletic Bilbao and Under 2.5 6.8 | Athletic Bilbao / Draw and Over 2.5 55 | Athletic Bilbao / Draw and Under 2.5 32 | Athletic Bilbao / Athletic Bilbao and Over 2.5 2.87 | Athletic Bilbao / Athletic Bilbao and Under 2.5 5.6
-- **Halftime/Full Time and Over/Under Goals**: CD Numancia / CD Numancia and Over 3.5 65 | CD Numancia / CD Numancia and Under 3.5 18.5 | CD Numancia / Draw and Over 3.5 55 | CD Numancia / Draw and Under 3.5 32 | Draw / CD Numancia and Over 3.5 120 | Draw / CD Numancia and Under 3.5 18.5 | Draw / Draw and Over 3.5 45 | Draw / Draw and Under 3.5 7.5 | Draw / Athletic Bilbao and Over 3.5 15.5 | Draw / Athletic Bilbao and Under 3.5 4.8 | Athletic Bilbao / Draw and Over 3.5 55 | Athletic Bilbao / Draw and Under 3.5 32 | Athletic Bilbao / Athletic Bilbao and Over 3.5 4.5 | Athletic Bilbao / Athletic Bilbao and Under 3.5 3.25
-- **Match Result with Over/Under (2.5)**: CD Numancia and Over 2.5 14.5 | CD Numancia and Under 2.5 14 | Athletic Bilbao and Over 2.5 2.07 | Athletic Bilbao and Under 2.5 3.2 | Draw and Over 2.5 18.5 | Draw and Under 2.5 5.4
-- **Match Result with Over/Under (3.5)**: CD Numancia and Over 3.5 37 | CD Numancia and Under 3.5 9 | Athletic Bilbao and Over 3.5 3.4 | Athletic Bilbao and Under 3.5 1.98 | Draw and Over 3.5 18 | Draw and Under 3.5 5.4
-- **Double Chance with Over/Under (1.5)**: CD Numancia or Athletic Bilbao and Over 1.5 1.47 | CD Numancia or Athletic Bilbao and Under 1.5 4.85 | CD Numancia or Draw and Over 1.5 4.45 | CD Numancia or Draw and Under 1.5 7.8 | Athletic Bilbao or Draw and Over 1.5 1.36 | Athletic Bilbao or Draw and Under 1.5 4.35
-- **Double Chance with Over/Under (2.5)**: CD Numancia or Athletic Bilbao and Over 2.5 1.9 | CD Numancia or Athletic Bilbao and Under 2.5 2.8 | CD Numancia or Draw and Over 2.5 9.25 | CD Numancia or Draw and Under 2.5 4.25 | Athletic Bilbao or Draw and Over 2.5 1.95 | Athletic Bilbao or Draw and Under 2.5 2.18
-- **Double Chance with Over/Under (3.5)**: CD Numancia or Athletic Bilbao and Over 3.5 3.25 | CD Numancia or Athletic Bilbao and Under 3.5 1.72 | CD Numancia or Draw and Over 3.5 14 | CD Numancia or Draw and Under 3.5 3.7 | Athletic Bilbao or Draw and Over 3.5 3.05 | Athletic Bilbao or Draw and Under 3.5 1.55
-- **Double Chance with Over/Under (4.5)**: CD Numancia or Athletic Bilbao and Over 4.5 5.4 | CD Numancia or Athletic Bilbao and Under 4.5 1.42 | CD Numancia or Draw and Over 4.5 37 | CD Numancia or Draw and Under 4.5 3.1 | Athletic Bilbao or Draw and Over 4.5 5.6 | Athletic Bilbao or Draw and Under 4.5 1.27
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.62 | No and Over 2.5 4.6 | Yes and Under 2.5 9 | No and Under 2.5 2.37
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.9 | No and Over 3.5 9.25 | Yes and Under 3.5 4.05 | No and Under 3.5 1.93
-- **Match Result / Both Teams to Score**: CD Numancia / Yes 15.5 | CD Numancia / No 13 | Draw / Yes 6.3 | Draw / No 7.9 | Athletic Bilbao / Yes 3.3 | Athletic Bilbao / No 2.02
-- **Double Chance / Both Teams to Score**: CD Numancia or Athletic Bilbao and Yes 2.95 | CD Numancia or Athletic Bilbao and No 1.87 | CD Numancia or Draw and Yes 5 | CD Numancia or Draw and No 7.1 | Athletic Bilbao or Draw and Yes 2.37 | Athletic Bilbao or Draw and No 1.85
-- **Penalty Awarded**: Yes 2.85 | No 1.37
-- **CD Numancia to Score in Both Halves**: Yes 7.1 | No 1.07
-- **Athletic Bilbao to Score in Both Halves**: Yes 2.15 | No 1.62
-- **Own Goal**: Yes 9 | No 1.04
-- **Winning Margin**: CD Numancia to win by exactly 1 goal 10.5 | CD Numancia to win by exactly 2 goals 35 | CD Numancia to win by 3 or more goals 120 | Draw 4.55 | Athletic Bilbao to win by exactly 1 goal 3.6 | Athletic Bilbao to win by exactly 2 goals 4.05 | Athletic Bilbao to win by 3 or more goals 3.65
-- **Penalty Awarded First Half**: Yes 5 | No 1.14
-- **Team to Score a Penalty**: CD Numancia 9.5 | Athletic Bilbao 4.85
-- **Team to Miss a Penalty**: CD Numancia 27 | Athletic Bilbao 13.5
-- **Two Penalties Awarded**: Yes 8.5
-- **Run of Play**: CD Numancia to score first and win 8.75 | CD Numancia to score first and draw 11.5 | CD Numancia to score first and lose 10.25 | Athletic Bilbao to score first and win 1.5 | Athletic Bilbao to score first and draw 11.5 | Athletic Bilbao to score first and lose 45 | No Score 7.9
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 14 | (0-1) (0-2) or (0-3) 2.47 | (0-4) (0-5) or (0-6) 9.75 | (2-1) (3-1) or (4-1) 20 | (1-2) (1-3) or (1-4) 4.4 | (3-2) (4-2) (4-3) or (5-1) 70 | (2-3) (2-4) (3-4) or (1-5) 15 | Athletic Bilbao to win by any other score 37 | Score Draw 6.3 | No Score 7.9
-- **Anytime Correct Score**: 1 - 0 3.7 | 2 - 0 15.5 | 2 - 1 10.25 | 3 - 0 80 | 3 - 1 45 | 3 - 2 50 | 4 - 1 300 | 4 - 2 350 | 1 - 1 3 | 2 - 2 11.25 | 3 - 3 75 | 0 - 1 1.35 | 0 - 2 2.02 | 1 - 2 3.7 | 0 - 3 3.55 | 1 - 3 5.9 | 2 - 3 17 | 0 - 4 7.3 | 1 - 4 11.5 | 2 - 4 32 | 3 - 4 150 | 0 - 5 17.5 | 1 - 5 27 | 2 - 5 75 | 3 - 5 350 | 0 - 6 50 | 1 - 6 75 | 2 - 6 250 | 0 - 7 175 | 1 - 7 300
-- **Asian Handicap (Current Score 0 - 0)**: CD Numancia +1.0 2.37 | Athletic Bilbao -1.0 1.55 | CD Numancia +1.5 1.75 | Athletic Bilbao -1.5 2
-- **Asian (Over/Under) Goals**: Over 2.5 1.78 | Under 2.5 1.98 | Over 3.0 2.32 | Under 3.0 1.57
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: CD Numancia +0.5 1.87 | Athletic Bilbao -0.5 1.87 | CD Numancia +1.0 1.32 | Athletic Bilbao -1.0 3.2
-- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.38 | Under 0.5 2.9 | Over 1.0 1.78 | Under 1.0 1.98 | Over 1.5 2.65 | Under 1.5 1.45
-- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.95 | No Goal Before Minute 10:00 1.21 | Goal Before Minute 20:00 2.37 | No Goal Before Minute 20:00 1.52 | Goal Before Minute 30:00 1.78 | No Goal Before Minute 30:00 1.93 | Goal Before Minute 40:00 1.5 | No Goal Before Minute 40:00 2.42 | Goal Before Minute 50:00 1.3 | No Goal Before Minute 50:00 3.2 | Goal Before Minute 60:00 1.2 | No Goal Before Minute 60:00 4.05 | Goal Before Minute 70:00 1.13 | No Goal Before Minute 70:00 5.1 | Goal Before Minute 80:00 1.09 | No Goal Before Minute 80:00 6.3
-- **CD Numancia Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 8.5 | No Goal Before Minute 10 10:00 1.04 | Goal Before Minute 20 20:00 6 | No Goal Before Minute 20 20:00 1.1 | Goal Before Minute 30 30:00 4.6 | No Goal Before Minute 30 30:00 1.16 | Goal Before Minute 40 40:00 3.7 | No Goal Before Minute 40 40:00 1.23 | Goal Before Minute 50 50:00 3.1 | No Goal Before Minute 50 50:00 1.32 | Goal Before Minute 60 60:00 2.67 | No Goal Before Minute 60 60:00 1.42 | Goal Before Minute 70 70:00 2.37 | No Goal Before Minute 70 70:00 1.52 | Goal Before Minute 80 80:00 2.12 | No Goal Before Minute 80 80:00 1.65
-- **Athletic Bilbao Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.7 | No Goal Before Minute 10 10:00 1.15 | Goal Before Minute 20 20:00 2.85 | No Goal Before Minute 20 20:00 1.37 | Goal Before Minute 30 30:00 2.1 | No Goal Before Minute 30 30:00 1.65 | Goal Before Minute 40 40:00 1.72 | No Goal Before Minute 40 40:00 2 | Goal Before Minute 50 50:00 1.47 | No Goal Before Minute 50 50:00 2.5 | Goal Before Minute 60 60:00 1.34 | No Goal Before Minute 60 60:00 3 | Goal Before Minute 70 70:00 1.24 | No Goal Before Minute 70 70:00 3.7 | Goal Before Minute 80 80:00 1.17 | No Goal Before Minute 80 80:00 4.45
-- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.95 | 10:00 - 19:59 5 | 20:00 - 29:59 6.1 | 30:00 - 39:59 7.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11.75 | 60:00 - 69:59 15.5 | 70:00 - 79:59 21 | 80:00 - 90+ 21 | No Score 7.9
-- **Time of Next Goal CD Numancia (Goal 1)**: 00:00 - 09:59 8.5 | 10:00 - 19:59 14 | 20:00 - 29:59 14.5 | 30:00 - 39:59 14.5 | 40:00 - 49:59 13.5 | 50:00 - 59:59 15 | 60:00 - 69:59 15.5 | 70:00 - 79:59 16.5 | 80:00 - 90+ 12.5 | No Score 1.83
-- **Time of Next Goal Athletic Bilbao (Goal 1)**: 00:00 - 09:59 4.7 | 10:00 - 19:59 5.9 | 20:00 - 29:59 6.8 | 30:00 - 39:59 7.9 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11 | 60:00 - 69:59 13.5 | 70:00 - 79:59 16.5 | 80:00 - 90+ 15.5 | No Score 5.9
-- **Exact Total Goals**: 0 7.9 | 1 5 | 2 3.65 | 3 3.95 | 4 5.5 | 5 9.25 | 6 19 | 7+ 10.5
-- **Win Rest of Match [0 - 0]**: CD Numancia 8 | Draw 4.55 | Athletic Bilbao 1.36
-- **Second-Half Draw No Bet**: CD Numancia 4.5 | Athletic Bilbao 1.17
+### Gremio RS - Mirassol SP · 02/12 18:30
+- **Match Result SuperOdds**: 1 1.83 | X 3.8 | 2 4.6
+
+### Flamengo RJ - Chapecoense SC · 02/12 21:30
+- **Match Result SuperOdds**: 1 1.11 | X 11.5 | 2 24
+
+### Vasco da Gama RJ - Vitoria BA · 02/12 21:30
+- **Match Result SuperOdds**: 1 1.52 | X 4.6 | 2 6.9
+
+### Cruzeiro MG - Internacional RS · 02/12 21:30
+- **Match Result**: 1 2.1 | X 3.7 | 2 3.3
+
+### Palmeiras SP - Coritiba PR · 02/12 21:30
+- **Match Result**: 1 3 | X 3.6 | 2 2.3
+
+### Bragantino SP - Fluminense RJ · 02/12 21:30
+- **Match Result**: 1 1.62 | X 4.2 | 2 5.2
+
+### Santos SP - Botafogo RJ · 02/12 21:30
+- **Match Result SuperOdds**: 1 1.75 | X 4.15 | 2 4.6
+
+## Copa Chile
+### O'Higgins - Colo Colo · 02/12 19:00
+- **Match Result SuperOdds**: 1 8.25 | X 4.4 | 2 1.47
+
+## LaLiga
+### Real Sociedad - Real Madrid · 02/12 15:00
+- **Match Result SuperOdds**: 1 6.3 | X 5.4 | 2 1.47
+
+### FC Barcelona - Atletico Madrid · 02/12 17:30
+- **Match Result SuperOdds**: 1 1.42 | X 5.5 | 2 7.1
+
+## Premier League
+### Chelsea FC - Crystal Palace FC · 02/12 16:30
+- **Match Result SuperOdds**: 1 1.7 | X 4.4 | 2 4.85
+
+### Manchester City - Leeds United · 02/12 16:30
+- **Match Result SuperOdds**: 1 1.75 | X 4.2 | 2 4.7
+
+### Hull City - Nottingham Forest · 02/12 16:30
+- **Match Result SuperOdds**: 1 4 | X 3.6 | 2 2
+
+### Liverpool FC - Sunderland · 02/12 16:30
+- **Match Result SuperOdds**: 1 1.33 | X 5.7 | 2 10.25
+
+### Brentford FC - Arsenal FC · 02/12 17:15
+- **Match Result SuperOdds**: 1 4 | X 3.65 | 2 2
+
+### Newcastle United - Manchester United · 02/12 17:15
+- **Match Result**: 1 2.45 | X 3.7 | 2 2.7
+
+### Aston Villa - Everton FC · 02/12 17:15
+- **Match Result**: 1 1.95 | X 3.7 | 2 3.75
+
+### AFC Bournemouth - Brighton & Hove Albion · 02/12 17:15
+- **Match Result**: 1 2.15 | X 3.6 | 2 3.25
+
+## Primera Division
+### UNAN Managua - Managua · 02/12 21:00
+- **Match Result**: 1 6.2 | X 4.5 | 2 1.42
