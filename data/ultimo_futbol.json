@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T08:45:48.871562-03:00",
+ "generado": "2026-12-04T08:46:51.727187-03:00",
  "deporte": "futbol",
  "modo": "resumen",
  "input": {
@@ -11,15 +11,49 @@
    "main"
   ],
   "leagues": [
-   "Primera División",
    "Premier League",
    "LaLiga",
    "Serie A",
    "Bundesliga",
    "Ligue 1",
-   "Champions League",
-   "Copa Libertadores",
-   "Copa Sudamericana"
+   "Eredivisie",
+   "Liga Portugal",
+   "Primeira Liga",
+   "Super Lig",
+   "Süper Lig",
+   "Championship",
+   "2. Bundesliga",
+   "LaLiga 2",
+   "LaLiga Hypermotion",
+   "Serie B",
+   "Ligue 2",
+   "Primera División",
+   "Liga Profesional",
+   "Liga Profesional de Fútbol",
+   "Brasileirão Série A",
+   "Serie A Betano",
+   "Liga MX",
+   "Pro League",
+   "Jupiler Pro League",
+   "Premiership",
+   "Saudi Pro League",
+   "Copa del Rey",
+   "Coppa Italia",
+   "DFB Pokal",
+   "FA Cup",
+   "EFL Cup",
+   "Copa Argentina",
+   "Copa de la Liga",
+   "Liga BetPlay",
+   "MLS",
+   "Ekstraklasa",
+   "Super League",
+   "Superliga",
+   "Allsvenskan",
+   "Eliteserien",
+   "Bundesliga Austria",
+   "Primera B",
+   "Copa Chile"
   ]
  },
  "partidos": [
@@ -143,8 +177,8 @@
     }
    ],
    "priceHash": "e3c07aebfaec8a8f9d99263842042f5d1a618b50d6e7ff8d6930f974a46a7e9c",
-   "scrapedAt": "2026-12-04T11:45:40.739Z",
-   "fetchedAt": "2026-12-04T11:45:47.594Z",
+   "scrapedAt": "2026-12-04T11:46:45.189Z",
+   "fetchedAt": "2026-12-04T11:46:50.789Z",
    "changeType": null
   },
   {
@@ -267,8 +301,8 @@
     }
    ],
    "priceHash": "459e3cde5eacab26f25359513591a88d5e14ca597821d61ffb469b49f9f808fd",
-   "scrapedAt": "2026-12-04T11:45:40.739Z",
-   "fetchedAt": "2026-12-04T11:45:47.599Z",
+   "scrapedAt": "2026-12-04T11:46:45.189Z",
+   "fetchedAt": "2026-12-04T11:46:50.791Z",
    "changeType": null
   },
   {
@@ -391,8 +425,132 @@
     }
    ],
    "priceHash": "4a5c33c722f2e104a2f9167b5b2a6d5b64833f2bcfaac819bf2cf4fe24bf1c67",
-   "scrapedAt": "2026-12-04T11:45:40.739Z",
-   "fetchedAt": "2026-12-04T11:45:47.665Z",
+   "scrapedAt": "2026-12-04T11:46:45.189Z",
+   "fetchedAt": "2026-12-04T11:46:50.792Z",
+   "changeType": null
+  },
+  {
+   "eventId": "96104096",
+   "bookmaker": "betano",
+   "country": "CL",
+   "sport": "football",
+   "sportId": "FOOT",
+   "leagueId": "215",
+   "leagueName": "Ligue 1",
+   "regionId": "23",
+   "regionName": "France",
+   "name": "Toulouse FC - Paris Saint-Germain",
+   "homeTeam": "Toulouse FC",
+   "awayTeam": "Paris Saint-Germain",
+   "participants": [
+    {
+     "id": "107120",
+     "name": "Toulouse FC"
+    },
+    {
+     "id": "107635",
+     "name": "Paris Saint-Germain"
+    }
+   ],
+   "startTime": "2026-12-04T19:45:00.000Z",
+   "startTimeMs": 1796413500000,
+   "isLive": false,
+   "willGoLive": true,
+   "streamingAvailable": true,
+   "hasLineups": true,
+   "liveScore": null,
+   "liveClock": null,
+   "livePeriod": null,
+   "liveSets": null,
+   "liveSetsWon": null,
+   "suspended": null,
+   "totalMarketsAvailable": 934,
+   "betRadarId": 72036342,
+   "statsUrl": "https://statshub.sportradar.com/betano/en/match/72036342",
+   "url": "https://www.betanosports.com/match-odds/toulouse-fc-paris-saint-germain/96104096/",
+   "outright": false,
+   "marketsCount": 1,
+   "markets": [
+    {
+     "marketId": "3098356023",
+     "name": "Match Result SuperOdds",
+     "type": "MR12",
+     "typeId": 2850,
+     "handicap": 0,
+     "closeTime": "2026-12-04T19:45:00.000Z",
+     "group": null,
+     "qualifier": null,
+     "instance": null,
+     "playerId": null,
+     "teamId": null,
+     "suspended": null,
+     "selections": [
+      {
+       "selectionId": "10956003711",
+       "name": "1",
+       "fullName": "Toulouse FC",
+       "price": 7,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.1429,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": "107120",
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      },
+      {
+       "selectionId": "10956003712",
+       "name": "X",
+       "fullName": "Draw",
+       "price": 5.1,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.1961,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": null,
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      },
+      {
+       "selectionId": "10956003713",
+       "name": "2",
+       "fullName": "Paris Saint-Germain",
+       "price": 1.45,
+       "priceFractional": null,
+       "priceAmerican": null,
+       "impliedProbability": 0.6897,
+       "handicap": 0,
+       "line": null,
+       "player": null,
+       "column": null,
+       "columnType": null,
+       "participantId": null,
+       "teamId": "107635",
+       "playerId": null,
+       "isMainLine": null,
+       "jerseyNumber": null,
+       "lastGamesStats": null
+      }
+     ]
+    }
+   ],
+   "priceHash": "a6f504f5e5e8f0c09a85c9c75686a5b105aab054906fc85cc76d161ffbb8d86d",
+   "scrapedAt": "2026-12-04T11:46:45.189Z",
+   "fetchedAt": "2026-12-04T11:46:50.794Z",
    "changeType": null
   }
  ]
