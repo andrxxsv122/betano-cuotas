@@ -1,0 +1,40 @@
+"""Convierte data/motor/ultimo.json en el archivo compacto que lee el panel (panel/datos.json).
+
+Incluye las props con referencia y las líneas más/menos de Betano sin referencia.
+"""
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+src = json.load(open(os.path.join(ROOT, "data", "motor", "ultimo.json"), encoding="utf-8"))
+destino = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "panel", "datos.json")
+
+
+def frac(t):
+    if not t:
+        return None
+    a, b = t.split("/")
+    return [int(a), int(b)]
+
+
+props = []
+for p in src["props"]:
+    st = p.get("stats")
+    if not st or (p["ventaja"] is None and p["tipo"] != "mas/menos"):
+        continue
+    props.append({
+        "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
+        "stat": p["stat"], "linea": p["linea"], "lado": p["lado"], "tipo": p["tipo"], "cuota": p["cuota"],
+        "pj": p["prob_justa"], "puntos": p.get("puntos"), "ev": p["ventaja"], "casas": p["casas_ref"],
+        "bj": p.get("betano_justa"), "mb": p.get("margen_betano"),
+        "L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "T": frac(st["temporada"]),
+        "u10": st["ult10"], "r10": st["rivales10"], "piso": st["piso10"], "prom": st["prom10"],
+        "min": st["min5"], "ultimo": st["ultimo_partido"],
+    })
+salida = {"generado": src["generado"], "betano": src["betano_generado"], "referencia": src["referencia"],
+          "props": props}
+os.makedirs(os.path.dirname(destino), exist_ok=True)
+with open(destino, "w", encoding="utf-8") as f:
+    json.dump(salida, f, ensure_ascii=False, separators=(",", ":"))
+print(f"{len(props)} props → {destino} ({os.path.getsize(destino)//1024} KB)")

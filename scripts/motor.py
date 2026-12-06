@@ -92,6 +92,8 @@ def resumen_stats(jugador, stat, linea, lado):
     return {
         "L5": tasa(ult[:5]), "L10": tasa(ult[:10]), "L15": tasa(ult[:15]), "temporada": tasa(vals),
         "ultimos3": [int(v) for v in ult[:3]],
+        "ult10": [int(v) for v in ult[:10]],
+        "rivales10": [x["rival"] for x in filas[::-1][:10]],
         "piso10": int(min(ult[:10])), "prom10": round(sum(ult[:10]) / len(ult[:10]), 1),
         "min5": round(sum(mins) / len(mins), 1) if mins else None,
         "equipo": filas[-1]["equipo"], "ultimo_partido": filas[-1]["fecha"],

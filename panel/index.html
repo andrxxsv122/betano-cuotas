@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prop Lab NBA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sala de análisis, directa, sin adornos
+   IDEA: marcador de cancha + boleto de apuesta: cada tarjeta es un boleto con su "tira" de partidos
+   PICTURE: la tira de 10 barras contra la línea en cada tarjeta, y el debate de bots en vivo
+   COLOUR and TYPE: duela nocturna #0f1412, verde marcador #3ddc84, rojo #ff5d5d, ámbar #f5b942; Barlow Condensed + Barlow
+   LAYOUT: barra fija con pestañas y filtros; grilla de tarjetas; panel lateral del debate */
+:root{color-scheme:light dark;--bg:light-dark(#f2f4f1,#0f1412);--card:light-dark(#ffffff,#18201c);--line:light-dark(#d9ded9,#26302b);--ink:light-dark(#14201a,#e8efe9);--mut:light-dark(#5b6b62,#8fa197);--ok:light-dark(#11894a,#3ddc84);--bad:light-dark(#c62f2f,#ff5d5d);--amb:light-dark(#a86b00,#f5b942);--chip:light-dark(#eef2ee,#202a25)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:.01em}
+button,select,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:18px max(4vw,14px) 10px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+header h1{margin:0;font-size:34px;line-height:1.05}
+header h1 b{color:var(--ok)}
+#meta{color:var(--mut);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,14px);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;gap:4px;background:var(--chip);border-radius:10px;padding:3px}
+.tabs button{border:0;background:none;padding:8px 14px;border-radius:8px;cursor:pointer;min-height:40px;font-weight:600}
+.tabs button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px #0003}
+.bar select,.bar input[type=search]{min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:0 10px;font-size:16px}
+.bar label{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center}
+#cuenta{margin-left:auto;font-size:13px;color:var(--mut)}
+</style>
+<header><h1>Prop Lab <b>NBA</b></h1><span id="meta">Cargando datos…</span></header>
+<div class="bar">
+  <div class="tabs" role="group" aria-label="Vista">
+    <button data-tab="valor" aria-pressed="true">Valor</button>
+    <button data-tab="props" aria-pressed="false">Props</button>
+    <button data-tab="tend" aria-pressed="false">Tendencias</button>
+  </div>
+  <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
+  <select id="fStat" aria-label="Estadística"><option value="">Todas</option></select>
+  <select id="fLado" aria-label="Lado"><option value="">Más y menos</option><option value="mas">Solo más</option><option value="menos">Solo menos</option></select>
+  <input id="fBus" type="search" placeholder="Buscar jugador" aria-label="Buscar jugador">
+  <label><input id="fEmp" type="checkbox" checked> Ocultar empezados</label>
+  <span id="cuenta"></span>
+</div>
+
+<style>
+main{padding:14px max(4vw,14px) 60px;max-width:1500px}
+.nota{color:var(--mut);font-size:13px;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:9px}
+.top{display:flex;justify-content:space-between;gap:10px}
+.top h3{margin:0;font-size:22px;line-height:1.1}
+.sub{color:var(--mut);font-size:13px}
+.pick{text-align:right;flex:none}
+.pick .num{font-size:20px;color:var(--ok);display:block;white-space:nowrap}
+.pick .num.menos{color:var(--amb)}
+.pick small{color:var(--mut);white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.ch{font-size:12.5px;padding:3px 8px;border-radius:999px;background:var(--chip);white-space:nowrap}
+.ch.ok{color:var(--ok)}.ch.bad{color:var(--bad)}.ch.amb{color:var(--amb)}
+.hits{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.hits div{background:var(--chip);border-radius:8px;padding:4px 0}
+.hits b{font-family:"Barlow Condensed";font-size:18px;display:block;line-height:1.1}
+.hits span{font-size:11.5px;color:var(--mut)}
+.tira{position:relative;height:74px;display:grid;grid-template-columns:repeat(10,1fr);gap:4px;align-items:end;padding-top:14px}
+.tira i{display:block;border-radius:4px 4px 0 0;position:relative;min-height:3px}
+.tira i.si{background:var(--ok)}.tira i.no{background:var(--bad);opacity:.85}
+.tira i em{position:absolute;top:-15px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--mut)}
+.tira .ln{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);opacity:.55}
+.riv{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;font-size:10px;color:var(--mut);text-align:center;margin-top:-4px}
+.pie{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.tag{font-family:"Barlow Condensed";font-weight:700;font-size:14px;padding:3px 10px;border-radius:6px}
+.tag.valor{background:var(--ok);color:#06140c}.tag.leve{background:var(--chip);color:var(--ok)}.tag.no{background:var(--chip);color:var(--bad)}.tag.sin{background:var(--chip);color:var(--mut)}
+.deb{border:1px solid var(--line);background:none;border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer;font-weight:600}
+.deb:hover{border-color:var(--ok)}
+.vacio{padding:40px 0;color:var(--mut)}
+#mas{margin:16px auto 0;display:block}
+</style>
+<main>
+  <p class="nota" id="nota"></p>
+  <div class="grid" id="grid"></div>
+  <button class="deb" id="mas" hidden>Ver más</button>
+</main>
+
+<style>
+#dlg{position:fixed;inset:0;z-index:20;background:#0009;display:none;justify-content:flex-end}
+#dlg.on{display:flex}
+#panel{width:min(640px,100%);height:100%;overflow:auto;background:var(--bg);border-left:1px solid var(--line);padding:16px 16px 40px}
+#panel h2{margin:0 0 4px;font-size:26px}
+.cerrar{float:right}
+.bot{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;margin-top:10px}
+.bot h4{margin:0 0 4px;display:flex;justify-content:space-between;gap:8px;font-size:15px}
+.bot h4 small{color:var(--mut);font-weight:500}
+.bot p{margin:0;white-space:pre-wrap;font-size:14px}
+.bot.juez{border-color:var(--ok);border-width:2px}
+.votos{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.ronda{font-family:"Barlow Condensed";font-size:18px;margin:18px 0 0;color:var(--mut)}
+</style>
+<div id="dlg" role="dialog" aria-modal="true" aria-labelledby="dTit">
+  <div id="panel">
+    <button class="deb cerrar" id="cerrar">Cerrar</button>
+    <h2 id="dTit">Debate de bots</h2>
+    <div class="sub" id="dSub"></div>
+    <p class="nota" style="margin-top:8px">Los bots solo ven los datos de esta tarjeta. No revisan lesiones ni noticias de hoy.</p>
+    <div class="votos" id="votos"></div>
+    <div id="hilo"></div>
+    <button class="deb" id="copiar" hidden>Copiar resumen</button>
+  </div>
+</div>
+
+<script>
+{
+const NOM={pts:"Puntos",reb:"Rebotes",ast:"Asistencias",pra:"P+R+A",ra:"Reb+Ast",pr:"Pts+Reb",pa:"Pts+Ast",triples:"Triples"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const hora=iso=>new Date(iso).toLocaleString("es-CL",{timeZone:"America/Santiago",weekday:"short",hour:"2-digit",minute:"2-digit"});
+const pct=f=>f?Math.round(100*f[0]/f[1]):null;
+let D=[],tab="valor",lim=60;
+
+function clase(p){
+  if(p.puntos==null)return["sin","Sin referencia"];
+  if(p.puntos>=6&&p.casas.length>=3&&!alarmas(p).length)return["valor","Valor"];
+  if(p.puntos>0)return["leve","Leve"];
+  return["no","Sin ventaja"];
+}
+function alarmas(p){
+  const a=[];
+  if(p.L10&&pct(p.L10)<50)a.push("Racha L10 en contra");
+  if(p.casas.length>0&&p.casas.length<3)a.push("Pocas casas");
+  const dias=(Date.now()-new Date(p.ultimo+"T12:00:00"))/864e5;
+  if(dias>6)a.push("Sin jugar hace "+Math.floor(dias)+" días");
+  if(p.min!=null&&p.min<18)a.push("Pocos minutos");
+  return a;
+}
+function filtrar(){
+  const fp=$("fPartido").value,fs=$("fStat").value,fl=$("fLado").value,fb=$("fBus").value.trim().toLowerCase(),fe=$("fEmp").checked,ahora=Date.now();
+  let xs=D.filter(p=>(!fp||p.partido===fp)&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fb||p.jugador.toLowerCase().includes(fb))&&(!fe||new Date(p.inicio)>ahora));
+  if(tab==="valor"){xs=xs.filter(p=>p.puntos!=null&&p.puntos>0&&p.casas.length>=1);xs.sort((a,b)=>b.puntos-a.puntos)}
+  else if(tab==="tend"){xs=xs.filter(p=>p.L10&&p.L10[1]>=8&&pct(p.L10)>=70&&p.T&&p.T[1]>=10);xs.sort((a,b)=>pct(b.L10)-pct(a.L10)||pct(b.T)-pct(a.T))}
+  else xs.sort((a,b)=>a.inicio.localeCompare(b.inicio)||a.jugador.localeCompare(b.jugador)||a.stat.localeCompare(b.stat)||a.linea-b.linea);
+  return xs;
+}
+function tira(p){
+  const v=(p.u10||[]).slice().reverse(),r=(p.r10||[]).slice().reverse(),mx=Math.max(p.linea+1,...v)*1.1;
+  const bars=v.map(x=>{const si=p.lado==="mas"?x>p.linea:x<p.linea;return`<i class="${si?"si":"no"}" style="height:${Math.max(4,x/mx*100)}%"><em>${x}</em></i>`}).join("");
+  return`<div class="tira" aria-label="Últimos 10 partidos, del más antiguo al más reciente">${bars}<span class="ln" style="bottom:${p.linea/mx*60}px"></span></div><div class="riv">${r.map(esc).join("</span><span>").replace(/^/,"<span>")}</span></div>`;
+}
+function tarjeta(p,i){
+  const [k,t]=clase(p),al=alarmas(p),lado=p.lado==="mas"?"Más":"Menos";
+  const ref=p.pj!=null?`<span class="ch ${p.puntos>0?"ok":"bad"}">Justa ${(p.pj*100).toFixed(1)}% · ${p.puntos>0?"+":""}${p.puntos} pts · EV ${(p.ev*100).toFixed(1)}%</span><span class="ch">${p.casas.length} casas</span>`:`<span class="ch">Sin FanDuel/DraftKings en esta línea</span>`;
+  const bj=p.bj!=null?`<span class="ch">Betano sin margen ${(p.bj*100).toFixed(1)}% · margen ${(p.mb*100).toFixed(1)}%</span>`:"";
+  const hit=[["L5",p.L5],["L10",p.L10],["L15",p.L15],["Temp.",p.T]].map(([n,f])=>`<div><b>${f?f[0]+"/"+f[1]:"–"}</b><span>${n}${f?" · "+pct(f)+"%":""}</span></div>`).join("");
+  return`<article class="c">
+  <div class="top"><div><h3>${esc(p.jugador)}</h3><div class="sub">${esc(p.equipo)} · ${esc(p.partido)} · ${esc(hora(p.inicio))}</div></div>
+  <div class="pick"><span class="num ${p.lado}">${lado} ${p.linea} ${NOM[p.stat]}</span><small>Betano ${p.cuota} · ${p.tipo==="escalera"?(Math.round(p.linea+.5))+"+":"más/menos"}</small></div></div>
+  <div class="chips">${ref}${bj}</div>
+  <div class="hits">${hit}</div>
+  ${tira(p)}
+  <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}</div>
+  <div class="pie"><span class="tag ${k}">${t}</span><button class="deb" data-i="${i}">Debatir con bots</button></div></article>`;
+}
+let vista=[];
+function pintar(){
+  vista=filtrar();
+  $("cuenta").textContent=vista.length+" de "+D.length;
+  $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\" exige 6+ puntos, 3+ casas y ninguna alarma.":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
+  $("grid").innerHTML=vista.length?vista.slice(0,lim).map((p,i)=>tarjeta(p,i)).join(""):`<p class="vacio">No hay props con estos filtros.</p>`;
+  $("mas").hidden=vista.length<=lim;
+}
+
+// ---------- Bots ----------
+const BOTS=[
+  {id:"opt",n:"Optimista",tier:"quick",rol:"Defiendes ESTE lado de la apuesta. Busca los mejores argumentos a favor con los datos dados, sin inventar nada."},
+  {id:"esc",n:"Escéptico",tier:"quick",rol:"Defiendes el lado CONTRARIO. Busca los mejores argumentos en contra de esta apuesta con los datos dados, sin inventar nada."},
+  {id:"est",n:"Estadístico",tier:"default",rol:"Analizas solo la muestra: rachas L5/L10/L15/temporada, piso, promedio, dispersión de los últimos 10, minutos y tamaño de muestra. Dices qué tan confiable es."},
+  {id:"pre",n:"Analista de precio",tier:"default",rol:"Analizas solo el precio: probabilidad justa de las casas de referencia, cuántas casas hay, lo que implica la cuota de Betano y su margen. Dices si hay ventaja real."}];
+const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango; con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
+function ficha(p){
+  return JSON.stringify({jugador:p.jugador,equipo:p.equipo,partido:p.partido,hora_chile:hora(p.inicio),apuesta:`${p.lado==="mas"?"Más":"Menos"} de ${p.linea} ${NOM[p.stat]}`,cuota_betano:p.cuota,
+    prob_implicita_betano:+(100/p.cuota).toFixed(1),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
+    betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
+    ultimos10_del_mas_reciente_al_mas_antiguo:p.u10,rivales10:p.r10,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,ultimo_partido:p.ultimo,alarmas:alarmas(p)});
+}
+let ctrl=null,resumen="";
+function caja(id,n,tier){const d=document.createElement("div");d.className="bot"+(id==="juez"?" juez":"");d.innerHTML=`<h4><span>${esc(n)}</span><small>${esc(tier)}</small></h4><p>Pensando…</p>`;$("hilo").appendChild(d);return d.querySelector("p")}
+function voto(t){const m=/VOTO:\s*(A FAVOR|EN CONTRA|PASAR)/i.exec(t||"");return m?m[1].toUpperCase():"—"}
+async function debatir(p){
+  $("dlg").classList.add("on");$("hilo").innerHTML="";$("votos").innerHTML="";$("copiar").hidden=true;
+  $("dTit").textContent=`${p.jugador}: ${p.lado==="mas"?"Más":"Menos"} ${p.linea} ${NOM[p.stat]}`;
+  $("dSub").textContent=`${p.partido} · ${hora(p.inicio)} · Betano ${p.cuota}`;
+  const sample=await claude.use("sample");
+  if(!sample){$("hilo").innerHTML=`<p class="vacio">Los bots no están disponibles en esta vista. Abre la página en claude.ai.</p>`;return}
+  ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
+  const datos=ficha(p),r1={},r2={};
+  const fin=`Responde en español de Chile, máximo 90 palabras. Termina con una línea exacta: "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (tu probabilidad de que la apuesta gane).`;
+  try{
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada bot por separado</p>`);
+    await Promise.all(BOTS.map(async b=>{const el=caja(b.id,b.n,b.tier);
+      const res=await sample(`Eres el bot "${b.n}" de un panel que analiza una apuesta de props NBA. ${b.rol}\n${REGLAS}\nDatos (verificados, no agregues otros):\n${datos}\n${fin}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r1[b.id]=res.text;el.textContent=res.text;}));
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 2 · se responden entre ellos</p>`);
+    const todo=BOTS.map(b=>`${b.n}: ${r1[b.id]}`).join("\n\n");
+    await Promise.all(BOTS.map(async b=>{const el=caja(b.id,b.n+" (réplica)",b.tier);
+      const res=await sample(`Eres el bot "${b.n}". ${b.rol}\nDatos:\n${datos}\nLo que dijo cada bot en la ronda 1:\n${todo}\nResponde al argumento más fuerte que contradiga tu postura y di si cambias de opinión. Máximo 70 palabras. ${fin}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r2[b.id]=res.text;el.textContent=res.text;}));
+    $("votos").innerHTML=BOTS.map(b=>{const v=voto(r2[b.id]);return`<span class="ch ${v==="A FAVOR"?"ok":v==="EN CONTRA"?"bad":"amb"}">${esc(b.n)}: ${esc(v)}</span>`}).join("");
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto</p>`);
+    const el=caja("juez","Juez","complex");
+    const debate=BOTS.map(b=>`${b.n}\nRonda 1: ${r1[b.id]}\nRonda 2: ${r2[b.id]}`).join("\n\n");
+    const res=await sample(`Eres el juez de un panel de bots que analiza una apuesta de props NBA. Decide con los datos y el debate, sin inventar datos.\n${REGLAS}\nDatos:\n${datos}\nDebate:\n${debate}\nEntrega, en español de Chile y en máximo 150 palabras:\nVeredicto: Valor / Precio justo / No apostar\nProbabilidad estimada: rango en %\nVentaja vs cuota Betano: en puntos, usando el extremo bajo\nA favor: 2 datos\nEn contra: 2 datos\nStake: unidades (0 si no va)\nQué revisar antes: (lesiones, minutos, etc.)\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+    el.textContent=res.text;
+    resumen=`${$("dTit").textContent} (${$("dSub").textContent})\nVotos: ${BOTS.map(b=>b.n+" "+voto(r2[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
+    $("copiar").hidden=false;
+  }catch(e){if(e?.name!=="AbortError")$("hilo").insertAdjacentHTML("beforeend",`<p class="vacio">${esc(e?.code==="rate_limited"?"Límite de uso alcanzado; prueba en unos minutos.":e?.code==="not_granted"?"No se dio permiso para usar los bots.":"Error: "+(e?.message||e))}</p>`)}
+}
+
+// ---------- Eventos y carga ----------
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.tab;lim=60;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));pintar()}));
+["fPartido","fStat","fLado","fEmp"].forEach(id=>$(id).addEventListener("change",()=>{lim=60;pintar()}));
+$("fBus").addEventListener("input",()=>{lim=60;pintar()});
+$("mas").addEventListener("click",()=>{lim+=60;pintar()});
+$("grid").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(b)debatir(vista[+b.dataset.i])});
+$("cerrar").addEventListener("click",()=>{ctrl?.abort();$("dlg").classList.remove("on")});
+$("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("dlg").classList.remove("on")}});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){ctrl?.abort();$("dlg").classList.remove("on")}});
+$("copiar").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(resumen);$("copiar").textContent="Copiado"}catch{$("copiar").textContent="No se pudo copiar"}});
+fetch("datos.json").then(r=>r.json()).then(j=>{
+  D=j.props;
+  const g=new Date(j.generado).toLocaleString("es-CL",{timeZone:"America/Santiago",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+  const cr=j.referencia?.credito?.restantes;
+  $("meta").textContent=`Actualizado ${g} · ${D.length} props · cuotas Betano Chile, referencia FanDuel/DraftKings/otras${cr?" · crédito API: "+cr:""}`;
+  [...new Set(D.map(p=>p.partido))].forEach(x=>$("fPartido").insertAdjacentHTML("beforeend",`<option>${esc(x)}</option>`));
+  Object.entries(NOM).filter(([k])=>D.some(p=>p.stat===k)).forEach(([k,v])=>$("fStat").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`));
+  pintar();
+}).catch(()=>{$("meta").textContent="No se pudieron cargar los datos."});
+}
+</script>
+</body>
+</html>
