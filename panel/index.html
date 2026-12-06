@@ -108,10 +108,10 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
     <button class="deb cerrar" id="cerrar">Cerrar</button>
     <h2 id="dTit">Debate de bots</h2>
     <div class="sub" id="dSub"></div>
-    <p class="nota" style="margin-top:8px">Los bots solo ven los datos de esta tarjeta. No revisan lesiones ni noticias de hoy.</p>
+    <p class="nota" style="margin-top:8px">10 especialistas: cada uno ve solo los datos de su área y tiene su propia forma de apostar. No revisan lesiones ni noticias de hoy. Un debate usa 11 consultas de tu Claude (21 con la ronda 2).</p>
     <div class="votos" id="votos"></div>
     <div id="hilo"></div>
-    <button class="deb" id="copiar" hidden>Copiar resumen</button>
+    <button class="deb" id="replica" hidden>Que discutan (ronda 2)</button> <button class="deb" id="copiar" hidden>Copiar resumen</button>
   </div>
 </div>
 
@@ -176,49 +176,90 @@ function pintar(){
 }
 
 // ---------- Bots ----------
+// Cada bot ve SOLO los datos de su área y tiene su propia filosofía. En la ronda 1 no ve a los demás.
+const base=p=>({jugador:p.jugador,equipo:p.equipo,partido:p.partido,hora_chile:hora(p.inicio),apuesta:`${p.lado==="mas"?"Más":"Menos"} de ${p.linea} ${NOM[p.stat]}`,cuota_betano:p.cuota,prob_implicita_betano:+(100/p.cuota).toFixed(1)});
+const dias=p=>Math.floor((Date.now()-new Date(p.ultimo+"T12:00:00"))/864e5);
 const BOTS=[
-  {id:"opt",n:"Optimista",tier:"quick",rol:"Defiendes ESTE lado de la apuesta. Busca los mejores argumentos a favor con los datos dados, sin inventar nada."},
-  {id:"esc",n:"Escéptico",tier:"quick",rol:"Defiendes el lado CONTRARIO. Busca los mejores argumentos en contra de esta apuesta con los datos dados, sin inventar nada."},
-  {id:"est",n:"Estadístico",tier:"default",rol:"Analizas solo la muestra: rachas L5/L10/L15/temporada, piso, promedio, dispersión de los últimos 10, minutos y tamaño de muestra. Dices qué tan confiable es."},
-  {id:"pre",n:"Analista de precio",tier:"default",rol:"Analizas solo el precio: probabilidad justa de las casas de referencia, cuántas casas hay, lo que implica la cuota de Betano y su margen. Dices si hay ventaja real."}];
+ {id:"pre",n:"Precio",tier:"default",fil:"Eres un apostador profesional de precios. Solo crees en el precio: si la cuota paga más que la probabilidad justa del mercado, apuestas; si no, no. Las rachas te dan igual.",
+  d:p=>({...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,margen_betano:p.mb})},
+ {id:"rac",n:"Rachas",tier:"quick",fil:"Crees en la forma reciente. Si el jugador viene cumpliendo esta línea seguido, apuestas a que sigue.",
+  d:p=>({...base(p),aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},ultimos10_del_mas_reciente:p.u10})},
+ {id:"reg",n:"Regresión",tier:"quick",fil:"Crees en la regresión a la media: las rachas extremas se corrigen. Comparas lo reciente con la temporada y apuestas a que todo vuelve al promedio.",
+  d:p=>({...base(p),linea:p.linea,promedio_ultimos10:p.prom,ultimos10_del_mas_reciente:p.u10,aciertos_temporada:p.T,aciertos_L5:p.L5})},
+ {id:"min",n:"Minutos y rol",tier:"quick",fil:"Para ti todo depende de la oportunidad: minutos, rol y si está jugando. Sin minutos no hay estadística.",
+  d:p=>({...base(p),minutos_promedio_L5:p.min,dias_desde_ultimo_partido:dias(p),piso_ultimos10:p.piso,ultimos10_del_mas_reciente:p.u10})},
+ {id:"riv",n:"Rival",tier:"quick",fil:"Analizas el cruce: cómo le fue contra el rival de hoy y contra los rivales recientes. Desconfías de los promedios que no miran al rival.",
+  d:p=>({...base(p),rival_hoy:p.rival,valores_contra_rival_hoy_esta_temporada:p.vsr,ultimos10:(p.u10||[]).map((v,i)=>`${v} vs ${(p.r10||[])[i]||"?"}`)})},
+ {id:"var",n:"Varianza",tier:"quick",fil:"Mides el riesgo: qué tan disperso es el jugador, qué tan lejos está la línea del piso y del promedio, y cuántas veces quedó cerca de la línea.",
+  d:p=>({...base(p),linea:p.linea,ultimos10_del_mas_reciente:p.u10,piso_ultimos10:p.piso,promedio_ultimos10:p.prom})},
+ {id:"cal",n:"Calidad de datos",tier:"quick",fil:"Juzgas si los datos alcanzan para decidir: tamaño de muestra, cuántas casas de referencia hay, tipo de línea y alarmas. Si la base es débil, dices PASAR.",
+  d:p=>({...base(p),partidos_en_temporada:p.T?p.T[1]:0,casas_referencia:p.casas.length,tipo_linea:p.tipo,alarmas:alarmas(p),dias_desde_ultimo_partido:dias(p)})},
+ {id:"dia",n:"Abogado del diablo",tier:"default",fil:"Tu trabajo es encontrar por qué esta apuesta va a PERDER. Aunque te guste, buscas la falla.",
+  d:p=>ficha(p)},
+ {id:"con",n:"Conservador",tier:"default",fil:"Cuidas la banca. Solo apuestas con ventaja clara y sin alarmas; ante la duda, PASAR.",
+  d:p=>ficha(p)},
+ {id:"agr",n:"Agresivo",tier:"default",fil:"Buscas valor y aceptas riesgo: si el valor esperado es positivo, vale la pena aunque la racha no acompañe.",
+  d:p=>ficha(p)}];
 const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango; con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
 function ficha(p){
-  return JSON.stringify({jugador:p.jugador,equipo:p.equipo,partido:p.partido,hora_chile:hora(p.inicio),apuesta:`${p.lado==="mas"?"Más":"Menos"} de ${p.linea} ${NOM[p.stat]}`,cuota_betano:p.cuota,
-    prob_implicita_betano:+(100/p.cuota).toFixed(1),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
+  return{...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
     betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
-    ultimos10_del_mas_reciente_al_mas_antiguo:p.u10,rivales10:p.r10,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,ultimo_partido:p.ultimo,alarmas:alarmas(p)});
+    ultimos10_del_mas_reciente:p.u10,rivales10:p.r10,rival_hoy:p.rival,valores_contra_rival_hoy:p.vsr,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,dias_desde_ultimo_partido:dias(p),alarmas:alarmas(p)};
 }
-let ctrl=null,resumen="";
+let ctrl=null,resumen="",actual=null,r1={},r2={};
 function caja(id,n,tier){const d=document.createElement("div");d.className="bot"+(id==="juez"?" juez":"");d.innerHTML=`<h4><span>${esc(n)}</span><small>${esc(tier)}</small></h4><p>Pensando…</p>`;$("hilo").appendChild(d);return d.querySelector("p")}
 function voto(t){const m=/VOTO:\s*(A FAVOR|EN CONTRA|PASAR)/i.exec(t||"");return m?m[1].toUpperCase():"—"}
+function prob(t){const m=/PROB:\s*(\d{1,3})/i.exec(t||"");return m?+m[1]:null}
+const FIN=`Responde en español de Chile, máximo 80 palabras, usando solo los datos dados (no inventes lesiones ni noticias). Termina con una línea exacta: "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (tu probabilidad de que la apuesta gane).`;
+async function enTandas(lista,n,fn){for(let i=0;i<lista.length;i+=n)await Promise.all(lista.slice(i,i+n).map(fn))}
+function pintarVotos(R){
+  const vs=BOTS.map(b=>({b,v:voto(R[b.id]),pr:prob(R[b.id])})),c={"A FAVOR":0,"EN CONTRA":0,"PASAR":0};vs.forEach(x=>c[x.v]!=null&&c[x.v]++);
+  const ps=vs.map(x=>x.pr).filter(x=>x!=null),med=ps.length?Math.round(ps.reduce((a,b)=>a+b,0)/ps.length):null;
+  $("votos").innerHTML=`<span class="ch ok">A favor ${c["A FAVOR"]}</span><span class="ch bad">En contra ${c["EN CONTRA"]}</span><span class="ch amb">Pasar ${c["PASAR"]}</span>${med!=null?`<span class="ch">Prob. media ${med}%</span>`:""}`+vs.map(x=>`<span class="ch ${x.v==="A FAVOR"?"ok":x.v==="EN CONTRA"?"bad":"amb"}">${esc(x.b.n)}: ${esc(x.v)}${x.pr!=null?" "+x.pr+"%":""}</span>`).join("");
+  return c;
+}
+async function juez(p,sample,signal,ronda2){
+  $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
+  const el=caja("juez","Juez","complex");
+  const debate=BOTS.map(b=>`${b.n}: ${r1[b.id]}${ronda2&&r2[b.id]?`\nRéplica: ${r2[b.id]}`:""}`).join("\n\n");
+  const res=await sample(`Eres el juez de un panel de 10 bots especialistas que analizan una apuesta de props NBA. Cada bot vio solo los datos de su área. Pesa los argumentos, no solo cuenta votos, y no inventes datos.\n${REGLAS}\nDatos completos:\n${JSON.stringify(ficha(p))}\nOpiniones:\n${debate}\nEntrega, en español de Chile y en máximo 160 palabras:\nVeredicto: Valor / Precio justo / No apostar\nVotos: a favor, en contra, pasar\nProbabilidad estimada: rango en %\nVentaja vs cuota Betano: en puntos, usando el extremo bajo\nA favor: 2 datos\nEn contra: 2 datos\nStake: unidades (0 si no va)\nQué revisar antes: (lesiones, minutos, etc.)\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+  el.textContent=res.text;
+  resumen=`${$("dTit").textContent} (${$("dSub").textContent})\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
+  $("copiar").hidden=false;
+}
+function errorBots(e){if(e?.name!=="AbortError")$("hilo").insertAdjacentHTML("beforeend",`<p class="vacio">${esc(e?.code==="rate_limited"?"Límite de uso alcanzado; prueba en unos minutos.":e?.code==="not_granted"?"No se dio permiso para usar los bots.":"Error: "+(e?.message||e))}</p>`)}
 async function debatir(p){
-  $("dlg").classList.add("on");$("hilo").innerHTML="";$("votos").innerHTML="";$("copiar").hidden=true;
+  actual=p;r1={};r2={};
+  $("dlg").classList.add("on");$("hilo").innerHTML="";$("votos").innerHTML="";$("copiar").hidden=true;$("replica").hidden=true;
   $("dTit").textContent=`${p.jugador}: ${p.lado==="mas"?"Más":"Menos"} ${p.linea} ${NOM[p.stat]}`;
   $("dSub").textContent=`${p.partido} · ${hora(p.inicio)} · Betano ${p.cuota}`;
   const sample=await claude.use("sample");
   if(!sample){$("hilo").innerHTML=`<p class="vacio">Los bots no están disponibles en esta vista. Abre la página en claude.ai.</p>`;return}
   ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
-  const datos=ficha(p),r1={},r2={};
-  const fin=`Responde en español de Chile, máximo 90 palabras. Termina con una línea exacta: "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (tu probabilidad de que la apuesta gane).`;
   try{
-    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada bot por separado</p>`);
-    await Promise.all(BOTS.map(async b=>{const el=caja(b.id,b.n,b.tier);
-      const res=await sample(`Eres el bot "${b.n}" de un panel que analiza una apuesta de props NBA. ${b.rol}\n${REGLAS}\nDatos (verificados, no agregues otros):\n${datos}\n${fin}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
-      r1[b.id]=res.text;el.textContent=res.text;}));
-    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 2 · se responden entre ellos</p>`);
-    const todo=BOTS.map(b=>`${b.n}: ${r1[b.id]}`).join("\n\n");
-    await Promise.all(BOTS.map(async b=>{const el=caja(b.id,b.n+" (réplica)",b.tier);
-      const res=await sample(`Eres el bot "${b.n}". ${b.rol}\nDatos:\n${datos}\nLo que dijo cada bot en la ronda 1:\n${todo}\nResponde al argumento más fuerte que contradiga tu postura y di si cambias de opinión. Máximo 70 palabras. ${fin}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
-      r2[b.id]=res.text;el.textContent=res.text;}));
-    $("votos").innerHTML=BOTS.map(b=>{const v=voto(r2[b.id]);return`<span class="ch ${v==="A FAVOR"?"ok":v==="EN CONTRA"?"bad":"amb"}">${esc(b.n)}: ${esc(v)}</span>`}).join("");
-    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto</p>`);
-    const el=caja("juez","Juez","complex");
-    const debate=BOTS.map(b=>`${b.n}\nRonda 1: ${r1[b.id]}\nRonda 2: ${r2[b.id]}`).join("\n\n");
-    const res=await sample(`Eres el juez de un panel de bots que analiza una apuesta de props NBA. Decide con los datos y el debate, sin inventar datos.\n${REGLAS}\nDatos:\n${datos}\nDebate:\n${debate}\nEntrega, en español de Chile y en máximo 150 palabras:\nVeredicto: Valor / Precio justo / No apostar\nProbabilidad estimada: rango en %\nVentaja vs cuota Betano: en puntos, usando el extremo bajo\nA favor: 2 datos\nEn contra: 2 datos\nStake: unidades (0 si no va)\nQué revisar antes: (lesiones, minutos, etc.)\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
-    el.textContent=res.text;
-    resumen=`${$("dTit").textContent} (${$("dSub").textContent})\nVotos: ${BOTS.map(b=>b.n+" "+voto(r2[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
-    $("copiar").hidden=false;
-  }catch(e){if(e?.name!=="AbortError")$("hilo").insertAdjacentHTML("beforeend",`<p class="vacio">${esc(e?.code==="rate_limited"?"Límite de uso alcanzado; prueba en unos minutos.":e?.code==="not_granted"?"No se dio permiso para usar los bots.":"Error: "+(e?.message||e))}</p>`)}
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada especialista por separado, solo con sus datos</p>`);
+    const cajas={};BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n,b.tier));
+    await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
+      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una apuesta de props NBA. ${b.fil}\n${b.id==="con"?REGLAS+"\n":""}Tus datos (solo estos):\n${JSON.stringify(b.d(p))}\n${FIN}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r1[b.id]=res.text;el.textContent=res.text;});
+    pintarVotos(r1);
+    await juez(p,sample,signal,false);
+    $("replica").hidden=false;
+  }catch(e){errorBots(e)}
+}
+async function replica(){
+  const p=actual,sample=await claude.use("sample");if(!p||!sample)return;
+  $("replica").hidden=true;$("copiar").hidden=true;ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
+  try{
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 2 · ahora ven lo que dijeron los demás y se responden</p>`);
+    const todo=BOTS.map(b=>`${b.n}: ${r1[b.id]}`).join("\n\n"),cajas={};
+    BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n+" (réplica)",b.tier));
+    await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
+      const res=await sample(`Eres el bot "${b.n}". ${b.fil}\nTus datos:\n${JSON.stringify(b.d(p))}\nLo que dijo cada especialista:\n${todo}\nResponde al argumento que más contradiga tu postura. Mantén tu filosofía, pero si un dato de otro te convence, cambia tu voto y dilo. Máximo 60 palabras. ${FIN}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r2[b.id]=res.text;el.textContent=res.text;});
+    pintarVotos(r2);
+    await juez(p,sample,signal,true);
+  }catch(e){errorBots(e)}
 }
 
 // ---------- Eventos y carga ----------
@@ -230,6 +271,7 @@ $("grid").addEventListener("click",e=>{const b=e.target.closest("button[data-i]"
 $("cerrar").addEventListener("click",()=>{ctrl?.abort();$("dlg").classList.remove("on")});
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("dlg").classList.remove("on")}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){ctrl?.abort();$("dlg").classList.remove("on")}});
+$("replica").addEventListener("click",replica);
 $("copiar").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(resumen);$("copiar").textContent="Copiado"}catch{$("copiar").textContent="No se pudo copiar"}});
 fetch("datos.json").then(r=>r.json()).then(j=>{
   D=j.props;

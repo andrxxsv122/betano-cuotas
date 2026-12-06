@@ -30,7 +30,7 @@ for p in src["props"]:
         "bj": p.get("betano_justa"), "mb": p.get("margen_betano"),
         "L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "T": frac(st["temporada"]),
         "u10": st["ult10"], "r10": st["rivales10"], "piso": st["piso10"], "prom": st["prom10"],
-        "min": st["min5"], "ultimo": st["ultimo_partido"],
+        "min": st["min5"], "ultimo": st["ultimo_partido"], "rival": st.get("rival_hoy"), "vsr": st.get("vs_rival"),
     })
 salida = {"generado": src["generado"], "betano": src["betano_generado"], "referencia": src["referencia"],
           "props": props}

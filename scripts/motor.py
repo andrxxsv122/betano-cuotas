@@ -73,7 +73,25 @@ for k in juegos:
     juegos[k].sort(key=lambda x: x["fecha"])
 
 
-def resumen_stats(jugador, stat, linea, lado):
+ABBR = {"ATL": "Atlanta Hawks", "BOS": "Boston Celtics", "BKN": "Brooklyn Nets", "CHA": "Charlotte Hornets",
+        "CHI": "Chicago Bulls", "CLE": "Cleveland Cavaliers", "DAL": "Dallas Mavericks", "DEN": "Denver Nuggets",
+        "DET": "Detroit Pistons", "GS": "Golden State Warriors", "HOU": "Houston Rockets", "IND": "Indiana Pacers",
+        "LAC": "Los Angeles Clippers", "LAL": "Los Angeles Lakers", "MEM": "Memphis Grizzlies", "MIA": "Miami Heat",
+        "MIL": "Milwaukee Bucks", "MIN": "Minnesota Timberwolves", "NO": "New Orleans Pelicans", "NY": "New York Knicks",
+        "OKC": "Oklahoma City Thunder", "ORL": "Orlando Magic", "PHI": "Philadelphia 76ers", "PHX": "Phoenix Suns",
+        "POR": "Portland Trail Blazers", "SAC": "Sacramento Kings", "SA": "San Antonio Spurs", "TOR": "Toronto Raptors",
+        "UTAH": "Utah Jazz", "WSH": "Washington Wizards"}
+NOMBRE_A_ABBR = {v.lower(): k for k, v in ABBR.items()}
+
+
+def rival_de(partido, equipo):
+    lados = [x.strip().lower() for x in (partido or "").split(" - ")]
+    abbrs = [NOMBRE_A_ABBR.get(x) for x in lados]
+    otros = [a for a in abbrs if a and a != equipo]
+    return otros[0] if otros else None
+
+
+def resumen_stats(jugador, stat, linea, lado, partido=None):
     filas = juegos.get(norm(jugador))
     if not filas:
         return None
@@ -89,7 +107,10 @@ def resumen_stats(jugador, stat, linea, lado):
 
     ult = vals[::-1]
     mins = [float(x["min"]) for x in filas[-5:] if x["min"]]
+    rival = rival_de(partido, filas[-1]["equipo"])
+    vs = [int(valor(x, stat)) for x in filas if rival and x["rival"] == rival and valor(x, stat) is not None]
     return {
+        "rival_hoy": rival, "vs_rival": vs,
         "L5": tasa(ult[:5]), "L10": tasa(ult[:10]), "L15": tasa(ult[:15]), "temporada": tasa(vals),
         "ultimos3": [int(v) for v in ult[:3]],
         "ult10": [int(v) for v in ult[:10]],
@@ -173,7 +194,7 @@ for (jn, stat, linea, lado), p in props.items():
 filas = []
 for p in props.values():
     pj, casas = precio_justo(p["jugador"], p["stat"], p["linea"], p["lado"])
-    st = resumen_stats(p["jugador"], p["stat"], p["linea"], p["lado"])
+    st = resumen_stats(p["jugador"], p["stat"], p["linea"], p["lado"], p["partido"])
     p["prob_justa"] = round(pj, 3) if pj is not None else None
     p["casas_ref"] = casas
     p["ventaja"] = round(pj * p["cuota"] - 1, 3) if pj is not None else None
