@@ -12,6 +12,10 @@ on:
         description: "Ventana de partidos de Betano: 3, 12 o 24 horas"
         required: false
         default: "12"
+      alternas:
+        description: "1 = bajar también líneas alternativas (gasta el doble de crédito)"
+        required: false
+        default: "1"
 
 permissions:
   contents: write
@@ -42,6 +46,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
+          ALTERNAS: ${{ inputs.alternas || '1' }}
         run: python scripts/referencia_odds_api.py
       - name: 4) Motor
         run: python scripts/motor.py

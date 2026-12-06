@@ -40,6 +40,7 @@ MERCADOS_REF = {
     "player_points": "pts", "player_rebounds": "reb", "player_assists": "ast",
     "player_points_rebounds_assists": "pra", "player_rebounds_assists": "ra",
     "player_points_rebounds": "pr", "player_points_assists": "pa", "player_threes": "triples",
+    "player_points_alternate": "pts", "player_rebounds_alternate": "reb", "player_assists_alternate": "ast",
 }
 NOMBRE_STAT = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "pra": "P+R+A",
                "ra": "Reb+Ast", "pr": "Pts+Reb", "pa": "Pts+Ast", "triples": "Triples"}
@@ -125,22 +126,33 @@ def resumen_stats(jugador, stat, linea, lado, partido=None):
 # ---------- Referencia (precio justo) ----------
 ref = defaultdict(list)  # (jugador, stat, linea) -> [(casa, p_mas_justa)]
 ref_info = {}
+MARGEN_UN_LADO = 0.08  # margen mínimo supuesto cuando la casa solo publica el "más" (escaleras alternativas)
 if os.path.exists(REF):
     rj = json.load(open(REF, encoding="utf-8"))
     ref_info = {"descargado": rj.get("descargado"), "credito": rj.get("credito")}
     for p in rj.get("partidos", []):
         for b in p.get("bookmakers", []):
+            pares = defaultdict(dict)  # (jug, stat, linea) -> {"over": cuota, "under": cuota}
             for m in b.get("markets", []):
                 stat = MERCADOS_REF.get(m["key"])
                 if not stat:
                     continue
-                pares = defaultdict(dict)
                 for o in m["outcomes"]:
-                    pares[(norm(o.get("description")), o.get("point"))][o["name"].lower()] = o["price"]
-                for (jug, pt), lados in pares.items():
-                    if "over" in lados and "under" in lados and pt is not None:
-                        io, iu = 1 / lados["over"], 1 / lados["under"]
-                        ref[(jug, stat, float(pt))].append((b["key"], io / (io + iu)))
+                    if o.get("point") is None:
+                        continue
+                    pares[(norm(o.get("description")), stat, float(o["point"]))][o["name"].lower()] = o["price"]
+            # margen de la casa en sus líneas con los dos lados, por jugador y estadística
+            margen = {}
+            for (jug, stat, pt), lados in pares.items():
+                if "over" in lados and "under" in lados:
+                    margen[(jug, stat)] = max(margen.get((jug, stat), 0), 1 / lados["over"] + 1 / lados["under"] - 1)
+            for (jug, stat, pt), lados in pares.items():
+                if "over" in lados and "under" in lados:
+                    io, iu = 1 / lados["over"], 1 / lados["under"]
+                    ref[(jug, stat, pt)].append((b["key"], io / (io + iu)))
+                elif "over" in lados:  # solo el "más": se descuenta un margen estimado
+                    mg = max(margen.get((jug, stat), 0), MARGEN_UN_LADO)
+                    ref[(jug, stat, pt)].append((b["key"] + "*", min(0.97, (1 / lados["over"]) / (1 + mg))))
 
 
 def precio_justo(jugador, stat, linea, lado):

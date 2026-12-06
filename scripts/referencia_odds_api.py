@@ -6,6 +6,7 @@ La clave va como secreto de GitHub: ODDS_API_KEY (nunca en el código; el repo e
 Variables:
   ODDS_API_KEY  clave (secreto)
   MERCADOS      por defecto player_points,player_rebounds,player_assists
+  ALTERNAS      "1" agrega las líneas alternativas (duplica el gasto por partido)
   REGIONES      por defecto us (FanDuel, DraftKings...). Cada región y cada mercado gasta crédito.
   MAX_PARTIDOS  máximo de partidos a bajar (por defecto 8). Cada partido gasta (mercados x regiones) créditos.
   SOLO_BETANO   "1" (por defecto): baja solo los partidos que están en data/ultimo_nba.json de Betano.
@@ -22,6 +23,9 @@ CHILE = timezone(timedelta(hours=-3))
 BASE = "https://api.the-odds-api.com/v4/sports/basketball_nba"
 KEY = os.environ.get("ODDS_API_KEY", "").strip()
 MERCADOS = os.environ.get("MERCADOS") or "player_points,player_rebounds,player_assists"
+if (os.environ.get("ALTERNAS") or "0") == "1":
+    # líneas alternativas (X+) de FanDuel/DraftKings: más créditos, mejor precio justo en cuotas bajas
+    MERCADOS += ",player_points_alternate,player_rebounds_alternate,player_assists_alternate"
 REGIONES = os.environ.get("REGIONES") or "us"
 MAX = int(os.environ.get("MAX_PARTIDOS") or 8)
 SOLO_BETANO = (os.environ.get("SOLO_BETANO") or "1") == "1"
