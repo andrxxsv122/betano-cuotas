@@ -41,6 +41,7 @@ header h1 b{color:var(--ok)}
     <button data-tab="valor" aria-pressed="true">Valor</button>
     <button data-tab="props" aria-pressed="false">Props</button>
     <button data-tab="tend" aria-pressed="false">Tendencias</button>
+    <button data-tab="comb" aria-pressed="false">Combinadas</button>
   </div>
   <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
   <select id="fStat" aria-label="Estadística"><option value="">Todas</option></select>
@@ -82,6 +83,13 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
 .deb:hover{border-color:var(--ok)}
 .vacio{padding:40px 0;color:var(--mut)}
 #mas{margin:16px auto 0;display:block}
+.obj{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.obj button{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer;font-weight:600}
+.obj button[aria-pressed=true]{border-color:var(--ok);color:var(--ok)}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.leg b{font-weight:600}.leg .sub{grid-column:1/-1}
+.tot{display:flex;flex-wrap:wrap;gap:6px}
+.tot .num{font-size:28px;line-height:1;color:var(--ok)}
 </style>
 <main>
   <p class="nota" id="nota"></p>
@@ -166,8 +174,52 @@ function tarjeta(p,i){
   <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}</div>
   <div class="pie"><span class="tag ${k}">${t}</span><button class="deb" data-i="${i}">Debatir con bots</button></div></article>`;
 }
+
+// ---------- Combinadas ----------
+let objetivo=2;
+const OBJ=[2,3,5];
+function candidatas(){
+  const fs=$("fStat").value,fl=$("fLado").value,fe=$("fEmp").checked,ahora=Date.now();
+  const xs=D.filter(p=>p.pj!=null&&p.casas.length>=3&&p.puntos>=-1&&!alarmas(p).length&&p.cuota>=1.2&&p.cuota<=2.8&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fe||new Date(p.inicio)>ahora));
+  const porP={};xs.forEach(p=>(porP[p.partido]=porP[p.partido]||[]).push(p));
+  Object.keys(porP).forEach(k=>{porP[k].sort((a,b)=>b.puntos-a.puntos||b.pj-a.pj);porP[k]=porP[k].slice(0,8)});
+  return porP;
+}
+function armar(T){
+  const porP=candidatas(),juegos=Object.keys(porP),res=[];
+  const rec=(i,legs)=>{
+    if(legs.length>=2){const c=legs.reduce((a,l)=>a*l.cuota,1);
+      if(c>=T*0.85&&c<=T*1.3){const pr=legs.reduce((a,l)=>a*l.pj,1);res.push({legs:legs.slice(),c,pr,ev:pr*c-1})}}
+    if(legs.length===4||i>=juegos.length)return;
+    for(let j=i;j<juegos.length;j++)for(const l of porP[juegos[j]]){legs.push(l);rec(j+1,legs);legs.pop()}
+  };
+  rec(0,[]);
+  const elegir=(orden,usadas)=>res.slice().sort(orden).find(x=>!usadas.some(u=>u.legs.map(k).join()===x.legs.map(k).join())&&x.legs.filter(l=>usadas.some(u=>u.legs.includes(l))).length<x.legs.length);
+  const k=l=>l.jugador+l.stat+l.linea+l.lado;
+  const out=[],et=[["Más probable",(a,b)=>b.pr-a.pr],["Mejor valor",(a,b)=>b.ev-a.ev],["Equilibrada",(a,b)=>(b.pr*(1+b.ev))-(a.pr*(1+a.ev))],["Alternativa",(a,b)=>b.pr-a.pr]];
+  for(const [n,o] of et){const x=elegir(o,out);if(x)out.push({...x,n})}
+  return {out,juegos:juegos.length,cands:juegos.reduce((a,j)=>a+porP[j].length,0)};
+}
+let combos=[];
+function pintarComb(){
+  const r=armar(objetivo);combos=r.out;
+  $("cuenta").textContent=`${r.cands} patas aptas en ${r.juegos} partidos`;
+  $("nota").textContent="Solo patas con 3+ casas de referencia, ventaja de −1 punto o más, sin alarmas y una por partido. La probabilidad del boleto asume que los partidos no dependen entre sí. Betano puede ajustar la cuota total.";
+  const obj=`<div class="obj">${OBJ.map(t=>`<button data-obj="${t}" aria-pressed="${t===objetivo}">Cuota x${t}</button>`).join("")}</div>`;
+  if(!combos.length){$("grid").innerHTML=obj+`<p class="vacio">No alcanzan las patas aptas para una cuota x${objetivo} con una pata por partido. Mejor no forzarla.</p>`;$("mas").hidden=true;return}
+  $("grid").innerHTML=obj+combos.map((x,i)=>{
+    const imp=100/x.c;
+    return`<article class="c"><div class="top"><div><h3>${esc(x.n)}</h3><div class="sub">${x.legs.length} patas · partidos distintos</div></div>
+    <div class="pick"><span class="num">x${x.c.toFixed(2)}</span><small>cuota Betano total</small></div></div>
+    <div class="tot"><span class="ch ${x.ev>0?"ok":"bad"}">Prob. justa ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${x.ev>0?"ok":"bad"}">EV ${(x.ev*100).toFixed(1)}%</span></div>
+    <div>${x.legs.map(l=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · justa ${(l.pj*100).toFixed(1)}% · ${l.puntos>0?"+":""}${l.puntos} pts · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}</span></div>`).join("")}</div>
+    <div class="pie"><span class="tag ${x.ev>0?"leve":"no"}">${x.ev>0?"EV positivo":"EV negativo"}</span><button class="deb" data-c="${i}">Debatir combinada</button></div></article>`}).join("");
+  $("mas").hidden=true;
+}
+
 let vista=[];
 function pintar(){
+  if(tab==="comb"){pintarComb();return}
   vista=filtrar();
   $("cuenta").textContent=vista.length+" de "+D.length;
   $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\" exige 6+ puntos, 3+ casas y ninguna alarma.":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
@@ -247,6 +299,31 @@ async function debatir(p){
     $("replica").hidden=false;
   }catch(e){errorBots(e)}
 }
+async function debatirComb(x){
+  actual={combo:x};r1={};r2={};
+  $("dlg").classList.add("on");$("hilo").innerHTML="";$("votos").innerHTML="";$("copiar").hidden=true;$("replica").hidden=true;
+  $("dTit").textContent=`Combinada ${x.n}: x${x.c.toFixed(2)}`;
+  $("dSub").textContent=x.legs.map(l=>`${l.jugador} ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]} (${l.cuota})`).join(" + ");
+  const sample=await claude.use("sample");
+  if(!sample){$("hilo").innerHTML=`<p class="vacio">Los bots no están disponibles en esta vista. Abre la página en claude.ai.</p>`;return}
+  ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
+  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:+(x.pr*100).toFixed(1),ev_total_pct:+(x.ev*100).toFixed(1)};
+  const finC=`Responde en español de Chile, máximo 90 palabras, solo con los datos dados. Evalúa el BOLETO COMPLETO y di cuál pata es la más débil. Termina con "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (tu probabilidad de que el boleto completo gane).`;
+  try{
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada especialista por separado, solo con sus datos</p>`);
+    const cajas={};BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n,b.tier));
+    await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
+      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una COMBINADA de props NBA en Betano. ${b.fil}\n${b.id==="con"?REGLAS+" Combinadas: 3 a 4 patas de partidos distintos; con alarma, fuera de combinadas.\n":""}Boleto:\n${JSON.stringify(cab)}\nTus datos por pata (solo estos):\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\n${finC}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r1[b.id]=res.text;el.textContent=res.text;});
+    pintarVotos(r1);
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
+    const el=caja("juez","Juez","complex");
+    const res=await sample(`Eres el juez de un panel de 10 bots que analiza una COMBINADA de props NBA en Betano. Pesa argumentos, no solo votos, sin inventar datos.\n${REGLAS} Combinadas: 3 a 4 patas de partidos distintos; con cualquier alarma la pata sale; el margen se multiplica en cada pata.\nBoleto:\n${JSON.stringify(cab)}\nPatas:\n${JSON.stringify(x.legs.map(ficha))}\nOpiniones:\n${BOTS.map(b=>b.n+": "+r1[b.id]).join("\n\n")}\nEntrega en español de Chile, máximo 170 palabras:\nVeredicto: Jugar / Jugar cambiando una pata / No jugar\nVotos: a favor, en contra, pasar\nProbabilidad del boleto: rango en %\nPata más débil y por qué\nCambio sugerido (solo si hay otra pata apta en los datos; si no, dilo)\nStake: unidades (0 si no va; combinadas con tope de 0,5 u)\nQué revisar antes\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+    el.textContent=res.text;
+    resumen=`${$("dTit").textContent}\n${$("dSub").textContent}\nVotos: ${BOTS.map(b=>b.n+" "+voto(r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
+    $("copiar").hidden=false;
+  }catch(e){errorBots(e)}
+}
 async function replica(){
   const p=actual,sample=await claude.use("sample");if(!p||!sample)return;
   $("replica").hidden=true;$("copiar").hidden=true;ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
@@ -267,7 +344,10 @@ document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",
 ["fPartido","fStat","fLado","fEmp"].forEach(id=>$(id).addEventListener("change",()=>{lim=60;pintar()}));
 $("fBus").addEventListener("input",()=>{lim=60;pintar()});
 $("mas").addEventListener("click",()=>{lim+=60;pintar()});
-$("grid").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(b)debatir(vista[+b.dataset.i])});
+$("grid").addEventListener("click",e=>{
+  const o=e.target.closest("button[data-obj]");if(o){objetivo=+o.dataset.obj;pintar();return}
+  const c=e.target.closest("button[data-c]");if(c){debatirComb(combos[+c.dataset.c]);return}
+  const b=e.target.closest("button[data-i]");if(b)debatir(vista[+b.dataset.i])});
 $("cerrar").addEventListener("click",()=>{ctrl?.abort();$("dlg").classList.remove("on")});
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("dlg").classList.remove("on")}});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){ctrl?.abort();$("dlg").classList.remove("on")}});
