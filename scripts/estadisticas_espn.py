@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "data", "estadisticas")
 CSV = os.path.join(DIR, "jugadores_partidos.csv")
 HECHOS = os.path.join(DIR, "partidos_guardados.json")
-INICIO = date.fromisoformat(os.environ.get("INICIO") or "2026-10-15")
+INICIO = date.fromisoformat(os.environ.get("INICIO") or "2026-10-01")
 CHILE = timezone(timedelta(hours=-3))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
 SB = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
@@ -83,6 +83,8 @@ with open(CSV, "a", newline="", encoding="utf-8") as f:
         sb = get(f"{SB}/scoreboard?dates={d.strftime('%Y%m%d')}")
         for ev in (sb or {}).get("events", []):
             if ev["id"] in hechos or not ev["status"]["type"].get("completed"):
+                continue
+            if ev.get("season", {}).get("type") not in (2, 3):  # solo temporada regular y playoffs
                 continue
             summ = get(f"{SB}/summary?event={ev['id']}")
             if not summ or not summ.get("boxscore", {}).get("players"):
