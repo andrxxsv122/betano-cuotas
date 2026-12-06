@@ -1,0 +1,30 @@
+name: Prueba estadísticas
+
+on:
+  push:
+    branches: [prop-lab]
+    paths: ["scripts/probar_estadisticas.py", ".github/workflows/prueba_estadisticas.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/probar_estadisticas.py
+      - name: Guardar resultado
+        if: always()
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/prueba_estadisticas
+          git diff --cached --quiet || git commit -m "Prueba estadisticas $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
