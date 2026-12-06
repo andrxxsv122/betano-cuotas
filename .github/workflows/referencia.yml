@@ -3,15 +3,12 @@ name: Cuotas de referencia (The Odds API)
 # Baja props de NBA de FanDuel/DraftKings/Pinnacle para calcular el precio justo.
 # Necesita el secreto ODDS_API_KEY. Cada partido gasta (mercados x regiones) créditos.
 on:
-  push:
-    branches: [prop-lab]
-    paths: ["scripts/referencia_odds_api.py", ".github/workflows/referencia.yml"]
   workflow_dispatch:
     inputs:
       max_partidos:
         description: "Cuántos partidos bajar (cada uno gasta crédito)"
         required: false
-        default: "1"
+        default: "8"
       regiones:
         description: "us, eu o us,eu"
         required: false
@@ -36,7 +33,7 @@ jobs:
       - name: Descargar referencia
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
-          MAX_PARTIDOS: ${{ inputs.max_partidos || '1' }}
+          MAX_PARTIDOS: ${{ inputs.max_partidos || '8' }}
           REGIONES: ${{ inputs.regiones || 'us' }}
         run: python scripts/referencia_odds_api.py
       - name: Guardar en el repositorio

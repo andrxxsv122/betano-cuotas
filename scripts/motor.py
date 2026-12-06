@@ -1,0 +1,216 @@
+"""Motor Prop Lab: cruza props de Betano con estadísticas (ESPN) y precio justo (The Odds API).
+
+Entradas:
+  data/ultimo_nba.json                     props de Betano (modo completo)
+  data/referencia/ultimo_nba_props.json    FanDuel, DraftKings... (The Odds API)
+  data/estadisticas/jugadores_partidos.csv una fila por jugador y partido (ESPN)
+Salida:
+  data/motor/ultimo.json y ultimo.md (y copia con hora en data/motor/AAAA-MM-DD/)
+
+Para cada prop (jugador, estadística, línea, lado):
+  - aciertos en los últimos 5, 10 y 15 partidos jugados y en la temporada
+  - piso (mínimo de los últimos 10) y minutos promedio de los últimos 5
+  - probabilidad justa: promedio de las casas de referencia sin margen en la MISMA línea
+  - ventaja = probabilidad justa x cuota Betano - 1
+"""
+import csv
+import json
+import os
+import re
+import unicodedata
+from collections import defaultdict
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CHILE = timezone(timedelta(hours=-3))
+BETANO = os.path.join(ROOT, "data", "ultimo_nba.json")
+REF = os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json")
+STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
+OUT = os.path.join(ROOT, "data", "motor")
+
+# Mercado de Betano -> estadística
+MERCADOS_BETANO = {
+    "total points": "pts", "total rebounds": "reb", "total assists": "ast",
+    "total points, rebounds and assists": "pra", "total rebounds and assists": "ra",
+    "total points and rebounds": "pr", "total points and assists": "pa",
+    "total three point shots scored": "triples",
+}
+# Mercado de The Odds API -> estadística
+MERCADOS_REF = {
+    "player_points": "pts", "player_rebounds": "reb", "player_assists": "ast",
+    "player_points_rebounds_assists": "pra", "player_rebounds_assists": "ra",
+    "player_points_rebounds": "pr", "player_points_assists": "pa", "player_threes": "triples",
+}
+NOMBRE_STAT = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "pra": "P+R+A",
+               "ra": "Reb+Ast", "pr": "Pts+Reb", "pa": "Pts+Ast", "triples": "Triples"}
+
+
+def norm(nombre):
+    s = unicodedata.normalize("NFKD", nombre or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[.'`-]", " ", s)
+    s = re.sub(r"\b(jr|sr|ii|iii|iv|v)\b", " ", s)
+    return " ".join(s.split())
+
+
+def valor(fila, stat):
+    g = lambda k: float(fila[k]) if fila.get(k) not in (None, "") else None  # noqa: E731
+    p, r, a = g("pts"), g("reb"), g("ast")
+    if stat in ("pts", "reb", "ast", "triples", "pra"):
+        return g(stat)
+    if None in (p, r, a):
+        return None
+    return {"ra": r + a, "pr": p + r, "pa": p + a}[stat]
+
+
+# ---------- Estadísticas ----------
+juegos = defaultdict(list)  # jugador normalizado -> filas ordenadas por fecha
+with open(STATS, encoding="utf-8") as f:
+    for fila in csv.DictReader(f):
+        if fila["no_jugo"] == "1":
+            continue
+        juegos[norm(fila["jugador"])].append(fila)
+for k in juegos:
+    juegos[k].sort(key=lambda x: x["fecha"])
+
+
+def resumen_stats(jugador, stat, linea, lado):
+    filas = juegos.get(norm(jugador))
+    if not filas:
+        return None
+    vals = [v for v in (valor(x, stat) for x in filas) if v is not None]
+    if not vals:
+        return None
+
+    def tasa(xs):
+        if not xs:
+            return None
+        ok = sum(1 for v in xs if (v > linea if lado == "mas" else v < linea))
+        return f"{ok}/{len(xs)}"
+
+    ult = vals[::-1]
+    mins = [float(x["min"]) for x in filas[-5:] if x["min"]]
+    return {
+        "L5": tasa(ult[:5]), "L10": tasa(ult[:10]), "L15": tasa(ult[:15]), "temporada": tasa(vals),
+        "ultimos3": [int(v) for v in ult[:3]],
+        "piso10": int(min(ult[:10])), "prom10": round(sum(ult[:10]) / len(ult[:10]), 1),
+        "min5": round(sum(mins) / len(mins), 1) if mins else None,
+        "equipo": filas[-1]["equipo"], "ultimo_partido": filas[-1]["fecha"],
+        "partidos": len(vals),
+    }
+
+
+# ---------- Referencia (precio justo) ----------
+ref = defaultdict(list)  # (jugador, stat, linea) -> [(casa, p_mas_justa)]
+ref_info = {}
+if os.path.exists(REF):
+    rj = json.load(open(REF, encoding="utf-8"))
+    ref_info = {"descargado": rj.get("descargado"), "credito": rj.get("credito")}
+    for p in rj.get("partidos", []):
+        for b in p.get("bookmakers", []):
+            for m in b.get("markets", []):
+                stat = MERCADOS_REF.get(m["key"])
+                if not stat:
+                    continue
+                pares = defaultdict(dict)
+                for o in m["outcomes"]:
+                    pares[(norm(o.get("description")), o.get("point"))][o["name"].lower()] = o["price"]
+                for (jug, pt), lados in pares.items():
+                    if "over" in lados and "under" in lados and pt is not None:
+                        io, iu = 1 / lados["over"], 1 / lados["under"]
+                        ref[(jug, stat, float(pt))].append((b["key"], io / (io + iu)))
+
+
+def precio_justo(jugador, stat, linea, lado):
+    xs = ref.get((norm(jugador), stat, float(linea)))
+    if not xs:
+        return None, []
+    p_mas = sum(p for _, p in xs) / len(xs)
+    return (p_mas if lado == "mas" else 1 - p_mas), [c for c, _ in xs]
+
+
+# ---------- Props de Betano ----------
+bj = json.load(open(BETANO, encoding="utf-8"))
+props = {}
+for ev in bj.get("partidos", []):
+    partido = ev.get("name")
+    inicio = ev.get("startTime")
+    for m in ev.get("markets") or []:
+        nombre = (m.get("name") or "").lower()
+        if any(x in nombre for x in ("quarter", "half", "h2h", "top ", "first", "attempted")):
+            continue
+        base = re.sub(r"\s*\[.*\]$", "", nombre).strip()
+        stat = MERCADOS_BETANO.get(base)
+        if not stat:
+            continue
+        for s in m.get("selections") or []:
+            jug = s.get("player")
+            if not jug or not s.get("price"):
+                continue
+            col = (s.get("column") or "").lower()
+            if col in ("over", "under"):
+                linea, lado, tipo = float(s.get("handicap") or s.get("line")), ("mas" if col == "over" else "menos"), "mas/menos"
+            else:
+                mt = re.match(r"^(\d+)\+$", str(s.get("line") or s.get("name") or ""))
+                if not mt:
+                    continue
+                linea, lado, tipo = int(mt.group(1)) - 0.5, "mas", "escalera"
+            clave = (norm(jug), stat, linea, lado)
+            # si la misma línea aparece en escalera y en más/menos, nos quedamos con la mejor cuota
+            if clave not in props or s["price"] > props[clave]["cuota"]:
+                props[clave] = {"partido": partido, "inicio": inicio, "jugador": jug, "stat": stat,
+                                "linea": linea, "lado": lado, "tipo": tipo, "cuota": s["price"]}
+
+# Precio de Betano sin margen (solo líneas con los dos lados), como dato de apoyo
+for (jn, stat, linea, lado), p in props.items():
+    otro = props.get((jn, stat, linea, "menos" if lado == "mas" else "mas"))
+    if otro and p["tipo"] == "mas/menos" and otro["tipo"] == "mas/menos":
+        a, b = 1 / p["cuota"], 1 / otro["cuota"]
+        p["betano_justa"] = round(a / (a + b), 3)
+        p["margen_betano"] = round(a + b - 1, 3)
+
+filas = []
+for p in props.values():
+    pj, casas = precio_justo(p["jugador"], p["stat"], p["linea"], p["lado"])
+    st = resumen_stats(p["jugador"], p["stat"], p["linea"], p["lado"])
+    p["prob_justa"] = round(pj, 3) if pj is not None else None
+    p["casas_ref"] = casas
+    p["ventaja"] = round(pj * p["cuota"] - 1, 3) if pj is not None else None
+    p["stats"] = st
+    filas.append(p)
+
+filas.sort(key=lambda x: (x["ventaja"] is None, -(x["ventaja"] or 0)))
+ahora = datetime.now(CHILE)
+salida = {"generado": ahora.isoformat(), "betano_generado": bj.get("generado"),
+          "referencia": ref_info, "props": filas,
+          "resumen": {"props": len(filas), "con_referencia": sum(1 for x in filas if x["ventaja"] is not None),
+                      "con_stats": sum(1 for x in filas if x["stats"])}}
+
+
+def fmt(x):
+    st = x["stats"] or {}
+    lado = "Más" if x["lado"] == "mas" else "Menos"
+    ref_txt = (f"{x['prob_justa']*100:.0f}% · ventaja {x['ventaja']*100:+.1f}% ({len(x['casas_ref'])} casas)"
+               if x["ventaja"] is not None else "sin referencia")
+    return (f"| {x['jugador']} | {NOMBRE_STAT[x['stat']]} {lado} {x['linea']} | {x['cuota']} | {ref_txt} | "
+            f"{st.get('L5','-')} · {st.get('L10','-')} · {st.get('L15','-')} · {st.get('temporada','-')} | "
+            f"{st.get('ultimos3','-')} | {st.get('piso10','-')} | {st.get('min5','-')} |")
+
+
+cab = ("| Jugador | Prop | Cuota | Prob. justa · ventaja | L5 · L10 · L15 · temp. | Últ. 3 | Piso 10 | Min L5 |\n"
+       "|---|---|---|---|---|---|---|---|")
+con = [x for x in filas if x["ventaja"] is not None]
+md = [f"# Motor Prop Lab — {ahora.strftime('%d/%m/%Y %H:%M')} (Chile)",
+      f"Betano: {bj.get('generado')} · Referencia: {ref_info.get('descargado')} · "
+      f"Props: {salida['resumen']['props']} · con referencia: {len(con)}", "",
+      "## Ventaja positiva (precio justo de FanDuel/DraftKings/otras, misma línea)", cab]
+md += [fmt(x) for x in con if x["ventaja"] > 0]
+md += ["", "## Peores precios (ventaja más negativa)", cab]
+md += [fmt(x) for x in sorted(con, key=lambda x: x["ventaja"])[:10]]
+
+os.makedirs(os.path.join(OUT, ahora.strftime("%Y-%m-%d")), exist_ok=True)
+for base in (os.path.join(OUT, "ultimo"), os.path.join(OUT, ahora.strftime("%Y-%m-%d"), ahora.strftime("%H%M"))):
+    with open(base + ".json", "w", encoding="utf-8") as f:
+        json.dump(salida, f, ensure_ascii=False, indent=1)
+    with open(base + ".md", "w", encoding="utf-8") as f:
+        f.write("\n".join(md) + "\n")
+print(json.dumps(salida["resumen"], ensure_ascii=False))

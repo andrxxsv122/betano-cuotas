@@ -1,0 +1,56 @@
+name: Prop Lab NBA
+
+# Flujo completo, en orden:
+# 1) props de Betano  2) estadísticas ESPN  3) referencia (solo partidos de Betano)  4) motor
+on:
+  push:
+    branches: [prop-lab]
+    paths: ["scripts/motor.py", ".github/workflows/prop_lab.yml"]
+  workflow_dispatch:
+    inputs:
+      horas:
+        description: "Ventana de partidos de Betano: 3, 12 o 24 horas"
+        required: false
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  prop-lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 1) Props de Betano
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          DEPORTE: nba
+          MODO: completo
+          HORAS: ${{ inputs.horas || '12' }}
+        run: python scripts/fetch_odds.py
+      - name: 2) Estadisticas ESPN
+        run: python scripts/estadisticas_espn.py
+      - name: 3) Referencia (The Odds API)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          SOLO_BETANO: "1"
+        run: python scripts/referencia_odds_api.py
+      - name: 4) Motor
+        run: python scripts/motor.py
+      - name: Guardar en el repositorio
+        if: always()
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Prop Lab NBA $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push

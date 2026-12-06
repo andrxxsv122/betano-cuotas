@@ -7,7 +7,8 @@ Variables:
   ODDS_API_KEY  clave (secreto)
   MERCADOS      por defecto player_points,player_rebounds,player_assists
   REGIONES      por defecto us (FanDuel, DraftKings...). Cada región y cada mercado gasta crédito.
-  MAX_PARTIDOS  por defecto 1 (prueba). Cada partido gasta (mercados x regiones) créditos.
+  MAX_PARTIDOS  máximo de partidos a bajar (por defecto 8). Cada partido gasta (mercados x regiones) créditos.
+  SOLO_BETANO   "1" (por defecto): baja solo los partidos que están en data/ultimo_nba.json de Betano.
 """
 import json
 import os
@@ -22,7 +23,8 @@ BASE = "https://api.the-odds-api.com/v4/sports/basketball_nba"
 KEY = os.environ.get("ODDS_API_KEY", "").strip()
 MERCADOS = os.environ.get("MERCADOS") or "player_points,player_rebounds,player_assists"
 REGIONES = os.environ.get("REGIONES") or "us"
-MAX = int(os.environ.get("MAX_PARTIDOS") or 1)
+MAX = int(os.environ.get("MAX_PARTIDOS") or 8)
+SOLO_BETANO = (os.environ.get("SOLO_BETANO") or "1") == "1"
 
 if not KEY:
     print("Falta el secreto ODDS_API_KEY en GitHub.", file=sys.stderr)
@@ -46,6 +48,12 @@ def get(url):
 eventos = get(f"{BASE}/events?apiKey={KEY}")  # no gasta crédito
 ahora = datetime.now(timezone.utc)
 proximos = [e for e in eventos if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) > ahora]
+if SOLO_BETANO:
+    with open(os.path.join(ROOT, "data", "ultimo_nba.json"), encoding="utf-8") as f:
+        equipos_betano = {t.lower() for ev in json.load(f).get("partidos", [])
+                          for t in (ev.get("homeTeam"), ev.get("awayTeam")) if t}
+    proximos = [e for e in proximos if e["home_team"].lower() in equipos_betano
+                or e["away_team"].lower() in equipos_betano]
 salida = {"descargado": datetime.now(CHILE).isoformat(), "mercados": MERCADOS,
           "regiones": REGIONES, "partidos": []}
 for ev in proximos[:MAX]:
