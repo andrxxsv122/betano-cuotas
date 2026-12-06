@@ -1,0 +1,104 @@
+{
+  "inicio": "2026-12-06T19:34:22.115116-03:00",
+  "intentos": [
+    {
+      "via": "directo",
+      "url": "https://www.coolbet.com/cl/deportes/baloncesto/estados-unidos/nba",
+      "estado": 200,
+      "url_final": "https://www.juegacoolbet.com/cl/",
+      "bytes": 48778,
+      "tipo": "text/html"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/iritten-To-broad-haue-the-point-Loue-thour-relse",
+      "estado": 403,
+      "cuerpo": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"><script type=\"text/javascript\" src=\"/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3\"></script><script src=\"/de-Macd-thats-And-his-against-that-me-Euen-boot-\" async></script></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/static/js/lib-polyfill.d700a22f.js",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/static/js/lib-polyfill.d700a22f.js",
+      "bytes": 146420,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/static/js/lib-react.e5662d14.js",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/static/js/lib-react.e5662d14.js",
+      "bytes": 139884,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/static/js/lib-router.607405be.js",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/static/js/lib-router.607405be.js",
+      "bytes": 21186,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/static/js/7619.0438c293.js",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/static/js/7619.0438c293.js",
+      "bytes": 763300,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/static/js/index.ddfa9940.js",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/static/js/index.ddfa9940.js",
+      "bytes": 740940,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo_js",
+      "url": "https://www.coolbet.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1399732606",
+      "estado": 200,
+      "url_final": "https://www.coolbet.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1399732606",
+      "bytes": 85961,
+      "tipo": "application/javascript"
+    },
+    {
+      "via": "directo",
+      "url": "https://www.coolbet.com/s/sbgate/sports/fo-menu/?country=CL&language=es&layout=EUROPEAN",
+      "estado": 403,
+      "cuerpo": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"><script type=\"text/javascript\" src=\"/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3\"></script><script src=\"/de-Macd-thats-And-his-against-that-me-Euen-boot-\" async></script></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe"
+    },
+    {
+      "via": "directo",
+      "url": "https://www.coolbet.com/s/sbgate/sports/fo-category/?categoryId=0&language=es&country=CL",
+      "estado": 403,
+      "cuerpo": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"><script type=\"text/javascript\" src=\"/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3\"></script><script src=\"/de-Macd-thats-And-his-against-that-me-Euen-boot-\" async></script></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe"
+    },
+    {
+      "via": "directo",
+      "url": "https://www.coolbet.com/s/sb-odds/odds/current/fo-matches/?country=CL&language=es",
+      "estado": 403,
+      "cuerpo": "<html style=\"height:100%\"><head><META NAME=\"ROBOTS\" CONTENT=\"NOINDEX, NOFOLLOW\"><meta name=\"format-detection\" content=\"telephone=no\"><meta name=\"viewport\" content=\"initial-scale=1.0\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge,chrome=1\"><script type=\"text/javascript\" src=\"/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3\"></script><script src=\"/de-Macd-thats-And-his-against-that-me-Euen-boot-\" async></script></head><body style=\"margin:0px;height:100%\"><iframe id=\"main-iframe"
+    }
+  ],
+  "directo_ok": true,
+  "rutas_directo": [
+    "/s/casino-gate",
+    "/s/features/v1/flags/FRONT_OFFICE",
+    "/s/ip/details",
+    "/s/pusher/socket",
+    "https://cachedownload-coolbet.onegameslink.com/download/poker/mac/26",
+    "https://cachedownload-coolbet.onegameslink.com/installer/poker/SetupPoker",
+    "https://cachedownload-coolbetee.onegameslink.com/installer/poker/SetupPoker",
+    "https://cachedownload-coolbetse.onegameslink.com/installer/poker/SetupPoker",
+    "https://coolbet.staycool.ee/retail/terminals/new",
+    "https://games-coolbet.onegameslink.com/poker/mobile/26",
+    "https://games-coolbetee.onegameslink.com/poker/mobile/26",
+    "https://games-coolbetse.onegameslink.com/poker/mobile/26",
+    "https://www.coolbet.com/et/apps",
+    "https://www.coolbet.com/et/sissemakse",
+    "https://www.juegacoolbet.com/cl/app-casino-y-apuestas"
+  ],
+  "fin": "2026-12-06T19:34:23.991147-03:00"
+}

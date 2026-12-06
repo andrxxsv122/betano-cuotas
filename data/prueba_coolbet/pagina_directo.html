@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en-GB" translate="no">
+    <head><script src="/iritten-To-broad-haue-the-point-Loue-thour-relse" async></script>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, shrink-to-fit=no, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+        />
+        
+        <script>
+            let isIndexBusterScheduled = false;
+
+            window.addEventListener('error', function(e) {
+                if (e.target.tagName === 'SCRIPT' && e.target.src.includes(window.location.hostname) && e.target.src.includes('static/js')) {
+                    console.error('JS script failed to load:', e.target.src);
+
+                    if (!isIndexBusterScheduled) {
+                        isIndexBusterScheduled = true;
+                        
+                        setTimeout(() => {
+                            const url = new URL(window.location.href);
+                            url.searchParams.set('indexbuster', String(Date.now()));
+                            window.location.href = url.toString();
+                        }, 1000);
+                    }
+                }
+            }, true);
+
+            function loadSvg(theme) {
+                const ajax = new XMLHttpRequest();
+                ajax.open("GET", `/assets/svg/${theme}/symbol/icons.svg?b=48129-03-December`, true);
+                ajax.send();
+                ajax.onload = function() {
+                    if(ajax.responseText.startsWith("<svg")) {
+                        const div = document.createElement("div");
+                        div.innerHTML = ajax.responseText;
+                        document.body.insertBefore(div, document.body.childNodes[0]);
+                    }
+                }
+            }
+
+            window.__ENVIRONMENT__ = {
+  "QUALIFIED_NAME": "coolbet",
+  "CASINO_GAMES_PICS": "/c/imgix/",
+  "CLIENT_NAME": "coolbet",
+  "THEME": "coolbet",
+  "CMS_IMAGES": "https://coolbet-cms.imgix.net/",
+  "IMAGES_HOST": "/c/assets/",
+  "IMAGE_BASE_URL": "/c/assets/coolbet/",
+  "DOMAIN_NAMES_BY_LICENCE": {
+    "CANADA_ONTARIO": "coolbet.ca",
+    "ESTONIA": "coolbet.com",
+    "MALTA": "coolbet.com",
+    "SWEDEN": "coolbet.com"
+  },
+  "FACEBOOK_APP_ID": "1550945171886241",
+  "FACEBOOK_CLIENT_ID": "1550945171886241",
+  "GOOGLE_MAPS_KEY": "AIzaSyDEL86SkX6ghIpA-oHlSIGK078VL9VRUl4",
+  "AVAILABLE_MARKETS": [
+    "CA",
+    "CL",
+    "EE",
+    "FI",
+    "IS",
+    "NO",
+    "SE"
+  ],
+  "AVAILABLE_LICENSES": [
+    "MT",
+    "EE",
+    "SE"
+  ],
+  "FEATURE_ENABLED_PAYOUT_ROUND_UP": "false",
+  "GEOCOMPLY": {
+    "DESKTOP_INSTALLER_BASE_URL": "https://ums.geocomply.com/installer/url",
+    "DESKTOP_INSTALLER_KEY": "g0R3DgpwIM",
+    "ENVIRONMENT": "production",
+    "MOBILE_LIBRARY_URL": "https://cdn.geocomply.com/oobee/v2.18/oobee.js",
+    "MOBILE_OOBEE_SERVICE_URL": "https://ca1-es.geocomply.com/oobee.php",
+    "MOBILE_OOBEE_URL": "https://ca1-oobee.geocomply.com"
+  },
+  "POKER_PLAYTECH": {
+    "ANDROID_APP": {
+      "ESTONIA": "https://games-coolbetee.onegameslink.com/poker/mobile/26.7.01027/android/CoolbetEe_new-MIT_COOLBET_EE_QTM-rls-26_7_01027_com.pokerapp.coolbet.ee.apk",
+      "MALTA": "https://games-coolbet.onegameslink.com/poker/mobile/26.7.01027_1/android/Coolbet_new-MIT_COOLBET_QTM-rls-26_7_01027_com.pokerapp.coolbet.apk",
+      "SWEDEN": "https://games-coolbetse.onegameslink.com/poker/mobile/26.7.01027_1/android/CoolbetSe_new-MIT_COOLBET_SE_QTM-rls-26_7_01027_com.pokerapp.coolbet.se.apk"
+    },
+    "INTEGRATION_LIB": {
+      "ESTONIA": "https://login-mt.onegameslink.com/jswrapper/coolbet.ee/integration.min.js",
+      "MALTA": "https://login-mt.onegameslink.com/jswrapper/coolbet/integration.min.js",
+      "SWEDEN": "https://login-mt.onegameslink.com/jswrapper/coolbet.se/integration.min.js"
+    },
+    "WINDOWS_DOWNLOAD_CLIENT": {
+      "ESTONIA": "https://cachedownload-coolbetee.onegameslink.com/installer/poker/SetupPoker.exe",
+      "MALTA": "https://cachedownload-coolbet.onegameslink.com/installer/poker/SetupPoker.exe",
+      "SWEDEN": "https://cachedownload-coolbetse.onegameslink.com/installer/poker/SetupPoker.exe"
+    },
+    "MAC_DOWNLOAD_CLIENT": {
+      "MALTA": "https://cachedownload-coolbet.onegameslink.com/download/poker/mac/26.7.1.21/Coolbet-MIT_COOLBET_QTDL-rls-26_7_1_21-com.pokermac.coolbet_CoolbetPoker.pkg"
+    }
+  },
+  "BETRADAR_CLIENT_ID": "d18a4448c4fafb14d4dbd1546d6abd68",
+  "BETGENIUS_CUSTOMER_ID": "6718",
+  "ENVIRONMENT": "prod",
+  "GOOGLE_CLIENT_ID": "712727173785-81fd84hjqhfp99cnt07qai9d50he81c7.apps.googleusercontent.com",
+  "LOQATE_API_KEY": "YU13-RP63-HC89-JP14",
+  "ROOT_URL": "https://www.coolbet.com",
+  "SENTRY_DSN": "https://cfecfd2aa69b4e5b824447f8b12f44ee@o1024335.ingest.sentry.io/4504327933132800",
+  "TERMINAL_INITIALIZATION_URL": "https://coolbet.staycool.ee/retail/terminals/new",
+  "BETBUILDER_WIDGET_KEY": "1cd58195-b649-4b3b-aad0-0bbce353d424",
+  "BETBUILDER_WIDGET_URL": "https://public-prod-gen2.sportcastlive.com",
+  "IS_CORE_BETBUILDER_INTEGRATION": "false",
+  "APPLE_CLIENT_ID": "com.coolbet.www",
+  "FACEBOOK_ADS_KEY": {
+    "coolbet.ca": "q4liddbfs509y15te3xil0ugzft11o"
+  },
+  "ADACT_API_KEY": "wGV8Vuc9mSiqKVsB55uKJomL7VyaSsLM",
+  "GOOGLE_GTM_ID": "GTM-MBM6MZ",
+  "GOOGLE_GTM": {
+    "www.juegacoolbet.com": "GTM-ML2JDR7B",
+    "www.apuestacoolbet.com": "GTM-NXVV3X8X",
+    "www.coolbetchile.com": "GTM-NQGFWKBK",
+    "www.coolbet.com": "GTM-MBM6MZ"
+  },
+  "FACEBOOK_PIXEL": {
+    "www.coolbetchile.com": "1565384931508706",
+    "www.coolbet.com": "307150426568710"
+  },
+  "EDGE_TIER": {
+    "URL": "https://cdn.edgetier.com/coolbet.js",
+    "LOGGED_IN_CHAT_ID": "1",
+    "LOGGED_OUT_CHAT_ID": "2"
+  },
+  "PRO_IP_API_KEY": "k0uh9tTbciCrNkF"
+};
+        </script>
+
+        <link rel="preload" href="/assets/styles/vendor/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+
+        
+            <link rel="preload" as="image" href="/c/assets/coolbet/design-assets/logo.svg" fetchpriority="high">
+<link
+  rel="preload"
+  href="/c/assets/coolbet/fonts/roboto-variable.woff2"
+  as="font"
+  type="font/woff2"
+  crossorigin="anonymous"
+/>
+<title>Coolbet</title>
+<meta name="theme-color" content="#2c2c36">
+<link rel="icon" href="/assets/images/favicon/coolbet.png" />
+<link rel="apple-touch-icon" href="/assets/icon/coolbet-apple-touch-icon.png" />
+
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Coolbet",
+        "url": "https://www.coolbet.pe/",
+        "alternateName": ["Coolbet.pe"]
+    }
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Coolbet",
+        "url": "https://www.coolbet.com/",
+        "alternateName": ["Coolbet.com"]
+    }
+</script>
+<script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Coolbet",
+        "url": "https://www.juegacoolbet.com/",
+        "alternateName": ["JuegaCoolbet.com"]
+    }
+</script>
+
+<style>
+    :root {
+    --spacing-4: 0.25rem;
+    --spacing-8: 0.5rem;
+    --spacing-12: 0.75rem;
+    --spacing-16: 1rem;
+    --spacing-20: 1.25rem;
+    --spacing-24: 1.5rem;
+    --spacing-32: 2rem;
+    --spacing-40: 2.5rem;
+    --spacing-48: 3rem;
+    --spacing-56: 3.5rem;
+
+    --ui-radius: 8px;
+    --ui-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+    --ui-scroll-bg: #3d3d4b;
+    --ui-scroll-track-bg: transparent;
+
+    --color-body-bg: #202027;
+    --color-header-bg: #2c2c36;
+    --color-primary: #f1b002;
+    --color-secondary: #7ee629;
+    --color-tertiary: ;
+    --color-odds: #50e2e4;
+    --color-motd: #ffd200;
+    --color-turnover: #f1b002;
+    --color-highlight: #f1b002;
+    --color-on-highlight: #362d16;
+    --color-success: #70C62A;
+    --color-info: #01a2e1;
+    --color-warning: #ffa604;
+    --color-lost: #FF4136;
+    --color-error: #ff746c;
+    --color-alert: #941300;
+    --color-white: #fff;
+    --color-red: #FF4A30;
+    --color-black: #000;
+
+
+    --font-family: Roboto, sans-serif;
+    --font-base-size: 16px;
+    --font-8: 0.5rem;
+    --font-10: 0.625rem;
+    --font-12: 0.750rem;
+    --font-14: 0.875rem;
+    --font-16: 1rem;
+    --font-20: 1.25rem;
+    --font-24: 1.5rem;
+    --font-color-primary: #f1f1f1;
+    --font-color-secondary: #CDCDCC;
+    --font-color-subtle: #9c9b9b;
+    --font-color-modal-desc: #9c9b9b;
+    --font-color-faded: #797979;
+    --font-link-color: #00bfff;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-heavy: 900;
+
+    --box-background: #2f2f38;
+    --box-background-darkened: #23232a;
+
+    --surface-level-1-bg: #2C2C36;
+    --surface-level-1-border: 1px solid #32323E;
+    --surface-level-1-line-color: #32323E;
+
+    --surface-level-2-bg: #373743;
+    --surface-level-2-border: 1px solid #40404E;
+    --surface-level-2-line-color: #40404E;
+
+    --surface-level-3-bg: #3d3d4b;
+    --surface-level-3-border: 1px solid #505060;
+    --surface-level-3-line-color: #505060;
+
+    --alert-success-bg: rgba(112, 198, 42, 0.2);
+    --alert-info-bg: rgba(76, 169, 255, 0.2);
+    --alert-warning-bg: rgba(255, 166, 4, 0.2);
+    --alert-error-bg: rgba(255, 65, 54, 0.2);
+
+    --button-font-size: 0.8rem;
+    --button-font-size-tiny: 0.5rem;
+    --button-font-size-small: 0.625rem;
+    --button-font-size-large: 0.9rem;
+    --button-font-weight: 700;
+    --button-font-weight-mobile: 700;
+    --button-size-default: 0.75rem;
+    --button-size-tiny: 0.25rem 0.3125rem;
+    --button-size-small: 0.5rem 0.625rem;
+    --button-size-large: 1.2rem 1.6rem;
+    --button-bg: #42424E;
+    --button-bg-hover: #4e4e5b;
+    --button-border: 2px solid transparent;
+    --button-text-color: #CDCDCC;
+    --button-text-color-hover: #f1f1f1;
+    --button-primary-bg: #7dd435;
+    --button-primary-bg-hover: #57ff00;
+    --button-primary-border: 2px solid transparent;
+    --button-primary-text-color: #24440a;
+    --button-primary-text-color-hover: #24440a;
+    --button-primary-shadow: 0 2px 2px -3px #202027;
+    --button-outline-border: 2px solid #484854;
+    --button-outline-border-hover: 2px solid #484854;
+    --button-outline-text-color: var(--font-color-secondary);
+    --button-outline-text-color-hover: var(--font-color-primary);
+    --button-ghost-text-color: #f1f1f1;
+    --button-ghost-bg-hover: #3d3d4b;
+    --button-active-bg: #26231b;
+    --button-active-bg-hover: #3e392b;
+    --button-active-border: 2px solid #f1b002;
+    --button-active-text-color: #f1b002;
+    --button-active-text-color-hover: #f1b002;
+    --button-active-shadow: none;
+    --button-cashout-bg: #ffd200;
+    --button-cashout-bg-hover: #ffd200;
+    --button-cashout-border: none;
+    --button-cashout-text-color: #000;
+    --button-apple-color: #161617;
+    --button-facebook-color: #2E6493;
+    --button-google-color: #EA4335;
+
+    --close-button-size: 24px;
+
+    --card-button-bg: #2C2C36;
+    --card-button-bg-hover: #373743;
+    --card-button-on-surface-bg: #3b3b46;
+    --card-button-border: 2px solid transparent;
+    --card-button-on-surface-border: 1px solid #40404E;
+    --card-button-on-surface-text-color: #f1f1f1;
+    --card-button-text-color: #CDCDCC;
+    --card-button-text-color-hover: #f1f1f1;
+    --card-button-icon-color: #CDCDCC;
+    --card-button-shadow: none;
+    --card-button-on-surface-active-bg: #26231b;
+    --card-button-active-border: 2px solid #f1b002;
+    --card-button-active-bg: #26231b;
+    --card-button-active-text-color: #f1b002;
+    --card-button-on-surface-active-text-color: #f1b002;
+    --card-button-active-icon-color: #00FFFFFF;
+    --card-button-active-shadow: none;
+
+    --tabs-line: 1px solid #40404E;
+    --tabs-text-color-active: #f1b002;
+    --tabs-text-weight: 700;
+    --tabs-text-color-inverse: ;
+
+    --chips-bg-hover: #3d3d4b;
+    --chips-bg-selected: #26231b;
+    --chips-border: 1px solid #505060;
+    --chips-border-selected: 2px solid #f1b002;
+    --chips-text-color: #CDCDCC;
+    --chips-text-color-hover: #f1f1f1;
+    --chips-text-color-selected: #f1b002;
+    --chips-radius: 100px;
+
+    --form-input-bg: #464658;
+    --form-input-border: 1px solid #525265;
+    --form-input-text: #f1f1f1;
+    --form-input-label-text: #f1f1f1;
+    --form-input-toggle-bg: #464658;
+    --form-input-toggle-border: 1px solid #525265;
+    --form-input-toggle-knob-bg: #373743;
+    --form-input-toggle-bg-active: #26231b;
+    --form-input-toggle-border-active: 1px solid #f1b002;
+    --form-input-toggle-knob-bg-active: #f1b002;
+    --form-input-radio-bg: #464658;
+    --checkbox-color: #7dd435;
+
+    --table-zebra-light-color: #353640;
+    --table-zebra-dark-color: #2D2E37;
+    --table-zebra-border-color: #23232A;
+
+    --mobile-nav-height: 64px;
+    --casino-mobile-topbar-height: 40px;
+    --mobile-nav-bg: #2c2c36;
+    --mobile-nav-border: 1px solid #353542;
+    --mobile-nav-tab-text-color: #CDCDCC;
+    --mobile-nav-tab-text-color-active: #f1b002;
+    --mobile-nav-tab-bg-active: #2c2c36;
+    --mobile-nav-tab-border-active: 1px solid;
+    --mobile-nav-tab-badge-bg: #50e2e4;
+    --mobile-nav-tab-badge-border: 1px solid #2F2F37;
+    --mobile-nav-tab-badge-text-color: #000;
+
+    --sport-menu-select-bg: #222F17;
+    --sport-menu-select-border: none;
+    --sport-menu-select-font-color: #7ee629;
+    --sport-menu-select-font-size: 0.75rem;
+    --sport-menu-select-font-weight: 900;
+    --sport-menu-select-font-style: ;
+    --sport-menu-bg: transparent;
+    --sport-menu-border: none;
+    --sport-menu-expanded-bg: #373743;
+    --sport-menu-item-bg: transparent;
+    --sport-menu-item-bg-hover: transparent;
+    --sport-menu-item-bg-active: transparent;
+    --sport-menu-item-bg-expanded: #2C2C36;
+    --sport-menu-item-bg-expanded-hover: #373743;
+    --sport-menu-item-border: 2px solid transparent;
+    --sport-menu-item-border-active: 2px solid #f1b002;
+    --sport-menu-label-color: #CDCDCC;
+    --sport-menu-text-color: #f1f1f1;
+    --sport-menu-text-active: #f1b002;
+    --sport-menu-icon-color: #9c9b9b;
+    --sport-menu-icon-color-hover: #CDCDCC;
+    --sport-menu-icon-color-active: #f1b002;
+
+    --scoreboard-active-setpoint-bg: #26231b;
+    --scoreboard-card-bg: #3d3d49;
+    --scoreboard-section-bg: rgba(61, 61, 73, 0.8);
+    --scoreboard-inner-section-bg: rgba(32, 32, 39, 0.5);
+    --scoreboard-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px, inset 1px 1px 4px -2px #9191a2;
+    --sport-search-height: 3rem;
+    --sport-search-bg: #393944;
+    --sport-search-border: 1px solid #444450;
+    --sport-search-icon-color: #f1b002;
+    --sport-search-text-color: #f1f1f1;
+    --sport-search-placeholder-color: ;
+    --sport-search-result-bg: #2C2C36;
+    --sport-search-result-line-separator: #32323E;
+    --sport-category-bg: #2f2f3a;
+    --sport-category-bg-mobile: #343440;
+    --sport-category-border: ;
+    --sport-category-border-width: 1px;
+    --sport-category-border-color: #3c3c49;
+    --sport-category-border-radius: 8px;
+    --sport-category-title-color: #f1b002;
+    --sport-category-markets-color: #CDCDCC;
+
+    --match-name-size: 0.95rem;
+    --match-name-size-laptop: 0.95rem;
+    --match-name-size-mobile: 1rem;
+    --match-name-size-mobile-compact: 0.875rem;
+    --match-name-width-desktop: 400px;
+    --match-name-width-desktop-small: 270px;
+    --match-name-width-laptop: 180px;
+    --match-name-width-laptop-small: 180px;
+    --match-name-width-tablet: 350px;
+    --match-name-weight: 700;
+    --match-primary-color: #f1f1f1;
+    --match-secondary-color: #9c9b9b;
+    --match-background: #2F2F3A;
+    --match-background-hover: #373743;
+    --match-open-background: #2F2F3A;
+    --match-open-border-color: #40404e;
+    --match-border-width: 1px 1px 1px 1px;
+    --match-border-style: solid;
+    --match-border-color: #383845;
+    --match-border-color-hover: #40404E;
+    --match-border-radius: 8px;
+    --match-margin: 0;
+    --match-line-select-bg: #3a3a46;
+    --match-line-select-bg-hover: #3d3d4b;
+    --match-line-select-border: 1px solid #474654;
+    --match-line-select-border-hover: 1px solid #474654;
+    --match-line-list-bg: #373743;
+    --match-line-list-border: 1px solid #40404E;
+    --match-market-color: #f1b002;
+    --match-sidebet-border: 1px solid #40404E;
+    --match-sidebet-background: #373743;
+    --match-sidebet-name-color: #f1b002;
+    --match-sidebet-outcome-color: #CDCDCC;
+    --match-score-bg: #50505f;
+    --match-score-border: 1px solid #5f5f6d;
+    --match-score-radius: 3px;
+    --match-score-text-color: #CDCDCC;
+    --match-live-text-color: #f1b002;
+    --match-line-select-mobile-height: 40px;
+
+    --info-box-text-color: #f1b002;
+    --info-box-bg: #26231b;
+    --info-box-border: #f1b002;
+
+    --odds-height: 40px;
+    --odds-height-mobile: 45px;
+    --odds-american-height-mobile: 55px;
+    --odds-american-height: 84px;
+    --odds-radius: 5px;
+    --odds-text-weight: 700;
+    --odds-line-text-weight: 700;
+    --odds-bg: #42424e;
+    --odds-border: 1px solid rgba(93, 93, 111, 0.54);
+    --odds-bg-hover: #37525a;
+    --odds-border-hover: 1px solid #50e2e4;
+    --odds-bg-active: #50e2e4;
+    --odds-border-active: 1px solid #50e2e4;
+    --odds-font-size-mobile: 0.875rem;
+    --odds-text-color: #50e2e4;
+    --odds-text-hover: #50e2e4;
+    --odds-text-active: #132627;
+    --odds-line-text: #f1f1f1;
+    --odds-line-text-hover: #f1f1f1;
+    --odds-line-text-active: #132627;
+    --odds-outcome-text: #9c9b9b;
+    --odds-increase: #70C62A;
+    --odds-decrease: #FF4A30;
+
+    --betslip-bg: #2C2C36;
+    --betslip-border: 1px solid #32323E;
+    --betslip-stake-bg: #464658;
+    --betslip-stake-bg-focused: ;
+    --betslip-stake-border: 2px solid #7ee629;
+    --betslip-stake-label-color: #7ee629;
+    --betslip-stake-towin-bg: #464658;
+    --betslip-stake-towin-border: 2px solid #f1b002;
+    --betslip-stake-towin-label-color: #f1b002;
+    --betslip-return-label-color: #f1b002;
+    --betslip-label-general-color: #CDCDCC;
+    --betslip-label-odds-color: #50e2e4;
+    --betslip-label-return-color: #f1b002;
+    --betslip-quick-hightlight: #50e2e4;
+    --betslip-toggle-height: 49px;
+
+    --ticket-bg: #373743;
+    --ticket-border: 1px solid #40404E;
+    --ticket-totals-bg: #32323d;
+    --ticket-text-color-primary: #f1f1f1;
+    --ticket-text-color-secondary: #9c9b9b;
+    --ticket-selection-separator: #525263;
+    --ticket-total-odds-text-color: #50e2e4;
+    --ticket-total-odds-bg: #42424e;
+    --ticket-total-odds-border: 1px solid rgba(93, 93, 111, 0.54);
+    --ticket-stake-bg: #373743;
+    --ticket-stake-text: #7ee629;
+    --ticket-stake-border: 1px solid #7fe6292e;
+    --ticket-return-bg: #424241;
+    --ticket-return-text: #f1b002;
+    --ticket-return-border: 1px solid #f1b0024f;
+    --ticket-ticketid-color: #7ee629;
+    --ticket-badge-lost-bg: #bd4536;
+    --ticket-badge-lost-border: 1px solid #FF4136;
+    --ticket-badge-lost-text-color: #fff;
+    --ticket-badge-won-bg: #366E04;
+    --ticket-badge-won-border: 1px solid #70C62A;
+    --ticket-badge-won-text-color: #fff;
+    --ticket-badge-pending-bg: #5e5e6f;
+    --ticket-badge-pending-border: 1px solid #75758b;
+    --ticket-badge-pending-text-color: #CDCDCC;
+    --ticket-badge-cashout-bg: #ffd200;
+    --ticket-badge-cashout-border: 1px solid #ffd200;
+    --ticket-badge-cashout-text-color: #000;
+    --ticket-badge-warning-bg: #FF4136;
+    --ticket-badge-warning-border: 1px solid #FF4136;
+    --ticket-badge-warning-text-color: #fff;
+    --ticket-badge-livebet-bg: transparent;
+    --ticket-badge-livebet-border: 1px solid #9c9b9b;
+    --ticket-badge-livebet-text-color: #CDCDCC;
+    --ticket-badge-live-bg: transparent;
+    --ticket-badge-live-border: 1px solid #FF4136;
+    --ticket-badge-live-text-color: #CDCDCC;
+    --ticket-badge-system-bg: transparent;
+    --ticket-badge-system-border: 1px solid #ff746c;
+    --ticket-badge-system-text-color: #CDCDCC;
+    --ticket-badge-combo-bg: transparent;
+    --ticket-badge-combo-border: 1px solid #ffd200;
+    --ticket-badge-combo-text-color: #ffd200;
+    --ticket-badge-single-bg: transparent;
+    --ticket-badge-single-border: 1px solid #CDCDCC;
+    --ticket-badge-single-text-color: #CDCDCC;
+
+    --casino-race-card-border-color: #535364;
+    --casino-race-card-bg: #404049;
+    --casino-race-card-bg-clicked: #202026;
+    --casino-race-prize-bg: #f0c516;
+    --casino-race-prize-text: #2c2204;
+    --casino-race-prize-color: #40404d;
+    --casino-race-show-all-button-color: #2f2f38;
+    --casino-race-leaderboard-header-color: #8b8b90;
+    --casino-race-rule-icon-bg: #484853;
+    --casino-race-prize-border: 1px solid #51515d;
+    --casino-race-main-info-container-color: #35353f;
+    --casino-payback-primary: #b42fcc;
+    --casino-payback-booster-primary: #fcbe00;
+    --casino-jackpot-primary: #453883;
+
+    --poker-bg: #0e0e11;
+    --poker-card-bg: #191920;
+    --poker-card-border-color: #3d3d4b;
+
+    --toastify-color-dark: #3d3d4b;
+    --toastify-color-info: var(--color-info);
+    --toastify-color-success: var(--color-success);
+    --toastify-color-warning: var(--color-warning);
+    --toastify-color-error: var(--color-error);
+    --toastify-icon-color-info: var(--toastify-color-info);
+    --toastify-icon-color-success: var(--toastify-color-success);
+    --toastify-icon-color-warning: var(--toastify-color-warning);
+    --toastify-icon-color-error: var(--toastify-color-error);
+    --toastify-font-family: var(--font-family);
+    --toastify-text-color-dark: var(--font-color-primary);
+
+    --header-logo-width: 180px;
+    --header-height: 70px;
+    --header-mobile-height: 60px;
+    --header-logo-mobile-width: 50px;
+    --header-color: var(--font-color-primary);
+    --header-color-active: #f1b002;
+    --header-color-highlight: #f1b002;
+
+    --layout-max-width: 1920px;
+    --layout-gutter-mobile: 0.5rem;
+    --layout-gutter: 0.8rem;
+    --layout-gutter-half: 0.4rem;
+    --layout-gutter-double: 1.6rem;
+    --layout-rg-panel-height: 40px;
+
+    --footer-color: var(--font-color-subtle);
+    --footer-bg: var(--ds-color-base-950);
+    --footer-license-color: #a9a8a8;
+
+    --logo-width: 150px;
+
+    --sport-badge-border: 1px solid #75758b;
+    --sport-badge-bg: #5e5e6f;
+
+
+    --crm-message-preview-bg: #3b3b46;
+
+    /*Design system variables - Do NOT use them for existing design.*/
+
+    --ds-color-primary-50: #f1f9ea;
+    --ds-color-primary-100: #e2f3d4;
+    --ds-color-primary-200: #c5e8a9;
+    --ds-color-primary-300: #a9dc7f;
+    --ds-color-primary-400: #8cd154;
+    --ds-color-primary-500: #6FC529;
+    --ds-color-primary-600: #599e21;
+    --ds-color-primary-700: #437619;
+    --ds-color-primary-800: #2c4f10;
+    --ds-color-primary-900: #162708;
+    --ds-color-secondary-50: #fef7e6;
+    --ds-color-secondary-100: #fcefcc;
+    --ds-color-secondary-200: #f9df99;
+    --ds-color-secondary-300: #f7d066;
+    --ds-color-secondary-400: #f4c033;
+    --ds-color-secondary-500: #F1B000;
+    --ds-color-secondary-600: #c18d00;
+    --ds-color-secondary-700: #916a00;
+    --ds-color-secondary-800: #604600;
+    --ds-color-secondary-900: #302300;
+    --ds-color-base-50: #e9eaea;
+    --ds-color-base-100: #bebfc1;
+    --ds-color-base-200: #939598;
+    --ds-color-base-300: #686a6f;
+    --ds-color-base-400: #3d3f46;
+    --ds-color-base-500: #272A31;
+    --ds-color-base-600: #23262c;
+    --ds-color-base-700: #1f2227;
+    --ds-color-base-800: #17191d;
+    --ds-color-base-900: #101114;
+    --ds-color-base-950: #08080a;
+    --ds-color-info-50: #e8f9ff;
+    --ds-color-info-100: #d1f2ff;
+    --ds-color-info-200: #a2e5ff;
+    --ds-color-info-300: #74d8ff;
+    --ds-color-info-400: #45cbff;
+    --ds-color-info-500: #17BEFF;
+    --ds-color-info-600: #1298cc;
+    --ds-color-info-700: #0e7299;
+    --ds-color-info-800: #094c66;
+    --ds-color-info-900: #052633;
+    --ds-color-success-50: #f1f9ea;
+    --ds-color-success-100: #e2f3d4;
+    --ds-color-success-200: #c5e8a9;
+    --ds-color-success-300: #a9dc7f;
+    --ds-color-success-400: #8cd154;
+    --ds-color-success-500: #6FC529;
+    --ds-color-success-600: #599e21;
+    --ds-color-success-700: #437619;
+    --ds-color-success-800: #2c4f10;
+    --ds-color-success-900: #162708;
+    --ds-color-warning-50: #fff4e6;
+    --ds-color-warning-100: #ffe8cd;
+    --ds-color-warning-200: #ffd29a;
+    --ds-color-warning-300: #ffbb68;
+    --ds-color-warning-400: #ffa535;
+    --ds-color-warning-500: #FF8E03;
+    --ds-color-warning-600: #cc7202;
+    --ds-color-warning-700: #995502;
+    --ds-color-warning-800: #663901;
+    --ds-color-warning-900: #331c01;
+    --ds-color-error-50: #fce8e6;
+    --ds-color-error-100: #f9d2cc;
+    --ds-color-error-200: #f3a599;
+    --ds-color-error-300: #ed7766;
+    --ds-color-error-400: #e74a33;
+    --ds-color-error-500: #E11D00;
+    --ds-color-error-600: #b41700;
+    --ds-color-error-700: #871100;
+    --ds-color-error-800: #5a0c00;
+    --ds-color-error-900: #2d0600;
+    --ds-color-white: #ffffff;
+    --ds-color-black: #000000;
+    --ds-jackpot-color-orchid-main: #c571ff;
+    --ds-jackpot-color-orchid-secondary: #ec2222;
+    --ds-jackpot-color-blue-main: #17beff;
+    --ds-jackpot-color-green-main: #6fc529;
+    --ds-jackpot-color-red-main: #e23971;
+
+    --ds-modal-overlay-color: rgba(0, 0, 0, 0.6);
+
+    --ds-radius-xs: 0.25rem;
+    --ds-radius-sm: 0.5rem;
+    --ds-radius-md: 0.75rem;
+    --ds-radius-lg: 1rem;
+    --ds-radius-xl: 1.5rem;
+    --ds-radius-full: 99px;
+
+
+    --ds-font-family: Roboto, sans-serif;
+
+    --ds-font-size-xxs: 0.625rem;
+    --ds-font-size-xs: 0.75rem;
+    --ds-font-size-sm: 0.875rem;
+    --ds-font-size-base: 1rem;
+    --ds-font-size-lg: 1.125rem;
+    --ds-font-size-xl: 1.5rem;
+    --ds-font-size-xxl: 2rem;
+    --ds-font-size-xxxl: 4rem;
+
+    --ds-line-height-xxs: 0.75rem;
+    --ds-line-height-xs: 1rem;
+    --ds-line-height-sm: 1.25rem;
+    --ds-line-height-base: 1.5rem;
+    --ds-line-height-lg: 1.75rem;
+
+    --ds-line-height-heading-xs: 1.125rem;
+    --ds-line-height-heading-sm: 1.25rem;
+    --ds-line-height-heading-md: 1.5rem;
+    --ds-line-height-heading-lg: 1.625rem;
+    --ds-line-height-heading-xl: 2rem;
+    --ds-line-height-heading-xxl: 3rem;
+
+    --ds-font-regular: 400;
+    --ds-font-medium: 500;
+    --ds-font-semibold: 600;
+
+    --ds-heading-1: 1.5rem;
+    --ds-heading-2: 1.25rem;
+    --ds-heading-3: 1.125rem;
+    --ds-heading-4: 1rem;
+    --ds-heading-5: 0.875rem;
+
+
+    --ds-spacing-4: 0.25rem;
+    --ds-spacing-8: 0.5rem;
+    --ds-spacing-12: 0.75rem;
+    --ds-spacing-16: 1rem;
+    --ds-spacing-20: 1.25rem;
+    --ds-spacing-24: 1.5rem;
+    --ds-spacing-32: 2rem;
+    --ds-spacing-40: 2.5rem;
+    --ds-spacing-48: 3rem;
+    --ds-spacing-56: 3.5rem;
+
+
+    --ds-text-xxs-regular: var(--ds-font-regular) var(--ds-font-size-xxs) var(--ds-font-family);
+    --ds-text-xxs-medium: var(--ds-font-medium) var(--ds-font-size-xxs) var(--ds-font-family);
+    --ds-text-xxs-semibold: var(--ds-font-semibold) var(--ds-font-size-xxs) var(--ds-font-family);
+
+    --ds-text-xs-regular: var(--ds-font-regular) var(--ds-font-size-xs) var(--ds-font-family);
+    --ds-text-xs-medium: var(--ds-font-medium) var(--ds-font-size-xs) var(--ds-font-family);
+    --ds-text-xs-semibold: var(--ds-font-semibold) var(--ds-font-size-xs) var(--ds-font-family);
+
+    --ds-text-sm-regular: var(--ds-font-regular) var(--ds-font-size-sm) var(--ds-font-family);
+    --ds-text-sm-medium: var(--ds-font-medium) var(--ds-font-size-sm) var(--ds-font-family);
+    --ds-text-sm-semibold: var(--ds-font-semibold) var(--ds-font-size-sm) var(--ds-font-family);
+
+    --ds-text-base-regular: var(--ds-font-regular) var(--ds-font-size-base) var(--ds-font-family);
+    --ds-text-base-medium: var(--ds-font-medium) var(--ds-font-size-base) var(--ds-font-family);
+    --ds-text-base-semibold: var(--ds-font-semibold) var(--ds-font-size-base) var(--ds-font-family);
+
+    --ds-text-lg-semibold: var(--ds-font-semibold) var(--ds-font-size-lg) var(--ds-font-family);
+
+    --ds-text-xl-semibold: var(--ds-font-semibold) var(--ds-font-size-xl) var(--ds-font-family);
+
+    --ds-text-xxl-semibold: var(--ds-font-semibold) var(--ds-font-size-xxl) var(--ds-font-family);
+    --ds-text-xxxl-semibold: var(--ds-font-semibold) var(--ds-font-size-xxxl) var(--ds-font-family);
+
+
+    --ds-header-logo-desktop-height: 25px;
+    --ds-header-logo-tablet-width: 56px;
+    --ds-header-logo-tablet-height: 40px;
+    --ds-header-logo-mobile-width: 45px;
+    --ds-header-logo-mobile-height: 32px
+}
+
+html {
+    box-sizing: border-box;
+    min-height: 100%;
+    font-family: var(--font-family);
+    color: var(--font-color-primary);
+    scrollbar-color: #393a42 #151619;
+    scrollbar-width: thin;
+
+    @media (max-width: 359px) {
+        font-size: 15px
+    }
+}
+
+body {
+    overflow-y: scroll;
+    min-height: 100vh;
+    min-height: 100dvh;
+    background: var(--color-body-bg);
+
+    touch-action: pan-y;
+    margin: 0;
+
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+html, body {
+    overscroll-behavior-x: none;
+}
+
+iframe {
+    border: unset;
+}
+
+mark {
+    background: transparent;
+    color: var(--color-primary);
+}
+
+* {
+    -webkit-tap-highlight-color: transparent;
+}
+
+@supports (scrollbar-width: auto) {
+    * {
+        scrollbar-color: var(--ui-scroll-bg) var(--ui-scroll-track-bg);
+        scrollbar-width: thin;
+
+        @media (max-width: 800px), (max-width: 1200px) and (min-width: 801px) {
+            scrollbar-width: none;
+        }
+    }
+}
+
+@supports selector(::-webkit-scrollbar) {
+    &::-webkit-scrollbar-thumb {
+        background: var(--ui-scroll-bg);
+        border-radius: 20px;
+    }
+
+    &::-webkit-scrollbar-track {
+        background: var(--ui-scroll-track-bg);
+    }
+
+    &::-webkit-scrollbar {
+        border-radius: 10px;
+        height: 9px;
+        width: 7px;
+
+        @media (max-width: 800px), (max-width: 1200px) and (min-width: 801px) {
+            display: none;
+        }
+    }
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+a,
+.link {
+    color: var(--font-link-color);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.MuiInputBase-root {
+    color: var(--font-color-primary);
+
+    .MuiOutlinedInput-notchedOutline {
+        border: var(--form-input-border);
+    }
+
+    &:hover, &.Mui-focused {
+        .MuiOutlinedInput-notchedOutline {
+            border-color: var(--form-toggle-border-active)
+        }
+    }
+}
+
+.MuiInputBase-root,
+.MuiPaper-root,
+.MuiButtonBase-root .MuiSvgIcon-root {
+    background: transparent;
+    color: var(--font-color-primary);
+    background-image: none !important;
+}
+
+.MuiAutocomplete-popper .MuiAutocomplete-paper,
+.MuiAutocomplete-popper .MuiAutocomplete-option,
+.MuiModal-root .MuiPaper-root,
+.MuiDrawer-paper {
+    color: var(--font-color-primary);
+    background-color: var(--surface-level-1-bg);
+}
+
+.MuiAutocomplete-popper {
+    .MuiAutocomplete-noOptions {
+        color: rgba(255, 255, 255, 0.7)
+    }
+
+    .MuiAutocomplete-option.Mui-focused {
+        background-color: rgba(255, 255, 255, 0.08);
+
+        &[aria-selected="true"] {
+            background-color: var(--button-active-bg)
+        }
+    }
+}
+
+.cms-betslip {
+    background: var(--surface-level-1-bg);
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+
+    &.justify-center {
+        justify-content: center;
+    }
+
+    &.justify-space-between {
+        justify-content: space-between;
+    }
+
+    .align-center {
+        margin: auto;
+    }
+
+    .align-left {
+        margin-right: auto;
+    }
+
+    .align-right {
+        margin-left: auto;
+    }
+
+    &.gap-8 {
+        gap: var(--spacing-8);
+    }
+
+    &.gap-16 {
+        gap: var(--spacing-16);
+    }
+
+    &.column {
+        flex-direction: column;
+    }
+}
+
+
+html, body {
+    ul {
+        list-style-type: disc;
+    }
+
+    ol {
+        list-style-type: decimal;
+    }
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+
+    ::placeholder {
+        color: var(--ds-color-base-200);
+        opacity: 1; /* Firefox */
+    }
+
+    background-color: var(--ds-color-base-950);
+
+    h1, h2, h3, h4, h5, [class^=heading-] {
+        margin-block-start: 0;
+        margin-block-end: 0;
+    }
+
+    .heading-1 {
+        font-size: var(--ds-heading-1);
+        font-weight: var(--ds-font-semibold);
+        color: var(--ds-color-base-50);
+        line-height: var(--ds-line-height-heading-xl);
+    }
+
+    .heading-2 {
+        font-size: var(--ds-heading-2);
+        font-weight: var(--ds-font-semibold);
+        color: var(--ds-color-base-50);
+        line-height: var(--ds-line-height-heading-lg);
+    }
+
+    .heading-3 {
+        font-size: var(--ds-heading-3);
+        font-weight: var(--ds-font-semibold);
+        color: var(--ds-color-base-50);
+        line-height: var(--ds-line-height-heading-md);
+    }
+
+    .heading-4 {
+        font-size: var(--ds-heading-4);
+        font-weight: var(--ds-font-semibold);
+        color: var(--ds-color-base-50);
+        line-height: var(--ds-line-height-heading-sm);
+    }
+
+    .heading-5 {
+        font-size: var(--ds-heading-5);
+        font-weight: var(--ds-font-semibold);
+        color: var(--ds-color-base-50);
+        line-height: var(--ds-line-height-heading-xs);
+    }
+}
+
+
+    @font-face {
+        font-family: 'Roboto';
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: swap;
+        src: url('/c/assets/coolbet/fonts/roboto-variable.woff2') format('woff2');
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+        U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+
+    body {
+        min-height: calc(100vh);
+        background: rgba(32, 32, 39, 1);
+        background: #08080a;
+    }
+
+    @media (max-width: 767px) {
+        body {
+            -webkit-user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-touch-callout: none
+        }
+    }
+
+    img {
+        max-width: 100%
+    }
+
+    #preloader {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family: sans-serif;
+        text-align: center;
+        font-size: 0.625rem;
+    }
+</style>
+        
+    <style>html{line-height:1.15;-webkit-text-size-adjust:100%;}body{margin:0;}main{display:block;}h1{font-size:2em;margin:0.67em0;}hr{box-sizing:content-box;height:0;overflow:visible;}pre{font-family:monospace,monospace;font-size:1em;}a{background-color:transparent;}abbr[title]{border-bottom:none;text-decoration:underline;text-decoration:underlinedotted;}b,strong{font-weight:bolder;}code,kbd,samp{font-family:monospace,monospace;font-size:1em;}small{font-size:80%;}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline;}sub{bottom:-0.25em;}sup{top:-0.5em;}img{border-style:none;}button,input,optgroup,select,textarea{font-family:inherit;font-size:100%;line-height:1.15;margin:0;}button,input{overflow:visible;}button,select{text-transform:none;}button,[type="button"],[type="reset"],[type="submit"]{-webkit-appearance:button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner{border-style:none;padding:0;}button:-moz-focusring,[type="button"]:-moz-focusring,[type="reset"]:-moz-focusring,[type="submit"]:-moz-focusring{outline:1pxdottedButtonText;}fieldset{padding:0.35em0.75em0.625em;}legend{box-sizing:border-box;color:inherit;display:table;max-width:100%;padding:0;white-space:normal;}progress{vertical-align:baseline;}textarea{overflow:auto;}[type="checkbox"],[type="radio"]{box-sizing:border-box;padding:0;}[type="number"]::-webkit-inner-spin-button,[type="number"]::-webkit-outer-spin-button{height:auto;}[type="search"]{-webkit-appearance:textfield;outline-offset:-2px;}[type="search"]::-webkit-search-decoration{-webkit-appearance:none;}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit;}details{display:block;}summary{display:list-item;}template{display:none;}[hidden]{display:none;}</style><script defer>(()=>{"use strict";var e,a,t,o,r,n,i,c,d={},f={};function g(e){var a=f[e];if(void 0!==a)return a.exports;var t=f[e]={id:e,loaded:!1,exports:{}};return d[e].call(t.exports,t,t.exports,g),t.loaded=!0,t.exports}if(g.m=d,g.n=e=>{var a=e&&e.__esModule?()=>e.default:()=>e;return g.d(a,{a:a}),a},a=Object.getPrototypeOf?e=>Object.getPrototypeOf(e):e=>e.__proto__,g.t=function(t,o){if(1&o&&(t=this(t)),8&o||"object"==typeof t&&t&&(4&o&&t.__esModule||16&o&&"function"==typeof t.then))return t;var r=Object.create(null);g.r(r);var n={};e=e||[null,a({}),a([]),a(a)];for(var i=2&o&&t;("object"==typeof i||"function"==typeof i)&&!~e.indexOf(i);i=a(i))Object.getOwnPropertyNames(i).forEach(e=>{n[e]=()=>t[e]});return n.default=()=>t,g.d(r,n),r},g.d=(e,a)=>{for(var t in a)g.o(a,t)&&!g.o(e,t)&&Object.defineProperty(e,t,{enumerable:!0,get:a[t]})},g.f={},g.e=e=>Promise.all(Object.keys(g.f).reduce((a,t)=>(g.f[t](e,a),a),[])),g.u=e=>"static/js/async/"+(({1033:"InboxPage",1039:"DepositPage",113:"PayoutPage",1293:"SportBetslipRedesigned",1579:"PayAndPlayLoginPage",1585:"RegistrationBtobPage",1628:"AccountVerificationKycModal",1719:"PaymentQuickDeposit",1835:"SportParlayCardsPage",1911:"LiveLobbyPage",2022:"AccountPage",2032:"CrmMessagePreviewPage",2498:"CasinoGamePage",2598:"BetHistoryPage",2675:"AuthProfileValidatorList",2687:"SportCampaignWinnersPage",2827:"LeagueDetailPage",2842:"TaxStatementsPage",3016:"SportExternalPage",3102:"SportLeaderboardPage",3142:"SportContestsPage",3257:"SportSettings",35:"ModalityViewAccount",3694:"SportNewRecommendationsRedesignPage",372:"EmptyPage",3721:"BlogPreviewPage",3758:"SportBetHistoryPage",3851:"PreLaunchPage",4163:"ResetPasswordPage",4245:"CasinoGameProviderCoolspin",4448:"CasinoPage",4487:"SportPage",4634:"TransactionsPage",4942:"ReferAFriendPage",5083:"BlogPage",5093:"VirtualSportsPage",5353:"RegistrationBtobCamsPage",559:"ReferPage",5768:"SportList",587:"PayoutReturnPage",5890:"SupportPage",5966:"ModalityViewSearch",598:"HorseRacingPage",6165:"StopSessionPage",6477:"DepositReturnPage",6518:"Sidebar",6594:"RegistrationPage",6618:"LeaguePage",6797:"CasinoGamePageV3",7080:"LoginPage",7096:"RegistrationBtobCamsContinuePage",7169:"WelcomePage",7436:"SportHighestTurnoverPage",754:"SmartIdPlusLoginRedirectPage",772:"AboutPage",7984:"PokerPage",8079:"ModalityViewLanguages",8134:"SportCampaignRedesignPage",8168:"ResponsibleGamingPage",8235:"AuthLoginModalContent",8365:"SportProductLauncher",8422:"PromotionsPage",8519:"GamblingStatisticsPage",8746:"SportParlayCardsDetailPage",8999:"PaymentPayoutSecure",9289:"RegistrationBtobErrorPage",946:"HowToPwaPage",9900:"LoginRedirectPage"})[e]||e)+"."+({1033:"894ba8e6",1039:"54339e45",113:"ccb55639",120:"8addcf76",1293:"96dde33d",142:"489e435f",1579:"233d6582",1585:"809ff161",1628:"fb91149e",1691:"40218c0e",1719:"deba3191",1736:"55be2cce",1835:"aba9bda3",1911:"43b47c13",1931:"358cc142",2022:"b75ce9f5",2032:"943914da",2037:"2460b305",2158:"5dd26916",2498:"e159a711",2598:"7856092d",2665:"69751cbb",2675:"d7f0f9f6",2687:"0bc5ecac",2705:"4dabcb00",2827:"76704014",2842:"4452043f",3016:"56817020",3102:"5eae55b4",3130:"4778a0bd",3142:"a15ead06",3257:"a285ceb2",3339:"f6e3f9e9",3497:"44f1fdb7",35:"30a37048",3505:"57f7ba67",3694:"e5caad03",372:"28890be5",3721:"58a4249a",3754:"6b665a69",3758:"81f829a4",3775:"c054786b",3851:"68f25aa7",4142:"a9b302a0",4163:"c301e0e6",4245:"202e6b5a",443:"9527e973",4448:"8e6d7262",4480:"0ade8aa6",4487:"c4a9a851",4634:"5a70ce7f",4857:"b8c198c5",4942:"6bee5470",4949:"4d39e850",5011:"6bccfc8c",5065:"69753882",5083:"f54f98bf",5093:"c8bae87e",5165:"faf5757f",5230:"84dd9b24",5353:"30f0ce39",559:"49c07254",5765:"803803e4",5768:"ceeffa87",587:"ebe4939b",5886:"4d4b4f3e",5890:"1d0f17ce",5966:"eedfae1e",598:"2f24a5cb",6029:"8700ba02",6041:"657f70c1",6165:"cf8eb500",6302:"de013ba6",6429:"d9533d91",6477:"cbab2647",6518:"876dae42",6594:"cb6f9791",6618:"4beddfb3",6641:"1a624747",6669:"122ffcb0",6684:"185b5516",6797:"3b6d6608",6877:"60325d60",6889:"2161752e",694:"489b613b",7080:"265e6a58",7096:"4a12db4d",7169:"40d03805",7436:"58dff80a",7468:"466586f0",754:"20dc6dda",7543:"99e56790",7573:"8fd9a697",7591:"b4bcbdc0",7676:"16df4633",7704:"7cc36f1d",772:"581858eb",7759:"cfcdbeb1",7780:"3abec8c6",7899:"ea34f3c9",7907:"ea6eddcd",798:"e0fe6e4f",7984:"82b8817f",8013:"c30b988f",8079:"b71a701f",8097:"7a9e0250",8134:"14f1467c",8168:"89f40f38",8235:"c7e16695",8292:"aeb7b853",8365:"7bc3559b",8422:"2cd8a70f",8519:"e7ca386b",860:"27936200",87:"3de669a8",8746:"1602f977",8824:"e051d609",8895:"466cb97b",8921:"a6fe22d9",8999:"5e45c22c",9184:"867dd039",9286:"0833fe70",9289:"6b770151",9402:"b59c2663",946:"bd3588a5",9554:"c5bb338c",9712:"3a5a3408",975:"b31456fa",985:"b4aaff50",99:"c61569c9",9900:"46692059",9905:"9f421d3f",9973:"29dbe1f7"})[e]+".js",g.miniCssF=e=>"static/css/async/"+(({1033:"InboxPage",1039:"DepositPage",113:"PayoutPage",1293:"SportBetslipRedesigned",1585:"RegistrationBtobPage",1628:"AccountVerificationKycModal",1719:"PaymentQuickDeposit",1835:"SportParlayCardsPage",1911:"LiveLobbyPage",2022:"AccountPage",2498:"CasinoGamePage",2598:"BetHistoryPage",2675:"AuthProfileValidatorList",2827:"LeagueDetailPage",2842:"TaxStatementsPage",3142:"SportContestsPage",3257:"SportSettings",35:"ModalityViewAccount",3721:"BlogPreviewPage",3758:"SportBetHistoryPage",4163:"ResetPasswordPage",4245:"CasinoGameProviderCoolspin",4448:"CasinoPage",4487:"SportPage",4634:"TransactionsPage",4942:"ReferAFriendPage",5083:"BlogPage",5093:"VirtualSportsPage",5353:"RegistrationBtobCamsPage",559:"ReferPage",5768:"SportList",5890:"SupportPage",5966:"ModalityViewSearch",598:"HorseRacingPage",6518:"Sidebar",6594:"RegistrationPage",6618:"LeaguePage",6797:"CasinoGamePageV3",7080:"LoginPage",7096:"RegistrationBtobCamsContinuePage",7169:"WelcomePage",7436:"SportHighestTurnoverPage",772:"AboutPage",7984:"PokerPage",8079:"ModalityViewLanguages",8168:"ResponsibleGamingPage",8235:"AuthLoginModalContent",8365:"SportProductLauncher",8422:"PromotionsPage",8519:"GamblingStatisticsPage",8746:"SportParlayCardsDetailPage",9289:"RegistrationBtobErrorPage",946:"HowToPwaPage"})[e]||e)+"."+({1033:"997504e6",1039:"3bc6e171",113:"e6dba541",120:"cd7807ab",1293:"20c73bb2",1585:"b4e81154",1628:"2360838f",1691:"d3f07460",1719:"b61109de",1835:"00bd4fdc",1911:"2feb6e9f",2022:"27cbcd7e",2498:"4222ab10",2598:"d3d27f83",2675:"79382bfc",2705:"5d0cb7ca",2827:"711f3d4a",2842:"a1f4c15a",3076:"3b7bdf3f",3130:"3f720fbc",3142:"68b5e02a",3257:"52b9bf6f",3497:"eb963216",35:"e07bf5de",3505:"f01a4f5c",3721:"9f763b18",3758:"0c45a6a9",3775:"1e3f6253",4163:"0086476c",4245:"2020fc85",443:"1a66be84",4448:"c863eb38",4487:"e02d11b7",4634:"12d2da47",4857:"74f49e94",4942:"ad9819b4",5011:"40b843ca",5083:"c19ef6a7",5093:"44c06e48",5230:"3c01157f",5353:"25801663",559:"47448826",5768:"8d6b375b",5886:"088456b2",5890:"57e75697",5966:"6d7525fc",598:"8c6f4b10",6429:"af361584",6518:"618f3cbf",6594:"f2bebbf3",6618:"20aaeca3",6797:"3d37f7f5",7080:"1ab47552",7096:"0e097354",7169:"bc6d3fff",7436:"cc3a41a2",7468:"f9d60d0d",7591:"856dee34",7676:"b7ca8cbb",772:"de066704",7984:"75fdf5f8",8013:"b64675cd",8079:"d6dbace1",8168:"64effbf4",8235:"cd4be1a3",8365:"4fd98429",8422:"f177bb9d",8519:"e9563ccf",860:"1d908199",8746:"f52699ab",9289:"0e097354",946:"9410fb07",9554:"bf10e9d2",985:"802801e5",9973:"f401db6e"})[e]+".css",g.g=(()=>{if("object"==typeof globalThis)return globalThis;try{return this||Function("return this")()}catch(e){if("object"==typeof window)return window}})(),g.o=(e,a)=>Object.prototype.hasOwnProperty.call(e,a),t={},o="coolbet-frontend:",g.l=function(e,a,r,n){if(t[e])return void t[e].push(a);if(void 0!==r)for(var i,c,d=document.getElementsByTagName("script"),f=0;f<d.length;f++){var s=d[f];if(s.getAttribute("src")==e||s.getAttribute("data-rspack")==o+r){i=s;break}}i||(c=!0,(i=document.createElement("script")).timeout=120,g.nc&&i.setAttribute("nonce",g.nc),i.setAttribute("data-rspack",o+r),i.src=e),t[e]=[a];var b=function(a,o){i.onerror=i.onload=null,clearTimeout(l);var r=t[e];if(delete t[e],i.parentNode&&i.parentNode.removeChild(i),r&&r.forEach(function(e){return e(o)}),a)return a(o)},l=setTimeout(b.bind(null,void 0,{type:"timeout",target:i}),12e4);i.onerror=b.bind(null,i.onerror),i.onload=b.bind(null,i.onload),c&&document.head.appendChild(i)},g.r=e=>{"u">typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},g.nmd=e=>(e.paths=[],e.children||(e.children=[]),e),r=[],g.O=(e,a,t,o)=>{if(a){o=o||0;for(var n=r.length;n>0&&r[n-1][2]>o;n--)r[n]=r[n-1];r[n]=[a,t,o];return}for(var i=1/0,n=0;n<r.length;n++){for(var[a,t,o]=r[n],c=!0,d=0;d<a.length;d++)(!1&o||i>=o)&&Object.keys(g.O).every(e=>g.O[e](a[d]))?a.splice(d--,1):(c=!1,o<i&&(i=o));if(c){r.splice(n--,1);var f=t();void 0!==f&&(e=f)}}return e},g.p="/","u">typeof document){var s=function(e,a,t,o,r){var n=document.createElement("link");return n.rel="stylesheet",n.type="text/css",g.nc&&(n.nonce=g.nc),n.href=a,n.onerror=n.onload=function(t){if(n.onerror=n.onload=null,"load"===t.type)o();else{var i=t&&("load"===t.type?"missing":t.type),c=t&&t.target&&t.target.href||a,d=Error("Loading CSS chunk "+e+" failed.\\n("+c+")");d.code="CSS_CHUNK_LOAD_FAILED",d.type=i,d.request=c,n.parentNode&&n.parentNode.removeChild(n),r(d)}},t?t.parentNode.insertBefore(n,t.nextSibling):document.head.appendChild(n),n},b=function(e,a){for(var t=document.getElementsByTagName("link"),o=0;o<t.length;o++){var r=t[o],n=r.getAttribute("data-href")||r.getAttribute("href");if(n&&(n=n.split("?")[0]),"stylesheet"===r.rel&&(n===e||n===a))return r}for(var i=document.getElementsByTagName("style"),o=0;o<i.length;o++){var r=i[o],n=r.getAttribute("data-href");if(n===e||n===a)return r}},l={644:0};g.f.miniCss=function(e,a){if(l[e])a.push(l[e]);else 0!==l[e]&&({1033:1,1039:1,113:1,120:1,1293:1,1585:1,1628:1,1691:1,1719:1,1835:1,1911:1,2022:1,2498:1,2598:1,2675:1,2705:1,2827:1,2842:1,3076:1,3130:1,3142:1,3257:1,3497:1,35:1,3505:1,3721:1,3758:1,3775:1,4163:1,4245:1,443:1,4448:1,4487:1,4634:1,4857:1,4942:1,5011:1,5083:1,5093:1,5230:1,5353:1,559:1,5768:1,5886:1,5890:1,5966:1,598:1,6429:1,6518:1,6594:1,6618:1,6797:1,7080:1,7096:1,7169:1,7436:1,7468:1,7591:1,7676:1,772:1,7984:1,8013:1,8079:1,8168:1,8235:1,8365:1,8422:1,8519:1,860:1,8746:1,9289:1,946:1,9554:1,985:1,9973:1})[e]&&a.push(l[e]=new Promise(function(a,t){var o=g.miniCssF(e),r=g.p+o;if(b(o,r))return a();s(e,r,null,a,t)}).then(function(){l[e]=0},function(a){throw delete l[e],a}))}}n={644:0},g.f.j=function(e,a){var t=g.o(n,e)?n[e]:void 0;if(0!==t)if(t)a.push(t[2]);else if(/^(3076|644)$/.test(e))n[e]=0;else{var o=new Promise((a,o)=>t=n[e]=[a,o]);a.push(t[2]=o);var r=g.p+g.u(e),i=Error();g.l(r,function(a){if(g.o(n,e)&&(0!==(t=n[e])&&(n[e]=void 0),t)){var o=a&&("load"===a.type?"missing":a.type),r=a&&a.target&&a.target.src;i.message="Loading chunk "+e+" failed.\n("+o+": "+r+")",i.name="ChunkLoadError",i.type=o,i.request=r,t[1](i)}},"chunk-"+e,e)}},g.O.j=e=>0===n[e],i=(e,a)=>{var t,o,[r,i,c]=a,d=0;if(r.some(e=>0!==n[e])){for(t in i)g.o(i,t)&&(g.m[t]=i[t]);if(c)var f=c(g)}for(e&&e(a);d<r.length;d++)o=r[d],g.o(n,o)&&n[o]&&n[o][0](),n[o]=0;return g.O(f)},(c=self.webpackChunkcoolbet_frontend=self.webpackChunkcoolbet_frontend||[]).forEach(i.bind(null,0)),c.push=i.bind(null,c.push.bind(c))})();</script><script defer src="/static/js/lib-polyfill.d700a22f.js"></script><script defer src="/static/js/lib-react.e5662d14.js"></script><script defer src="/static/js/lib-router.607405be.js"></script><script defer src="/static/js/7619.0438c293.js"></script><script defer src="/static/js/index.ddfa9940.js"></script><link href="/static/css/index.c834c13c.css" rel="stylesheet"></head>
+
+    <body>
+        
+            <script>
+    loadSvg('coolbet');
+</script>
+
+<div id="preloader">
+    <div>
+        <img src="/c/assets/coolbet/design-assets/logo.svg" height="35px" fetchpriority="high" alt="">
+        <div>STAY COOL</div>
+    </div>
+</div>
+        
+        <noscript>
+            <section class="noscript">
+                <header class="noscript-header">
+                    <h1 class="noscript-title">JavaScript required<sup class="noscript-asterisk">*</sup></h1>
+                </header>
+                <h2>Please enable JavaScript technologies.</h2>
+            </section>
+        </noscript>
+        <div id="root"></div>
+        <div id="root-action-sheet"></div>
+    <script type="text/javascript" src="/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=1399732606" async></script></body>
+
+    <link rel="preload" href="/s/features/v1/flags/FRONT_OFFICE" as="fetch" type="application/json" crossorigin="anonymous" fetchpriority="low" />
+    <link rel="preload" href="/s/ip/details" as="fetch" type="application/json" crossorigin="anonymous" fetchpriority="low" />
+
+</html>
