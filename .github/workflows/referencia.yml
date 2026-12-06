@@ -1,0 +1,49 @@
+name: Cuotas de referencia (The Odds API)
+
+# Baja props de NBA de FanDuel/DraftKings/Pinnacle para calcular el precio justo.
+# Necesita el secreto ODDS_API_KEY. Cada partido gasta (mercados x regiones) créditos.
+on:
+  push:
+    branches: [prop-lab]
+    paths: ["scripts/referencia_odds_api.py", ".github/workflows/referencia.yml"]
+  workflow_dispatch:
+    inputs:
+      max_partidos:
+        description: "Cuántos partidos bajar (cada uno gasta crédito)"
+        required: false
+        default: "1"
+      regiones:
+        description: "us, eu o us,eu"
+        required: false
+        default: "us"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  referencia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar referencia
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          MAX_PARTIDOS: ${{ inputs.max_partidos || '1' }}
+          REGIONES: ${{ inputs.regiones || 'us' }}
+        run: python scripts/referencia_odds_api.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/referencia
+          git diff --cached --quiet || git commit -m "Referencia NBA $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
