@@ -1,0 +1,33 @@
+name: Prueba Coolbet
+
+# Prueba de acceso a Coolbet Chile. Corre sola al subir cambios a la rama prueba-coolbet
+# o a pedido con "Run workflow". No toca las cuotas de Betano.
+on:
+  push:
+    branches: [prueba-coolbet]
+    paths: ["scripts/probar_coolbet.py", ".github/workflows/prueba_coolbet.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probar Coolbet
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python scripts/probar_coolbet.py
+      - name: Guardar resultado
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/prueba_coolbet
+          git diff --cached --quiet || git commit -m "Prueba Coolbet $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git push
