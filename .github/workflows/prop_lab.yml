@@ -5,7 +5,7 @@ name: Prop Lab NBA
 on:
   push:
     branches: [prop-lab]
-    paths: ["scripts/motor.py", ".github/workflows/prop_lab.yml"]
+    paths: [".github/ejecutar_prop_lab"]  # editar ese archivo vuelve a correr todo
   workflow_dispatch:
     inputs:
       horas:

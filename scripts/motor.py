@@ -175,6 +175,8 @@ for p in props.values():
     p["prob_justa"] = round(pj, 3) if pj is not None else None
     p["casas_ref"] = casas
     p["ventaja"] = round(pj * p["cuota"] - 1, 3) if pj is not None else None
+    # puntos de probabilidad sobre lo que paga Betano (regla del proyecto: "valor" con 6-8 puntos)
+    p["puntos"] = round((pj - 1 / p["cuota"]) * 100, 1) if pj is not None else None
     p["stats"] = st
     filas.append(p)
 
@@ -189,7 +191,7 @@ salida = {"generado": ahora.isoformat(), "betano_generado": bj.get("generado"),
 def fmt(x):
     st = x["stats"] or {}
     lado = "Más" if x["lado"] == "mas" else "Menos"
-    ref_txt = (f"{x['prob_justa']*100:.0f}% · ventaja {x['ventaja']*100:+.1f}% ({len(x['casas_ref'])} casas)"
+    ref_txt = (f"{x['prob_justa']*100:.0f}% · {x['puntos']:+.1f} pts · EV {x['ventaja']*100:+.1f}% ({len(x['casas_ref'])} casas)"
                if x["ventaja"] is not None else "sin referencia")
     return (f"| {x['jugador']} | {NOMBRE_STAT[x['stat']]} {lado} {x['linea']} | {x['cuota']} | {ref_txt} | "
             f"{st.get('L5','-')} · {st.get('L10','-')} · {st.get('L15','-')} · {st.get('temporada','-')} | "
@@ -202,8 +204,10 @@ con = [x for x in filas if x["ventaja"] is not None]
 md = [f"# Motor Prop Lab — {ahora.strftime('%d/%m/%Y %H:%M')} (Chile)",
       f"Betano: {bj.get('generado')} · Referencia: {ref_info.get('descargado')} · "
       f"Props: {salida['resumen']['props']} · con referencia: {len(con)}", "",
-      "## Ventaja positiva (precio justo de FanDuel/DraftKings/otras, misma línea)", cab]
-md += [fmt(x) for x in con if x["ventaja"] > 0]
+      "## Ventaja positiva con 3 o más casas de referencia", cab]
+md += [fmt(x) for x in con if x["ventaja"] > 0 and len(x["casas_ref"]) >= 3]
+md += ["", "## Ventaja positiva con 1-2 casas (poco confiable)", cab]
+md += [fmt(x) for x in con if x["ventaja"] > 0 and len(x["casas_ref"]) < 3]
 md += ["", "## Peores precios (ventaja más negativa)", cab]
 md += [fmt(x) for x in sorted(con, key=lambda x: x["ventaja"])[:10]]
 
