@@ -1,0 +1,22 @@
+{
+ "inicio": "2026-12-06T19:47:13.662358-03:00",
+ "nba_cdn_calendario": {
+  "error": "<HTTPError 403: 'Forbidden'>",
+  "seg": 0.1
+ },
+ "stats_nba": {
+  "error": "TimeoutError('The read operation timed out')",
+  "seg": 25.1
+ },
+ "espn_marcador": {
+  "estado": 200,
+  "bytes": 129528,
+  "seg": 0.0
+ },
+ "espn_resumen": {
+  "estado": 200,
+  "bytes": 417842,
+  "seg": 0.1
+ },
+ "espn_tiene_boxscore": true
+}
