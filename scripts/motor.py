@@ -140,7 +140,8 @@ if os.path.exists(REF):
                 for o in m["outcomes"]:
                     if o.get("point") is None:
                         continue
-                    pares[(norm(o.get("description")), stat, float(o["point"]))][o["name"].lower()] = o["price"]
+                    # si la línea ya vino con los dos lados en el mercado principal, no se mezcla con la alternativa
+                    pares[(norm(o.get("description")), stat, float(o["point"]))].setdefault(o["name"].lower(), o["price"])
             # margen de la casa en sus líneas con los dos lados, por jugador y estadística
             margen = {}
             for (jug, stat, pt), lados in pares.items():

@@ -176,13 +176,16 @@ function tarjeta(p,i){
 }
 
 // ---------- Combinadas ----------
-let objetivo=2;
+let objetivo=2,modo="normal";
 const OBJ=[2,3,5];
 function candidatas(){
   const fs=$("fStat").value,fl=$("fLado").value,fe=$("fEmp").checked,ahora=Date.now();
-  const xs=D.filter(p=>p.pj!=null&&p.casas.length>=3&&p.puntos>=-1&&!alarmas(p).length&&p.cuota>=1.2&&p.cuota<=2.8&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fe||new Date(p.inicio)>ahora));
+  const base=p=>p.pj!=null&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fe||new Date(p.inicio)>ahora);
+  const xs=modo==="alta"
+    ?D.filter(p=>base(p)&&p.pj>=0.65&&p.casas.length>=2&&p.puntos>=-4&&!alarmas(p).filter(a=>a!=="Pocas casas").length&&p.cuota>=1.12&&p.cuota<=1.6)
+    :D.filter(p=>base(p)&&p.casas.length>=3&&p.puntos>=-1&&!alarmas(p).length&&p.cuota>=1.2&&p.cuota<=2.8);
   const porP={};xs.forEach(p=>(porP[p.partido]=porP[p.partido]||[]).push(p));
-  Object.keys(porP).forEach(k=>{porP[k].sort((a,b)=>b.puntos-a.puntos||b.pj-a.pj);porP[k]=porP[k].slice(0,8)});
+  Object.keys(porP).forEach(k=>{porP[k].sort(modo==="alta"?(a,b)=>b.pj-a.pj||b.puntos-a.puntos:(a,b)=>b.puntos-a.puntos||b.pj-a.pj);porP[k]=porP[k].slice(0,8)});
   return porP;
 }
 function armar(T){
@@ -204,15 +207,17 @@ let combos=[];
 function pintarComb(){
   const r=armar(objetivo);combos=r.out;
   $("cuenta").textContent=`${r.cands} patas aptas en ${r.juegos} partidos`;
-  $("nota").textContent="Solo patas con 3+ casas de referencia, ventaja de −1 punto o más, sin alarmas y una por partido. La probabilidad del boleto asume que los partidos no dependen entre sí. Betano puede ajustar la cuota total.";
-  const obj=`<div class="obj">${OBJ.map(t=>`<button data-obj="${t}" aria-pressed="${t===objetivo}">Cuota x${t}</button>`).join("")}</div>`;
+  $("nota").textContent=modo==="alta"
+    ?"Alta probabilidad: patas de 65% o más de probabilidad justa, cuota 1,12 a 1,60, 2+ casas, sin alarmas de racha ni minutos y una por partido. Un x2 nunca pasa del 50%: lo que importa es cuánto te cobran. \"*\" = casa que solo publica el lado Más (margen estimado)."
+    :"Solo patas con 3+ casas de referencia, ventaja de −1 punto o más, sin alarmas y una por partido. La probabilidad del boleto asume que los partidos no dependen entre sí. Betano puede ajustar la cuota total.";
+  const obj=`<div class="obj"><button data-modo="normal" aria-pressed="${modo==="normal"}">Normal</button><button data-modo="alta" aria-pressed="${modo==="alta"}">Alta probabilidad</button></div><div class="obj">${OBJ.map(t=>`<button data-obj="${t}" aria-pressed="${t===objetivo}">Cuota x${t}</button>`).join("")}</div>`;
   if(!combos.length){$("grid").innerHTML=obj+`<p class="vacio">No alcanzan las patas aptas para una cuota x${objetivo} con una pata por partido. Mejor no forzarla.</p>`;$("mas").hidden=true;return}
   $("grid").innerHTML=obj+combos.map((x,i)=>{
     const imp=100/x.c;
     return`<article class="c"><div class="top"><div><h3>${esc(x.n)}</h3><div class="sub">${x.legs.length} patas · partidos distintos</div></div>
     <div class="pick"><span class="num">x${x.c.toFixed(2)}</span><small>cuota Betano total</small></div></div>
-    <div class="tot"><span class="ch ${x.ev>0?"ok":"bad"}">Prob. justa ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${x.ev>0?"ok":"bad"}">EV ${(x.ev*100).toFixed(1)}%</span></div>
-    <div>${x.legs.map(l=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · justa ${(l.pj*100).toFixed(1)}% · ${l.puntos>0?"+":""}${l.puntos} pts · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}</span></div>`).join("")}</div>
+    <div class="tot"><span class="ch ${x.ev>0?"ok":"bad"}">Prob. justa ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${x.ev>0?"ok":"bad"}">${x.ev>0?"A tu favor":"Te cobran"} ${Math.abs(x.pr*100-imp).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span></div>
+    <div>${x.legs.map(l=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · justa ${(l.pj*100).toFixed(1)}% (${l.casas.length} casas: ${esc(l.casas.join(", "))}) · ${l.puntos>0?"+":""}${l.puntos} pts · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}</span></div>`).join("")}</div>
     <div class="pie"><span class="tag ${x.ev>0?"leve":"no"}">${x.ev>0?"EV positivo":"EV negativo"}</span><button class="deb" data-c="${i}">Debatir combinada</button></div></article>`}).join("");
   $("mas").hidden=true;
 }
@@ -366,6 +371,7 @@ $("fBus").addEventListener("input",()=>{lim=60;pintar()});
 $("mas").addEventListener("click",()=>{lim+=60;pintar()});
 $("grid").addEventListener("click",e=>{
   const o=e.target.closest("button[data-obj]");if(o){objetivo=+o.dataset.obj;pintar();return}
+  const md=e.target.closest("button[data-modo]");if(md){modo=md.dataset.modo;pintar();return}
   const c=e.target.closest("button[data-c]");if(c){debatirComb(combos[+c.dataset.c]);return}
   const b=e.target.closest("button[data-i]");if(b)debatir(vista[+b.dataset.i])});
 $("cerrar").addEventListener("click",()=>{ctrl?.abort();$("dlg").classList.remove("on")});
