@@ -255,7 +255,7 @@ const BOTS=[
 const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango; con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
 function ficha(p){
   return{...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
-    betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
+    betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):"solo hay un lado en Betano",margen_betano_pct:p.mb!=null?+(p.mb*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
     ultimos10_del_mas_reciente:p.u10,rivales10:p.r10,rival_hoy:p.rival,valores_contra_rival_hoy:p.vsr,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,dias_desde_ultimo_partido:dias(p),alarmas:alarmas(p)};
 }
 let ctrl=null,resumen="",actual=null,r1={},r2={};
@@ -299,6 +299,14 @@ async function debatir(p){
     $("replica").hidden=false;
   }catch(e){errorBots(e)}
 }
+async function juezComb(x,sample,signal,cab,ronda2){
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
+    const el=caja("juez","Juez","complex");
+    const res=await sample(`Eres el juez de un panel de 10 bots que analiza una COMBINADA de props NBA en Betano. Pesa argumentos, no solo votos, sin inventar datos.\n${REGLAS} Combinadas: patas de partidos distintos, máximo 4 (2 patas está permitido, no es falta); con cualquier alarma la pata sale; el margen se multiplica en cada pata.\nBoleto:\n${JSON.stringify(cab)}\nPatas:\n${JSON.stringify(x.legs.map(ficha))}\nOpiniones:\n${BOTS.map(b=>b.n+": "+r1[b.id]+(ronda2&&r2[b.id]?"\nRéplica: "+r2[b.id]:"")).join("\n\n")}\nEntrega en español de Chile, máximo 170 palabras:\nVeredicto: Jugar / Jugar cambiando una pata / No jugar\nVotos: a favor, en contra, pasar\nProbabilidad del boleto: rango en %\nPata más débil y por qué\nCambio sugerido (solo si hay otra pata apta en los datos; si no, dilo)\nStake: unidades (0 si no va; combinadas con tope de 0,5 u)\nQué revisar antes\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+    el.textContent=res.text;
+    resumen=`${$("dTit").textContent}\n${$("dSub").textContent}\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
+    $("copiar").hidden=false;
+}
 async function debatirComb(x){
   actual={combo:x};r1={};r2={};
   $("dlg").classList.add("on");$("hilo").innerHTML="";$("votos").innerHTML="";$("copiar").hidden=true;$("replica").hidden=true;
@@ -313,18 +321,30 @@ async function debatirComb(x){
     $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada especialista por separado, solo con sus datos</p>`);
     const cajas={};BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n,b.tier));
     await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
-      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una COMBINADA de props NBA en Betano. ${b.fil}\n${b.id==="con"?REGLAS+" Combinadas: 3 a 4 patas de partidos distintos; con alarma, fuera de combinadas.\n":""}Boleto:\n${JSON.stringify(cab)}\nTus datos por pata (solo estos):\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\n${finC}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una COMBINADA de props NBA en Betano. ${b.fil}\n${b.id==="con"?REGLAS+" Combinadas: patas de partidos distintos, máximo 4 (2 patas está permitido); con alarma, fuera de combinadas.\n":""}Boleto:\n${JSON.stringify(cab)}\nTus datos por pata (solo estos):\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\n${finC}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
       r1[b.id]=res.text;el.textContent=res.text;});
     pintarVotos(r1);
-    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
-    const el=caja("juez","Juez","complex");
-    const res=await sample(`Eres el juez de un panel de 10 bots que analiza una COMBINADA de props NBA en Betano. Pesa argumentos, no solo votos, sin inventar datos.\n${REGLAS} Combinadas: 3 a 4 patas de partidos distintos; con cualquier alarma la pata sale; el margen se multiplica en cada pata.\nBoleto:\n${JSON.stringify(cab)}\nPatas:\n${JSON.stringify(x.legs.map(ficha))}\nOpiniones:\n${BOTS.map(b=>b.n+": "+r1[b.id]).join("\n\n")}\nEntrega en español de Chile, máximo 170 palabras:\nVeredicto: Jugar / Jugar cambiando una pata / No jugar\nVotos: a favor, en contra, pasar\nProbabilidad del boleto: rango en %\nPata más débil y por qué\nCambio sugerido (solo si hay otra pata apta en los datos; si no, dilo)\nStake: unidades (0 si no va; combinadas con tope de 0,5 u)\nQué revisar antes\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
-    el.textContent=res.text;
-    resumen=`${$("dTit").textContent}\n${$("dSub").textContent}\nVotos: ${BOTS.map(b=>b.n+" "+voto(r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
-    $("copiar").hidden=false;
+    await juezComb(x,sample,signal,cab,false);
+    $("replica").hidden=false;
+  }catch(e){errorBots(e)}
+}
+async function replicaComb(x){
+  const sample=await claude.use("sample");if(!sample)return;
+  $("replica").hidden=true;$("copiar").hidden=true;ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
+  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:+(x.pr*100).toFixed(1),ev_total_pct:+(x.ev*100).toFixed(1)};
+  try{
+    $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 2 · ahora ven lo que dijeron los demás y se responden</p>`);
+    const todo=BOTS.map(b=>`${b.n}: ${r1[b.id]}`).join("\n\n"),cajas={};
+    BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n+" (réplica)",b.tier));
+    await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
+      const res=await sample(`Eres el bot "${b.n}". ${b.fil}\nBoleto:\n${JSON.stringify(cab)}\nTus datos por pata:\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\nLo que dijo cada especialista:\n${todo}\nResponde al argumento que más contradiga tu postura. Mantén tu filosofía, pero si un dato de otro te convence, cambia tu voto y dilo. Máximo 60 palabras. Termina con "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (probabilidad de que el boleto completo gane).`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      r2[b.id]=res.text;el.textContent=res.text;});
+    pintarVotos(r2);
+    await juezComb(x,sample,signal,cab,true);
   }catch(e){errorBots(e)}
 }
 async function replica(){
+  if(actual&&actual.combo)return replicaComb(actual.combo);
   const p=actual,sample=await claude.use("sample");if(!p||!sample)return;
   $("replica").hidden=true;$("copiar").hidden=true;ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
   try{
