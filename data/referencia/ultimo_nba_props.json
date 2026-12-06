@@ -1,5 +1,5 @@
 {
- "descargado": "2026-12-06T19:54:58.609920-03:00",
+ "descargado": "2026-12-06T19:57:21.762371-03:00",
  "mercados": "player_points,player_rebounds,player_assists",
  "regiones": "us",
  "partidos": [
@@ -17,18 +17,18 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:56:26Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Franz Wagner",
-         "price": 2.0,
+         "price": 1.94,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Franz Wagner",
-         "price": 1.78,
+         "price": 1.83,
          "point": 6.5
         },
         {
@@ -52,7 +52,7 @@
         {
          "name": "Under",
          "description": "Jalen Suggs",
-         "price": 1.82,
+         "price": 1.83,
          "point": 4.5
         },
         {
@@ -70,25 +70,25 @@
         {
          "name": "Over",
          "description": "Anthony Black",
-         "price": 1.82,
+         "price": 1.78,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Anthony Black",
-         "price": 1.96,
+         "price": 2.0,
          "point": 3.5
         },
         {
          "name": "Over",
          "description": "Desmond Bane",
-         "price": 2.34,
+         "price": 2.38,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Desmond Bane",
-         "price": 1.58,
+         "price": 1.56,
          "point": 3.5
         },
         {
@@ -107,7 +107,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:56:26Z",
        "outcomes": [
         {
          "name": "Over",
@@ -148,13 +148,13 @@
         {
          "name": "Over",
          "description": "Anthony Black",
-         "price": 2.06,
+         "price": 2.04,
          "point": 11.5
         },
         {
          "name": "Under",
          "description": "Anthony Black",
-         "price": 1.74,
+         "price": 1.76,
          "point": 11.5
         },
         {
@@ -184,13 +184,13 @@
         {
          "name": "Over",
          "description": "Tristan da Silva",
-         "price": 1.9,
+         "price": 1.94,
          "point": 11.5
         },
         {
          "name": "Under",
          "description": "Tristan da Silva",
-         "price": 1.87,
+         "price": 1.83,
          "point": 11.5
         },
         {
@@ -208,14 +208,14 @@
         {
          "name": "Over",
          "description": "Goga Bitadze",
-         "price": 2.02,
-         "point": 6.5
+         "price": 1.77,
+         "point": 5.5
         },
         {
          "name": "Under",
          "description": "Goga Bitadze",
-         "price": 1.77,
-         "point": 6.5
+         "price": 2.02,
+         "point": 5.5
         },
         {
          "name": "Over",
@@ -232,13 +232,13 @@
         {
          "name": "Over",
          "description": "Franz Wagner",
-         "price": 1.93,
+         "price": 1.88,
          "point": 24.5
         },
         {
          "name": "Under",
          "description": "Franz Wagner",
-         "price": 1.85,
+         "price": 1.88,
          "point": 24.5
         },
         {
@@ -268,20 +268,20 @@
         {
          "name": "Over",
          "description": "Jalen Suggs",
-         "price": 1.74,
+         "price": 1.76,
          "point": 10.5
         },
         {
          "name": "Under",
          "description": "Jalen Suggs",
-         "price": 2.06,
+         "price": 2.04,
          "point": 10.5
         }
        ]
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:56:26Z",
        "outcomes": [
         {
          "name": "Over",
@@ -382,13 +382,13 @@
         {
          "name": "Over",
          "description": "Wendell Carter Jr",
-         "price": 2.2,
+         "price": 2.18,
          "point": 8.5
         },
         {
          "name": "Under",
          "description": "Wendell Carter Jr",
-         "price": 1.65,
+         "price": 1.67,
          "point": 8.5
         },
         {
@@ -437,7 +437,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:45Z",
+       "last_update": "2026-12-06T22:57:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -563,7 +563,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:45Z",
+       "last_update": "2026-12-06T22:57:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -737,7 +737,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:45Z",
+       "last_update": "2026-12-06T22:57:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -917,7 +917,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:58Z",
+       "last_update": "2026-12-06T22:57:21Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1055,7 +1055,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:58Z",
+       "last_update": "2026-12-06T22:57:21Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1229,7 +1229,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:58Z",
+       "last_update": "2026-12-06T22:57:21Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1378,13 +1378,13 @@
         {
          "name": "Over",
          "description": "Goga Bitadze",
-         "price": 1.8,
+         "price": 1.69,
          "point": 5.5
         },
         {
          "name": "Under",
          "description": "Goga Bitadze",
-         "price": 1.95,
+         "price": 2.05,
          "point": 5.5
         }
        ]
@@ -1397,7 +1397,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1535,7 +1535,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1709,7 +1709,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -1889,7 +1889,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:02Z",
        "outcomes": [
         {
          "name": "Over",
@@ -2159,7 +2159,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:02Z",
        "outcomes": [
         {
          "name": "Over",
@@ -3317,7 +3317,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:02Z",
        "outcomes": [
         {
          "name": "Over",
@@ -3514,74 +3514,86 @@
         {
          "name": "Over",
          "description": "James Harden",
-         "price": 1.54,
+         "price": 1.5,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "James Harden",
-         "price": 2.4,
+         "price": 2.5,
          "point": 3.5
         },
         {
          "name": "Over",
          "description": "James Harden",
-         "price": 2.1,
+         "price": 2.05,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "James Harden",
-         "price": 1.69,
+         "price": 1.74,
          "point": 4.5
         },
         {
          "name": "Over",
          "description": "James Harden",
-         "price": 3.1,
+         "price": 3.0,
          "point": 5.5
         },
         {
          "name": "Under",
          "description": "James Harden",
-         "price": 1.34,
+         "price": 1.36,
          "point": 5.5
         },
         {
          "name": "Over",
-         "description": "Jarrett Allen",
-         "price": 1.56,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": 2.35,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": 1.91,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Jarrett Allen",
-         "price": 1.83,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Jarrett Allen",
-         "price": 2.45,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
          "description": "Jarrett Allen",
          "price": 1.53,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Jarrett Allen",
+         "price": 2.45,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Jarrett Allen",
+         "price": 1.87,
+         "point": 9.5
+        },
+        {
+         "name": "Under",
+         "description": "Jarrett Allen",
+         "price": 1.87,
+         "point": 9.5
+        },
+        {
+         "name": "Over",
+         "description": "Jarrett Allen",
+         "price": 2.35,
          "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Jarrett Allen",
+         "price": 1.56,
+         "point": 10.5
+        },
+        {
+         "name": "Over",
+         "description": "Jarrett Allen",
+         "price": 3.1,
+         "point": 11.5
+        },
+        {
+         "name": "Under",
+         "description": "Jarrett Allen",
+         "price": 1.34,
+         "point": 11.5
         },
         {
          "name": "Over",
@@ -3706,25 +3718,25 @@
         {
          "name": "Over",
          "description": "Tyrese Proctor",
-         "price": 1.54,
+         "price": 1.59,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Tyrese Proctor",
-         "price": 2.4,
+         "price": 2.3,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Tyrese Proctor",
-         "price": 2.25,
+         "price": 2.35,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Tyrese Proctor",
-         "price": 1.61,
+         "price": 1.56,
          "point": 3.5
         },
         {
@@ -3785,7 +3797,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:54Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
@@ -3910,20 +3922,20 @@
         {
          "name": "Over",
          "description": "Sam Merrill",
-         "price": 1.82,
+         "price": 1.81,
          "point": 1.5
         },
         {
          "name": "Under",
          "description": "Sam Merrill",
-         "price": 1.94,
+         "price": 1.95,
          "point": 1.5
         }
        ]
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:54Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
@@ -3940,25 +3952,25 @@
         {
          "name": "Over",
          "description": "Wendell Carter Jr",
-         "price": 1.92,
+         "price": 1.91,
          "point": 11.5
         },
         {
          "name": "Under",
          "description": "Wendell Carter Jr",
-         "price": 1.84,
+         "price": 1.85,
          "point": 11.5
         },
         {
          "name": "Over",
          "description": "Franz Wagner",
-         "price": 1.94,
+         "price": 1.92,
          "point": 24.5
         },
         {
          "name": "Under",
          "description": "Franz Wagner",
-         "price": 1.82,
+         "price": 1.84,
          "point": 24.5
         },
         {
@@ -3988,13 +4000,13 @@
         {
          "name": "Over",
          "description": "Tristan da Silva",
-         "price": 1.86,
+         "price": 1.85,
          "point": 11.5
         },
         {
          "name": "Under",
          "description": "Tristan da Silva",
-         "price": 1.9,
+         "price": 1.91,
          "point": 11.5
         },
         {
@@ -4097,18 +4109,18 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:54Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Jarrett Allen",
-         "price": 1.98,
+         "price": 1.95,
          "point": 9.5
         },
         {
          "name": "Under",
          "description": "Jarrett Allen",
-         "price": 1.79,
+         "price": 1.81,
          "point": 9.5
         },
         {
@@ -4126,13 +4138,13 @@
         {
          "name": "Over",
          "description": "Donovan Mitchell",
-         "price": 2.1,
+         "price": 2.09,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Donovan Mitchell",
-         "price": 1.7,
+         "price": 1.71,
          "point": 4.5
         },
         {
@@ -4162,25 +4174,25 @@
         {
          "name": "Over",
          "description": "Tristan da Silva",
-         "price": 1.82,
+         "price": 1.81,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Tristan da Silva",
-         "price": 1.94,
+         "price": 1.95,
          "point": 3.5
         },
         {
          "name": "Over",
          "description": "James Harden",
-         "price": 1.98,
+         "price": 1.95,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "James Harden",
-         "price": 1.79,
+         "price": 1.81,
          "point": 4.5
         },
         {
@@ -4210,13 +4222,13 @@
         {
          "name": "Over",
          "description": "Franz Wagner",
-         "price": 2.13,
+         "price": 2.12,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Franz Wagner",
-         "price": 1.68,
+         "price": 1.69,
          "point": 6.5
         },
         {
@@ -4246,25 +4258,25 @@
         {
          "name": "Over",
          "description": "Jalen Suggs",
-         "price": 2.22,
+         "price": 2.2,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Jalen Suggs",
-         "price": 1.63,
+         "price": 1.64,
          "point": 4.5
         },
         {
          "name": "Over",
          "description": "Tyrese Proctor",
-         "price": 1.74,
+         "price": 1.66,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Tyrese Proctor",
-         "price": 2.04,
+         "price": 2.17,
          "point": 2.5
         }
        ]
@@ -4287,18 +4299,18 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:08Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.83,
+         "price": 1.82,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 1.94,
+         "price": 1.96,
          "point": 6.5
         },
         {
@@ -4310,31 +4322,31 @@
         {
          "name": "Under",
          "description": "Anthony Davis",
-         "price": 1.62,
+         "price": 1.63,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.72,
+         "price": 1.74,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 2.08,
+         "price": 2.06,
          "point": 3.5
         },
         {
          "name": "Over",
          "description": "Mikal Bridges",
-         "price": 1.6,
+         "price": 1.59,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Mikal Bridges",
-         "price": 2.3,
+         "price": 2.32,
          "point": 2.5
         },
         {
@@ -4346,19 +4358,19 @@
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 2.22,
+         "price": 2.2,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 2.32,
+         "price": 2.28,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.59,
+         "price": 1.61,
          "point": 4.5
         },
         {
@@ -4376,37 +4388,37 @@
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.76,
+         "price": 1.77,
          "point": 7.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 2.04,
+         "price": 2.02,
          "point": 7.5
         },
         {
          "name": "Over",
          "description": "Josh Hart",
-         "price": 2.26,
+         "price": 2.32,
          "point": 5.5
         },
         {
          "name": "Under",
          "description": "Josh Hart",
-         "price": 1.62,
+         "price": 1.59,
          "point": 5.5
         }
        ]
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:08Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Josh Hart",
-         "price": 2.06,
+         "price": 2.08,
          "point": 10.5
         },
         {
@@ -4418,7 +4430,7 @@
         {
          "name": "Over",
          "description": "Anthony Davis",
-         "price": 1.93,
+         "price": 1.9,
          "point": 21.5
         },
         {
@@ -4430,25 +4442,25 @@
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.93,
+         "price": 1.96,
          "point": 27.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 1.85,
+         "price": 1.82,
          "point": 27.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.85,
+         "price": 1.87,
          "point": 15.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.93,
+         "price": 1.9,
          "point": 15.5
         },
         {
@@ -4478,49 +4490,49 @@
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 1.82,
+         "price": 1.8,
          "point": 21.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.96,
+         "price": 1.98,
          "point": 21.5
         },
         {
          "name": "Over",
          "description": "Miles McBride",
-         "price": 1.9,
+         "price": 1.88,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Miles McBride",
-         "price": 1.87,
+         "price": 1.88,
          "point": 6.5
         },
         {
          "name": "Over",
          "description": "Mikal Bridges",
-         "price": 1.85,
+         "price": 1.87,
          "point": 12.5
         },
         {
          "name": "Under",
          "description": "Mikal Bridges",
-         "price": 1.93,
+         "price": 1.9,
          "point": 12.5
         },
         {
          "name": "Over",
          "description": "AJ Dybantsa",
-         "price": 1.96,
+         "price": 1.94,
          "point": 17.5
         },
         {
          "name": "Under",
          "description": "AJ Dybantsa",
-         "price": 1.82,
+         "price": 1.83,
          "point": 17.5
         },
         {
@@ -4538,13 +4550,13 @@
         {
          "name": "Over",
          "description": "Mohamed Diawara",
-         "price": 1.98,
+         "price": 2.04,
          "point": 7.5
         },
         {
          "name": "Under",
          "description": "Mohamed Diawara",
-         "price": 1.8,
+         "price": 1.76,
          "point": 7.5
         },
         {
@@ -4568,14 +4580,14 @@
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.88,
+         "price": 1.9,
          "point": 10.5
         }
        ]
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:08Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
@@ -4604,13 +4616,13 @@
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 2.02,
+         "price": 2.04,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.77,
+         "price": 1.76,
          "point": 4.5
         },
         {
@@ -4628,13 +4640,13 @@
         {
          "name": "Over",
          "description": "Bilal Coulibaly",
-         "price": 2.06,
+         "price": 2.04,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Bilal Coulibaly",
-         "price": 1.74,
+         "price": 1.76,
          "point": 3.5
         },
         {
@@ -4652,13 +4664,13 @@
         {
          "name": "Over",
          "description": "Landry Shamet",
-         "price": 2.24,
+         "price": 2.26,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.63,
+         "price": 1.62,
          "point": 2.5
         },
         {
@@ -4707,7 +4719,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:40Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -4724,13 +4736,13 @@
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.65,
+         "price": 1.7,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.16,
+         "price": 2.08,
          "point": 6.5
         },
         {
@@ -4748,13 +4760,13 @@
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 2.1,
+         "price": 2.06,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.69,
+         "price": 1.72,
          "point": 4.5
         },
         {
@@ -4821,7 +4833,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:40Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -4874,13 +4886,13 @@
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.88,
+         "price": 1.85,
          "point": 15.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.88,
+         "price": 1.92,
          "point": 15.5
         },
         {
@@ -4922,13 +4934,13 @@
         {
          "name": "Over",
          "description": "Josh Hart",
-         "price": 1.99,
+         "price": 2.02,
          "point": 10.5
         },
         {
          "name": "Under",
          "description": "Josh Hart",
-         "price": 1.79,
+         "price": 1.77,
          "point": 10.5
         },
         {
@@ -4942,6 +4954,18 @@
          "description": "Alex Sarr",
          "price": 1.92,
          "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.97,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.81,
+         "point": 7.5
         },
         {
          "name": "Over",
@@ -4983,7 +5007,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:40Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5071,6 +5095,18 @@
         },
         {
          "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.88,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.86,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
          "description": "Bilal Coulibaly",
          "price": 2.03,
          "point": 3.5
@@ -5127,7 +5163,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5229,7 +5265,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5391,7 +5427,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5535,7 +5571,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:52Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5552,13 +5588,13 @@
         {
          "name": "Over",
          "description": "AJ Dybantsa",
-         "price": 2.1,
+         "price": 2.08,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "AJ Dybantsa",
-         "price": 1.67,
+         "price": 1.68,
          "point": 3.5
         },
         {
@@ -5594,7 +5630,7 @@
         {
          "name": "Under",
          "description": "Anthony Davis",
-         "price": 1.62,
+         "price": 1.61,
          "point": 2.5
         },
         {
@@ -5624,13 +5660,13 @@
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.73,
+         "price": 1.74,
          "point": 7.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 2.02,
+         "price": 2.0,
          "point": 7.5
         },
         {
@@ -5648,31 +5684,31 @@
         {
          "name": "Over",
          "description": "Josh Hart",
-         "price": 1.68,
+         "price": 1.7,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Josh Hart",
-         "price": 2.08,
+         "price": 2.07,
          "point": 4.5
         }
        ]
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:52Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Alex Sarr",
-         "price": 1.76,
+         "price": 1.75,
          "point": 7.5
         },
         {
          "name": "Under",
          "description": "Alex Sarr",
-         "price": 1.97,
+         "price": 2.0,
          "point": 7.5
         },
         {
@@ -5702,14 +5738,14 @@
         {
          "name": "Over",
          "description": "Bilal Coulibaly",
-         "price": 2.02,
-         "point": 6.5
+         "price": 1.73,
+         "point": 5.5
         },
         {
          "name": "Under",
          "description": "Bilal Coulibaly",
-         "price": 1.73,
-         "point": 6.5
+         "price": 2.02,
+         "point": 5.5
         },
         {
          "name": "Over",
@@ -5725,6 +5761,18 @@
         },
         {
          "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.94,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.78,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
          "description": "Trae Young",
          "price": 1.77,
          "point": 14.5
@@ -5732,7 +5780,7 @@
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 1.96,
+         "price": 1.95,
          "point": 14.5
         },
         {
@@ -5744,7 +5792,7 @@
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.8,
+         "price": 1.79,
          "point": 11.5
         },
         {
@@ -5756,13 +5804,13 @@
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.85,
+         "price": 1.83,
          "point": 21.5
         },
         {
          "name": "Over",
          "description": "Mikal Bridges",
-         "price": 1.89,
+         "price": 1.91,
          "point": 12.5
         },
         {
@@ -5786,13 +5834,13 @@
         {
          "name": "Over",
          "description": "AJ Dybantsa",
-         "price": 1.92,
+         "price": 1.89,
          "point": 17.5
         },
         {
          "name": "Under",
          "description": "AJ Dybantsa",
-         "price": 1.81,
+         "price": 1.82,
          "point": 17.5
         },
         {
@@ -5823,18 +5871,18 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:52Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Bilal Coulibaly",
-         "price": 2.16,
+         "price": 2.17,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Bilal Coulibaly",
-         "price": 1.64,
+         "price": 1.63,
          "point": 3.5
         },
         {
@@ -5923,18 +5971,6 @@
         },
         {
          "name": "Over",
-         "description": "Anthony Davis",
-         "price": 1.73,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Anthony Davis",
-         "price": 2.02,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
          "description": "Karl-Anthony Towns",
          "price": 1.85,
          "point": 13.5
@@ -5947,6 +5983,18 @@
         },
         {
          "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.88,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.85,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
          "description": "Josh Hart",
          "price": 1.78,
          "point": 7.5
@@ -5956,6 +6004,18 @@
          "description": "Josh Hart",
          "price": 1.95,
          "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Anthony Davis",
+         "price": 2.1,
+         "point": 10.5
+        },
+        {
+         "name": "Under",
+         "description": "Anthony Davis",
+         "price": 1.67,
+         "point": 10.5
         }
        ]
       }
@@ -5967,7 +6027,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:56Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -5996,61 +6056,61 @@
         {
          "name": "Over",
          "description": "Anthony Davis",
-         "price": 1.45,
+         "price": 1.43,
          "point": 1.5
         },
         {
          "name": "Under",
          "description": "Anthony Davis",
-         "price": 2.65,
+         "price": 2.7,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Anthony Davis",
-         "price": 2.35,
+         "price": 2.3,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Anthony Davis",
-         "price": 1.56,
+         "price": 1.59,
          "point": 2.5
         },
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.34,
+         "price": 1.36,
          "point": 5.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 3.15,
+         "price": 3.05,
          "point": 5.5
         },
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.67,
+         "price": 1.69,
          "point": 6.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.15,
+         "price": 2.1,
          "point": 6.5
         },
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 2.2,
+         "price": 2.25,
          "point": 7.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 1.62,
+         "price": 1.61,
          "point": 7.5
         },
         {
@@ -6092,26 +6152,38 @@
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 1.5,
+         "price": 1.48,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 2.5,
+         "price": 2.55,
          "point": 3.5
         },
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 2.1,
+         "price": 2.05,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.69,
+         "price": 1.74,
          "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Karl-Anthony Towns",
+         "price": 3.1,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Karl-Anthony Towns",
+         "price": 1.34,
+         "point": 5.5
         },
         {
          "name": "Over",
@@ -6237,7 +6309,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:56Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -6578,37 +6650,49 @@
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.42,
+         "price": 1.34,
+         "point": 22.5
+        },
+        {
+         "name": "Under",
+         "description": "Jalen Brunson",
+         "price": 3.15,
+         "point": 22.5
+        },
+        {
+         "name": "Over",
+         "description": "Jalen Brunson",
+         "price": 1.43,
          "point": 23.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.75,
+         "price": 2.7,
          "point": 23.5
         },
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.53,
+         "price": 1.54,
          "point": 24.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.45,
+         "price": 2.4,
          "point": 24.5
         },
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 1.62,
+         "price": 1.67,
          "point": 25.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.2,
+         "price": 2.15,
          "point": 25.5
         },
         {
@@ -6670,18 +6754,6 @@
          "description": "Jalen Brunson",
          "price": 1.45,
          "point": 30.5
-        },
-        {
-         "name": "Over",
-         "description": "Jalen Brunson",
-         "price": 3.0,
-         "point": 31.5
-        },
-        {
-         "name": "Under",
-         "description": "Jalen Brunson",
-         "price": 1.36,
-         "point": 31.5
         },
         {
          "name": "Over",
@@ -6866,86 +6938,98 @@
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.38,
+         "price": 1.36,
          "point": 12.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 2.9,
+         "price": 3.0,
          "point": 12.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.5,
+         "price": 1.48,
          "point": 13.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 2.5,
+         "price": 2.55,
          "point": 13.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.67,
+         "price": 1.62,
          "point": 14.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 2.15,
+         "price": 2.2,
          "point": 14.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.87,
+         "price": 1.83,
          "point": 15.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.87,
+         "price": 1.91,
          "point": 15.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 2.1,
+         "price": 2.05,
          "point": 16.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.69,
+         "price": 1.74,
          "point": 16.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 2.4,
+         "price": 2.35,
          "point": 17.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.54,
+         "price": 1.56,
          "point": 17.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 2.75,
+         "price": 2.7,
          "point": 18.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.42,
+         "price": 1.43,
          "point": 18.5
+        },
+        {
+         "name": "Over",
+         "description": "Kyshawn George",
+         "price": 3.1,
+         "point": 19.5
+        },
+        {
+         "name": "Under",
+         "description": "Kyshawn George",
+         "price": 1.34,
+         "point": 19.5
         },
         {
          "name": "Over",
@@ -7154,49 +7238,49 @@
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.34,
+         "price": 1.36,
          "point": 11.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 3.1,
+         "price": 3.0,
          "point": 11.5
         },
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.48,
+         "price": 1.5,
          "point": 12.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 2.55,
+         "price": 2.5,
          "point": 12.5
         },
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.62,
+         "price": 1.67,
          "point": 13.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 2.2,
+         "price": 2.15,
          "point": 13.5
         },
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 1.83,
+         "price": 1.87,
          "point": 14.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 1.91,
+         "price": 1.87,
          "point": 14.5
         },
         {
@@ -7214,25 +7298,25 @@
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 2.35,
+         "price": 2.4,
          "point": 16.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 1.56,
+         "price": 1.54,
          "point": 16.5
         },
         {
          "name": "Over",
          "description": "Trae Young",
-         "price": 2.7,
+         "price": 2.8,
          "point": 17.5
         },
         {
          "name": "Under",
          "description": "Trae Young",
-         "price": 1.43,
+         "price": 1.41,
          "point": 17.5
         },
         {
@@ -7299,7 +7383,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:56Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -7640,25 +7724,25 @@
         {
          "name": "Over",
          "description": "Landry Shamet",
-         "price": 1.43,
+         "price": 1.45,
          "point": 1.5
         },
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 2.7,
+         "price": 2.65,
          "point": 1.5
         },
         {
          "name": "Over",
          "description": "Landry Shamet",
-         "price": 2.2,
+         "price": 2.25,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.62,
+         "price": 1.61,
          "point": 2.5
         },
         {
@@ -7719,18 +7803,18 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:53Z",
+       "last_update": "2026-12-06T22:56:32Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Mikal Bridges",
-         "price": 1.62,
+         "price": 1.65,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Mikal Bridges",
-         "price": 2.23,
+         "price": 2.19,
          "point": 2.5
         },
         {
@@ -7742,7 +7826,7 @@
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 2.0,
+         "price": 2.01,
          "point": 6.5
         },
         {
@@ -7772,13 +7856,13 @@
         {
          "name": "Over",
          "description": "Anthony Davis",
-         "price": 2.26,
+         "price": 2.28,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Anthony Davis",
-         "price": 1.61,
+         "price": 1.6,
          "point": 2.5
         },
         {
@@ -7796,13 +7880,13 @@
         {
          "name": "Over",
          "description": "Josh Hart",
-         "price": 2.24,
+         "price": 2.18,
          "point": 5.5
         },
         {
          "name": "Under",
          "description": "Josh Hart",
-         "price": 1.62,
+         "price": 1.65,
          "point": 5.5
         },
         {
@@ -7845,7 +7929,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:53Z",
+       "last_update": "2026-12-06T22:56:32Z",
        "outcomes": [
         {
          "name": "Over",
@@ -7886,25 +7970,25 @@
         {
          "name": "Over",
          "description": "Alex Sarr",
-         "price": 1.86,
+         "price": 1.83,
          "point": 8.5
         },
         {
          "name": "Under",
          "description": "Alex Sarr",
-         "price": 1.9,
+         "price": 1.93,
          "point": 8.5
         },
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 1.86,
+         "price": 1.84,
          "point": 21.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.9,
+         "price": 1.92,
          "point": 21.5
         },
         {
@@ -7982,13 +8066,13 @@
         {
          "name": "Over",
          "description": "Landry Shamet",
-         "price": 1.83,
+         "price": 1.84,
          "point": 10.5
         },
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.93,
+         "price": 1.92,
          "point": 10.5
         },
         {
@@ -8002,23 +8086,35 @@
          "description": "AJ Dybantsa",
          "price": 1.83,
          "point": 17.5
+        },
+        {
+         "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.98,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.79,
+         "point": 7.5
         }
        ]
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:53Z",
+       "last_update": "2026-12-06T22:56:32Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Jalen Brunson",
-         "price": 2.26,
+         "price": 2.22,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Jalen Brunson",
-         "price": 1.61,
+         "price": 1.63,
          "point": 3.5
         },
         {
@@ -8060,25 +8156,25 @@
         {
          "name": "Over",
          "description": "AJ Dybantsa",
-         "price": 2.15,
-         "point": 7.5
+         "price": 1.71,
+         "point": 6.5
         },
         {
          "name": "Under",
          "description": "AJ Dybantsa",
-         "price": 1.67,
-         "point": 7.5
+         "price": 2.09,
+         "point": 6.5
         },
         {
          "name": "Over",
          "description": "Kyshawn George",
-         "price": 1.99,
+         "price": 1.97,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Kyshawn George",
-         "price": 1.78,
+         "price": 1.8,
          "point": 4.5
         },
         {
@@ -8096,13 +8192,13 @@
         {
          "name": "Over",
          "description": "Karl-Anthony Towns",
-         "price": 2.09,
+         "price": 2.06,
          "point": 13.5
         },
         {
          "name": "Under",
          "description": "Karl-Anthony Towns",
-         "price": 1.71,
+         "price": 1.73,
          "point": 13.5
         },
         {
@@ -8120,13 +8216,13 @@
         {
          "name": "Over",
          "description": "Landry Shamet",
-         "price": 2.24,
+         "price": 2.26,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Landry Shamet",
-         "price": 1.62,
+         "price": 1.61,
          "point": 2.5
         },
         {
@@ -8140,6 +8236,18 @@
          "description": "Mikal Bridges",
          "price": 1.62,
          "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Mohamed Diawara",
+         "price": 1.81,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Mohamed Diawara",
+         "price": 1.96,
+         "point": 3.5
         }
        ]
       }
@@ -8161,7 +8269,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:44Z",
+       "last_update": "2026-12-06T22:56:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -8178,13 +8286,13 @@
         {
          "name": "Over",
          "description": "Bones Hyland",
-         "price": 1.72,
+         "price": 1.74,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Bones Hyland",
-         "price": 2.08,
+         "price": 2.06,
          "point": 4.5
         },
         {
@@ -8250,20 +8358,20 @@
         {
          "name": "Over",
          "description": "Ayo Dosunmu",
-         "price": 1.98,
+         "price": 2.0,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Ayo Dosunmu",
-         "price": 1.8,
+         "price": 1.78,
          "point": 4.5
         }
        ]
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:44Z",
+       "last_update": "2026-12-06T22:56:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -8449,7 +8557,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:44Z",
+       "last_update": "2026-12-06T22:56:18Z",
        "outcomes": [
         {
          "name": "Over",
@@ -8605,7 +8713,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -8707,7 +8815,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -8893,7 +9001,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:51Z",
+       "last_update": "2026-12-06T22:57:13Z",
        "outcomes": [
         {
          "name": "Over",
@@ -9073,7 +9181,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:48Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -9307,7 +9415,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:48Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -10405,7 +10513,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:48Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -10849,7 +10957,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:38Z",
+       "last_update": "2026-12-06T22:56:54Z",
        "outcomes": [
         {
          "name": "Over",
@@ -10914,13 +11022,13 @@
         {
          "name": "Over",
          "description": "Rui Hachimura",
-         "price": 1.77,
+         "price": 1.74,
          "point": 1.5
         },
         {
          "name": "Under",
          "description": "Rui Hachimura",
-         "price": 1.95,
+         "price": 2.0,
          "point": 1.5
         },
         {
@@ -10938,13 +11046,13 @@
         {
          "name": "Over",
          "description": "Keaton Wagler",
-         "price": 2.25,
+         "price": 2.3,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Keaton Wagler",
-         "price": 1.61,
+         "price": 1.57,
          "point": 2.5
         },
         {
@@ -10975,7 +11083,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:38Z",
+       "last_update": "2026-12-06T22:56:54Z",
        "outcomes": [
         {
          "name": "Over",
@@ -11004,13 +11112,13 @@
         {
          "name": "Over",
          "description": "Brandon Ingram",
-         "price": 1.87,
+         "price": 1.83,
          "point": 18.5
         },
         {
          "name": "Under",
          "description": "Brandon Ingram",
-         "price": 1.87,
+         "price": 1.9,
          "point": 18.5
         },
         {
@@ -11100,26 +11208,14 @@
         {
          "name": "Over",
          "description": "Rudy Gobert",
-         "price": 1.87,
+         "price": 1.9,
          "point": 10.5
         },
         {
          "name": "Under",
          "description": "Rudy Gobert",
-         "price": 1.87,
+         "price": 1.83,
          "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Ayo Dosunmu",
-         "price": 1.95,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Ayo Dosunmu",
-         "price": 1.8,
-         "point": 21.5
         },
         {
          "name": "Over",
@@ -11135,32 +11231,44 @@
         },
         {
          "name": "Over",
+         "description": "Ayo Dosunmu",
+         "price": 1.8,
+         "point": 20.5
+        },
+        {
+         "name": "Under",
+         "description": "Ayo Dosunmu",
+         "price": 1.95,
+         "point": 20.5
+        },
+        {
+         "name": "Over",
          "description": "Bones Hyland",
-         "price": 1.71,
-         "point": 15.5
+         "price": 1.8,
+         "point": 16.5
         },
         {
          "name": "Under",
          "description": "Bones Hyland",
-         "price": 2.05,
-         "point": 15.5
+         "price": 1.95,
+         "point": 16.5
         }
        ]
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:38Z",
+       "last_update": "2026-12-06T22:56:54Z",
        "outcomes": [
         {
          "name": "Over",
          "description": "Bones Hyland",
-         "price": 1.9,
+         "price": 1.87,
          "point": 2.5
         },
         {
          "name": "Under",
          "description": "Bones Hyland",
-         "price": 1.83,
+         "price": 1.87,
          "point": 2.5
         },
         {
@@ -11214,13 +11322,13 @@
         {
          "name": "Over",
          "description": "Brook Lopez",
-         "price": 1.77,
+         "price": 1.74,
          "point": 4.5
         },
         {
          "name": "Under",
          "description": "Brook Lopez",
-         "price": 1.95,
+         "price": 2.0,
          "point": 4.5
         },
         {
@@ -11249,26 +11357,26 @@
         },
         {
          "name": "Over",
-         "description": "Keaton Wagler",
-         "price": 1.87,
-         "point": 2.5
+         "description": "Kris Dunn",
+         "price": 2.3,
+         "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Keaton Wagler",
-         "price": 1.87,
-         "point": 2.5
+         "description": "Kris Dunn",
+         "price": 1.57,
+         "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Kris Dunn",
-         "price": 1.57,
+         "description": "Keaton Wagler",
+         "price": 1.87,
          "point": 2.5
         },
         {
          "name": "Under",
-         "description": "Kris Dunn",
-         "price": 2.3,
+         "description": "Keaton Wagler",
+         "price": 1.87,
          "point": 2.5
         },
         {
@@ -11317,7 +11425,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:59Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -11455,7 +11563,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:59Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -11641,7 +11749,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:59Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -11821,7 +11929,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:15Z",
+       "last_update": "2026-12-06T22:55:25Z",
        "outcomes": [
         {
          "name": "Over",
@@ -11838,13 +11946,13 @@
         {
          "name": "Over",
          "description": "Terrence Shannon Jr.",
-         "price": 1.94,
+         "price": 1.91,
          "point": 3.5
         },
         {
          "name": "Under",
          "description": "Terrence Shannon Jr.",
-         "price": 1.82,
+         "price": 1.85,
          "point": 3.5
         },
         {
@@ -11935,7 +12043,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:15Z",
+       "last_update": "2026-12-06T22:55:25Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12109,7 +12217,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:15Z",
+       "last_update": "2026-12-06T22:55:25Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12287,7 +12395,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:46Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12377,7 +12485,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:46Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12563,7 +12671,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:46Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12719,7 +12827,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:14Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -12869,7 +12977,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:14Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13055,7 +13163,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:14Z",
+       "last_update": "2026-12-06T22:57:16Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13235,7 +13343,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13361,7 +13469,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13535,7 +13643,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:04Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13703,7 +13811,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:58Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -13985,7 +14093,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:58Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -15119,7 +15227,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:58Z",
+       "last_update": "2026-12-06T22:57:10Z",
        "outcomes": [
         {
          "name": "Over",
@@ -15551,7 +15659,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:38Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
@@ -15701,7 +15809,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:38Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
@@ -15887,7 +15995,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:38Z",
+       "last_update": "2026-12-06T22:57:17Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16089,7 +16197,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:08Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16179,7 +16287,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:08Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16329,7 +16437,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:49Z",
+       "last_update": "2026-12-06T22:57:08Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16449,7 +16557,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16539,7 +16647,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16677,7 +16785,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:44Z",
+       "last_update": "2026-12-06T22:56:58Z",
        "outcomes": [
         {
          "name": "Over",
@@ -16797,7 +16905,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:53:26Z",
+       "last_update": "2026-12-06T22:55:41Z",
        "outcomes": [
         {
          "name": "Over",
@@ -17055,7 +17163,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:53:26Z",
+       "last_update": "2026-12-06T22:55:41Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18129,7 +18237,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:53:26Z",
+       "last_update": "2026-12-06T22:55:41Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18489,7 +18597,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:17Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18579,7 +18687,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:17Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18717,7 +18825,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:17Z",
+       "last_update": "2026-12-06T22:56:36Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18837,7 +18945,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:26Z",
+       "last_update": "2026-12-06T22:57:01Z",
        "outcomes": [
         {
          "name": "Over",
@@ -18927,7 +19035,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:26Z",
+       "last_update": "2026-12-06T22:57:01Z",
        "outcomes": [
         {
          "name": "Over",
@@ -19077,7 +19185,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:26Z",
+       "last_update": "2026-12-06T22:57:01Z",
        "outcomes": [
         {
          "name": "Over",
@@ -19197,7 +19305,7 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -19287,7 +19395,7 @@
       },
       {
        "key": "player_points",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -19425,7 +19533,7 @@
       },
       {
        "key": "player_rebounds",
-       "last_update": "2026-12-06T22:54:53Z",
+       "last_update": "2026-12-06T22:57:05Z",
        "outcomes": [
         {
          "name": "Over",
@@ -19543,8 +19651,8 @@
   }
  ],
  "credito": {
-  "usados": "18",
-  "restantes": "482",
+  "usados": "33",
+  "restantes": "467",
   "ultimo_costo": "3"
  },
  "partidos_disponibles": 5
