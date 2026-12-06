@@ -79,7 +79,7 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
 .riv{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;font-size:10px;color:var(--mut);text-align:center;margin-top:-4px}
 .pie{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
 .tag{font-family:"Barlow Condensed";font-weight:700;font-size:14px;padding:3px 10px;border-radius:6px}
-.tag.valor{background:var(--ok);color:#06140c}.tag.leve{background:var(--chip);color:var(--ok)}.tag.no{background:var(--chip);color:var(--bad)}.tag.sin{background:var(--chip);color:var(--mut)}
+.tag.valor{background:var(--ok);color:#06140c}.tag.buena{background:color-mix(in srgb,var(--ok) 35%,var(--chip));color:var(--ink)}.tag.leve{background:var(--chip);color:var(--ok)}.tag.no{background:var(--chip);color:var(--bad)}.tag.sin{background:var(--chip);color:var(--mut)}
 .deb{border:1px solid var(--line);background:none;border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer;font-weight:600}
 .deb:hover{border-color:var(--ok)}
 .vacio{padding:40px 0;color:var(--mut)}
@@ -145,6 +145,7 @@ let D=[],tab="valor",lim=60;
 function clase(p){
   if(p.puntos==null)return["sin","Sin referencia"];
   if(p.puntos>=6&&p.casas.length>=3&&!alarmas(p).length)return["valor","Valor"];
+  if(p.puntos>=2&&p.casas.length>=3&&!alarmas(p).length)return["buena","Buena"];
   if(p.puntos>0)return["leve","Leve"];
   return["no","Sin ventaja"];
 }
@@ -244,7 +245,7 @@ function pintarReg(){
   const t=R.todas||{},v=R.ventaja_positiva_3casas||{};
   const kpi=(b,s)=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`;
   let h=`<div style="grid-column:1/-1"><div class="kpis">${kpi(R.registradas,"props registradas")}${kpi(R.pendientes,"pendientes de liquidar")}${kpi(t.n?t.pct+"%":"–","ganadas (todas)")}${kpi(v.n?(v.unidades>0?"+":"")+v.unidades+" u":"–","con ventaja y 3+ casas")}</div>`;
-  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
+  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por puntos de ventaja</caption>${CAB}${(R.por_puntos||[]).map(x=>fila(x.tramo,x)).join("")}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Calibración: ¿la probabilidad justa acierta?</caption>${CAB}${(R.calibracion||[]).map(x=>fila(x.tramo,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por día</caption>${CAB}${(R.por_dia||[]).map(x=>fila(x.fecha,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
@@ -267,7 +268,7 @@ function pintar(){
   if(tab==="reg"){pintarReg();return}
   vista=filtrar();
   $("cuenta").textContent=vista.length+" de "+D.length;
-  $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\" exige 6+ puntos, 3+ casas y ninguna alarma.":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
+  $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\": 6+ puntos, 3+ casas y sin alarmas (hasta 1 u). \"Buena\" (en prueba): 2 a 6 puntos, 3+ casas y sin alarmas (simple, hasta 0,5 u).":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
   $("grid").innerHTML=vista.length?vista.slice(0,lim).map((p,i)=>tarjeta(p,i)).join(""):`<p class="vacio">No hay props con estos filtros.</p>`;
   $("mas").hidden=vista.length<=lim;
 }
@@ -297,7 +298,7 @@ const BOTS=[
   d:p=>ficha(p)},
  {id:"agr",n:"Agresivo",tier:"default",fil:"Buscas valor y aceptas riesgo: si el valor esperado es positivo, vale la pena aunque la racha no acompañe.",
   d:p=>ficha(p)}];
-const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango; con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
+const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango (stake hasta 1 u). Nueva categoría en prueba, "Buena": 2 a 6 puntos de ventaja con 3 o más casas de referencia y sin alarmas, solo como apuesta simple y con stake máximo de 0,5 u (veredicto posible: Buena). Con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
 function ficha(p){
   return{...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
     betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):"solo hay un lado en Betano",margen_betano_pct:p.mb!=null?+(p.mb*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
@@ -319,7 +320,7 @@ async function juez(p,sample,signal,ronda2){
   $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
   const el=caja("juez","Juez","complex");
   const debate=BOTS.map(b=>`${b.n}: ${r1[b.id]}${ronda2&&r2[b.id]?`\nRéplica: ${r2[b.id]}`:""}`).join("\n\n");
-  const res=await sample(`Eres el juez de un panel de 10 bots especialistas que analizan una apuesta de props NBA. Cada bot vio solo los datos de su área. Pesa los argumentos, no solo cuenta votos, y no inventes datos.\n${REGLAS}\nDatos completos:\n${JSON.stringify(ficha(p))}\nOpiniones:\n${debate}\nEntrega, en español de Chile y en máximo 160 palabras:\nVeredicto: Valor / Precio justo / No apostar\nVotos: a favor, en contra, pasar\nProbabilidad estimada: rango en %\nVentaja vs cuota Betano: en puntos, usando el extremo bajo\nA favor: 2 datos\nEn contra: 2 datos\nStake: unidades (0 si no va)\nQué revisar antes: (lesiones, minutos, etc.)\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+  const res=await sample(`Eres el juez de un panel de 10 bots especialistas que analizan una apuesta de props NBA. Cada bot vio solo los datos de su área. Pesa los argumentos, no solo cuenta votos, y no inventes datos.\n${REGLAS}\nDatos completos:\n${JSON.stringify(ficha(p))}\nOpiniones:\n${debate}\nEntrega, en español de Chile y en máximo 160 palabras:\nVeredicto: Valor / Buena / Precio justo / No apostar\nVotos: a favor, en contra, pasar\nProbabilidad estimada: rango en %\nVentaja vs cuota Betano: en puntos, usando el extremo bajo\nA favor: 2 datos\nEn contra: 2 datos\nStake: unidades (0 si no va)\nQué revisar antes: (lesiones, minutos, etc.)\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
   el.textContent=res.text;
   resumen=`${$("dTit").textContent} (${$("dSub").textContent})\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
   $("copiar").hidden=false;

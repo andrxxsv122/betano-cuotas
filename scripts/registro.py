@@ -82,6 +82,8 @@ def clase(p, al):
         return "sin referencia"
     if p["puntos"] >= 6 and len(p["casas_ref"]) >= 3 and not al:
         return "valor"
+    if p["puntos"] >= 2 and len(p["casas_ref"]) >= 3 and not al:
+        return "buena"  # categoría en prueba desde el 06/12/2026
     return "leve" if p["puntos"] > 0 else "sin ventaja"
 
 
@@ -196,6 +198,7 @@ def resumen(filas):
         "con_referencia": grupo(con_ref),
         "ventaja_positiva_3casas": grupo([r for r in con_ref if float(r["puntos"]) > 0 and int(r["casas"]) >= 3]),
         "valor": grupo([r for r in liq if r["clase"] == "valor"]),
+        "buena": grupo([r for r in liq if r["clase"] == "buena"]),
         "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),
         "racha_L10_70_mas": grupo([r for r in liq if r["L10"] and frac(r["L10"]) is not None and frac(r["L10"]) >= 0.7]),
         "por_puntos": [{"tramo": n, **grupo([r for r in con_ref if a <= float(r["puntos"]) < b])} for n, a, b in tramos],
