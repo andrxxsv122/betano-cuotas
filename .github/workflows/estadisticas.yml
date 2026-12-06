@@ -1,0 +1,34 @@
+name: Estadisticas NBA (ESPN)
+
+# Agrega los partidos terminados a data/estadisticas/jugadores_partidos.csv
+on:
+  push:
+    branches: [prop-lab]
+    paths: ["scripts/estadisticas_espn.py", ".github/workflows/estadisticas.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/estadisticas_espn.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/estadisticas
+          git diff --cached --quiet || git commit -m "Estadisticas NBA $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
