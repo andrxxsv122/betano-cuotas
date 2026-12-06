@@ -1,0 +1,61 @@
+{
+ "generado": "2026-12-06T20:40-03:00",
+ "registradas": 1109,
+ "pendientes": 1109,
+ "anuladas": 0,
+ "todas": {
+  "n": 0
+ },
+ "con_referencia": {
+  "n": 0
+ },
+ "ventaja_positiva_3casas": {
+  "n": 0
+ },
+ "valor": {
+  "n": 0
+ },
+ "sin_alarmas_ventaja_positiva": {
+  "n": 0
+ },
+ "racha_L10_70_mas": {
+  "n": 0
+ },
+ "por_puntos": [
+  {
+   "tramo": "≤ -6",
+   "n": 0
+  },
+  {
+   "tramo": "-6 a -3",
+   "n": 0
+  },
+  {
+   "tramo": "-3 a 0",
+   "n": 0
+  },
+  {
+   "tramo": "0 a 3",
+   "n": 0
+  },
+  {
+   "tramo": "3 a 6",
+   "n": 0
+  },
+  {
+   "tramo": "≥ 6",
+   "n": 0
+  }
+ ],
+ "calibracion": [],
+ "por_stat": {},
+ "por_lado": {
+  "mas": {
+   "n": 0
+  },
+  "menos": {
+   "n": 0
+  }
+ },
+ "por_dia": []
+}

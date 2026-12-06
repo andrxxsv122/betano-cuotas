@@ -42,6 +42,7 @@ header h1 b{color:var(--ok)}
     <button data-tab="props" aria-pressed="false">Props</button>
     <button data-tab="tend" aria-pressed="false">Tendencias</button>
     <button data-tab="comb" aria-pressed="false">Combinadas</button>
+    <button data-tab="reg" aria-pressed="false">Registro</button>
   </div>
   <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
   <select id="fStat" aria-label="Estadística"><option value="">Todas</option></select>
@@ -90,6 +91,15 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
 .leg b{font-weight:600}.leg .sub{grid-column:1/-1}
 .tot{display:flex;flex-wrap:wrap;gap:6px}
 .tot .num{font-size:28px;line-height:1;color:var(--ok)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{font-family:"Barlow Condensed";font-size:30px;display:block;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mut)}
+.tb{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:14px;font-size:14px}
+.tb th,.tb td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tb th:first-child,.tb td:first-child{text-align:left}
+.tb caption{text-align:left;font-family:"Barlow Condensed";font-size:20px;padding:4px 0 6px}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
 </style>
 <main>
   <p class="nota" id="nota"></p>
@@ -222,9 +232,39 @@ function pintarComb(){
   $("mas").hidden=true;
 }
 
+// ---------- Registro ----------
+let R=null;
+function fila(n,g){if(!g||!g.n)return`<tr><td>${esc(n)}</td><td colspan="6">sin datos aún</td></tr>`;
+  return`<tr><td>${esc(n)}</td><td>${g.n}</td><td>${g.pct}%</td><td>${g.prob_justa_media??"–"}%</td><td>${g.implicita_media}%</td><td class="${g.unidades>=0?"pos":"neg"}">${g.unidades>0?"+":""}${g.unidades} u</td><td class="${g.roi>=0?"pos":"neg"}">${g.roi}%</td></tr>`}
+const CAB=`<tr><th>Grupo</th><th>N</th><th>Ganadas</th><th>Prob. justa</th><th>Implícita</th><th>Unidades</th><th>ROI</th></tr>`;
+function pintarReg(){
+  $("cuenta").textContent="";$("mas").hidden=true;
+  $("nota").textContent="Registro de prueba: cada prop se guarda antes del partido a 1 unidad fija y se liquida al día siguiente con ESPN. Sirve para medir el motor y los bots, no es plata real.";
+  if(!R){$("grid").innerHTML=`<p class="vacio">El registro todavía no tiene datos.</p>`;return}
+  const t=R.todas||{},v=R.ventaja_positiva_3casas||{};
+  const kpi=(b,s)=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`;
+  let h=`<div style="grid-column:1/-1"><div class="kpis">${kpi(R.registradas,"props registradas")}${kpi(R.pendientes,"pendientes de liquidar")}${kpi(t.n?t.pct+"%":"–","ganadas (todas)")}${kpi(v.n?(v.unidades>0?"+":"")+v.unidades+" u":"–","con ventaja y 3+ casas")}</div>`;
+  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
+  h+=`<div class="scroll"><table class="tb"><caption>Por puntos de ventaja</caption>${CAB}${(R.por_puntos||[]).map(x=>fila(x.tramo,x)).join("")}</table></div>`;
+  h+=`<div class="scroll"><table class="tb"><caption>Calibración: ¿la probabilidad justa acierta?</caption>${CAB}${(R.calibracion||[]).map(x=>fila(x.tramo,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
+  h+=`<div class="scroll"><table class="tb"><caption>Por día</caption>${CAB}${(R.por_dia||[]).map(x=>fila(x.fecha,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
+  if(R.bots&&R.bots.length)h+=`<div class="scroll"><table class="tb"><caption>Bots: votos A FAVOR liquidados</caption><tr><th>Bot</th><th>Votos</th><th>Acierto</th><th>Prob. media que dio</th><th>Unidades</th></tr>${R.bots.map(b=>`<tr><td>${esc(b.bot)}</td><td>${b.n}</td><td>${b.pct}%</td><td>${b.prob_media??"–"}%</td><td class="${b.unidades>=0?"pos":"neg"}">${b.unidades}</td></tr>`).join("")}</table></div>`;
+  $("grid").innerHTML=h+`<p class="sub">Actualizado ${esc(R.generado)}</p></div>`;
+}
+// ---------- Guardar debates (para medir a cada bot) ----------
+async function guardarDebate(obj){
+  try{const db=await claude.use("db");if(!db)return;
+    const id=new Date().toISOString().replace(/[^0-9]/g,"").slice(0,14)+"-"+Math.random().toString(36).slice(2,7);
+    await db.doc("debates/"+id).set({...obj,creado:new Date().toISOString()});
+  }catch(e){}
+}
+const fechaET=iso=>new Date(new Date(iso).getTime()-5*3600e3).toISOString().slice(0,10);
+const votosDe=R0=>Object.fromEntries(BOTS.map(b=>[b.id,{v:voto(R0[b.id]),pr:prob(R0[b.id])}]));
+
 let vista=[];
 function pintar(){
   if(tab==="comb"){pintarComb();return}
+  if(tab==="reg"){pintarReg();return}
   vista=filtrar();
   $("cuenta").textContent=vista.length+" de "+D.length;
   $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\" exige 6+ puntos, 3+ casas y ninguna alarma.":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
@@ -283,6 +323,7 @@ async function juez(p,sample,signal,ronda2){
   el.textContent=res.text;
   resumen=`${$("dTit").textContent} (${$("dSub").textContent})\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
   $("copiar").hidden=false;
+  guardarDebate({tipo:"prop",ronda2:!!ronda2,fecha_et:fechaET(p.inicio),partido:p.partido,jugador:p.jugador,equipo:p.equipo,stat:p.stat,linea:p.linea,lado:p.lado,cuota:p.cuota,prob_justa:p.pj,puntos:p.puntos,votos_r1:votosDe(r1),votos_r2:ronda2?votosDe(r2):null,juez:{voto:voto(res.text),texto:res.text.slice(0,1500)}});
 }
 function errorBots(e){if(e?.name!=="AbortError")$("hilo").insertAdjacentHTML("beforeend",`<p class="vacio">${esc(e?.code==="rate_limited"?"Límite de uso alcanzado; prueba en unos minutos.":e?.code==="not_granted"?"No se dio permiso para usar los bots.":"Error: "+(e?.message||e))}</p>`)}
 async function debatir(p){
@@ -311,6 +352,7 @@ async function juezComb(x,sample,signal,cab,ronda2){
     el.textContent=res.text;
     resumen=`${$("dTit").textContent}\n${$("dSub").textContent}\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
     $("copiar").hidden=false;
+    guardarDebate({tipo:"combinada",ronda2:!!ronda2,cuota_total:+x.c.toFixed(2),prob_justa_total:+x.pr.toFixed(4),patas:x.legs.map(l=>({fecha_et:fechaET(l.inicio),partido:l.partido,jugador:l.jugador,equipo:l.equipo,stat:l.stat,linea:l.linea,lado:l.lado,cuota:l.cuota,prob_justa:l.pj})),votos_r1:votosDe(r1),votos_r2:ronda2?votosDe(r2):null,juez:{voto:voto(res.text),texto:res.text.slice(0,1500)}});
 }
 async function debatirComb(x){
   actual={combo:x};r1={};r2={};
@@ -379,6 +421,7 @@ $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("d
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){ctrl?.abort();$("dlg").classList.remove("on")}});
 $("replica").addEventListener("click",replica);
 $("copiar").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(resumen);$("copiar").textContent="Copiado"}catch{$("copiar").textContent="No se pudo copiar"}});
+fetch("registro.json").then(r=>r.ok?r.json():null).then(j=>{R=j;if(tab==="reg")pintar()}).catch(()=>{});
 fetch("datos.json").then(r=>r.json()).then(j=>{
   D=j.props;
   const g=new Date(j.generado).toLocaleString("es-CL",{timeZone:"America/Santiago",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});

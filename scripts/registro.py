@@ -1,0 +1,213 @@
+"""Registro del Prop Lab: guarda las props ANTES del partido y las liquida después.
+
+  python scripts/registro.py registrar   -> agrega a data/registro/props.csv las props del motor
+                                            (con precio justo o línea más/menos de Betano) de
+                                            partidos que aún no empiezan. Una fila por prop
+                                            (la primera vez que se vio: precio pre-partido).
+  python scripts/registro.py liquidar    -> completa resultado con data/estadisticas (ESPN) y
+                                            escribe data/registro/resumen.json
+
+Stake plano de 1 unidad por fila. Es un registro de prueba (sin plata), para medir el motor.
+"""
+import csv
+import json
+import os
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DIR = os.path.join(ROOT, "data", "registro")
+CSV = os.path.join(DIR, "props.csv")
+MOTOR = os.path.join(ROOT, "data", "motor", "ultimo.json")
+STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
+CHILE = timezone(timedelta(hours=-3))
+ET = timezone(timedelta(hours=-5))
+COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "stat", "linea", "lado", "tipo",
+        "cuota", "prob_justa", "puntos", "ev", "casas", "L10", "temporada", "min5", "alarmas", "clase",
+        "resultado", "valor_real", "ganancia"]
+
+
+def norm(nombre):
+    s = unicodedata.normalize("NFKD", nombre or "").encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[.'`-]", " ", s)
+    s = re.sub(r"\b(jr|sr|ii|iii|iv|v)\b", " ", s)
+    return " ".join(s.split())
+
+
+def leer():
+    if not os.path.exists(CSV):
+        return []
+    with open(CSV, encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def escribir(filas):
+    os.makedirs(DIR, exist_ok=True)
+    with open(CSV, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=COLS)
+        w.writeheader()
+        w.writerows(filas)
+
+
+def frac(t):
+    if not t:
+        return None
+    a, b = t.split("/")
+    return int(a) / int(b) if int(b) else None
+
+
+def alarmas(p, st):
+    a = []
+    l10 = frac(st.get("L10"))
+    if l10 is not None and l10 < 0.5:
+        a.append("racha L10 en contra")
+    if 0 < len(p["casas_ref"]) < 3:
+        a.append("pocas casas")
+    if st.get("min5") is not None and st["min5"] < 18:
+        a.append("pocos minutos")
+    try:
+        dias = (datetime.now(CHILE).date() - datetime.fromisoformat(st["ultimo_partido"]).date()).days
+        if dias > 6:
+            a.append(f"sin jugar {dias} dias")
+    except Exception:  # noqa: BLE001
+        pass
+    return a
+
+
+def clase(p, al):
+    if p.get("puntos") is None:
+        return "sin referencia"
+    if p["puntos"] >= 6 and len(p["casas_ref"]) >= 3 and not al:
+        return "valor"
+    return "leve" if p["puntos"] > 0 else "sin ventaja"
+
+
+def registrar():
+    filas = leer()
+    vistos = {(r["fecha_et"], norm(r["jugador"]), r["stat"], r["linea"], r["lado"]) for r in filas}
+    m = json.load(open(MOTOR, encoding="utf-8"))
+    ahora = datetime.now(timezone.utc)
+    nuevas = 0
+    for p in m["props"]:
+        st = p.get("stats")
+        if not st or (p.get("prob_justa") is None and p["tipo"] != "mas/menos"):
+            continue
+        ini = datetime.fromisoformat(p["inicio"].replace("Z", "+00:00"))
+        if ini <= ahora:
+            continue
+        fecha_et = ini.astimezone(ET).date().isoformat()
+        k = (fecha_et, norm(p["jugador"]), p["stat"], str(p["linea"]), p["lado"])
+        if k in vistos:
+            continue
+        al = alarmas(p, st)
+        filas.append({
+            "registrado": datetime.now(CHILE).isoformat(timespec="minutes"), "fecha_et": fecha_et,
+            "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
+            "stat": p["stat"], "linea": p["linea"], "lado": p["lado"], "tipo": p["tipo"], "cuota": p["cuota"],
+            "prob_justa": p.get("prob_justa") if p.get("prob_justa") is not None else "",
+            "puntos": p.get("puntos") if p.get("puntos") is not None else "",
+            "ev": p.get("ventaja") if p.get("ventaja") is not None else "",
+            "casas": len(p["casas_ref"]), "L10": st.get("L10"), "temporada": st.get("temporada"),
+            "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
+            "resultado": "", "valor_real": "", "ganancia": "",
+        })
+        vistos.add(k)
+        nuevas += 1
+    escribir(filas)
+    print(f"Registradas {nuevas} props nuevas (total {len(filas)})")
+
+
+def valor(f, stat):
+    g = lambda k: float(f[k]) if f.get(k) not in (None, "") else None  # noqa: E731
+    p, r, a = g("pts"), g("reb"), g("ast")
+    if stat in ("pts", "reb", "ast", "triples", "pra"):
+        return g(stat)
+    if None in (p, r, a):
+        return None
+    return {"ra": r + a, "pr": p + r, "pa": p + a}[stat]
+
+
+def liquidar():
+    filas = leer()
+    box = defaultdict(list)  # (jugador, equipo) -> filas ESPN
+    fechas_con_datos = set()
+    with open(STATS, encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            box[(norm(r["jugador"]), r["equipo"])].append(r)
+            fechas_con_datos.add((r["fecha"], r["equipo"]))
+    hechas = 0
+    for r in filas:
+        if r["resultado"]:
+            continue
+        fe = r["fecha_et"]
+        if (fe, r["equipo"]) not in fechas_con_datos:
+            continue  # el partido de su equipo aún no está en la base
+        partido = [x for x in box.get((norm(r["jugador"]), r["equipo"]), []) if x["fecha"] == fe]
+        if not partido or partido[0]["no_jugo"] == "1":
+            r["resultado"], r["ganancia"] = "anulada", "0"
+        else:
+            v = valor(partido[0], r["stat"])
+            if v is None:
+                continue
+            linea = float(r["linea"])
+            gano = v > linea if r["lado"] == "mas" else v < linea
+            r["valor_real"] = int(v)
+            r["resultado"] = "ganada" if gano else "perdida"
+            r["ganancia"] = round(float(r["cuota"]) - 1, 3) if gano else -1
+        hechas += 1
+    escribir(filas)
+    resumen(filas)
+    print(f"Liquidadas {hechas}")
+
+
+def resumen(filas):
+    liq = [r for r in filas if r["resultado"] in ("ganada", "perdida")]
+
+    def grupo(xs):
+        n = len(xs)
+        if not n:
+            return {"n": 0}
+        g = sum(1 for r in xs if r["resultado"] == "ganada")
+        u = sum(float(r["ganancia"]) for r in xs)
+        pj = [float(r["prob_justa"]) for r in xs if r["prob_justa"] != ""]
+        imp = [1 / float(r["cuota"]) for r in xs]
+        return {"n": n, "ganadas": g, "pct": round(100 * g / n, 1), "unidades": round(u, 2),
+                "roi": round(100 * u / n, 1), "prob_justa_media": round(100 * sum(pj) / len(pj), 1) if pj else None,
+                "implicita_media": round(100 * sum(imp) / n, 1)}
+
+    con_ref = [r for r in liq if r["puntos"] != ""]
+    tramos = [("≤ -6", -99, -6), ("-6 a -3", -6, -3), ("-3 a 0", -3, 0), ("0 a 3", 0, 3), ("3 a 6", 3, 6), ("≥ 6", 6, 99)]
+    calib = []
+    for a in range(30, 95, 10):
+        xs = [r for r in con_ref if a <= 100 * float(r["prob_justa"]) < a + 10]
+        if xs:
+            calib.append({"tramo": f"{a}-{a+10}%", **grupo(xs)})
+    por_dia = defaultdict(list)
+    for r in liq:
+        por_dia[r["fecha_et"]].append(r)
+    salida = {
+        "generado": datetime.now(CHILE).isoformat(timespec="minutes"),
+        "registradas": len(filas), "pendientes": sum(1 for r in filas if not r["resultado"]),
+        "anuladas": sum(1 for r in filas if r["resultado"] == "anulada"),
+        "todas": grupo(liq),
+        "con_referencia": grupo(con_ref),
+        "ventaja_positiva_3casas": grupo([r for r in con_ref if float(r["puntos"]) > 0 and int(r["casas"]) >= 3]),
+        "valor": grupo([r for r in liq if r["clase"] == "valor"]),
+        "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),
+        "racha_L10_70_mas": grupo([r for r in liq if r["L10"] and frac(r["L10"]) is not None and frac(r["L10"]) >= 0.7]),
+        "por_puntos": [{"tramo": n, **grupo([r for r in con_ref if a <= float(r["puntos"]) < b])} for n, a, b in tramos],
+        "calibracion": calib,
+        "por_stat": {s: grupo([r for r in liq if r["stat"] == s]) for s in sorted({r["stat"] for r in liq})},
+        "por_lado": {s: grupo([r for r in liq if r["lado"] == s]) for s in ("mas", "menos")},
+        "por_dia": [{"fecha": d, **grupo(xs), **{"ventaja_pos": grupo([r for r in xs if r["puntos"] != "" and float(r["puntos"]) > 0 and int(r["casas"]) >= 3])}}
+                    for d, xs in sorted(por_dia.items())],
+    }
+    with open(os.path.join(DIR, "resumen.json"), "w", encoding="utf-8") as f:
+        json.dump(salida, f, ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    {"registrar": registrar, "liquidar": liquidar}[sys.argv[1] if len(sys.argv) > 1 else "registrar"]()

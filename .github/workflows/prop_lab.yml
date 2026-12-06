@@ -1,7 +1,7 @@
 name: Prop Lab NBA
 
 # Flujo completo, en orden:
-# 1) props de Betano  2) estadísticas ESPN  3) referencia (solo partidos de Betano)  4) motor
+# 1) props de Betano  2) estadísticas ESPN + liquidar registro  3) referencia  4) motor  5) registrar
 on:
   push:
     branches: [prop-lab]
@@ -42,6 +42,8 @@ jobs:
         run: python scripts/fetch_odds.py
       - name: 2) Estadisticas ESPN
         run: python scripts/estadisticas_espn.py
+      - name: 2b) Liquidar registro con los resultados
+        run: python scripts/registro.py liquidar
       - name: 3) Referencia (The Odds API)
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
@@ -50,6 +52,8 @@ jobs:
         run: python scripts/referencia_odds_api.py
       - name: 4) Motor
         run: python scripts/motor.py
+      - name: 5) Registrar props de hoy (antes de los partidos)
+        run: python scripts/registro.py registrar
       - name: Guardar en el repositorio
         if: always()
         run: |
