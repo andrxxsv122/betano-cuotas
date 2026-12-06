@@ -1,0 +1,270 @@
+{
+ "20261202": [
+  [
+   "401910076",
+   "MEM @ DET",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910077",
+   "DEN @ PHI",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910078",
+   "CHA @ BOS",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910079",
+   "ORL @ DAL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910080",
+   "NY @ MIL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910081",
+   "LAL @ NO",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910082",
+   "BKN @ OKC",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910085",
+   "IND @ ATL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910088",
+   "TOR @ SA",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910083",
+   "SAC @ PHX",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910084",
+   "MIN @ LAC",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261202&limit=100": [
+  [
+   "401910076",
+   "MEM @ DET",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910077",
+   "DEN @ PHI",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910078",
+   "CHA @ BOS",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910079",
+   "ORL @ DAL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910080",
+   "NY @ MIL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910081",
+   "LAL @ NO",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910082",
+   "BKN @ OKC",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910085",
+   "IND @ ATL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910088",
+   "TOR @ SA",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910083",
+   "SAC @ PHX",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910084",
+   "MIN @ LAC",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261203": [
+  [
+   "401910086",
+   "WSH @ MIA",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910087",
+   "CLE @ CHI",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910089",
+   "UTAH @ POR",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261203&limit=100": [
+  [
+   "401910086",
+   "WSH @ MIA",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910087",
+   "CLE @ CHI",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401910089",
+   "UTAH @ POR",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261204": [
+  [
+   "401909450",
+   "PHI @ ATL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401909451",
+   "SA @ DAL",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261204&limit=100": [
+  [
+   "401909450",
+   "PHI @ ATL",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401909451",
+   "SA @ DAL",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261205": [
+  [
+   "401909452",
+   "BOS @ DET",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401909453",
+   "MEM @ POR",
+   2,
+   "regular-season",
+   true
+  ]
+ ],
+ "20261205&limit=100": [
+  [
+   "401909452",
+   "BOS @ DET",
+   2,
+   "regular-season",
+   true
+  ],
+  [
+   "401909453",
+   "MEM @ POR",
+   2,
+   "regular-season",
+   true
+  ]
+ ]
+}
