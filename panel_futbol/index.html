@@ -226,7 +226,7 @@ function vReg(){
   let h="";
   if(REG&&REG.total&&REG.total.n){const t=REG.total;h+=`<div class="kpis"><div class="kpi"><b class="num">${t.n}</b><span>Liquidadas</span></div><div class="kpi"><b class="num">${REG.pendientes}</b><span>Pendientes</span></div><div class="kpi"><b class="num">${pct(t.pct)}</b><span>Aciertos</span></div><div class="kpi"><b class="num ${t.u>=0?"pos":"neg"}">${t.u>0?"+":""}${t.u} u</b><span>ROI ${(t.roi*100).toFixed(1)}%</span></div></div>`;
     h+=tabla("Registro por categoría",REG.por_categoria,CR)+tabla("Registro por puntos",REG.por_puntos,CR)+tabla("Registro por mercado",REG.por_mercado,CR);}
-  else h+=`<p class="vacio">El registro empieza con la primera corrida antes de los partidos; todavía no hay nada liquidado.</p>`;
+  else h+=`<p class="vacio">${REG&&REG.pendientes?`${REG.pendientes} selecciones registradas antes de los partidos, esperando resultado.`:"El registro empieza con la primera corrida antes de los partidos."} Todavía no hay nada liquidado.</p>`;
   if(BT){h+=tabla("Backtest · mercados de equipo por puntos (cuotas 1.15–4)",BT.puntos_final_equipo,CB)+tabla("Backtest · props de jugador por puntos (cuotas 1.15–4)",BT.puntos_final_jugador,CB)+tabla("Backtest · por tramo de cuota (todo)",BT.por_tramo_cuota,CB);}
   return h;
 }
