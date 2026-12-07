@@ -1,0 +1,51 @@
+name: Prueba SportsGameOdds (fútbol)
+
+# Baja pocos partidos de fútbol de SportsGameOdds para ver qué casas y mercados trae.
+# Necesita el secreto SGO_API_KEY. Cada partido devuelto gasta 1 objeto (2.500 gratis al mes).
+on:
+  workflow_dispatch:
+    inputs:
+      ligas:
+        description: "leagueIDs separados por coma"
+        required: false
+        default: "EPL,LA_LIGA,IT_SERIE_A,BUNDESLIGA,FR_LIGUE_1,UEFA_CHAMPIONS_LEAGUE"
+      por_liga:
+        description: "Máximo de partidos por liga"
+        required: false
+        default: "2"
+      horas:
+        description: "Ventana desde ahora (horas)"
+        required: false
+        default: "36"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar de SportsGameOdds
+        env:
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+          LIGAS: ${{ inputs.ligas }}
+          POR_LIGA: ${{ inputs.por_liga }}
+          HORAS: ${{ inputs.horas }}
+        run: python scripts/prueba_sgo.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/referencia_sgo
+          git diff --cached --quiet || git commit -m "Prueba SGO $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
