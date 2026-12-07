@@ -26,6 +26,7 @@ CHILE = timezone(timedelta(hours=-3))
 BETANO = os.path.join(ROOT, "data", "ultimo_nba.json")
 REF = os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json")
 STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
+LESIONES = os.path.join(ROOT, "data", "lesiones", "ultimo.json")
 OUT = os.path.join(ROOT, "data", "motor")
 
 # Mercado de Betano -> estadística
@@ -123,6 +124,39 @@ def resumen_stats(jugador, stat, linea, lado, partido=None):
     }
 
 
+# ---------- Lesiones (ESPN) ----------
+lesiones = {}  # jugador normalizado -> estado
+bajas_equipo = defaultdict(list)  # equipo -> [jugadores Out]
+if os.path.exists(LESIONES):
+    lj = json.load(open(LESIONES, encoding="utf-8"))
+    for eq, lista in lj.get("equipos", {}).items():
+        for x in lista:
+            lesiones[norm(x.get("jugador"))] = x.get("estado") or "?"
+            if (x.get("estado") or "").lower() in ("out", "doubtful"):
+                bajas_equipo[eq].append(x.get("jugador"))
+# partidos por equipo (para saber si una baja es "nueva": jugó en alguno de los últimos 3 del equipo)
+partidos_equipo = defaultdict(set)
+min_por_jug_fecha = {}
+with open(STATS, encoding="utf-8") as f:
+    for fila in csv.DictReader(f):
+        partidos_equipo[fila["equipo"]].add(fila["fecha"])
+        if fila["no_jugo"] != "1" and fila["min"]:
+            min_por_jug_fecha[(norm(fila["jugador"]), fila["fecha"])] = float(fila["min"])
+
+
+def bajas_nuevas(equipo, jugador):
+    ult3 = sorted(partidos_equipo.get(equipo, []))[-3:]
+    out = []
+    for b in bajas_equipo.get(equipo, []):
+        if norm(b) == norm(jugador):
+            continue
+        mins = [min_por_jug_fecha.get((norm(b), f)) for f in ult3]
+        mins = [m for m in mins if m]
+        if mins and max(mins) >= 20:
+            out.append(f"{b} ({int(max(mins))} min)")
+    return out
+
+
 # ---------- Referencia (precio justo) ----------
 ref = defaultdict(list)  # (jugador, stat, linea) -> [(casa, p_mas_justa)]
 ref_info = {}
@@ -210,15 +244,19 @@ for p in props.values():
     st = resumen_stats(p["jugador"], p["stat"], p["linea"], p["lado"], p["partido"])
     p["prob_justa"] = round(pj, 3) if pj is not None else None
     p["casas_ref"] = casas
+    p["casas_dos"] = sum(1 for c in casas if not c.endswith("*"))  # casas con los dos lados publicados
     p["ventaja"] = round(pj * p["cuota"] - 1, 3) if pj is not None else None
     # puntos de probabilidad sobre lo que paga Betano (regla del proyecto: "valor" con 6-8 puntos)
     p["puntos"] = round((pj - 1 / p["cuota"]) * 100, 1) if pj is not None else None
     p["stats"] = st
+    p["lesion"] = lesiones.get(norm(p["jugador"]))
+    p["bajas_nuevas"] = bajas_nuevas(st["equipo"], p["jugador"]) if st else []
     filas.append(p)
 
 filas.sort(key=lambda x: (x["ventaja"] is None, -(x["ventaja"] or 0)))
 ahora = datetime.now(CHILE)
 salida = {"generado": ahora.isoformat(), "betano_generado": bj.get("generado"),
+          "lesiones_generado": (json.load(open(LESIONES, encoding="utf-8")).get("generado") if os.path.exists(LESIONES) else None),
           "referencia": ref_info, "props": filas,
           "resumen": {"props": len(filas), "con_referencia": sum(1 for x in filas if x["ventaja"] is not None),
                       "con_stats": sum(1 for x in filas if x["stats"])}}

@@ -26,7 +26,7 @@ STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
 CHILE = timezone(timedelta(hours=-3))
 ET = timezone(timedelta(hours=-5))
 COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "stat", "linea", "lado", "tipo",
-        "cuota", "prob_justa", "puntos", "ev", "casas", "L10", "temporada", "min5", "alarmas", "clase",
+        "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "L10", "temporada", "min5", "alarmas", "clase",
         "resultado", "valor_real", "ganancia"]
 
 
@@ -66,6 +66,12 @@ def alarmas(p, st):
         a.append("racha L10 en contra")
     if 0 < len(p["casas_ref"]) < 3:
         a.append("pocas casas")
+    if p.get("prob_justa") is not None and p.get("casas_dos", 0) < 2:
+        a.append("precio estimado")
+    if p.get("lesion"):
+        a.append(f"en reporte de lesiones: {p['lesion']}")
+    if p.get("bajas_nuevas"):
+        a.append("posible cambio de rol: " + ", ".join(p["bajas_nuevas"]))
     if st.get("min5") is not None and st["min5"] < 18:
         a.append("pocos minutos")
     try:
@@ -112,7 +118,7 @@ def registrar():
             "prob_justa": p.get("prob_justa") if p.get("prob_justa") is not None else "",
             "puntos": p.get("puntos") if p.get("puntos") is not None else "",
             "ev": p.get("ventaja") if p.get("ventaja") is not None else "",
-            "casas": len(p["casas_ref"]), "L10": st.get("L10"), "temporada": st.get("temporada"),
+            "casas": len(p["casas_ref"]), "casas_dos": p.get("casas_dos", ""), "L10": st.get("L10"), "temporada": st.get("temporada"),
             "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
             "resultado": "", "valor_real": "", "ganancia": "",
         })
@@ -168,6 +174,17 @@ def liquidar():
 def resumen(filas):
     liq = [r for r in filas if r["resultado"] in ("ganada", "perdida")]
 
+    def una_por_jugador(xs, minimo):
+        """Una fila por (día, jugador, estadística): la de mayor ventaja, para que las escaleras no cuenten varias veces."""
+        mejor = {}
+        for r in xs:
+            if r["puntos"] == "" or int(r["casas"] or 0) < 3:
+                continue
+            k = (r["fecha_et"], r["jugador"], r["stat"])
+            if k not in mejor or float(r["puntos"]) > float(mejor[k]["puntos"]):
+                mejor[k] = r
+        return [r for r in mejor.values() if float(r["puntos"]) >= minimo]
+
     def grupo(xs):
         n = len(xs)
         if not n:
@@ -199,6 +216,8 @@ def resumen(filas):
         "ventaja_positiva_3casas": grupo([r for r in con_ref if float(r["puntos"]) > 0 and int(r["casas"]) >= 3]),
         "valor": grupo([r for r in liq if r["clase"] == "valor"]),
         "buena": grupo([r for r in liq if r["clase"] == "buena"]),
+        "uno_por_jugador_ventaja": grupo(una_por_jugador(liq, 0.0001)),
+        "uno_por_jugador_2pts": grupo(una_por_jugador(liq, 2)),
         "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),
         "racha_L10_70_mas": grupo([r for r in liq if r["L10"] and frac(r["L10"]) is not None and frac(r["L10"]) >= 0.7]),
         "por_puntos": [{"tramo": n, **grupo([r for r in con_ref if a <= float(r["puntos"]) < b])} for n, a, b in tramos],

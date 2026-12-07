@@ -156,6 +156,9 @@ function alarmas(p){
   const dias=(Date.now()-new Date(p.ultimo+"T12:00:00"))/864e5;
   if(dias>6)a.push("Sin jugar hace "+Math.floor(dias)+" días");
   if(p.min!=null&&p.min<18)a.push("Pocos minutos");
+  if(p.pj!=null&&(p.c2??0)<2)a.push("Precio estimado");
+  if(p.les)a.push("Lesión: "+p.les);
+  if(p.bajas&&p.bajas.length)a.push("Posible cambio de rol");
   return a;
 }
 function filtrar(){
@@ -173,7 +176,7 @@ function tira(p){
 }
 function tarjeta(p,i){
   const [k,t]=clase(p),al=alarmas(p),lado=p.lado==="mas"?"Más":"Menos";
-  const ref=p.pj!=null?`<span class="ch ${p.puntos>0?"ok":"bad"}">Justa ${(p.pj*100).toFixed(1)}% · ${p.puntos>0?"+":""}${p.puntos} pts · EV ${(p.ev*100).toFixed(1)}%</span><span class="ch">${p.casas.length} casas</span>`:`<span class="ch">Sin FanDuel/DraftKings en esta línea</span>`;
+  const ref=p.pj!=null?`<span class="ch ${p.puntos>0?"ok":"bad"}">Justa ${(p.pj*100).toFixed(1)}% · ${p.puntos>0?"+":""}${p.puntos} pts · EV ${(p.ev*100).toFixed(1)}%</span><span class="ch">${p.casas.length} casas · ${p.c2??0} con los dos lados</span>`:`<span class="ch">Sin FanDuel/DraftKings en esta línea</span>`;
   const bj=p.bj!=null?`<span class="ch">Betano sin margen ${(p.bj*100).toFixed(1)}% · margen ${(p.mb*100).toFixed(1)}%</span>`:"";
   const hit=[["L5",p.L5],["L10",p.L10],["L15",p.L15],["Temp.",p.T]].map(([n,f])=>`<div><b>${f?f[0]+"/"+f[1]:"–"}</b><span>${n}${f?" · "+pct(f)+"%":""}</span></div>`).join("");
   return`<article class="c">
@@ -182,7 +185,7 @@ function tarjeta(p,i){
   <div class="chips">${ref}${bj}</div>
   <div class="hits">${hit}</div>
   ${tira(p)}
-  <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}</div>
+  <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}${p.bajas&&p.bajas.length?`<span class="ch amb">Bajas nuevas en su equipo: ${esc(p.bajas.join(", "))}</span>`:""}</div>
   <div class="pie"><span class="tag ${k}">${t}</span><button class="deb" data-i="${i}">Debatir con bots</button></div></article>`;
 }
 
@@ -193,7 +196,7 @@ function candidatas(){
   const fs=$("fStat").value,fl=$("fLado").value,fe=$("fEmp").checked,ahora=Date.now();
   const base=p=>p.pj!=null&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fe||new Date(p.inicio)>ahora);
   const xs=modo==="alta"
-    ?D.filter(p=>base(p)&&p.pj>=0.65&&p.casas.length>=2&&p.puntos>=-4&&!alarmas(p).filter(a=>a!=="Pocas casas").length&&p.cuota>=1.12&&p.cuota<=1.6)
+    ?D.filter(p=>base(p)&&p.pj>=0.65&&p.casas.length>=2&&p.puntos>=-4&&!alarmas(p).filter(a=>a!=="Pocas casas"&&a!=="Precio estimado").length&&p.cuota>=1.12&&p.cuota<=1.6)
     :D.filter(p=>base(p)&&p.casas.length>=3&&p.puntos>=-1&&!alarmas(p).length&&p.cuota>=1.2&&p.cuota<=2.8);
   const porP={};xs.forEach(p=>(porP[p.partido]=porP[p.partido]||[]).push(p));
   Object.keys(porP).forEach(k=>{porP[k].sort(modo==="alta"?(a,b)=>b.pj-a.pj||b.puntos-a.puntos:(a,b)=>b.puntos-a.puntos||b.pj-a.pj);porP[k]=porP[k].slice(0,8)});
@@ -245,7 +248,7 @@ function pintarReg(){
   const t=R.todas||{},v=R.ventaja_positiva_3casas||{};
   const kpi=(b,s)=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`;
   let h=`<div style="grid-column:1/-1"><div class="kpis">${kpi(R.registradas,"props registradas")}${kpi(R.pendientes,"pendientes de liquidar")}${kpi(t.n?t.pct+"%":"–","ganadas (todas)")}${kpi(v.n?(v.unidades>0?"+":"")+v.unidades+" u":"–","con ventaja y 3+ casas")}</div>`;
-  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
+  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Una por jugador, ventaja +",R.uno_por_jugador_ventaja)}${fila("Una por jugador, 2+ pts",R.uno_por_jugador_2pts)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por puntos de ventaja</caption>${CAB}${(R.por_puntos||[]).map(x=>fila(x.tramo,x)).join("")}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Calibración: ¿la probabilidad justa acierta?</caption>${CAB}${(R.calibracion||[]).map(x=>fila(x.tramo,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por día</caption>${CAB}${(R.por_dia||[]).map(x=>fila(x.fecha,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
@@ -268,7 +271,7 @@ function pintar(){
   if(tab==="reg"){pintarReg();return}
   vista=filtrar();
   $("cuenta").textContent=vista.length+" de "+D.length;
-  $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\": 6+ puntos, 3+ casas y sin alarmas (hasta 1 u). \"Buena\" (en prueba): 2 a 6 puntos, 3+ casas y sin alarmas (simple, hasta 0,5 u).":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
+  $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\": 6+ puntos, 3+ casas y sin alarmas (hasta 1 u). \"Buena\" (en prueba): 2 a 6 puntos, 3+ casas (2 con los dos lados) y sin alarmas (simple, hasta 0,5 u).":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
   $("grid").innerHTML=vista.length?vista.slice(0,lim).map((p,i)=>tarjeta(p,i)).join(""):`<p class="vacio">No hay props con estos filtros.</p>`;
   $("mas").hidden=vista.length<=lim;
 }
@@ -285,24 +288,24 @@ const BOTS=[
  {id:"reg",n:"Regresión",tier:"quick",fil:"Crees en la regresión a la media: las rachas extremas se corrigen. Comparas lo reciente con la temporada y apuestas a que todo vuelve al promedio.",
   d:p=>({...base(p),linea:p.linea,promedio_ultimos10:p.prom,ultimos10_del_mas_reciente:p.u10,aciertos_temporada:p.T,aciertos_L5:p.L5})},
  {id:"min",n:"Minutos y rol",tier:"quick",fil:"Para ti todo depende de la oportunidad: minutos, rol y si está jugando. Sin minutos no hay estadística.",
-  d:p=>({...base(p),minutos_promedio_L5:p.min,dias_desde_ultimo_partido:dias(p),piso_ultimos10:p.piso,ultimos10_del_mas_reciente:p.u10})},
+  d:p=>({...base(p),minutos_promedio_L5:p.min,dias_desde_ultimo_partido:dias(p),piso_ultimos10:p.piso,ultimos10_del_mas_reciente:p.u10,estado_en_reporte_de_lesiones:p.les||"no figura",bajas_nuevas_de_titulares_en_su_equipo:p.bajas||[],nota:"si hay bajas nuevas de compañeros con muchos minutos, sus minutos y su rol pueden subir mucho respecto de su promedio"})},
  {id:"riv",n:"Rival",tier:"quick",fil:"Analizas el cruce: cómo le fue contra el rival de hoy y contra los rivales recientes. Desconfías de los promedios que no miran al rival.",
   d:p=>({...base(p),rival_hoy:p.rival,valores_contra_rival_hoy_esta_temporada:p.vsr,ultimos10:(p.u10||[]).map((v,i)=>`${v} vs ${(p.r10||[])[i]||"?"}`)})},
  {id:"var",n:"Varianza",tier:"quick",fil:"Mides el riesgo: qué tan disperso es el jugador, qué tan lejos está la línea del piso y del promedio, y cuántas veces quedó cerca de la línea.",
   d:p=>({...base(p),linea:p.linea,ultimos10_del_mas_reciente:p.u10,piso_ultimos10:p.piso,promedio_ultimos10:p.prom})},
  {id:"cal",n:"Calidad de datos",tier:"quick",fil:"Juzgas si los datos alcanzan para decidir: tamaño de muestra, cuántas casas de referencia hay, tipo de línea y alarmas. Si la base es débil, dices PASAR.",
-  d:p=>({...base(p),partidos_en_temporada:p.T?p.T[1]:0,casas_referencia:p.casas.length,tipo_linea:p.tipo,alarmas:alarmas(p),dias_desde_ultimo_partido:dias(p)})},
+  d:p=>({...base(p),partidos_en_temporada:p.T?p.T[1]:0,casas_referencia:p.casas.length,casas_con_los_dos_lados:p.c2??0,nota_casas:"las casas que solo publican un lado dan un precio justo estimado, menos confiable",tipo_linea:p.tipo,alarmas:alarmas(p),dias_desde_ultimo_partido:dias(p)})},
  {id:"dia",n:"Abogado del diablo",tier:"default",fil:"Tu trabajo es encontrar por qué esta apuesta va a PERDER. Aunque te guste, buscas la falla.",
   d:p=>ficha(p)},
  {id:"con",n:"Conservador",tier:"default",fil:"Cuidas la banca. Solo apuestas con ventaja clara y sin alarmas; ante la duda, PASAR.",
   d:p=>ficha(p)},
  {id:"agr",n:"Agresivo",tier:"default",fil:"Buscas valor y aceptas riesgo: si el valor esperado es positivo, vale la pena aunque la racha no acompañe.",
   d:p=>ficha(p)}];
-const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango (stake hasta 1 u). Nueva categoría en prueba, "Buena": 2 a 6 puntos de ventaja con 3 o más casas de referencia y sin alarmas, solo como apuesta simple y con stake máximo de 0,5 u (veredicto posible: Buena). Con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
+const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango (stake hasta 1 u). Nueva categoría en prueba, "Buena": 2 a 6 puntos de ventaja con 3 o más casas de referencia (al menos 2 con los dos lados) y sin alarmas, solo como apuesta simple y con stake máximo de 0,5 u (veredicto posible: Buena). Con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
 function ficha(p){
   return{...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
     betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):"solo hay un lado en Betano",margen_betano_pct:p.mb!=null?+(p.mb*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
-    ultimos10_del_mas_reciente:p.u10,rivales10:p.r10,rival_hoy:p.rival,valores_contra_rival_hoy:p.vsr,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,dias_desde_ultimo_partido:dias(p),alarmas:alarmas(p)};
+    ultimos10_del_mas_reciente:p.u10,rivales10:p.r10,rival_hoy:p.rival,valores_contra_rival_hoy:p.vsr,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,dias_desde_ultimo_partido:dias(p),casas_con_los_dos_lados:p.c2??0,estado_en_reporte_de_lesiones:p.les||"no figura",bajas_nuevas_de_titulares_en_su_equipo:p.bajas||[],alarmas:alarmas(p)};
 }
 let ctrl=null,resumen="",actual=null,r1={},r2={};
 function caja(id,n,tier){const d=document.createElement("div");d.className="bot"+(id==="juez"?" juez":"");d.innerHTML=`<h4><span>${esc(n)}</span><small>${esc(tier)}</small></h4><p>Pensando…</p>`;$("hilo").appendChild(d);return d.querySelector("p")}

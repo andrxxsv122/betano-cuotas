@@ -44,6 +44,8 @@ jobs:
         run: python scripts/estadisticas_espn.py
       - name: 2b) Liquidar registro con los resultados
         run: python scripts/registro.py liquidar
+      - name: 2c) Reporte de lesiones (ESPN)
+        run: python scripts/lesiones_espn.py
       - name: 3) Referencia (The Odds API)
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}

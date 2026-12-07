@@ -27,12 +27,14 @@ for p in src["props"]:
         "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
         "stat": p["stat"], "linea": p["linea"], "lado": p["lado"], "tipo": p["tipo"], "cuota": p["cuota"],
         "pj": p["prob_justa"], "puntos": p.get("puntos"), "ev": p["ventaja"], "casas": p["casas_ref"],
+        "c2": p.get("casas_dos", 0), "les": p.get("lesion"), "bajas": p.get("bajas_nuevas") or [],
         "bj": p.get("betano_justa"), "mb": p.get("margen_betano"),
         "L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "T": frac(st["temporada"]),
         "u10": st["ult10"], "r10": st["rivales10"], "piso": st["piso10"], "prom": st["prom10"],
         "min": st["min5"], "ultimo": st["ultimo_partido"], "rival": st.get("rival_hoy"), "vsr": st.get("vs_rival"),
     })
 salida = {"generado": src["generado"], "betano": src["betano_generado"], "referencia": src["referencia"],
+          "lesiones": src.get("lesiones_generado"),
           "props": props}
 os.makedirs(os.path.dirname(destino), exist_ok=True)
 with open(destino, "w", encoding="utf-8") as f:
