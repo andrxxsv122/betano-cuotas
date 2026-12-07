@@ -153,6 +153,8 @@ R = {"partidos": len({f["partido"] for f in filas}), "fechas": sorted({f["fecha"
 R["todas"] = g(filas)
 R["por_mercado_lado"] = {f"{s}|{l}": g([f for f in filas if f["stat"] == s and f["lado"] == l])
                          for s in sorted({f["stat"] for f in filas}) for l in ("mas", "menos")}
+R["por_mercado_lado_tipo"] = {f"{s}|{l}|{t}": g([f for f in filas if f["stat"] == s and f["lado"] == l and f["tipo"] == t])
+                             for s in sorted({f["stat"] for f in filas}) for l in ("mas", "menos") for t in ("ou", "escalera")}
 R["linea_0.5"] = {f"{s}|{l}": g([f for f in filas if f["stat"] == s and f["lado"] == l and f["linea"] == 0.5])
                   for s in ("rob", "tap", "triples") for l in ("mas", "menos")}
 R["por_cuota"] = {n: g([f for f in filas if a <= f["cuota"] < b]) for n, a, b in

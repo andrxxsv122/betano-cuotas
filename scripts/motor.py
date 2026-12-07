@@ -27,6 +27,35 @@ BETANO = os.path.join(ROOT, "data", "ultimo_nba.json")
 REF = os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json")
 STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
 LESIONES = os.path.join(ROOT, "data", "lesiones", "ultimo.json")
+BACKTEST = os.path.join(ROOT, "data", "backtest", "resultado.json")
+# Historial de Betano por mercado (scripts/backtest.py): ROI de apostar siempre a ese mercado y lado.
+HIST = {}
+if os.path.exists(BACKTEST):
+    _bt = json.load(open(BACKTEST, encoding="utf-8"))
+    for k, v in _bt.get("por_mercado_lado", {}).items():
+        HIST[k] = v
+    for k, v in _bt.get("por_mercado_lado_tipo", {}).items():
+        HIST[k] = v
+    for k, v in _bt.get("linea_0.5", {}).items():
+        HIST[k + "|0.5"] = v
+    HIST["cuota_3.50+"] = _bt.get("por_cuota", {}).get("3.50+", {})
+
+
+def historial(stat, lado, linea, cuota, tipo):
+    h = HIST.get(f"{stat}|{lado}|0.5") if linea == 0.5 else None
+    t = "ou" if tipo == "mas/menos" else "escalera"
+    g = HIST.get(f"{stat}|{lado}|{t}") or {}
+    h = h or (g if g.get("n", 0) >= 100 else None)
+    if not h and t == "escalera":
+        h = HIST.get(f"{stat}|{lado}")
+    if cuota >= 3.5 and HIST.get("cuota_3.50+", {}).get("n"):
+        c = HIST["cuota_3.50+"]
+        if not h or c["roi"] < h.get("roi", 0):
+            h = c
+    if not h or not h.get("n"):
+        return None
+    return {"roi": h["roi"], "n": h["n"], "pct": h["pct"], "impl": h["impl"],
+            "caro": h["n"] >= 200 and h["roi"] <= -15}
 OUT = os.path.join(ROOT, "data", "motor")
 
 # Mercado de Betano -> estadística
@@ -283,6 +312,7 @@ for p in props.values():
     p["puntos"] = round((pj - 1 / p["cuota"]) * 100, 1) if pj is not None else None
     p["stats"] = st
     p["lesion"] = lesiones.get(norm(p["jugador"]))
+    p["historial_betano"] = historial(p["stat"], p["lado"], p["linea"], p["cuota"], p["tipo"])
     pm = prob_modelo(p["jugador"], p["stat"], p["linea"], p["lado"])
     p["prob_modelo"] = pm
     p["puntos_modelo"] = round((pm - 1 / p["cuota"]) * 100, 1) if pm is not None else None

@@ -56,6 +56,8 @@ def alarmas(p, st):
         a.append("Lesión: " + p["lesion"])
     if p.get("bajas_nuevas"):
         a.append("Posible cambio de rol")
+    if (p.get("historial_betano") or {}).get("caro") and (p.get("prob_justa") is None or (p.get("puntos") or 0) <= 0):
+        a.append("Mercado caro en Betano (historial)")
     return a
 
 
@@ -67,7 +69,8 @@ def datos(p, st, area):
     dias = (datetime.now(CHILE).date() - datetime.fromisoformat(st["ultimo_partido"]).date()).days
     if area == "precio":
         return {**base, "prob_justa_referencia": round(100 * p["prob_justa"], 1), "casas_referencia": p["casas_ref"],
-                "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos")}
+                "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos"),
+                "historial_betano_en_este_mercado": p.get("historial_betano")}
     if area == "rachas":
         return {**base, "aciertos_de_este_lado": ac, "ultimos10_del_mas_reciente": st["ult10"]}
     if area == "regresion":
@@ -93,7 +96,8 @@ def datos(p, st, area):
             "rival_hoy": st.get("rival_hoy"), "valores_contra_rival_hoy": st.get("vs_rival"), "piso10": st["piso10"],
             "promedio10": st["prom10"], "minutos_L5": st["min5"], "dias_desde_ultimo_partido": dias,
             "estado_en_reporte_de_lesiones": p.get("lesion") or "no figura",
-            "bajas_nuevas_de_titulares_en_su_equipo": p.get("bajas_nuevas") or [], "alarmas": alarmas(p, st)}
+            "bajas_nuevas_de_titulares_en_su_equipo": p.get("bajas_nuevas") or [], "alarmas": alarmas(p, st),
+            "historial_betano_en_este_mercado": p.get("historial_betano")}
 
 
 def prompt(p, st):

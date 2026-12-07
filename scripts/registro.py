@@ -72,6 +72,8 @@ def alarmas(p, st):
         a.append(f"en reporte de lesiones: {p['lesion']}")
     if p.get("bajas_nuevas"):
         a.append("posible cambio de rol: " + ", ".join(p["bajas_nuevas"]))
+    if (p.get("historial_betano") or {}).get("caro") and (p.get("prob_justa") is None or (p.get("puntos") or 0) <= 0):
+        a.append("mercado caro en Betano (historial)")
     if st.get("min5") is not None and st["min5"] < 18:
         a.append("pocos minutos")
     try:

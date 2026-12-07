@@ -52,6 +52,8 @@ jobs:
           SOLO_BETANO: "1"
           ALTERNAS: ${{ inputs.alternas || '1' }}
         run: python scripts/referencia_odds_api.py
+      - name: 3b) Backtest con las cuotas guardadas (historial de Betano)
+        run: python scripts/backtest.py > /dev/null
       - name: 4) Motor
         run: python scripts/motor.py
       - name: 5) Registrar props de hoy (antes de los partidos)
