@@ -1,0 +1,47 @@
+name: Prueba de script (fútbol)
+
+# Corre un script de scripts/ de la rama elegida y guarda lo que escriba en data/.
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "Nombre del script en scripts/ (ej. prueba_espn_futbol.py)"
+        required: true
+      carpeta:
+        description: "Carpeta de data/ que se guarda"
+        required: true
+      ligas:
+        description: "Opcional: LIGAS para el script"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Correr
+        env:
+          LIGAS: ${{ inputs.ligas }}
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python "scripts/${{ inputs.script }}"
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add "data/${{ inputs.carpeta }}"
+          git diff --cached --quiet || git commit -m "Prueba ${{ inputs.script }} $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
