@@ -1,0 +1,68 @@
+name: Prop Lab Futbol
+
+# Flujo completo, en orden:
+# 1) partidos populares de Betano (mercados completos)  2) estadísticas ESPN + liquidar registro
+# 3) referencia SportsGameOdds  4) motor  5) registrar  6) datos del panel
+on:
+  workflow_dispatch:
+    inputs:
+      horas:
+        description: "Ventana de partidos: 12 o 24 horas"
+        required: false
+        default: "24"
+      n:
+        description: "Cuántos partidos populares"
+        required: false
+        default: "6"
+      partidos:
+        description: "Partidos extra 'Local - Visita' separados por coma (opcional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  prop-lab-futbol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 1) Partidos populares de Betano
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          HORAS: ${{ inputs.horas || '24' }}
+          N: ${{ inputs.n || '6' }}
+          PARTIDOS: ${{ inputs.partidos }}
+        run: python scripts/betano_futbol_populares.py
+      - name: 2) Estadisticas ESPN (solo lo nuevo)
+        env:
+          MAX_MIN: "15"
+        run: python scripts/estadisticas_futbol_espn.py
+      - name: 2b) Liquidar registro
+        run: python scripts/registro_futbol.py liquidar
+      - name: 3) Referencia SportsGameOdds
+        env:
+          SGO_API_KEY: ${{ secrets.SGO_API_KEY }}
+        run: python scripts/referencia_sgo.py
+      - name: 4) Motor
+        run: python scripts/motor_futbol.py
+      - name: 5) Registrar (antes de los partidos)
+        run: python scripts/registro_futbol.py registrar
+      - name: 6) Datos del panel
+        run: python scripts/exportar_panel_futbol.py
+      - name: Guardar en el repositorio
+        if: always()
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data panel_futbol
+          git diff --cached --quiet || git commit -m "Prop Lab Futbol $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
