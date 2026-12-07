@@ -1,0 +1,44 @@
+name: Estadisticas futbol (ESPN)
+
+# Base de jugadores y equipos de fútbol desde ESPN (incremental). Correr varias veces la primera vez.
+on:
+  workflow_dispatch:
+    inputs:
+      ligas:
+        description: "Ligas ESPN separadas por coma (vacío = todas las del script)"
+        required: false
+        default: ""
+      inicio:
+        description: "Fecha de inicio (AAAA-MM-DD)"
+        required: false
+        default: "2026-07-15"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estadisticas-futbol
+  cancel-in-progress: false
+
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bajar estadísticas
+        env:
+          LIGAS: ${{ inputs.ligas }}
+          INICIO: ${{ inputs.inicio }}
+          MAX_MIN: "55"
+        run: python scripts/estadisticas_futbol_espn.py
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/estadisticas_futbol
+          git diff --cached --quiet || git commit -m "Estadisticas futbol $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
