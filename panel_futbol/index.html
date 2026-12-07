@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prop Lab Fútbol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sala de análisis, directa, sin adornos; mismo idioma que el Prop Lab NBA
+   IDEA: planilla de partido sobre el césped: cada tarjeta es una línea de la planilla con su prueba
+   PICTURE: tira de los últimos 5 partidos (ESPN) contra la línea, y la barra de probabilidad vs precio
+   COLOUR and TYPE: césped nocturno #0c1a13, verde cancha #2fbf71, cal blanca, ámbar #f2b33d, rojo #ff5d5d; Barlow Condensed + Barlow
+   LAYOUT: barra fija con pestañas y filtros; grilla de tarjetas; boleto propio armado desde las tarjetas */
+:root{color-scheme:light dark;--bg:light-dark(#f1f4ef,#0c1a13);--card:light-dark(#fff,#13241b);--line:light-dark(#d6ddd5,#21372a);--ink:light-dark(#11201a,#e9f1eb);--mut:light-dark(#566a5e,#8ea596);--ok:light-dark(#11894a,#2fbf71);--bad:light-dark(#c62f2f,#ff5d5d);--amb:light-dark(#a86b00,#f2b33d);--chip:light-dark(#ebf0ea,#1b2f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;letter-spacing:.01em}
+button,select,input{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:18px max(4vw,14px) 8px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+header h1{margin:0;font-size:34px;line-height:1.05}
+header h1 b{color:var(--ok)}
+#meta{color:var(--mut);font-size:13px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,14px) 10px;display:flex;flex-direction:column;gap:8px}
+.tabs{display:flex;gap:4px;background:var(--chip);border-radius:12px;padding:4px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;border:0;background:none;padding:8px 14px;border-radius:9px;cursor:pointer;min-height:44px;font-weight:600;white-space:nowrap;color:var(--mut)}
+.tabs button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0003}
+.tabs button span{display:inline-block;min-width:1.4em;margin-left:4px;padding:0 6px;border-radius:999px;background:var(--ok);color:#04140a;font-size:12px}
+.tabs button span:empty{display:none}
+.filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:8px;align-items:center}
+.filtros[hidden]{display:none}
+.filtros select,.filtros input[type=search]{width:100%;min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:0 10px;font-size:16px}
+.filtros label{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center;white-space:nowrap}
+@media(max-width:760px){.filtros{grid-template-columns:1fr 1fr}.filtros #fBus{grid-column:1/-1}.bar{position:static}}
+#cuenta{font-size:13px;color:var(--mut)}
+</style>
+<header><h1>Prop Lab <b>Fútbol</b></h1><span id="meta">Cargando datos…</span></header>
+<div class="bar">
+  <div class="tabs" role="group" aria-label="Vista">
+    <button data-tab="mejores" aria-pressed="true">Mejores</button>
+    <button data-tab="props" aria-pressed="false">Todas</button>
+    <button data-tab="partidos" aria-pressed="false">Partidos</button>
+    <button data-tab="bol" aria-pressed="false">Mi boleto<span id="nBol"></span></button>
+    <button data-tab="reg" aria-pressed="false">Registro y backtest</button>
+  </div>
+  <div class="filtros" id="filtros">
+    <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
+    <select id="fMerc" aria-label="Mercado"><option value="">Todos los mercados</option></select>
+    <select id="fTipo" aria-label="Tipo"><option value="">Equipo y jugador</option><option value="eq">Solo equipo</option><option value="ju">Solo jugador</option></select>
+    <input id="fBus" type="search" placeholder="Buscar jugador o equipo" aria-label="Buscar">
+    <label><input id="fBloq" type="checkbox" checked> Ocultar bloqueadas</label>
+  </div>
+  <span id="cuenta"></span>
+</div>
+
+<style>
+main{padding:14px max(4vw,14px) 60px;max-width:1500px}
+.nota{color:var(--mut);font-size:13.5px;margin:0 0 12px;max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:9px}
+.top{display:flex;justify-content:space-between;gap:10px}
+.top h3{margin:0;font-size:21px;line-height:1.1}
+.sub{color:var(--mut);font-size:13px}
+.pick{text-align:right;flex:none}
+.pick .num{font-size:22px;display:block;white-space:nowrap}
+.pick small{color:var(--mut);white-space:nowrap}
+.pb{position:relative;height:12px;border-radius:6px;background:var(--chip);overflow:hidden}
+.pb i{position:absolute;inset:0 auto 0 0;background:var(--ok);border-radius:6px}
+.pb b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.pbl{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.ch{font-size:12.5px;padding:3px 8px;border-radius:999px;background:var(--chip);white-space:nowrap}
+.ch.ok{color:var(--ok)}.ch.bad{color:var(--bad)}.ch.amb{color:var(--amb)}
+.al{font-size:13px;line-height:1.35;padding-left:14px;margin:0;color:var(--amb)}
+.al.b{color:var(--bad)}
+.al li{margin:2px 0}
+.tira{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;align-items:end;height:58px;padding-top:12px;position:relative}
+.tira i{display:block;border-radius:4px 4px 0 0;position:relative;min-height:3px}
+.tira i.si{background:var(--ok)}.tira i.no{background:var(--bad);opacity:.85}
+.tira i em{position:absolute;top:-15px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--mut)}
+.tira .ln{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);opacity:.5}
+.pie{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.tag{font-family:"Barlow Condensed";font-weight:700;font-size:14px;padding:3px 10px;border-radius:6px;background:var(--chip)}
+.tag.Valor{background:var(--ok);color:#04140a}.tag.Modelo{background:color-mix(in srgb,var(--ok) 30%,var(--chip))}.tag.Buena{color:var(--ok)}.tag.Leve{color:var(--mut)}.tag.Sin{color:var(--bad)}.tag.Bloqueada{color:var(--bad);text-decoration:line-through}
+.add{border:1px solid var(--line);background:none;border-radius:8px;padding:8px 12px;min-height:44px;cursor:pointer;font-weight:600}
+.add:hover,.add:focus-visible{border-color:var(--ok);outline:none}
+.add[aria-pressed=true]{background:var(--ok);color:#04140a;border-color:var(--ok)}
+.vacio{padding:40px 0;color:var(--mut)}
+#mas{margin:16px auto 0;display:block}
+</style>
+<main>
+  <p class="nota" id="nota"></p>
+  <div id="vista"></div>
+  <button class="add" id="mas" hidden>Ver más</button>
+</main>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{font-family:"Barlow Condensed";font-size:30px;display:block;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mut)}
+.scroll{overflow-x:auto}
+.tb{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:16px;font-size:14px}
+.tb th,.tb td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tb th:first-child,.tb td:first-child{text-align:left;white-space:normal}
+.tb caption{text-align:left;font-family:"Barlow Condensed";font-size:20px;padding:4px 0 6px}
+.pos{color:var(--ok)}.neg{color:var(--bad)}
+.leg{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;padding:10px 0;border-top:1px solid var(--line);align-items:center}
+.leg .sub{grid-column:1/-1}
+.tot .num{font-size:30px;line-height:1}
+.aviso{border-left:3px solid var(--amb);padding:6px 10px;margin:8px 0;background:var(--chip);border-radius:0 8px 8px 0;font-size:14px}
+.aviso.b{border-color:var(--bad)}
+</style>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pct=x=>x==null?"—":(x*100).toFixed(0)+"%";
+const sg=x=>x==null?"—":(x>0?"+":"")+x.toFixed(1);
+const hora=iso=>{const d=new Date(iso);return d.toLocaleString("es-CL",{weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})};
+let D=null,REG=null,BT=null,tab="mejores",lim=60;
+let BOL=[];try{BOL=JSON.parse(localStorage.getItem("plf_boleto")||"[]")}catch(e){BOL=[]}
+const guardar=()=>{try{localStorage.setItem("plf_boleto",JSON.stringify(BOL))}catch(e){}};
+const key=p=>[p.e,p.m,p.j||"",p.l,p.ln].join("|");
+const ORD={"Valor":0,"Modelo 6+ (prueba)":1,"Buena":2,"Leve":3,"Sin ventaja":4,"Bloqueada":5};
+let PART={};
+
+function filtrar(xs){
+  const fp=$("#fPartido").value,fm=$("#fMerc").value,ft=$("#fTipo").value,fb=$("#fBus").value.trim().toLowerCase(),bl=$("#fBloq").checked;
+  return xs.filter(p=>(!fp||p.e===fp)&&(!fm||p.m.replace(/ (local|visita|total)$/,"")===fm)&&(!ft||(ft==="ju")===!!p.j)
+    &&(!fb||((p.j||"")+" "+(p.eq||"")+" "+(PART[p.e]?.partido||"")).toLowerCase().includes(fb))&&(!bl||p.cat!=="Bloqueada"));
+}
+function tira(p){
+  if(!p.v5||!p.v5.length)return"";
+  const n=p.l==="Más"?Math.ceil(p.ln):p.ln, mx=Math.max(n+1,...p.v5);
+  return `<div class="tira" title="Últimos 5 partidos (ESPN), más antiguo a la izquierda">${p.v5.map(v=>`<i class="${v>=n?"si":"no"}" style="height:${Math.max(4,v/mx*100)}%"><em>${v}</em></i>`).join("")}<span class="ln" style="bottom:${n/mx*46}px"></span></div>`;
+}
+function tarjeta(p){
+  const pa=PART[p.e]||{},enB=BOL.includes(key(p));
+  const tit=p.j?esc(p.j):esc(p.m);
+  const sub=p.j?`${esc(p.m)} · ${esc(p.eq||"")}`:esc(pa.partido||"");
+  const tc=p.cat.split(" ")[0];
+  const pf=p.pf??p.pm;
+  return `<article class="c">
+  <div class="top"><div><h3>${tit}</h3><div class="sub">${sub}</div><div class="sub">${p.j?esc(pa.partido||"")+" · ":""}${pa.inicio?hora(pa.inicio):""}</div></div>
+  <div class="pick"><span class="num">${p.l} ${p.ln}</span><small>cuota ${p.c.toFixed(2)}</small></div></div>
+  <div><div class="pb"><i style="width:${(pf??0)*100}%"></i><b style="left:${p.pi*100}%"></b></div>
+  <div class="pbl"><span>Prob. final ${pct(pf)}</span><span>Betano pide ${pct(p.pi)}</span></div></div>
+  <div class="chips"><span class="ch">Modelo ${pct(p.pm)}</span>${p.pb!=null?`<span class="ch">Betano sin margen ${pct(p.pb)}</span>`:""}${p.pr!=null?`<span class="ch ${p.rr?"ok":"amb"}">Ref. ${pct(p.pr)} · ${esc(p.rc.join(", "))}</span>`:`<span class="ch">Sin referencia externa</span>`}${p.f5?`<span class="ch">Betano últimos 5: ${esc(p.f5)}</span>`:""}${p.t5?`<span class="ch">Titular ${esc(p.t5)}</span>`:""}${p.mu!=null?`<span class="ch">Media esperada ${p.mu}</span>`:""}</div>
+  ${tira(p)}
+  ${p.ab.length?`<ul class="al b">${p.ab.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
+  ${p.al.length?`<ul class="al">${p.al.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
+  ${p.av.length?`<ul class="al" style="color:var(--mut)">${p.av.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
+  <div class="pie"><span><span class="tag ${tc}">${esc(p.cat)}</span> <span class="num" style="color:${(p.pt??0)>=0?"var(--ok)":"var(--bad)"}">${sg(p.pt)} pts</span></span>
+  <button class="add" data-k="${esc(key(p))}" aria-pressed="${enB}" ${p.cat==="Bloqueada"?"disabled":""}>${enB?"En el boleto":"+ Boleto"}</button></div>
+</article>`;
+}
+function grilla(xs){
+  const v=xs.slice(0,lim);
+  $("#mas").hidden=xs.length<=lim;
+  $("#cuenta").textContent=`${xs.length} selecciones`;
+  return v.length?`<div class="grid">${v.map(tarjeta).join("")}</div>`:`<p class="vacio">No hay selecciones con estos filtros.</p>`;
+}
+function vMejores(){
+  $("#nota").textContent="Valor = 6+ puntos con referencia externa de dos lados (SportsGameOdds, solo Champions y MLS). Modelo 6+ = sin referencia externa, en prueba. Buena = 2–6 puntos, en prueba (en el backtest quedó cerca de empate). Las props de jugador no pasan de Leve: en el backtest Betano las cobró ~15 puntos más caras de lo que salen.";
+  const xs=filtrar(D.props).filter(p=>["Valor","Modelo 6+ (prueba)","Buena"].includes(p.cat)&&p.c>=1.2&&p.c<=4)
+    .sort((a,b)=>ORD[a.cat]-ORD[b.cat]||b.pt-a.pt);
+  return grilla(xs);
+}
+function vTodas(){
+  $("#nota").textContent="Todas las selecciones del motor. Orden: más puntos primero. La barra verde es la probabilidad final; la marca negra, lo que pide Betano.";
+  return grilla(filtrar(D.props).sort((a,b)=>(b.pt??-99)-(a.pt??-99)));
+}
+function vPartidos(){
+  $("#nota").textContent="Partidos elegidos por cantidad de mercados abiertos en Betano (los más jugados), más los que pidas.";
+  $("#mas").hidden=true;$("#cuenta").textContent=`${D.partidos.length} partidos`;
+  const filas=D.partidos.map(p=>{
+    const xs=D.props.filter(x=>x.e===p.evento);
+    const n=c=>xs.filter(x=>x.cat===c).length;
+    return `<tr><td><b>${esc(p.partido)}</b><div class="sub">${esc(p.liga)} · ${hora(p.inicio)}${p.alarmas.length?" · "+esc(p.alarmas.join(", ")):""}</div></td>
+    <td>${p.favorito?esc(p.favorito)+" "+pct(p.p_favorito):"—"}</td><td>${p.con_referencia?"Sí":"No"}</td><td>${n("Valor")}</td><td>${n("Modelo 6+ (prueba)")}</td><td>${n("Buena")}</td><td>${n("Bloqueada")}</td><td>${xs.length}</td></tr>`}).join("");
+  return `<div class="scroll"><table class="tb"><thead><tr><th>Partido</th><th>Favorito</th><th>Ref. externa</th><th>Valor</th><th>Modelo 6+</th><th>Buena</th><th>Bloqueadas</th><th>Total</th></tr></thead><tbody>${filas}</tbody></table></div>`;
+}
+function vBoleto(){
+  $("#mas").hidden=true;$("#cuenta").textContent="";
+  $("#nota").textContent="Arma tu boleto con el botón “+ Boleto” de cada tarjeta. La probabilidad total supone patas independientes: si hay dos del mismo partido, el número real puede ser bastante distinto.";
+  const idx=Object.fromEntries(D.props.map(p=>[key(p),p]));
+  const legs=BOL.map(k=>idx[k]).filter(Boolean);
+  if(!legs.length)return`<p class="vacio">Todavía no agregaste patas.</p>`;
+  const prob=legs.reduce((a,p)=>a*(p.pf??p.pm??p.pi),1),cuota=legs.reduce((a,p)=>a*p.c,1);
+  const av=[];
+  if(legs.length>4)av.push(["b",`Son ${legs.length} patas. Lo recomendado son 3–4 de partidos distintos.`]);
+  const porP={};legs.forEach(p=>porP[p.e]=(porP[p.e]||0)+1);
+  Object.entries(porP).filter(([,n])=>n>1).forEach(([e,n])=>av.push(["",`${n} patas del mismo partido (${PART[e]?.partido||e}): se mueven juntas.`]));
+  legs.filter(p=>p.al.length).forEach(p=>av.push(["",`${p.j||p.m}: tiene alarma (${p.al[0]}). Con alarma no va en combinadas.`]));
+  legs.filter(p=>p.j).forEach(p=>av.push(["",`${p.j}: prop de jugador; en el backtest Betano las cobró caras.`]));
+  legs.filter(p=>(p.pt??0)<0).forEach(p=>av.push(["b",`${p.j||p.m} ${p.l} ${p.ln}: sin ventaja (${sg(p.pt)} pts).`]));
+  const ptsT=(prob-1/cuota)*100;
+  return `<div class="kpis"><div class="kpi"><b class="num">${cuota.toFixed(2)}</b><span>Cuota total</span></div>
+  <div class="kpi"><b class="num">${pct(prob)}</b><span>Probabilidad estimada</span></div>
+  <div class="kpi"><b class="num">${pct(1/cuota)}</b><span>Lo que pide Betano</span></div>
+  <div class="kpi"><b class="num ${ptsT>=0?"pos":"neg"}">${sg(ptsT)}</b><span>Puntos del boleto</span></div></div>
+  ${av.map(([c,t])=>`<div class="aviso ${c}">${esc(t)}</div>`).join("")}
+  ${legs.map(p=>`<div class="leg"><b>${esc(p.j||p.m)} · ${p.l} ${p.ln}</b><span class="num">${p.c.toFixed(2)}</span><button class="add" data-k="${esc(key(p))}" aria-pressed="true">Quitar</button><span class="sub">${esc(PART[p.e]?.partido||"")} · ${esc(p.cat)} · final ${pct(p.pf??p.pm)} vs ${pct(p.pi)}</span></div>`).join("")}
+  <button class="add" id="vaciar" style="margin-top:12px">Vaciar boleto</button>`;
+}
+function tabla(t,obj,cols){
+  if(!obj)return"";
+  const rows=Object.entries(obj).filter(([,v])=>v&&v.n);
+  if(!rows.length)return"";
+  return `<div class="scroll"><table class="tb"><caption>${esc(t)}</caption><thead><tr><th></th>${cols.map(c=>`<th>${c[0]}</th>`).join("")}</tr></thead><tbody>${rows.map(([k,v])=>`<tr><td>${esc(k)}</td>${cols.map(c=>`<td class="${c[2]?.(v[c[1]])||""}">${c[3]?c[3](v[c[1]]):esc(v[c[1]]??"—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+const CR=[["n","n"],["Real","pct",null,pct],["Betano","implicita",null,pct],["ROI","roi",v=>v>=0?"pos":"neg",v=>v==null?"—":(v*100).toFixed(1)+"%"]];
+const CB=[["n","n"],["Real","pct",null,pct],["Betano","implicita_media",null,pct],["ROI","roi",v=>v>=0?"pos":"neg",v=>v==null?"—":(v*100).toFixed(1)+"%"]];
+function vReg(){
+  $("#mas").hidden=true;$("#cuenta").textContent="";
+  $("#nota").textContent="Registro de prueba a 1 unidad fija por selección, sin plata, liquidado con ESPN solo cuando el partido terminó. El backtest usa 66 partidos reales del 30/11 al 05/12: muestra chica, sirve como orientación.";
+  let h="";
+  if(REG&&REG.total&&REG.total.n){const t=REG.total;h+=`<div class="kpis"><div class="kpi"><b class="num">${t.n}</b><span>Liquidadas</span></div><div class="kpi"><b class="num">${REG.pendientes}</b><span>Pendientes</span></div><div class="kpi"><b class="num">${pct(t.pct)}</b><span>Aciertos</span></div><div class="kpi"><b class="num ${t.u>=0?"pos":"neg"}">${t.u>0?"+":""}${t.u} u</b><span>ROI ${(t.roi*100).toFixed(1)}%</span></div></div>`;
+    h+=tabla("Registro por categoría",REG.por_categoria,CR)+tabla("Registro por puntos",REG.por_puntos,CR)+tabla("Registro por mercado",REG.por_mercado,CR);}
+  else h+=`<p class="vacio">El registro empieza con la primera corrida antes de los partidos; todavía no hay nada liquidado.</p>`;
+  if(BT){h+=tabla("Backtest · mercados de equipo por puntos (cuotas 1.15–4)",BT.puntos_final_equipo,CB)+tabla("Backtest · props de jugador por puntos (cuotas 1.15–4)",BT.puntos_final_jugador,CB)+tabla("Backtest · por tramo de cuota (todo)",BT.por_tramo_cuota,CB);}
+  return h;
+}
+function pintar(){
+  if(!D)return;
+  $("#filtros").hidden=!["mejores","props"].includes(tab);
+  const f={mejores:vMejores,props:vTodas,partidos:vPartidos,bol:vBoleto,reg:vReg}[tab];
+  $("#vista").innerHTML=f();
+  $("#nBol").textContent=BOL.length||"";
+}
+document.querySelectorAll(".tabs button").forEach(b=>b.addEventListener("click",()=>{tab=b.dataset.tab;lim=60;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));try{localStorage.setItem("plf_tab",tab)}catch(e){};pintar()}));
+["#fPartido","#fMerc","#fTipo","#fBus","#fBloq"].forEach(s=>$(s).addEventListener("input",()=>{lim=60;pintar()}));
+$("#mas").addEventListener("click",()=>{lim+=60;pintar()});
+$("#vista").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.id==="vaciar"){BOL=[];guardar();pintar();return}
+  const k=b.dataset.k;if(!k)return;
+  BOL=BOL.includes(k)?BOL.filter(x=>x!==k):[...BOL,k];guardar();pintar();
+});
+fetch("registro.json").then(r=>r.ok?r.json():null).then(j=>{REG=j;if(tab==="reg")pintar()}).catch(()=>{});
+fetch("backtest.json").then(r=>r.ok?r.json():null).then(j=>{BT=j;if(tab==="reg")pintar()}).catch(()=>{});
+fetch("datos.json").then(r=>r.json()).then(j=>{
+  D=j;PART=Object.fromEntries(j.partidos.map(p=>[p.evento,p]));
+  $("#meta").textContent=`Motor ${hora(j.generado)} · Betano ${j.betano?hora(j.betano):"—"} · Referencia SGO ${j.referencia?hora(j.referencia):"sin datos"}`;
+  $("#fPartido").innerHTML+=j.partidos.map(p=>`<option value="${esc(p.evento)}">${esc(p.partido)}</option>`).join("");
+  const ms=[...new Set(j.props.map(p=>p.m.replace(/ (local|visita|total)$/,"")))].sort();
+  $("#fMerc").innerHTML+=ms.map(m=>`<option>${esc(m)}</option>`).join("");
+  BOL=BOL.filter(k=>j.props.some(p=>key(p)===k));guardar();
+  try{const t=localStorage.getItem("plf_tab");if(t&&document.querySelector(`.tabs button[data-tab="${t}"]`))document.querySelector(`.tabs button[data-tab="${t}"]`).click();else pintar()}catch(e){pintar()}
+}).catch(()=>{$("#meta").textContent="No se pudieron cargar los datos."});
+}
+</script>
+</body>
+</html>

@@ -153,6 +153,7 @@ def resumen(filas):
             if k not in mejor or float(x["puntos"]) > float(mejor[k]["puntos"]):
                 mejor[k] = x
     out["una_por_jugador_2mas"] = bloque(list(mejor.values()))
+    os.makedirs(DIR, exist_ok=True)
     with open(os.path.join(DIR, "resumen.json"), "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)
 
