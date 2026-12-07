@@ -1,4 +1,4 @@
-# Actualizacion manual 06-12 23:30
+# Actualizacion manual 07-12 01:05
 """Base de datos de la temporada NBA desde ESPN: una fila por jugador y partido.
 
 Recorre día por día desde INICIO hasta hoy, baja el detalle (boxscore) de cada partido
