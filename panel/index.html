@@ -27,13 +27,19 @@ header{padding:18px max(4vw,14px) 10px;display:flex;flex-wrap:wrap;gap:6px 18px;
 header h1{margin:0;font-size:34px;line-height:1.05}
 header h1 b{color:var(--ok)}
 #meta{color:var(--mut);font-size:13px}
-.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,14px);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.tabs{display:flex;gap:4px;background:var(--chip);border-radius:10px;padding:3px}
-.tabs button{border:0;background:none;padding:8px 14px;border-radius:8px;cursor:pointer;min-height:40px;font-weight:600}
-.tabs button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px #0003}
-.bar select,.bar input[type=search]{min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:0 10px;font-size:16px}
-.bar label{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center}
-#cuenta{margin-left:auto;font-size:13px;color:var(--mut)}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,14px) 10px;display:flex;flex-direction:column;gap:8px}
+.tabs{display:flex;gap:4px;background:var(--chip);border-radius:12px;padding:4px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1 0 auto;border:0;background:none;padding:8px 14px;border-radius:9px;cursor:pointer;min-height:40px;font-weight:600;white-space:nowrap;color:var(--mut)}
+.tabs button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px #0003}
+.tabs button span{display:inline-block;min-width:1.4em;margin-left:4px;padding:0 6px;border-radius:999px;background:var(--ok);color:#06140c;font-size:12px;line-height:1.5}
+.tabs button span:empty{display:none}
+.filtros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:8px;align-items:center}
+.filtros[hidden]{display:none}
+.filtros select,.filtros input[type=search]{width:100%;min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:0 10px;font-size:16px}
+.filtros label{font-size:13px;color:var(--mut);display:flex;gap:6px;align-items:center;white-space:nowrap}
+@media(max-width:760px){.filtros{grid-template-columns:1fr 1fr}.filtros #fPartido,.filtros #fBus{grid-column:1/-1}.bar{position:static}}
+#cuenta{font-size:13px;color:var(--mut)}
 </style>
 <header><h1>Prop Lab <b>NBA</b></h1><span id="meta">Cargando datos…</span></header>
 <div class="bar">
@@ -42,14 +48,16 @@ header h1 b{color:var(--ok)}
     <button data-tab="props" aria-pressed="false">Props</button>
     <button data-tab="tend" aria-pressed="false">Tendencias</button>
     <button data-tab="comb" aria-pressed="false">Combinadas</button>
-    <button data-tab="bol" aria-pressed="false">Mi boleto <span id="nBol"></span></button>
+    <button data-tab="bol" aria-pressed="false">Mi boleto<span id="nBol"></span></button>
     <button data-tab="reg" aria-pressed="false">Registro</button>
   </div>
-  <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
-  <select id="fStat" aria-label="Estadística"><option value="">Todas</option></select>
-  <select id="fLado" aria-label="Lado"><option value="">Más y menos</option><option value="mas">Solo más</option><option value="menos">Solo menos</option></select>
-  <input id="fBus" type="search" placeholder="Buscar jugador" aria-label="Buscar jugador">
-  <label><input id="fEmp" type="checkbox" checked> Ocultar empezados</label>
+  <div class="filtros" id="filtros">
+    <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
+    <select id="fStat" aria-label="Estadística"><option value="">Todas las estadísticas</option></select>
+    <select id="fLado" aria-label="Lado"><option value="">Más y menos</option><option value="mas">Solo más</option><option value="menos">Solo menos</option></select>
+    <input id="fBus" type="search" placeholder="Buscar jugador" aria-label="Buscar jugador">
+    <label><input id="fEmp" type="checkbox" checked> Ocultar empezados</label>
+  </div>
   <span id="cuenta"></span>
 </div>
 
@@ -78,7 +86,8 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
 .tira i em{position:absolute;top:-15px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--mut)}
 .tira .ln{position:absolute;left:0;right:0;border-top:2px dashed var(--ink);opacity:.55}
 .riv{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;font-size:10px;color:var(--mut);text-align:center;margin-top:-4px}
-.pie{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.pie{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut)}
+.pie>span{display:flex;gap:6px;flex-wrap:wrap}
 .tag{font-family:"Barlow Condensed";font-weight:700;font-size:14px;padding:3px 10px;border-radius:6px}
 .tag.valor{background:var(--ok);color:#06140c}.tag.buena{background:color-mix(in srgb,var(--ok) 35%,var(--chip));color:var(--ink)}.tag.leve{background:var(--chip);color:var(--ok)}.tag.no{background:var(--chip);color:var(--bad)}.tag.sin{background:var(--chip);color:var(--mut)}
 .deb{border:1px solid var(--line);background:none;border-radius:8px;padding:8px 12px;min-height:40px;cursor:pointer;font-weight:600}
@@ -141,7 +150,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const $=id=>document.getElementById(id);
 const hora=iso=>new Date(iso).toLocaleString("es-CL",{timeZone:"America/Santiago",weekday:"short",hour:"2-digit",minute:"2-digit"});
 const pct=f=>f?Math.round(100*f[0]/f[1]):null;
-let D=[],tab="valor",lim=60;
+let D=[],tab="valor",lim=60,V={},Vgen="";
 
 function clase(p){
   if(p.puntos==null)return["sin","Sin referencia"];
@@ -187,6 +196,7 @@ function tarjeta(p,i){
   <div class="hits">${hit}</div>
   ${tira(p)}
   <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}${p.bajas&&p.bajas.length?`<span class="ch amb">Bajas nuevas en su equipo: ${esc(p.bajas.join(", "))}</span>`:""}</div>
+  ${veredictoChip(p,i)}
   <div class="pie"><span class="tag ${k}">${t}</span><span><button class="deb" data-b="${i}">${enBoleto(p)?"✓ En boleto":"+ Boleto"}</button> <button class="deb" data-i="${i}">Debatir</button></span></div></article>`;
 }
 
@@ -237,10 +247,28 @@ function pintarComb(){
   $("mas").hidden=true;
 }
 
+// ---------- Veredictos guardados (debates corridos por la tarea diaria) ----------
+function veredictoChip(p,i){
+  const v=V[clave(p)];if(!v)return"";
+  const vs=Object.values(v.votos||{}),c={a:0,e:0,p:0};
+  vs.forEach(x=>{const t=(x.v||"").toUpperCase();if(t.startsWith("A"))c.a++;else if(t.startsWith("E"))c.e++;else c.p++});
+  const j=(v.juez&&v.juez.veredicto)||"";
+  return`<div class="chips"><span class="ch ${/valor|buena/i.test(j)?"ok":"bad"}">Bots ${c.a} a favor · ${c.e} en contra · ${c.p} pasar · Juez: ${esc(j||"—")}</span><button class="deb" data-v="${i}" style="min-height:32px;padding:2px 10px">Ver debate</button></div>`;
+}
+function verDebate(p){
+  const v=V[clave(p)];if(!v)return;
+  $("dlg").classList.add("on");$("hilo").innerHTML="";$("copiar").hidden=true;$("replica").hidden=true;
+  $("dTit").textContent=`${p.jugador}: ${p.lado==="mas"?"Más":"Menos"} ${p.linea} ${NOM[p.stat]}`;
+  $("dSub").textContent=`${p.partido} · ${hora(p.inicio)} · Betano ${p.cuota} · debate guardado ${Vgen}`;
+  $("votos").innerHTML=BOTS.map(b=>{const x=(v.votos||{})[b.id]||{};const t=(x.v||"—").toUpperCase();return`<span class="ch ${t.startsWith("A")?"ok":t.startsWith("E")?"bad":"amb"}">${esc(b.n)}: ${esc(t)}${x.pr!=null?" "+esc(x.pr)+"%":""}</span>`}).join("");
+  BOTS.forEach(b=>{const tx=(v.bots||{})[b.id];if(tx){const el=caja(b.id,b.n,"");el.textContent=tx}});
+  if(v.juez){const el=caja("juez","Juez","");el.textContent=v.juez.texto||v.juez.veredicto||""}
+}
+
 // ---------- Mi boleto ----------
 const clave=p=>[p.partido,p.jugador,p.stat,p.linea,p.lado].join("|");
 let BOL=[];try{BOL=JSON.parse(localStorage.getItem("proplab_boleto")||"[]")}catch(e){BOL=[]}
-const guardarBol=()=>{try{localStorage.setItem("proplab_boleto",JSON.stringify(BOL))}catch(e){};$("nBol").textContent=BOL.length?"("+BOL.length+")":""};
+const guardarBol=()=>{try{localStorage.setItem("proplab_boleto",JSON.stringify(BOL))}catch(e){};$("nBol").textContent=BOL.length?String(BOL.length):""};
 const enBoleto=p=>BOL.includes(clave(p));
 function toggleBol(p){const k=clave(p);BOL=BOL.includes(k)?BOL.filter(x=>x!==k):[...BOL,k];guardarBol()}
 function boletoActual(){
@@ -306,6 +334,7 @@ const votosDe=R0=>Object.fromEntries(BOTS.map(b=>[b.id,{v:voto(R0[b.id]),pr:prob
 
 let vista=[];
 function pintar(){
+  $("filtros").hidden=(tab==="reg"||tab==="bol");
   if(tab==="comb"){pintarComb();return}
   if(tab==="reg"){pintarReg();return}
   if(tab==="bol"){pintarBol();return}
@@ -460,6 +489,7 @@ $("grid").addEventListener("click",e=>{
   const md=e.target.closest("button[data-modo]");if(md){modo=md.dataset.modo;pintar();return}
   const c=e.target.closest("button[data-c]");if(c){debatirComb(combos[+c.dataset.c]);return}
   const cb=e.target.closest("button[data-cb]");if(cb){BOL=combos[+cb.dataset.cb].legs.map(clave);guardarBol();cb.textContent="✓ En tu boleto";return}
+  const vv=e.target.closest("button[data-v]");if(vv){verDebate(vista[+vv.dataset.v]);return}
   const bb=e.target.closest("button[data-b]");if(bb){toggleBol(vista[+bb.dataset.b]);bb.textContent=enBoleto(vista[+bb.dataset.b])?"✓ En boleto":"+ Boleto";return}
   const qq=e.target.closest("button[data-q]");if(qq){const x=boletoActual();toggleBol(x.legs[+qq.dataset.q]);pintar();return}
   if(e.target.id==="vaciar"){BOL=[];guardarBol();pintar();return}
@@ -470,6 +500,7 @@ $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("d
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){ctrl?.abort();$("dlg").classList.remove("on")}});
 $("replica").addEventListener("click",replica);
 $("copiar").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(resumen);$("copiar").textContent="Copiado"}catch{$("copiar").textContent="No se pudo copiar"}});
+fetch("veredictos.json").then(r=>r.ok?r.json():null).then(j=>{if(j&&j.props){V=j.props;Vgen=j.generado||"";pintar()}}).catch(()=>{});
 fetch("registro.json").then(r=>r.ok?r.json():null).then(j=>{R=j;if(tab==="reg")pintar()}).catch(()=>{});
 fetch("datos.json").then(r=>r.json()).then(j=>{
   D=j.props;
