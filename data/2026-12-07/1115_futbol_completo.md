@@ -1,0 +1,81 @@
+# Cuotas Betano Chile — futbol — 07/12/2026 11:15 (hora Chile)
+Modo: completo · Eventos: 2
+
+## Primera Division RFEF
+### CD Mirandes - CD Extremadura · 07/12 14:15
+- **Match Result**: 1 2.2 | X 3.3 | 2 3
+- **Over/Under Total Goals**: Over 1.5 1.25 | Under 1.5 3.5 | Over 2.5 1.72 | Under 2.5 1.95 | Over 3.5 2.72 | Under 3.5 1.39 | Over 4.5 4.55 | Under 4.5 1.15 | Over 5.5 7.1 | Under 5.5 1.05
+- **Double Chance**: CD Mirandes or Draw 1.38 | CD Mirandes or CD Extremadura 1.28 | CD Extremadura or Draw 1.65
+- **Both Teams to Score**: Yes 1.6 | No 2.15
+- **Over/Under Corners**: Over 9.5 2 | Under 9.5 1.75
+- **First-Half Result**: CD Mirandes 2.72 | Draw 2.15 | CD Extremadura 3.5
+- **Over/Under First Half Goals**: Over 0.5 1.33 | Under 0.5 2.7 | Over 1.5 2.37 | Under 1.5 1.44 | Over 2.5 4.55 | Under 2.5 1.11
+- **Over/Under 1st Half Corners**: Over 4.5 2 | Under 4.5 1.75
+- **CD Mirandes - Over/Under Total Goals**: Over 1.5 2 | Under 1.5 1.72
+- **CD Extremadura - Over/Under Total Goals**: Over 1.5 2.42 | Under 1.5 1.5
+- **Draw No Bet**: CD Mirandes 1.6 | CD Extremadura 2.15
+- **Handicap Match Result**: CD Mirandes -1 0 4.1 | Draw -1 0 3.9 | CD Extremadura +1 0 1.65
+- **Halftime/Full Time**: CD Mirandes / CD Mirandes 3.5 | CD Mirandes / Draw 12.5 | CD Mirandes / CD Extremadura 30 | Draw / CD Mirandes 5.3 | Draw / Draw 5.1 | Draw / CD Extremadura 6.8 | CD Extremadura / CD Mirandes 26 | CD Extremadura / Draw 13.5 | CD Extremadura / CD Extremadura 4.9
+- **Correct Score**: 1 - 0 6.9 | 2 - 0 8.75 | 2 - 1 6.6 | 3 - 0 14 | 3 - 1 11 | 3 - 2 14 | 4 - 0 26 | 4 - 1 21 | 4 - 2 26 | 4 - 3 40 | 5 - 0 45 | 5 - 1 40 | 5 - 2 45 | 5 - 3 55 | 5 - 4 70 | 6 - 0 65 | 6 - 1 60 | 6 - 2 65 | 0 - 0 7.3 | 1 - 1 5.2 | 2 - 2 8.75 | 3 - 3 24 | 4 - 4 55 | 0 - 1 7.6 | 0 - 2 11 | 1 - 2 7.7 | 0 - 3 20 | 1 - 3 15 | 2 - 3 17 | 0 - 4 40 | 1 - 4 32 | 2 - 4 35 | 3 - 4 45 | 0 - 5 60 | 1 - 5 55 | 2 - 5 55 | 3 - 5 65
+- **Next Team to Score (Goal 1)**: CD Mirandes 1.78 | No Score 7.3 | CD Extremadura 2.2
+- **Over/Under First Half Goals CD Mirandes**: Over 0.5 1.87 | Under 0.5 1.83
+- **Over/Under First Half Goals CD Extremadura**: Over 0.5 2.12 | Under 0.5 1.65
+- **Over/Under Second Half Goals**: Over 1.5 1.93 | Under 1.5 1.75
+- **Goals**: 0-1 3.5 | 2-3 1.95 | 4-6 2.9 | 7+ 23
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.82
+- **CD Mirandes Goals**: 0 4.15 | 0 3.15 | 1 0 2.77 | 1 0 2.5 | 2 0 3.5 | 2 0 3.75 | 3 0 6.5 | 3 0 8.5 | 4+ 11.5 | 4+ 21
+- **Corners 3-Way**: Over 9 2 | Exactly 9 5.7 | Under 9 2.18
+- **First Half Corners 3-Way**: Over 4 2 | Exactly 4 3.65 | Under 4 2.32
+- **Halftime Double Chance**: CD Mirandes or Draw 1.28 | CD Mirandes or CD Extremadura 1.57 | CD Extremadura or Draw 1.42
+- **Handicap First Half**: CD Mirandes -1 0 8.5 | Draw -1 0 3.7 | CD Extremadura +1 0 1.42
+- **Correct Score in the First Half**: 1 - 0 4.25 | 2 - 0 11 | 2 - 1 17 | 3 - 0 40 | 3 - 1 60 | 3 - 2 175 | 4 - 0 200 | 4 - 1 300 | 0 - 0 2.7 | 1 - 1 6.5 | 2 - 2 50 | 0 - 1 5 | 0 - 2 16 | 1 - 2 21 | 0 - 3 75 | 1 - 3 100 | 2 - 3 250 | 0 - 4 450
+- **Halftime Draw No Bet**: CD Mirandes 1.62 | CD Extremadura 2.05
+- **Goal Scored in both Halves**: Yes 1.67 | No 2.07
+- **Half With Most Goals**: First Half 3 | Second Half 2 | Tie 3.4
+- **Second-Half Result**: CD Mirandes 2.5 | Draw 2.5 | CD Extremadura 3.1
+- **First Half CD Mirandes Exact Total Goals**: 0 1.83 | 1 2.5 | 2+ 5.1
+- **First Half CD Extremadura Exact Total Goals**: 0 1.65 | 1 2.6 | 2+ 6.8
+- **Asian Handicap (Current Score 0 - 0)**: CD Mirandes -0.5 2.15 | CD Extremadura +0.5 1.62
+- **Asian (Over/Under) Goals**: Over 2.5 1.75 | Under 2.5 1.98
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: CD Mirandes 0.0 1.65 | CD Extremadura 0.0 2.07
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.7 | Under 1.0 2
+- **Second-Half Draw No Bet**: CD Mirandes 1.62 | CD Extremadura 2.02
+
+### Real Zaragoza - Aguilas FC · 07/12 16:30
+- **Match Result**: 1 1.42 | X 4.2 | 2 6.7
+- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 7.1 | Over 1.5 1.28 | Under 1.5 3.25 | Over 2.5 1.82 | Under 2.5 1.85 | Over 3.5 2.95 | Under 3.5 1.33 | Over 4.5 5 | Under 4.5 1.12
+- **Double Chance**: Real Zaragoza or Draw 1.1 | Real Zaragoza or Aguilas FC 1.19 | Aguilas FC or Draw 2.77
+- **Both Teams to Score**: Yes 2.05 | No 1.65
+- **Over/Under Corners**: Over 9.5 1.93 | Under 9.5 1.82
+- **First-Half Result**: Real Zaragoza 1.93 | Draw 2.25 | Aguilas FC 6.4
+- **Over/Under First Half Goals**: Over 0.5 1.36 | Under 0.5 2.6 | Over 1.5 2.55 | Under 1.5 1.38 | Over 2.5 5 | Under 2.5 1.09
+- **Over/Under 1st Half Corners**: Over 4.5 1.91 | Under 4.5 1.83
+- **Real Zaragoza - Over/Under Total Goals**: Over 1.5 1.6 | Under 1.5 2.22
+- **Aguilas FC - Over/Under Total Goals**: Over 0.5 1.83 | Under 0.5 1.88
+- **Draw No Bet**: Real Zaragoza 1.14 | Aguilas FC 4.65
+- **Handicap Match Result**: Real Zaragoza -1 0 2.18 | Draw -1 0 3.45 | Aguilas FC +1 0 2.77
+- **Halftime/Full Time**: Real Zaragoza / Real Zaragoza 2.1 | Real Zaragoza / Draw 18 | Real Zaragoza / Aguilas FC 70 | Draw / Real Zaragoza 3.75 | Draw / Draw 5.9 | Draw / Aguilas FC 13 | Aguilas FC / Real Zaragoza 22 | Aguilas FC / Draw 18.5 | Aguilas FC / Aguilas FC 11.5
+- **Correct Score**: 1 - 0 5 | 2 - 0 5 | 2 - 1 6.5 | 3 - 0 6.9 | 3 - 1 8.75 | 3 - 2 18 | 4 - 0 11.5 | 4 - 1 14.5 | 4 - 2 28 | 4 - 3 50 | 5 - 0 21 | 5 - 1 26 | 5 - 2 45 | 5 - 3 65 | 6 - 0 37 | 6 - 1 45 | 6 - 2 60 | 7 - 0 60 | 7 - 1 60 | 0 - 0 7.1 | 1 - 1 6.4 | 2 - 2 14 | 3 - 3 40 | 0 - 1 11 | 0 - 2 22 | 1 - 2 14 | 0 - 3 45 | 1 - 3 32 | 2 - 3 32 | 0 - 4 70 | 1 - 4 60 | 2 - 4 60 | 3 - 4 65
+- **Next Team to Score (Goal 1)**: Real Zaragoza 1.38 | No Score 7.1 | Aguilas FC 3.45
+- **Over/Under First Half Goals Real Zaragoza**: Over 0.5 1.62 | Under 0.5 2.15
+- **Over/Under First Half Goals Aguilas FC**: Over 0.5 3.2 | Under 0.5 1.3
+- **Over/Under Second Half Goals**: Over 1.5 1.98 | Under 1.5 1.7
+- **Goals**: 0-1 3.25 | 2-3 1.93 | 4-6 3.1 | 7+ 28
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
+- **Real Zaragoza Goals**: 0 6.3 | 0 1.88 | 1 0 3.3 | 1 0 2.55 | 2 0 3.35 | 2 0 6.5 | 3 0 4.85 | 3 0 24 | 4+ 6.1 | 4+ 100
+- **Corners 3-Way**: Over 9 1.93 | Exactly 9 5.8 | Under 9 2.27
+- **First Half Corners 3-Way**: Over 4 1.91 | Exactly 4 3.7 | Under 4 2.45
+- **Halftime Double Chance**: Real Zaragoza or Draw 1.11 | Real Zaragoza or Aguilas FC 1.52 | Aguilas FC or Draw 1.8
+- **Handicap First Half**: Real Zaragoza -1 0 5.1 | Draw -1 0 2.95 | Aguilas FC +1 0 1.8
+- **Correct Score in the First Half**: 1 - 0 3.1 | 2 - 0 6.5 | 2 - 1 18 | 3 - 0 19.5 | 3 - 1 55 | 3 - 2 300 | 4 - 0 75 | 4 - 1 200 | 5 - 0 350 | 0 - 0 2.6 | 1 - 1 8.75 | 2 - 2 90 | 0 - 1 7.7 | 0 - 2 40 | 1 - 2 45 | 0 - 3 300 | 1 - 3 350
+- **Halftime Draw No Bet**: Real Zaragoza 1.21 | Aguilas FC 3.55
+- **Goal Scored in both Halves**: Yes 1.72 | No 2
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.98 | Tie 3.35
+- **Second-Half Result**: Real Zaragoza 1.72 | Draw 2.7 | Aguilas FC 6
+- **First Half Real Zaragoza Exact Total Goals**: 0 2.15 | 1 2.4 | 2+ 3.85
+- **First Half Aguilas FC Exact Total Goals**: 0 1.3 | 1 3.35 | 2+ 14.5
+- **Asian Handicap (Current Score 0 - 0)**: Real Zaragoza -1.0 1.65 | Aguilas FC +1.0 2.1
+- **Asian (Over/Under) Goals**: Over 2.5 1.83 | Under 2.5 1.87
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Real Zaragoza -0.5 1.93 | Aguilas FC +0.5 1.75
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.82 | Under 1.0 1.85
+- **Second-Half Draw No Bet**: Real Zaragoza 1.19 | Aguilas FC 3.7
