@@ -246,26 +246,30 @@ function toggleBol(p){const k=clave(p);BOL=BOL.includes(k)?BOL.filter(x=>x!==k):
 function boletoActual(){
   const legs=BOL.map(k=>D.find(p=>clave(p)===k)).filter(Boolean);
   const c=legs.reduce((a,l)=>a*l.cuota,1);
-  const pr=legs.reduce((a,l)=>a*(l.pj??(1/l.cuota)/1.06),1);
-  return{n:"Mi boleto",legs,c,pr,ev:pr*c-1,sinPrecio:legs.filter(l=>l.pj==null).length};
+  const sinPrecio=legs.filter(l=>l.pj==null).length;
+  const pr=sinPrecio?null:legs.reduce((a,l)=>a*l.pj,1);
+  const hist=legs.every(l=>l.T&&l.T[1])?legs.reduce((a,l)=>a*l.T[0]/l.T[1],1):null;
+  const empezados=legs.filter(l=>new Date(l.inicio)<=Date.now()).length;
+  return{n:"Mi boleto",legs,c,pr,ev:pr==null?null:pr*c-1,sinPrecio,hist,empezados};
 }
 function pintarBol(){
   $("cuenta").textContent="";$("mas").hidden=true;
   const x=boletoActual();
   $("nota").textContent="Toca \"+ Boleto\" en cualquier tarjeta para sumar patas. La probabilidad del boleto multiplica las de cada pata: si hay patas del mismo partido (crear apuesta) están relacionadas y el número es aproximado.";
   if(!x.legs.length){$("grid").innerHTML=`<p class="vacio">Tu boleto está vacío. Agrega patas desde Valor, Props o Tendencias.</p>`;return}
-  const imp=100/x.c,cobran=x.pr*100-imp;
+  const imp=100/x.c,cobran=x.pr==null?null:x.pr*100-imp;
   const porP={};x.legs.forEach(l=>porP[l.partido]=(porP[l.partido]||0)+1);
   const mismos=Object.values(porP).filter(n=>n>1).length;
   const debil=x.legs.slice().sort((a,b)=>(a.puntos??-99)-(b.puntos??-99))[0];
   const avisos=[];
   if(mismos)avisos.push(`${mismos} partido(s) con más de una pata: probabilidad aproximada`);
-  if(x.sinPrecio)avisos.push(`${x.sinPrecio} pata(s) sin precio de referencia: se estimó con la cuota de Betano`);
+  if(x.sinPrecio)avisos.push(`${x.sinPrecio} pata(s) sin precio de referencia (FanDuel/DraftKings no publican esa línea): la probabilidad real del boleto no se puede medir`);
+  if(x.empezados)avisos.push(`${x.empezados} pata(s) de partidos que ya empezaron o terminaron`);
   const conAl=x.legs.filter(l=>alarmas(l).filter(a=>a!=="Pocas casas"&&a!=="Precio estimado").length);
   if(conAl.length)avisos.push(`${conAl.length} pata(s) con alarma (tus reglas: fuera de combinadas)`);
   if(x.legs.length>4)avisos.push("Más de 4 patas: tus reglas recomiendan 3 o 4");
   $("grid").innerHTML=`<article class="c" style="grid-column:1/-1"><div class="top"><div><h3>Mi boleto · ${x.legs.length} patas</h3><div class="sub">Cuota total Betano (aprox., sin descuentos de crear apuesta)</div></div><div class="pick"><span class="num">x${x.c.toFixed(2)}</span></div></div>
-  <div class="tot"><span class="ch ${cobran>0?"ok":"bad"}">Prob. real ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${cobran>0?"ok":"bad"}">${cobran>0?"A tu favor":"Te cobran"} ${Math.abs(cobran).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span>${debil?`<span class="ch amb">Pata más cara: ${esc(debil.jugador)} ${debil.lado==="mas"?"Más":"Menos"} ${debil.linea} ${NOM[debil.stat]} (${debil.puntos??"sin precio"} pts)</span>`:""}</div>
+  <div class="tot">${x.pr!=null?`<span class="ch ${cobran>0?"ok":"bad"}">Prob. real ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${cobran>0?"ok":"bad"}">${cobran>0?"A tu favor":"Te cobran"} ${Math.abs(cobran).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span>`:`<span class="ch amb">Prob. real: no medible · implícita ${imp.toFixed(1)}%</span>`}${x.hist!=null?`<span class="ch">Según historial de la temporada: ${(x.hist*100).toFixed(1)}% (no es precio, solo frecuencia)</span>`:""}${debil?`<span class="ch amb">Pata más cara: ${esc(debil.jugador)} ${debil.lado==="mas"?"Más":"Menos"} ${debil.linea} ${NOM[debil.stat]} (${debil.puntos??"sin precio"} pts)</span>`:""}</div>
   ${avisos.map(a=>`<p class="sub">⚠ ${esc(a)}</p>`).join("")}
   <div>${x.legs.map((l,i)=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · ${l.pj!=null?"real "+(l.pj*100).toFixed(1)+"% · "+(l.puntos>0?"+":"")+l.puntos+" pts":"sin precio de referencia"} · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}${alarmas(l).length?" · ⚠ "+esc(alarmas(l).join(", ")):""} <button class="deb" data-q="${i}" style="min-height:32px;padding:2px 10px">Quitar</button></span></div>`).join("")}</div>
   <div class="pie"><button class="deb" id="vaciar">Vaciar</button><button class="deb" id="debBol">Debatir boleto</button></div></article>`;
@@ -388,11 +392,11 @@ async function debatir(p){
 async function juezComb(x,sample,signal,cab,ronda2){
     $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Veredicto del juez</p>`);
     const el=caja("juez","Juez","complex");
-    const res=await sample(`Eres el juez de un panel de 10 bots que analiza una COMBINADA de props NBA en Betano. Pesa argumentos, no solo votos, sin inventar datos.\n${REGLAS} Combinadas: patas de partidos distintos, máximo 4 (2 patas está permitido, no es falta); con cualquier alarma la pata sale; el margen se multiplica en cada pata.\nBoleto:\n${JSON.stringify(cab)}\nPatas:\n${JSON.stringify(x.legs.map(ficha))}\nOpiniones:\n${BOTS.map(b=>b.n+": "+r1[b.id]+(ronda2&&r2[b.id]?"\nRéplica: "+r2[b.id]:"")).join("\n\n")}\nEntrega en español de Chile, máximo 170 palabras:\nVeredicto: Jugar / Jugar cambiando una pata / No jugar\nVotos: a favor, en contra, pasar\nProbabilidad del boleto: rango en %\nPata más débil y por qué\nCambio sugerido (solo si hay otra pata apta en los datos; si no, dilo)\nStake: unidades (0 si no va; combinadas con tope de 0,5 u)\nQué revisar antes\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
+    const res=await sample(`Eres el juez de un panel de 10 bots que analiza una COMBINADA de props NBA en Betano. Pesa argumentos, no solo votos, sin inventar datos.\n${REGLAS} Combinadas: máximo 4 patas (2 está permitido, no es falta); mejor de partidos distintos, pero patas del mismo partido (crear apuesta de Betano) están permitidas: evalúa si están relacionadas (mismo guion) y si eso ayuda o perjudica; con alarma de racha, minutos o lesión la pata sale; "Precio estimado" o "sin referencia" no saca la pata pero baja la confianza; el margen se multiplica en cada pata. Si la probabilidad real es "no medible", dilo y usa la frecuencia histórica solo como referencia débil.\nBoleto:\n${JSON.stringify(cab)}\nPatas:\n${JSON.stringify(x.legs.map(ficha))}\nOpiniones:\n${BOTS.map(b=>b.n+": "+r1[b.id]+(ronda2&&r2[b.id]?"\nRéplica: "+r2[b.id]:"")).join("\n\n")}\nEntrega en español de Chile, máximo 170 palabras:\nVeredicto: Jugar / Jugar cambiando una pata / No jugar\nVotos: a favor, en contra, pasar\nProbabilidad del boleto: rango en %\nPata más débil y por qué\nCambio sugerido (solo si hay otra pata apta en los datos; si no, dilo)\nStake: unidades (0 si no va; combinadas con tope de 0,5 u)\nQué revisar antes\nTermina con "VOTO: A FAVOR", "VOTO: EN CONTRA" o "VOTO: PASAR".`,{modelTier:"complex",signal,onText:({text})=>{el.textContent=text}});
     el.textContent=res.text;
     resumen=`${$("dTit").textContent}\n${$("dSub").textContent}\nVotos: ${BOTS.map(b=>b.n+" "+voto((ronda2&&r2[b.id])||r1[b.id])).join(", ")}\n\nJuez:\n${res.text}`;
     $("copiar").hidden=false;
-    guardarDebate({tipo:"combinada",ronda2:!!ronda2,cuota_total:+x.c.toFixed(2),prob_justa_total:+x.pr.toFixed(4),patas:x.legs.map(l=>({fecha_et:fechaET(l.inicio),partido:l.partido,jugador:l.jugador,equipo:l.equipo,stat:l.stat,linea:l.linea,lado:l.lado,cuota:l.cuota,prob_justa:l.pj})),votos_r1:votosDe(r1),votos_r2:ronda2?votosDe(r2):null,juez:{voto:voto(res.text),texto:res.text.slice(0,1500)}});
+    guardarDebate({tipo:"combinada",ronda2:!!ronda2,cuota_total:+x.c.toFixed(2),prob_justa_total:x.pr!=null?+x.pr.toFixed(4):null,patas:x.legs.map(l=>({fecha_et:fechaET(l.inicio),partido:l.partido,jugador:l.jugador,equipo:l.equipo,stat:l.stat,linea:l.linea,lado:l.lado,cuota:l.cuota,prob_justa:l.pj})),votos_r1:votosDe(r1),votos_r2:ronda2?votosDe(r2):null,juez:{voto:voto(res.text),texto:res.text.slice(0,1500)}});
 }
 async function debatirComb(x){
   actual={combo:x};r1={};r2={};
@@ -402,13 +406,13 @@ async function debatirComb(x){
   const sample=await claude.use("sample");
   if(!sample){$("hilo").innerHTML=`<p class="vacio">Los bots no están disponibles en esta vista. Abre la página en claude.ai.</p>`;return}
   ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
-  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:+(x.pr*100).toFixed(1),ev_total_pct:+(x.ev*100).toFixed(1)};
+  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:x.pr!=null?+(x.pr*100).toFixed(1):"no medible: hay patas sin precio de referencia",ev_total_pct:x.ev!=null?+(x.ev*100).toFixed(1):"no medible",frecuencia_historica_total:x.hist!=null?+(x.hist*100).toFixed(1):null,patas_del_mismo_partido:x.legs.length-new Set(x.legs.map(l=>l.partido)).size>0};
   const finC=`Responde en español de Chile, máximo 90 palabras, solo con los datos dados. Evalúa el BOLETO COMPLETO y di cuál pata es la más débil. Termina con "VOTO: A FAVOR" o "VOTO: EN CONTRA" o "VOTO: PASAR" y "PROB: xx%" (tu probabilidad de que el boleto completo gane).`;
   try{
     $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 1 · cada especialista por separado, solo con sus datos</p>`);
     const cajas={};BOTS.forEach(b=>cajas[b.id]=caja(b.id,b.n,b.tier));
     await enTandas(BOTS,5,async b=>{const el=cajas[b.id];
-      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una COMBINADA de props NBA en Betano. ${b.fil}\n${b.id==="con"?REGLAS+" Combinadas: patas de partidos distintos, máximo 4 (2 patas está permitido); con alarma, fuera de combinadas.\n":""}Boleto:\n${JSON.stringify(cab)}\nTus datos por pata (solo estos):\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\n${finC}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
+      const res=await sample(`Eres el bot "${b.n}" de un panel de 10 especialistas que analiza una COMBINADA de props NBA en Betano. ${b.fil}\n${b.id==="con"?REGLAS+" Combinadas: máximo 4 patas (2 está permitido); mejor de partidos distintos, pero patas del mismo partido (crear apuesta de Betano) están permitidas: evalúa si están relacionadas (mismo guion) y si eso ayuda o perjudica; con alarma de racha, minutos o lesión, fuera de combinadas.\n":""}Boleto:\n${JSON.stringify(cab)}\nTus datos por pata (solo estos):\n${JSON.stringify(x.legs.map(l=>b.d(l)))}\n${finC}`,{modelTier:b.tier,signal,onText:({text})=>{el.textContent=text}});
       r1[b.id]=res.text;el.textContent=res.text;});
     pintarVotos(r1);
     await juezComb(x,sample,signal,cab,false);
@@ -418,7 +422,7 @@ async function debatirComb(x){
 async function replicaComb(x){
   const sample=await claude.use("sample");if(!sample)return;
   $("replica").hidden=true;$("copiar").hidden=true;ctrl?.abort();ctrl=new AbortController();const signal=ctrl.signal;
-  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:+(x.pr*100).toFixed(1),ev_total_pct:+(x.ev*100).toFixed(1)};
+  const cab={cuota_total_betano:+x.c.toFixed(2),prob_implicita_total:+(100/x.c).toFixed(1),prob_justa_total_si_independientes:x.pr!=null?+(x.pr*100).toFixed(1):"no medible: hay patas sin precio de referencia",ev_total_pct:x.ev!=null?+(x.ev*100).toFixed(1):"no medible",frecuencia_historica_total:x.hist!=null?+(x.hist*100).toFixed(1):null,patas_del_mismo_partido:x.legs.length-new Set(x.legs.map(l=>l.partido)).size>0};
   try{
     $("hilo").insertAdjacentHTML("beforeend",`<p class="ronda">Ronda 2 · ahora ven lo que dijeron los demás y se responden</p>`);
     const todo=BOTS.map(b=>`${b.n}: ${r1[b.id]}`).join("\n\n"),cajas={};
