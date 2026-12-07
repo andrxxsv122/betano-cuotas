@@ -1,32 +1,14 @@
 {
- "generado": "2026-12-07T01:09-03:00",
+ "generado": "2026-12-07T16:51-03:00",
  "partidos": [
-  "SAC @ DEN",
   "MIA @ IND",
   "CHA @ TOR",
   "BKN @ CHI",
-  "GS @ NO"
+  "GS @ NO",
+  "BOS @ ATL",
+  "SA @ MEM"
  ],
  "equipos": {
-  "DEN": [
-   {
-    "jugador": "Spencer Jones",
-    "estado": "Out",
-    "detalle": "Thumb Arm Sprain"
-   }
-  ],
-  "SAC": [
-   {
-    "jugador": "Zach LaVine",
-    "estado": "Out",
-    "detalle": "Knee Leg Soreness"
-   },
-   {
-    "jugador": "Ben Simmons",
-    "estado": "Out",
-    "detalle": "Achilles Leg Surgery"
-   }
-  ],
   "IND": [
    {
     "jugador": "Johnny Furphy",
@@ -99,11 +81,6 @@
   ],
   "BKN": [
    {
-    "jugador": "Egor Demin",
-    "estado": "Day-To-Day",
-    "detalle": "Back Torso"
-   },
-   {
     "jugador": "Moritz Wagner",
     "estado": "Out",
     "detalle": "Knee Leg Soreness"
@@ -116,14 +93,14 @@
   ],
   "NO": [
    {
-    "jugador": "Bennedict Mathurin",
-    "estado": "Day-To-Day",
-    "detalle": "Foot Leg"
+    "jugador": "Karlo Matkovic",
+    "estado": "Out",
+    "detalle": "Achilles Leg Soreness"
    },
    {
-    "jugador": "Karlo Matkovic",
-    "estado": "Day-To-Day",
-    "detalle": "Achilles Leg Soreness"
+    "jugador": "Bennedict Mathurin",
+    "estado": "Out",
+    "detalle": "Foot Leg"
    },
    {
     "jugador": "Julian Reese",
@@ -132,6 +109,11 @@
    }
   ],
   "GS": [
+   {
+    "jugador": "Gary Payton II",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
    {
     "jugador": "Stephen Curry",
     "estado": "Out",
@@ -149,6 +131,73 @@
    },
    {
     "jugador": "Jimmy Butler III",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ],
+  "ATL": [
+   {
+    "jugador": "Luguentz Dort",
+    "estado": "Out",
+    "detalle": "Shoulder Arm Sprain"
+   },
+   {
+    "jugador": "Asa Newell",
+    "estado": "Out",
+    "detalle": "Toe Leg"
+   },
+   {
+    "jugador": "CJ McCollum",
+    "estado": "Out",
+    "detalle": "Calf Leg Strain"
+   },
+   {
+    "jugador": "Mouhamed Gueye",
+    "estado": "Out",
+    "detalle": "Foot Leg Fracture"
+   },
+   {
+    "jugador": "Henri Veesaar",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   }
+  ],
+  "BOS": [],
+  "MEM": [
+   {
+    "jugador": "Scotty Pippen Jr.",
+    "estado": "Out",
+    "detalle": "Back Torso Soreness"
+   },
+   {
+    "jugador": "Cameron Boozer",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Jerami Grant",
+    "estado": "Out",
+    "detalle": "Calf Leg Not Specified"
+   },
+   {
+    "jugador": "GG Jackson",
+    "estado": "Out",
+    "detalle": "Foot Leg Surgery"
+   },
+   {
+    "jugador": "Richie Saunders",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ],
+  "SA": [
+   {
+    "jugador": "Tobias Harris",
+    "estado": "Out",
+    "detalle": "Calf Leg Strain"
+   },
+   {
+    "jugador": "Jayden Quaintance",
     "estado": "Out",
     "detalle": "Knee Leg Surgery"
    }
