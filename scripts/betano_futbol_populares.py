@@ -48,7 +48,8 @@ def main():
             continue
         validos.append(e)
     validos.sort(key=lambda e: -(e.get("totalMarketsAvailable") or 0))
-    elegidos = validos[:n]
+    # "Popular" = Betano abre muchos mercados (con props de jugador suelen ser 300+)
+    elegidos = [e for e in validos if (e.get("totalMarketsAvailable") or 0) >= 300][:n]
     for q in pedidos:  # partidos pedidos por el usuario
         partes = [x.strip() for x in q.split(" - ")]
         mejor = max(validos, key=lambda e: sim_equipo(partes[0], e.get("homeTeam")) +
@@ -59,14 +60,35 @@ def main():
     for e in elegidos:
         print(f"  {e.get('totalMarketsAvailable')} · {e.get('leagueName')} · {e.get('name')} · {fo.fmt_time(e.get('startTime'))}")
     completos = []
-    ids = {e["eventId"] for e in elegidos}
-    for i in range(0, len(elegidos), 4):
-        tanda = [e["name"] for e in elegidos[i:i + 4]]
-        evs = fo.run_actor(token, fo.build_input(cfg, sport, "completo", horas, tanda, []))
+    def ya(e):
+        return e["eventId"] in {c["eventId"] for c in completos}
+    def mismo(a, b):
+        return a.get("eventId") == b.get("eventId") or (
+            sim_equipo(a.get("homeTeam"), b.get("homeTeam")) + sim_equipo(a.get("awayTeam"), b.get("awayTeam")) >= 3.2
+            and (a.get("startTime") or "")[:10] == (b.get("startTime") or "")[:10])
+    # Búsqueda de a 2 partidos (con 4 la búsqueda a veces devuelve otros partidos y no los pedidos)
+    for i in range(0, len(elegidos), 2):
+        tanda = elegidos[i:i + 2]
+        evs = fo.run_actor(token, fo.build_input(cfg, sport, "completo", horas, [e["name"] for e in tanda], []))
         if isinstance(evs, dict):
             evs = evs.get("items") or []
-        completos += [e for e in evs if e.get("eventId") in ids and e["eventId"] not in {c["eventId"] for c in completos}]
-    faltan = [e["name"] for e in elegidos if e["eventId"] not in {c["eventId"] for c in completos}]
+        print(f"Búsqueda {[e['name'] for e in tanda]}: {len(evs)} eventos -> {[e.get('name') for e in evs][:8]}")
+        for e in tanda:
+            m = next((x for x in evs if mismo(e, x) and len(x.get("markets") or []) > 50), None)
+            if m and not ya(m):
+                completos.append(m)
+    # Reintento uno por uno con el nombre del local, para los que falten
+    for e in elegidos:
+        if any(mismo(e, c) for c in completos):
+            continue
+        evs = fo.run_actor(token, fo.build_input(cfg, sport, "completo", horas, [e.get("homeTeam") or e["name"]], []))
+        if isinstance(evs, dict):
+            evs = evs.get("items") or []
+        print(f"Reintento {e['name']}: {len(evs)} eventos -> {[x.get('name') for x in evs][:8]}")
+        m = next((x for x in evs if mismo(e, x) and len(x.get("markets") or []) > 50), None)
+        if m and not ya(m):
+            completos.append(m)
+    faltan = [e["name"] for e in elegidos if not any(mismo(e, c) for c in completos)]
     if faltan:
         print("Sin mercados completos:", faltan)
     payload = {"generado": ahora.isoformat(), "deporte": "futbol", "modo": "completo",

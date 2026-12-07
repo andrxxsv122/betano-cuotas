@@ -53,7 +53,7 @@ def registrar():
         pid = f'{p["evento"]}|{p["mercado"]}|{p.get("jugador") or ""}|{p["lado"]}|{p["linea"]}'
         if pid in ids:
             continue
-        fila = {k: p.get(k) for k in COLS if k in p}
+        fila = {k: ("" if p.get(k) is None else p.get(k)) for k in COLS}
         fila.update({"id": pid, "registrado": m["generado"],
                      "alarmas": " · ".join(p["alarmas_bloqueo"] + p["alarmas"]), "avisos": " · ".join(p["avisos"]),
                      "resultado": "", "real": "", "u": ""})
