@@ -235,6 +235,12 @@ def main():
             else:
                 puntos, solo_modelo = None, True
             fila["prob_final"] = round(p_ref if ref_real else p_fin, 4) if (ref_real or p_fin is not None) else None
+            # Modelo muy lejos de Betano sin margen: sospechar del dato antes que de la casa (#58/#63)
+            pbm = fila.get("prob_betano_sin_margen")
+            if p_mod is not None and pbm and abs(p_mod - pbm) >= 0.15:
+                baja.append(f"Modelo y Betano difieren {abs(p_mod - pbm) * 100:.0f} pts: revisar el dato (#58/#63)")
+            if s["clase"] == "equipo" and s["lado"] == "Menos" and s["col"] in ("corners", "remates"):
+                aviso.append("Backtest: los Menos de córners/remates perdieron (−12%, 66 partidos)")
             # Si el modelo contradice la referencia por 10+ puntos: alarma (#55c)
             if p_ref is not None and p_mod is not None and abs(p_ref - p_mod) >= 0.10:
                 baja.append(f"Modelo y referencia difieren {abs(p_ref - p_mod) * 100:.0f} pts")
@@ -243,9 +249,9 @@ def main():
             fila["categoria"] = categoria(puntos, bool(baja), bool(bloqueo), ref_real, solo_modelo)
             # Backtest 07/12: las props de jugador de Betano con 0–6 pts perdieron (−22% a −53% ROI).
             # Hasta que el registro diga otra cosa, no pasan de "Leve".
-            if s["clase"] == "jugador" and fila["categoria"] == "Buena":
+            if s["clase"] == "jugador" and fila["categoria"] in ("Buena", "Modelo 6+ (prueba)", "Valor"):
                 fila["categoria"] = "Leve"
-                fila["avisos"].append("Props de jugador 2–6 pts perdieron en el backtest: solo registro")
+                fila["avisos"].append("Props de jugador con ventaja perdieron en el backtest (Betano las cobra caras): solo registro")
             filas_partido.append(fila)
         # #58/#63: muchas líneas del mismo mercado con 6+ pts a la vez = sospechar del dato
         por_merc = defaultdict(list)
