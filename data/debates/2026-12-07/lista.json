@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Indiana Pacers - Miami Heat|Bam Adebayo|ast|3.5|menos",
+  "jugador": "Bam Adebayo",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 2.15,
+  "puntos": 1.0,
+  "partido": "Indiana Pacers - Miami Heat"
+ },
+ {
+  "n": 2,
+  "clave": "Chicago Bulls - Brooklyn Nets|Michael Porter Jr.|ast|2.5|menos",
+  "jugador": "Michael Porter Jr.",
+  "stat": "ast",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.98,
+  "puntos": 1.0,
+  "partido": "Chicago Bulls - Brooklyn Nets"
+ },
+ {
+  "n": 3,
+  "clave": "Indiana Pacers - Miami Heat|Obi Toppin|triples|1.5|menos",
+  "jugador": "Obi Toppin",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.67,
+  "puntos": 1.0,
+  "partido": "Indiana Pacers - Miami Heat"
+ },
+ {
+  "n": 4,
+  "clave": "Chicago Bulls - Brooklyn Nets|Danny Wolf|triples|1.5|menos",
+  "jugador": "Danny Wolf",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.72,
+  "puntos": 0.6,
+  "partido": "Chicago Bulls - Brooklyn Nets"
+ }
+]

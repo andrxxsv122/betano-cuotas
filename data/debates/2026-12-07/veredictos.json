@@ -1,0 +1,249 @@
+{
+ "generado": "2026-12-07 17:00 (Chile)",
+ "props": {
+  "Indiana Pacers - Miami Heat|Bam Adebayo|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 42
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 44
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 48
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 43
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 49
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa de referencia es 47,5% y Betano implica 46,5%: solo 1,0 punto de ventaja, dentro del margen de error. En este mercado Betano acierta 49,4% con 54,3% implícito (ROI -9,1%, n 449). Precio justo, no hay edge que justifique apostar. PASAR.",
+    "rac": "El lado Menos va 3/5 en L5 y 6/10 en L10. En los últimos 10 hay 6 partidos con 3 asistencias o menos y la racha reciente acompaña. Pero la temporada (11/21) y L15 (7/15) son más tibias. Voto a favor, con convicción moderada.",
+    "reg": "El promedio de L10 es 4,3, sobre la línea 3,5, y lo infla un 12 y un 9. La temporada marca 11/21 (52%) y L15 7/15 (47%), así que la racha de L5 (60%) tiende a volver a la media. Sin ventaja de regresión clara; me inclino levemente por el Más.",
+    "min": "36,2 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol es estable, así que los minutos no explican la dispersión (0 a 12). Sin ventaja de oportunidad para ninguno de los dos lados. PASAR.",
+    "riv": "Contra IND solo hay un dato, 3 asistencias, que es muestra mínima. Los rivales recientes son muy distintos (OKC 12, WSH 9, NY 0), así que el cruce no se deja leer. No tengo base para inclinarme. PASAR.",
+    "var": "Dispersión muy alta: piso 0, techo 12 y promedio 4,3 contra una línea de 3,5. Hay valores cerca de la línea (3 en cuatro ocasiones, 4 en una) y las colas altas (9, 12, 5) rompen el Menos. Con la media sobre la línea y cola derecha, el riesgo está del lado del Menos. En contra.",
+    "cal": "Muestra de 21 partidos, 7 casas de referencia y 6 con los dos lados; línea más/menos y sin alarmas. La base de datos es decente. La ventaja es de solo 1,0 punto, bajo el umbral de 'Buena' (2). Datos suficientes para decidir, y la decisión es precio justo. Voto a favor de que el análisis sea válido, sin edge real.",
+    "dia": "Promedio L10 de 4,3 sobre la línea. Un 12 y un 9 en 10 partidos muestran que el techo existe, y basta una noche de facilitador. Betano en este mercado acierta 49,4% (ROI -9,1% en 449 apuestas). La ventaja de 1 punto es ruido; el contra IND es solo 1 dato. La apuesta puede perder por varias vías.",
+    "con": "Ventaja de 1,0 punto, lejos de los 2 mínimos para 'Buena' y de los 6 de 'Valor'. Sin alarmas, pero sin edge claro y con alta dispersión. Ante la duda, PASAR. No pongo banca por un margen que no supera el error de estimación.",
+    "agr": "EV marginalmente positivo: 47,5% justo contra 46,5% implícito y cuota 2,15. La forma reciente acompaña (3/5, 6/10). Aceptaría una apuesta muy pequeña, aunque el EV es casi cero y el riesgo de varianza es alto. Voto a favor con convicción baja."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada del Menos de 3,5: 45% a 53%. Ventaja contra la cuota con el extremo bajo: 1,0 punto o menos, bajo el umbral de 'Buena' (2 puntos), así que es precio justo. A favor: 6/10 en L10 y 3/5 en L5; 6 casas con los dos lados confirman 47,5%. En contra: promedio L10 de 4,3 con un 12 y un 9, y la temporada y L15 en 52% y 47%; además Betano acierta solo 49,4% en este mercado (ROI -9,1%, n 449). Kelly 1/4 da cerca de 0,1 u, simbólico. Recomiendo no apostar, o como mucho 0,1 u fuera de combinadas. Revisar: línea en otras casas, minutos del partido (garbage time) y si Miami juega sin otros creadores."
+   }
+  },
+  "Chicago Bulls - Brooklyn Nets|Michael Porter Jr.|ast|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 53
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1.98 implica 50,5% y la referencia justa es 51,5%: solo 1 punto de ventaja, muy lejos de los 2 mínimos para 'Buena'. Con 6 casas con ambos lados el precio es confiable, pero es prácticamente precio justo. Sin ventaja real no apuesto.",
+    "rac": "Under 2.5 en 14 de 20 en la temporada, pero la forma reciente flaquea: 2/5 en L5 y 5/10 en L10. La racha no empuja claramente a ningún lado. Sin tendencia que seguir, paso.",
+    "reg": "La temporada marca 70% de unders (14/20) y lo reciente está en 50%. Eso sugiere un retorno hacia el under. Pero el promedio de L10 es 2,7, sobre la línea, y eso frena la convicción. Inclinación leve a favor, nada fuerte.",
+    "min": "Juega 36,2 min en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares en BKN. Rol estable, descanso de 5 días. No hay un cambio de oportunidad que mueva la línea; el factor minutos es neutro. No me da razón para apostar.",
+    "riv": "Contra CHI hay un solo dato (1 asistencia), muestra mínima. Contra rivales recientes oscila entre 0 y 5 sin patrón claro. No tengo cruce que respalde el under ni el over con solidez. Paso.",
+    "var": "Muy disperso: piso 0, techo 5, promedio 2,7 sobre la línea de 2.5. Tres de los diez partidos cayeron en 3, justo sobre la línea, y dos fueron de 5. El under queda en 5/10. Riesgo alto para una ventaja de un punto; paso.",
+    "cal": "Muestra de 20 partidos, 7 casas de referencia (6 con ambos lados), línea más/menos y sin alarmas. La base es aceptable, pero la ventaja de 1 punto queda dentro del ruido de la estimación. No alcanza para decidir con firmeza: PASAR.",
+    "dia": "Falla clara: el promedio de L10 es 2,7, sobre 2.5, y el under solo se cumple 5/10 y 2/5 en L5. Juega 36 min, así que una racha de 4-5 asistencias es posible (pasó 3 veces en 10). El historial de Betano en este mercado es ROI -9,1% (n=449). Ventaja de 1 punto, frágil.",
+    "con": "Ventaja de 1 punto, lejos del umbral de 2 para 'Buena' y de 6-8 para 'Valor'. Aunque no hay alarmas, no hay ventaja clara y la forma reciente es 50%. Ante la duda, PASAR y cuidar la banca.",
+    "agr": "Con 51,5% justo contra 50,5% de la cuota, el EV teórico es apenas positivo (~+2%) y la temporada respalda el under (70%). Aceptaría la apuesta como simple mínima, pero admito que el edge es casi inexistente."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada: 49-54%. Contra la cuota (50,5%), el extremo bajo da -1,5 puntos, y el punto central apenas +1: no llega a los 2 puntos de 'Buena' ni a 'Valor'. A favor: referencia 51,5% con 6 casas con ambos lados y sin alarmas; under en 14/20 en la temporada. En contra: promedio L10 de 2,7 sobre la línea y solo 5/10 (2/5 en L5); historial de Betano en este mercado con ROI -9,1% (n=449), 49,4% de acierto. Otros datos: piso 0 pero techos de 4-5 y un único dato contra CHI (1). Stake: 0 u (1/4 Kelly con este edge da prácticamente cero). Revisar: que la línea siga en 2.5 y la cuota no baje de 1.98, minutos y alineación de BKN antes del partido, y reporte oficial de lesiones. Mercado de precio justo: no aporta ventaja demostrable."
+   }
+  },
+  "Indiana Pacers - Miami Heat|Obi Toppin|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 60
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,67 implica 59,9% y las 6 casas dan 60,9% justo. Son 1,0 punto de ventaja, ruido puro. No cubre el margen de error del modelo. El historial de Betano en este mercado (ROI +3,2%, n=413) acompaña, pero no alcanza. No hay precio que explotar: PASAR.",
+    "rac": "La forma está dividida: 2 de 5 en L5, 6 de 10 en L10, 9 de 15 en L15 y 10 de 19 en la temporada. No hay racha clara de este lado. Los últimos 10 alternan 2-0-3-0-2-0-2-0-0-1, sin tendencia sostenida. Sin señal de forma a favor ni en contra, paso.",
+    "reg": "Promedio L10 de 1,0 triples contra una línea de 1,5: la media queda bajo la línea. La temporada (52,6%) está bajo el L10 (60%), así que lo reciente ya es algo mejor que la base y podría corregirse un poco. Aun así la media favorece levemente el Menos. Voto a favor, con convicción baja.",
+    "min": "Promedio de 19 minutos en L5, 5 días de descanso, no figura en el reporte de lesiones y sin bajas nuevas de titulares. Con ese rol acotado hay pocas oportunidades de triple, lo que favorece el Menos. El piso de 0 triples en varios partidos refuerza el argumento. A favor, sin entusiasmo.",
+    "riv": "No hay datos contra MIA, y sin cruce directo no puedo evaluar el estilo del rival. Los últimos 10 rivales son muy variados (ATL, CLE, CHI, PHI, OKC, NY, HOU) y los 3 y 2 triples no siguen un patrón por rival. Falta información clave del cruce y desconfío del promedio solo. PASAR.",
+    "var": "Es un jugador muy disperso: 0 en cinco partidos, pero también 2, 3 y 2 en otros. 4 de 10 superaron la línea, con un techo de 3, así que el Menos pierde seguido y con margen amplio. La línea de 1,5 queda entre el piso y el techo. Riesgo medio-alto para una ventaja de 1 punto. PASAR.",
+    "cal": "Hay 6 casas de referencia y las 6 con los dos lados, línea más/menos y sin alarmas: la base de precio es sólida. La muestra de jugador es pequeña (19 partidos) y la ventaja de 1,0 punto no supera la incertidumbre. Los datos alcanzan para describir, no para decidir una apuesta. PASAR.",
+    "dia": "Falla evidente: apenas 10 de 19 en la temporada (52,6%), bajo el 59,9% que exige la cuota. En L5 solo 2 de 5, y sus triples vienen en partidos de 2 y 3, no hay tendencia. Sin datos contra MIA. Cualquier salida más activa de lo habitual lo manda a 2 o más y pierde el Menos. En contra.",
+    "con": "No hay alarmas, pero tampoco ventaja clara: 1,0 punto está lejos de los 2 a 6 de 'Buena' y de los 6 a 8 de 'Valor'. Con el extremo bajo del rango de probabilidad (~55%) quedaría bajo la cuota. Ante la duda, PASAR y cuidar la banca.",
+    "agr": "El valor esperado es marginalmente positivo: 60,9% justo contra 59,9% implícito, y el historial de Betano en este mercado pega (57,6% contra 56,1% implícito, ROI +3,2%). Con 6 casas coincidiendo y rol de pocos minutos, el Menos tiene sustento. Aunque la racha no acompañe, voto a favor, con stake mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "No apostar",
+    "texto": "Estimo la probabilidad en 55 a 61%: temporada 52,6%, L10 y L15 en 60%, referencia de 6 casas en 60,9%. Con el extremo bajo (55%) contra el 59,9% implícito, la ventaja es de unos 5 puntos en contra; en el centro del rango es 1,0 punto, bajo el mínimo de 2 puntos para 'Buena'. No hay alarmas, así que el techo sería 'precio justo', pero no hay ventaja que respalde stake. A favor: promedio L10 de 1,0 bajo la línea de 1,5 y rol de 19 minutos; 6 casas con los dos lados. En contra: solo 10 de 19 en la temporada y 2 de 5 en L5; 4 de 10 con 2 o 3 triples y sin datos contra MIA. Stake: 0 u. Revisar: minutos reales, titularidad confirmada, cambios de línea o cuota antes del partido y ritmo del cruce."
+   }
+  },
+  "Chicago Bulls - Brooklyn Nets|Danny Wolf|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 50
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa es 58,8% y la cuota 1,72 implica 58,1%. La ventaja es 0,6 puntos, un EV de aprox. +1%. Eso es ruido, no valor. El historial de Betano en este mercado (+3,2% ROI, n=413) no es caro, pero tampoco cambia el precio de hoy. No hay borde que cobrar. PASAR.",
+    "rac": "Viene cumpliendo: 4 de 5 y 6 de 10 en el menos de 1,5. Seis de los últimos diez fueron 1 triple. La forma reciente apoya el lado bajo. Pero la temporada está en 8 de 16 y hubo tres partidos de 3 o 4. La racha es corta y mezclada. Voto a favor con convicción moderada.",
+    "reg": "Promedio de los últimos 10 de 1,9 contra una línea de 1,5: el promedio está sobre la línea. La temporada está en 8 de 16 (50%), así que el 4 de 5 reciente se ve inflado. Los 4 triples en dos de diez partidos tiran la media hacia arriba. Espero que vuelva hacia el over. EN CONTRA.",
+    "min": "Promedia 23,4 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol parece estable y no hay una oportunidad nueva que cambie su volumen de triples. Cinco días de descanso es neutro. Sin una ventaja de rol clara, no hay base para decidir. PASAR.",
+    "riv": "Contra CHI hoy tiene un solo dato: 1 triple, una muestra mínima. Contra rivales recientes hay de todo: 1 en TOR, MIL, CHA y PHI, pero 3 contra MIN, 4 contra ORL y 4 contra MEM. No veo un patrón de rival que explique cuándo sube. Sin cruce claro, PASAR.",
+    "var": "Piso de 1 triple en 10 partidos y promedio de 1,9. Las colas son pesadas: 3, 4 y 4 en tres de diez. El under 1,5 solo gana con 0 o 1, y el techo de 4 muestra que explota a menudo. Con la línea tan pegada al piso, cualquier bola extra rompe la apuesta. Riesgo alto, voto en contra.",
+    "cal": "Hay 6 casas de referencia y las 6 tienen los dos lados. Línea más/menos estándar y sin alarmas, lo que es buena base de mercado. Pero son solo 16 partidos de temporada y la ventaja es 0,6 puntos, muy lejos del mínimo de 2 para 'Buena'. Los datos alcanzan para tasar, no para apostar. PASAR.",
+    "dia": "Por qué pierde: el promedio de 1,9 está sobre la línea y la temporada está en 8 de 16 (50%), bajo el 58,1% que exige la cuota. Hay 4 triples en 2 de los últimos 10 y 3 en otro. Un solo dato contra CHI. Ventaja de 0,6 puntos que no cubre ni el margen de error. Voto en contra.",
+    "con": "No hay alarmas y el mercado está bien cubierto, pero la ventaja es de 0,6 puntos, lejos del mínimo de 2 para 'Buena' y más lejos de 6 para 'Valor'. La temporada en 50% no respalda la cuota. Ante la duda, cuido la banca. PASAR.",
+    "agr": "El EV es positivo pero mínimo: 0,588 x 1,72 = 1,011, unos +1%. No tengo suficiente valor para asumir el riesgo de la cola de 3 o 4 triples. Buscaría un precio mejor. Con este margen, el 1/4 de Kelly sale casi en cero. PASAR."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "La referencia (6 casas con los dos lados) da 58,8% y la cuota paga 58,1%: ventaja de 0,6 puntos, bajo el mínimo de 2 de 'Buena'. Mi rango estimado es 52–59%. Con el extremo bajo (52%) la ventaja es negativa, cerca de -6 puntos. A favor: 4 de 5 y 6 de 10 en este lado; sin alarmas y rol estable (23,4 min, sin bajas nuevas). En contra: temporada 8 de 16 (50%) y promedio de 1,9 sobre la línea de 1,5; colas de 3 y 4 triples en 3 de 10, y solo un dato contra CHI. Precio justo, sin valor demostrable. Stake: 0 u (el 1/4 de Kelly sale cercano a cero). Revisar: cuota en otras casas, minutos y titularidad confirmados antes del salto inicial. No usar en combinada."
+   }
+  }
+ }
+}
