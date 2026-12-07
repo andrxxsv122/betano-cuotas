@@ -34,7 +34,7 @@ MERCADOS_BETANO = {
     "total points": "pts", "total rebounds": "reb", "total assists": "ast",
     "total points, rebounds and assists": "pra", "total rebounds and assists": "ra",
     "total points and rebounds": "pr", "total points and assists": "pa",
-    "total three point shots scored": "triples",
+    "total three point shots scored": "triples", "total steals": "rob", "total blocks": "tap",
 }
 # Mercado de The Odds API -> estadística
 MERCADOS_REF = {
@@ -42,9 +42,11 @@ MERCADOS_REF = {
     "player_points_rebounds_assists": "pra", "player_rebounds_assists": "ra",
     "player_points_rebounds": "pr", "player_points_assists": "pa", "player_threes": "triples",
     "player_points_alternate": "pts", "player_rebounds_alternate": "reb", "player_assists_alternate": "ast",
+    "player_steals": "rob", "player_blocks": "tap", "player_threes_alternate": "triples",
+    "player_steals_alternate": "rob", "player_blocks_alternate": "tap",
 }
 NOMBRE_STAT = {"pts": "Puntos", "reb": "Rebotes", "ast": "Asistencias", "pra": "P+R+A",
-               "ra": "Reb+Ast", "pr": "Pts+Reb", "pa": "Pts+Ast", "triples": "Triples"}
+               "ra": "Reb+Ast", "pr": "Pts+Reb", "pa": "Pts+Ast", "triples": "Triples", "rob": "Robos", "tap": "Tapones"}
 
 
 def norm(nombre):
@@ -57,7 +59,7 @@ def norm(nombre):
 def valor(fila, stat):
     g = lambda k: float(fila[k]) if fila.get(k) not in (None, "") else None  # noqa: E731
     p, r, a = g("pts"), g("reb"), g("ast")
-    if stat in ("pts", "reb", "ast", "triples", "pra"):
+    if stat in ("pts", "reb", "ast", "triples", "pra", "rob", "tap"):
         return g(stat)
     if None in (p, r, a):
         return None

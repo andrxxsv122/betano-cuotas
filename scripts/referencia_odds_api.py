@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHILE = timezone(timedelta(hours=-3))
 BASE = "https://api.the-odds-api.com/v4/sports/basketball_nba"
 KEY = os.environ.get("ODDS_API_KEY", "").strip()
-MERCADOS = os.environ.get("MERCADOS") or "player_points,player_rebounds,player_assists"
+MERCADOS = os.environ.get("MERCADOS") or "player_points,player_rebounds,player_assists,player_threes,player_steals,player_blocks"
 if (os.environ.get("ALTERNAS") or "0") == "1":
     # líneas alternativas (X+) de FanDuel/DraftKings: más créditos, mejor precio justo en cuotas bajas
     MERCADOS += ",player_points_alternate,player_rebounds_alternate,player_assists_alternate"

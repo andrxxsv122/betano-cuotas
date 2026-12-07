@@ -42,6 +42,7 @@ header h1 b{color:var(--ok)}
     <button data-tab="props" aria-pressed="false">Props</button>
     <button data-tab="tend" aria-pressed="false">Tendencias</button>
     <button data-tab="comb" aria-pressed="false">Combinadas</button>
+    <button data-tab="bol" aria-pressed="false">Mi boleto <span id="nBol"></span></button>
     <button data-tab="reg" aria-pressed="false">Registro</button>
   </div>
   <select id="fPartido" aria-label="Partido"><option value="">Todos los partidos</option></select>
@@ -135,7 +136,7 @@ main{padding:14px max(4vw,14px) 60px;max-width:1500px}
 
 <script>
 {
-const NOM={pts:"Puntos",reb:"Rebotes",ast:"Asistencias",pra:"P+R+A",ra:"Reb+Ast",pr:"Pts+Reb",pa:"Pts+Ast",triples:"Triples"};
+const NOM={pts:"Puntos",reb:"Rebotes",ast:"Asistencias",pra:"P+R+A",ra:"Reb+Ast",pr:"Pts+Reb",pa:"Pts+Ast",triples:"Triples",rob:"Robos",tap:"Tapones"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
 const hora=iso=>new Date(iso).toLocaleString("es-CL",{timeZone:"America/Santiago",weekday:"short",hour:"2-digit",minute:"2-digit"});
@@ -186,7 +187,7 @@ function tarjeta(p,i){
   <div class="hits">${hit}</div>
   ${tira(p)}
   <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}${p.bajas&&p.bajas.length?`<span class="ch amb">Bajas nuevas en su equipo: ${esc(p.bajas.join(", "))}</span>`:""}</div>
-  <div class="pie"><span class="tag ${k}">${t}</span><button class="deb" data-i="${i}">Debatir con bots</button></div></article>`;
+  <div class="pie"><span class="tag ${k}">${t}</span><span><button class="deb" data-b="${i}">${enBoleto(p)?"✓ En boleto":"+ Boleto"}</button> <button class="deb" data-i="${i}">Debatir</button></span></div></article>`;
 }
 
 // ---------- Combinadas ----------
@@ -232,8 +233,42 @@ function pintarComb(){
     <div class="pick"><span class="num">x${x.c.toFixed(2)}</span><small>cuota Betano total</small></div></div>
     <div class="tot"><span class="ch ${x.ev>0?"ok":"bad"}">Prob. justa ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${x.ev>0?"ok":"bad"}">${x.ev>0?"A tu favor":"Te cobran"} ${Math.abs(x.pr*100-imp).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span></div>
     <div>${x.legs.map(l=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · justa ${(l.pj*100).toFixed(1)}% (${l.casas.length} casas: ${esc(l.casas.join(", "))}) · ${l.puntos>0?"+":""}${l.puntos} pts · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}</span></div>`).join("")}</div>
-    <div class="pie"><span class="tag ${x.ev>0?"leve":"no"}">${x.ev>0?"EV positivo":"EV negativo"}</span><button class="deb" data-c="${i}">Debatir combinada</button></div></article>`}).join("");
+    <div class="pie"><span class="tag ${x.ev>0?"leve":"no"}">${x.ev>0?"EV positivo":"EV negativo"}</span><span><button class="deb" data-cb="${i}">Pasar a mi boleto</button> <button class="deb" data-c="${i}">Debatir</button></span></div></article>`}).join("");
   $("mas").hidden=true;
+}
+
+// ---------- Mi boleto ----------
+const clave=p=>[p.partido,p.jugador,p.stat,p.linea,p.lado].join("|");
+let BOL=[];try{BOL=JSON.parse(localStorage.getItem("proplab_boleto")||"[]")}catch(e){BOL=[]}
+const guardarBol=()=>{try{localStorage.setItem("proplab_boleto",JSON.stringify(BOL))}catch(e){};$("nBol").textContent=BOL.length?"("+BOL.length+")":""};
+const enBoleto=p=>BOL.includes(clave(p));
+function toggleBol(p){const k=clave(p);BOL=BOL.includes(k)?BOL.filter(x=>x!==k):[...BOL,k];guardarBol()}
+function boletoActual(){
+  const legs=BOL.map(k=>D.find(p=>clave(p)===k)).filter(Boolean);
+  const c=legs.reduce((a,l)=>a*l.cuota,1);
+  const pr=legs.reduce((a,l)=>a*(l.pj??(1/l.cuota)/1.06),1);
+  return{n:"Mi boleto",legs,c,pr,ev:pr*c-1,sinPrecio:legs.filter(l=>l.pj==null).length};
+}
+function pintarBol(){
+  $("cuenta").textContent="";$("mas").hidden=true;
+  const x=boletoActual();
+  $("nota").textContent="Toca \"+ Boleto\" en cualquier tarjeta para sumar patas. La probabilidad del boleto multiplica las de cada pata: si hay patas del mismo partido (crear apuesta) están relacionadas y el número es aproximado.";
+  if(!x.legs.length){$("grid").innerHTML=`<p class="vacio">Tu boleto está vacío. Agrega patas desde Valor, Props o Tendencias.</p>`;return}
+  const imp=100/x.c,cobran=x.pr*100-imp;
+  const porP={};x.legs.forEach(l=>porP[l.partido]=(porP[l.partido]||0)+1);
+  const mismos=Object.values(porP).filter(n=>n>1).length;
+  const debil=x.legs.slice().sort((a,b)=>(a.puntos??-99)-(b.puntos??-99))[0];
+  const avisos=[];
+  if(mismos)avisos.push(`${mismos} partido(s) con más de una pata: probabilidad aproximada`);
+  if(x.sinPrecio)avisos.push(`${x.sinPrecio} pata(s) sin precio de referencia: se estimó con la cuota de Betano`);
+  const conAl=x.legs.filter(l=>alarmas(l).filter(a=>a!=="Pocas casas"&&a!=="Precio estimado").length);
+  if(conAl.length)avisos.push(`${conAl.length} pata(s) con alarma (tus reglas: fuera de combinadas)`);
+  if(x.legs.length>4)avisos.push("Más de 4 patas: tus reglas recomiendan 3 o 4");
+  $("grid").innerHTML=`<article class="c" style="grid-column:1/-1"><div class="top"><div><h3>Mi boleto · ${x.legs.length} patas</h3><div class="sub">Cuota total Betano (aprox., sin descuentos de crear apuesta)</div></div><div class="pick"><span class="num">x${x.c.toFixed(2)}</span></div></div>
+  <div class="tot"><span class="ch ${cobran>0?"ok":"bad"}">Prob. real ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${cobran>0?"ok":"bad"}">${cobran>0?"A tu favor":"Te cobran"} ${Math.abs(cobran).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span>${debil?`<span class="ch amb">Pata más cara: ${esc(debil.jugador)} ${debil.lado==="mas"?"Más":"Menos"} ${debil.linea} ${NOM[debil.stat]} (${debil.puntos??"sin precio"} pts)</span>`:""}</div>
+  ${avisos.map(a=>`<p class="sub">⚠ ${esc(a)}</p>`).join("")}
+  <div>${x.legs.map((l,i)=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · ${l.pj!=null?"real "+(l.pj*100).toFixed(1)+"% · "+(l.puntos>0?"+":"")+l.puntos+" pts":"sin precio de referencia"} · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}${alarmas(l).length?" · ⚠ "+esc(alarmas(l).join(", ")):""} <button class="deb" data-q="${i}" style="min-height:32px;padding:2px 10px">Quitar</button></span></div>`).join("")}</div>
+  <div class="pie"><button class="deb" id="vaciar">Vaciar</button><button class="deb" id="debBol">Debatir boleto</button></div></article>`;
 }
 
 // ---------- Registro ----------
@@ -269,6 +304,7 @@ let vista=[];
 function pintar(){
   if(tab==="comb"){pintarComb();return}
   if(tab==="reg"){pintarReg();return}
+  if(tab==="bol"){pintarBol();return}
   vista=filtrar();
   $("cuenta").textContent=vista.length+" de "+D.length;
   $("nota").textContent=tab==="valor"?"Ordenado por puntos de ventaja sobre lo que paga Betano. \"Valor\": 6+ puntos, 3+ casas y sin alarmas (hasta 1 u). \"Buena\" (en prueba): 2 a 6 puntos, 3+ casas (2 con los dos lados) y sin alarmas (simple, hasta 0,5 u).":tab==="tend"?"Rachas: 70%+ en los últimos 10 y al menos 10 partidos en la temporada. Una racha no es ventaja si el precio ya la refleja.":"Todas las props, por hora de partido.";
@@ -419,6 +455,11 @@ $("grid").addEventListener("click",e=>{
   const o=e.target.closest("button[data-obj]");if(o){objetivo=+o.dataset.obj;pintar();return}
   const md=e.target.closest("button[data-modo]");if(md){modo=md.dataset.modo;pintar();return}
   const c=e.target.closest("button[data-c]");if(c){debatirComb(combos[+c.dataset.c]);return}
+  const cb=e.target.closest("button[data-cb]");if(cb){BOL=combos[+cb.dataset.cb].legs.map(clave);guardarBol();cb.textContent="✓ En tu boleto";return}
+  const bb=e.target.closest("button[data-b]");if(bb){toggleBol(vista[+bb.dataset.b]);bb.textContent=enBoleto(vista[+bb.dataset.b])?"✓ En boleto":"+ Boleto";return}
+  const qq=e.target.closest("button[data-q]");if(qq){const x=boletoActual();toggleBol(x.legs[+qq.dataset.q]);pintar();return}
+  if(e.target.id==="vaciar"){BOL=[];guardarBol();pintar();return}
+  if(e.target.id==="debBol"){const x=boletoActual();if(x.legs.length)debatirComb(x);return}
   const b=e.target.closest("button[data-i]");if(b)debatir(vista[+b.dataset.i])});
 $("cerrar").addEventListener("click",()=>{ctrl?.abort();$("dlg").classList.remove("on")});
 $("dlg").addEventListener("click",e=>{if(e.target.id==="dlg"){ctrl?.abort();$("dlg").classList.remove("on")}});
@@ -433,6 +474,7 @@ fetch("datos.json").then(r=>r.json()).then(j=>{
   $("meta").textContent=`Actualizado ${g} · ${D.length} props · cuotas Betano Chile, referencia FanDuel/DraftKings/otras${cr?" · crédito API: "+cr:""}`;
   [...new Set(D.map(p=>p.partido))].forEach(x=>$("fPartido").insertAdjacentHTML("beforeend",`<option>${esc(x)}</option>`));
   Object.entries(NOM).filter(([k])=>D.some(p=>p.stat===k)).forEach(([k,v])=>$("fStat").insertAdjacentHTML("beforeend",`<option value="${k}">${v}</option>`));
+  guardarBol();
   pintar();
 }).catch(()=>{$("meta").textContent="No se pudieron cargar los datos."});
 }

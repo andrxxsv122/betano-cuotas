@@ -131,7 +131,7 @@ def registrar():
 def valor(f, stat):
     g = lambda k: float(f[k]) if f.get(k) not in (None, "") else None  # noqa: E731
     p, r, a = g("pts"), g("reb"), g("ast")
-    if stat in ("pts", "reb", "ast", "triples", "pra"):
+    if stat in ("pts", "reb", "ast", "triples", "pra", "rob", "tap"):
         return g(stat)
     if None in (p, r, a):
         return None
