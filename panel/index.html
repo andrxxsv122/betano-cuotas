@@ -153,6 +153,7 @@ const pct=f=>f?Math.round(100*f[0]/f[1]):null;
 let D=[],tab="valor",lim=60,V={},Vgen="";
 
 function clase(p){
+  if(p.puntos==null&&p.ptm!=null)return[p.ptm>=2?"leve":"sin",p.ptm>=2?"Modelo propio (prueba)":"Sin referencia"];
   if(p.puntos==null)return["sin","Sin referencia"];
   if(p.puntos>=6&&p.casas.length>=3&&!alarmas(p).length)return["valor","Valor"];
   if(p.puntos>=2&&p.casas.length>=3&&!alarmas(p).length)return["buena","Buena"];
@@ -174,7 +175,7 @@ function alarmas(p){
 function filtrar(){
   const fp=$("fPartido").value,fs=$("fStat").value,fl=$("fLado").value,fb=$("fBus").value.trim().toLowerCase(),fe=$("fEmp").checked,ahora=Date.now();
   let xs=D.filter(p=>(!fp||p.partido===fp)&&(!fs||p.stat===fs)&&(!fl||p.lado===fl)&&(!fb||p.jugador.toLowerCase().includes(fb))&&(!fe||new Date(p.inicio)>ahora));
-  if(tab==="valor"){xs=xs.filter(p=>p.puntos!=null&&p.puntos>0&&p.casas.length>=1);xs.sort((a,b)=>b.puntos-a.puntos)}
+  if(tab==="valor"){xs=xs.filter(p=>(p.puntos!=null&&p.puntos>0&&p.casas.length>=1)||(p.puntos==null&&p.ptm!=null&&p.ptm>=2));xs.sort((a,b)=>(b.puntos??b.ptm)-(a.puntos??a.ptm))}
   else if(tab==="tend"){xs=xs.filter(p=>p.L10&&p.L10[1]>=8&&pct(p.L10)>=70&&p.T&&p.T[1]>=10);xs.sort((a,b)=>pct(b.L10)-pct(a.L10)||pct(b.T)-pct(a.T))}
   else xs.sort((a,b)=>a.inicio.localeCompare(b.inicio)||a.jugador.localeCompare(b.jugador)||a.stat.localeCompare(b.stat)||a.linea-b.linea);
   return xs;
@@ -187,12 +188,13 @@ function tira(p){
 function tarjeta(p,i){
   const [k,t]=clase(p),al=alarmas(p),lado=p.lado==="mas"?"Más":"Menos";
   const ref=p.pj!=null?`<span class="ch ${p.puntos>0?"ok":"bad"}">Justa ${(p.pj*100).toFixed(1)}% · ${p.puntos>0?"+":""}${p.puntos} pts · EV ${(p.ev*100).toFixed(1)}%</span><span class="ch">${p.casas.length} casas · ${p.c2??0} con los dos lados</span>`:`<span class="ch">Sin FanDuel/DraftKings en esta línea</span>`;
+  const pmod=p.pm!=null?`<span class="ch">Modelo propio ${(p.pm*100).toFixed(1)}% · ${p.ptm>0?"+":""}${p.ptm} pts (en prueba)</span>`:"";
   const bj=p.bj!=null?`<span class="ch">Betano sin margen ${(p.bj*100).toFixed(1)}% · margen ${(p.mb*100).toFixed(1)}%</span>`:"";
   const hit=[["L5",p.L5],["L10",p.L10],["L15",p.L15],["Temp.",p.T]].map(([n,f])=>`<div><b>${f?f[0]+"/"+f[1]:"–"}</b><span>${n}${f?" · "+pct(f)+"%":""}</span></div>`).join("");
   return`<article class="c">
   <div class="top"><div><h3>${esc(p.jugador)}</h3><div class="sub">${esc(p.equipo)} · ${esc(p.partido)} · ${esc(hora(p.inicio))}</div></div>
   <div class="pick"><span class="num ${p.lado}">${lado} ${p.linea} ${NOM[p.stat]}</span><small>Betano ${p.cuota} · ${p.tipo==="escalera"?(Math.round(p.linea+.5))+"+":"más/menos"}</small></div></div>
-  <div class="chips">${ref}${bj}</div>
+  <div class="chips">${ref}${pmod}${bj}</div>
   <div class="hits">${hit}</div>
   ${tira(p)}
   <div class="chips"><span class="ch">Piso 10: ${p.piso}</span><span class="ch">Prom. 10: ${p.prom}</span><span class="ch">Min L5: ${p.min??"–"}</span>${al.map(a=>`<span class="ch amb">⚠ ${esc(a)}</span>`).join("")}${p.bajas&&p.bajas.length?`<span class="ch amb">Bajas nuevas en su equipo: ${esc(p.bajas.join(", "))}</span>`:""}</div>
@@ -274,11 +276,12 @@ function toggleBol(p){const k=clave(p);BOL=BOL.includes(k)?BOL.filter(x=>x!==k):
 function boletoActual(){
   const legs=BOL.map(k=>D.find(p=>clave(p)===k)).filter(Boolean);
   const c=legs.reduce((a,l)=>a*l.cuota,1);
-  const sinPrecio=legs.filter(l=>l.pj==null).length;
-  const pr=sinPrecio?null:legs.reduce((a,l)=>a*l.pj,1);
+  const sinPrecio=legs.filter(l=>l.pj==null&&l.pm==null).length;
+  const conModelo=legs.filter(l=>l.pj==null&&l.pm!=null).length;
+  const pr=sinPrecio?null:legs.reduce((a,l)=>a*(l.pj??l.pm),1);
   const hist=legs.every(l=>l.T&&l.T[1])?legs.reduce((a,l)=>a*l.T[0]/l.T[1],1):null;
   const empezados=legs.filter(l=>new Date(l.inicio)<=Date.now()).length;
-  return{n:"Mi boleto",legs,c,pr,ev:pr==null?null:pr*c-1,sinPrecio,hist,empezados};
+  return{n:"Mi boleto",legs,c,pr,ev:pr==null?null:pr*c-1,sinPrecio,conModelo,hist,empezados};
 }
 function pintarBol(){
   $("cuenta").textContent="";$("mas").hidden=true;
@@ -288,18 +291,19 @@ function pintarBol(){
   const imp=100/x.c,cobran=x.pr==null?null:x.pr*100-imp;
   const porP={};x.legs.forEach(l=>porP[l.partido]=(porP[l.partido]||0)+1);
   const mismos=Object.values(porP).filter(n=>n>1).length;
-  const debil=x.legs.slice().sort((a,b)=>(a.puntos??-99)-(b.puntos??-99))[0];
+  const debil=x.legs.slice().sort((a,b)=>(a.puntos??a.ptm??-99)-(b.puntos??b.ptm??-99))[0];
   const avisos=[];
   if(mismos)avisos.push(`${mismos} partido(s) con más de una pata: probabilidad aproximada`);
   if(x.sinPrecio)avisos.push(`${x.sinPrecio} pata(s) sin precio de referencia (FanDuel/DraftKings no publican esa línea): la probabilidad real del boleto no se puede medir`);
+  if(x.conModelo)avisos.push(`${x.conModelo} pata(s) sin referencia usan el modelo propio (en prueba, sin validar)`);
   if(x.empezados)avisos.push(`${x.empezados} pata(s) de partidos que ya empezaron o terminaron`);
   const conAl=x.legs.filter(l=>alarmas(l).filter(a=>a!=="Pocas casas"&&a!=="Precio estimado").length);
   if(conAl.length)avisos.push(`${conAl.length} pata(s) con alarma (tus reglas: fuera de combinadas)`);
   if(x.legs.length>4)avisos.push("Más de 4 patas: tus reglas recomiendan 3 o 4");
   $("grid").innerHTML=`<article class="c" style="grid-column:1/-1"><div class="top"><div><h3>Mi boleto · ${x.legs.length} patas</h3><div class="sub">Cuota total Betano (aprox., sin descuentos de crear apuesta)</div></div><div class="pick"><span class="num">x${x.c.toFixed(2)}</span></div></div>
-  <div class="tot">${x.pr!=null?`<span class="ch ${cobran>0?"ok":"bad"}">Prob. real ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${cobran>0?"ok":"bad"}">${cobran>0?"A tu favor":"Te cobran"} ${Math.abs(cobran).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span>`:`<span class="ch amb">Prob. real: no medible · implícita ${imp.toFixed(1)}%</span>`}${x.hist!=null?`<span class="ch">Según historial de la temporada: ${(x.hist*100).toFixed(1)}% (no es precio, solo frecuencia)</span>`:""}${debil?`<span class="ch amb">Pata más cara: ${esc(debil.jugador)} ${debil.lado==="mas"?"Más":"Menos"} ${debil.linea} ${NOM[debil.stat]} (${debil.puntos??"sin precio"} pts)</span>`:""}</div>
+  <div class="tot">${x.pr!=null?`<span class="ch ${cobran>0?"ok":"bad"}">Prob. real ${(x.pr*100).toFixed(1)}% · implícita ${imp.toFixed(1)}%</span><span class="ch ${cobran>0?"ok":"bad"}">${cobran>0?"A tu favor":"Te cobran"} ${Math.abs(cobran).toFixed(1)} pts · EV ${(x.ev*100).toFixed(1)}%</span>`:`<span class="ch amb">Prob. real: no medible · implícita ${imp.toFixed(1)}%</span>`}${x.hist!=null?`<span class="ch">Según historial de la temporada: ${(x.hist*100).toFixed(1)}% (no es precio, solo frecuencia)</span>`:""}${debil?`<span class="ch amb">Pata más cara: ${esc(debil.jugador)} ${debil.lado==="mas"?"Más":"Menos"} ${debil.linea} ${NOM[debil.stat]} (${debil.puntos??debil.ptm??"sin precio"} pts)</span>`:""}</div>
   ${avisos.map(a=>`<p class="sub">⚠ ${esc(a)}</p>`).join("")}
-  <div>${x.legs.map((l,i)=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · ${l.pj!=null?"real "+(l.pj*100).toFixed(1)+"% · "+(l.puntos>0?"+":"")+l.puntos+" pts":"sin precio de referencia"} · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}${alarmas(l).length?" · ⚠ "+esc(alarmas(l).join(", ")):""} <button class="deb" data-q="${i}" style="min-height:32px;padding:2px 10px">Quitar</button></span></div>`).join("")}</div>
+  <div>${x.legs.map((l,i)=>`<div class="leg"><b>${esc(l.jugador)} · ${l.lado==="mas"?"Más":"Menos"} ${l.linea} ${NOM[l.stat]}</b><span class="num">${l.cuota}</span><span class="sub">${esc(l.partido)} · ${esc(hora(l.inicio))} · ${l.pj!=null?"real "+(l.pj*100).toFixed(1)+"% · "+(l.puntos>0?"+":"")+l.puntos+" pts":l.pm!=null?"modelo propio "+(l.pm*100).toFixed(1)+"% · "+(l.ptm>0?"+":"")+l.ptm+" pts":"sin precio de referencia"} · L10 ${l.L10?l.L10[0]+"/"+l.L10[1]:"–"}${alarmas(l).length?" · ⚠ "+esc(alarmas(l).join(", ")):""} <button class="deb" data-q="${i}" style="min-height:32px;padding:2px 10px">Quitar</button></span></div>`).join("")}</div>
   <div class="pie"><button class="deb" id="vaciar">Vaciar</button><button class="deb" id="debBol">Debatir boleto</button></div></article>`;
 }
 
@@ -315,7 +319,7 @@ function pintarReg(){
   const t=R.todas||{},v=R.ventaja_positiva_3casas||{};
   const kpi=(b,s)=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`;
   let h=`<div style="grid-column:1/-1"><div class="kpis">${kpi(R.registradas,"props registradas")}${kpi(R.pendientes,"pendientes de liquidar")}${kpi(t.n?t.pct+"%":"–","ganadas (todas)")}${kpi(v.n?(v.unidades>0?"+":"")+v.unidades+" u":"–","con ventaja y 3+ casas")}</div>`;
-  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Una por jugador, ventaja +",R.uno_por_jugador_ventaja)}${fila("Una por jugador, 2+ pts",R.uno_por_jugador_2pts)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
+  h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Una por jugador, ventaja +",R.uno_por_jugador_ventaja)}${fila("Una por jugador, 2+ pts",R.uno_por_jugador_2pts)}${fila("Modelo propio 4+ pts",R.modelo_propio_4pts)}${fila("Robos/tapones lado Menos",R.robos_tapones_menos)}${fila("Robos/tapones lado Más",R.robos_tapones_mas)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por puntos de ventaja</caption>${CAB}${(R.por_puntos||[]).map(x=>fila(x.tramo,x)).join("")}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Calibración: ¿la probabilidad justa acierta?</caption>${CAB}${(R.calibracion||[]).map(x=>fila(x.tramo,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por día</caption>${CAB}${(R.por_dia||[]).map(x=>fila(x.fecha,x)).join("")||`<tr><td colspan="7">sin datos aún</td></tr>`}</table></div>`;
@@ -351,7 +355,7 @@ const base=p=>({jugador:p.jugador,equipo:p.equipo,partido:p.partido,hora_chile:h
 const dias=p=>Math.floor((Date.now()-new Date(p.ultimo+"T12:00:00"))/864e5);
 const BOTS=[
  {id:"pre",n:"Precio",tier:"default",fil:"Eres un apostador profesional de precios. Solo crees en el precio: si la cuota paga más que la probabilidad justa del mercado, apuestas; si no, no. Las rachas te dan igual.",
-  d:p=>({...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,margen_betano:p.mb})},
+  d:p=>({...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,prob_modelo_propio_en_prueba:p.pm!=null?+(p.pm*100).toFixed(1):null,nota_modelo:"modelo propio = tasa por minuto suavizada x minutos esperados (Poisson); sin validar",betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):null,margen_betano:p.mb})},
  {id:"rac",n:"Rachas",tier:"quick",fil:"Crees en la forma reciente. Si el jugador viene cumpliendo esta línea seguido, apuestas a que sigue.",
   d:p=>({...base(p),aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},ultimos10_del_mas_reciente:p.u10})},
  {id:"reg",n:"Regresión",tier:"quick",fil:"Crees en la regresión a la media: las rachas extremas se corrigen. Comparas lo reciente con la temporada y apuestas a que todo vuelve al promedio.",
@@ -373,7 +377,7 @@ const BOTS=[
 const REGLAS=`Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo del rango (stake hasta 1 u). Nueva categoría en prueba, "Buena": 2 a 6 puntos de ventaja con 3 o más casas de referencia (al menos 2 con los dos lados) y sin alarmas, solo como apuesta simple y con stake máximo de 0,5 u (veredicto posible: Buena). Con cualquier alarma, máximo "precio justo" y fuera de combinadas; muestra los datos en contra; no presentes posibilidades como certezas; stake en unidades con 1/4 de Kelly y tope de 1 unidad.`;
 function ficha(p){
   return{...base(p),prob_justa_referencia:p.pj!=null?+(p.pj*100).toFixed(1):"sin referencia",casas_referencia:p.casas,puntos_ventaja:p.puntos,
-    betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):"solo hay un lado en Betano",margen_betano_pct:p.mb!=null?+(p.mb*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
+    prob_modelo_propio_en_prueba:p.pm!=null?+(p.pm*100).toFixed(1):null,betano_sin_margen:p.bj!=null?+(p.bj*100).toFixed(1):"solo hay un lado en Betano",margen_betano_pct:p.mb!=null?+(p.mb*100).toFixed(1):null,aciertos_de_este_lado:{L5:p.L5,L10:p.L10,L15:p.L15,temporada:p.T},
     ultimos10_del_mas_reciente:p.u10,rivales10:p.r10,rival_hoy:p.rival,valores_contra_rival_hoy:p.vsr,piso10:p.piso,promedio10:p.prom,minutos_L5:p.min,dias_desde_ultimo_partido:dias(p),casas_con_los_dos_lados:p.c2??0,estado_en_reporte_de_lesiones:p.les||"no figura",bajas_nuevas_de_titulares_en_su_equipo:p.bajas||[],alarmas:alarmas(p)};
 }
 let ctrl=null,resumen="",actual=null,r1={},r2={};

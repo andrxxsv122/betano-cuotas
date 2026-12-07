@@ -126,6 +126,37 @@ def resumen_stats(jugador, stat, linea, lado, partido=None):
     }
 
 
+# ---------- Modelo propio (Poisson) para robos, tapones y triples ----------
+# Tasa por minuto del jugador en la temporada, suavizada hacia la tasa de la liga (peso: 300 minutos),
+# por los minutos esperados (mitad L5, mitad temporada). Sirve cuando no hay precio de referencia
+# y como segunda opinión. EN PRUEBA: no está validado.
+import math
+PESO_PRIOR = 300.0
+tot_min, tot_stat = 0.0, defaultdict(float)
+for filas_j in juegos.values():
+    for x in filas_j:
+        if x["min"]:
+            tot_min += float(x["min"])
+            for k in ("rob", "tap", "triples"):
+                tot_stat[k] += float(x[k] or 0)
+TASA_LIGA = {k: tot_stat[k] / tot_min for k in tot_stat} if tot_min else {}
+
+
+def prob_modelo(jugador, stat, linea, lado):
+    if stat not in ("rob", "tap", "triples"):
+        return None
+    filas_j = [x for x in juegos.get(norm(jugador), []) if x["min"]]
+    if len(filas_j) < 5:
+        return None
+    mins = [float(x["min"]) for x in filas_j]
+    tasa = (sum(float(x[stat] or 0) for x in filas_j) + TASA_LIGA[stat] * PESO_PRIOR) / (sum(mins) + PESO_PRIOR)
+    min_esp = 0.5 * (sum(mins[-5:]) / len(mins[-5:])) + 0.5 * (sum(mins) / len(mins))
+    lam = tasa * min_esp
+    k = int(math.floor(linea))  # P(X <= k)
+    cdf = sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(k + 1))
+    return round(1 - cdf if lado == "mas" else cdf, 3)
+
+
 # ---------- Lesiones (ESPN) ----------
 lesiones = {}  # jugador normalizado -> estado
 bajas_equipo = defaultdict(list)  # equipo -> [jugadores Out]
@@ -252,6 +283,9 @@ for p in props.values():
     p["puntos"] = round((pj - 1 / p["cuota"]) * 100, 1) if pj is not None else None
     p["stats"] = st
     p["lesion"] = lesiones.get(norm(p["jugador"]))
+    pm = prob_modelo(p["jugador"], p["stat"], p["linea"], p["lado"])
+    p["prob_modelo"] = pm
+    p["puntos_modelo"] = round((pm - 1 / p["cuota"]) * 100, 1) if pm is not None else None
     p["bajas_nuevas"] = bajas_nuevas(st["equipo"], p["jugador"]) if st else []
     filas.append(p)
 

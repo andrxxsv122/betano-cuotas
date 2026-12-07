@@ -26,7 +26,7 @@ STATS = os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv")
 CHILE = timezone(timedelta(hours=-3))
 ET = timezone(timedelta(hours=-5))
 COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "stat", "linea", "lado", "tipo",
-        "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "L10", "temporada", "min5", "alarmas", "clase",
+        "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "prob_modelo", "puntos_modelo", "L10", "temporada", "min5", "alarmas", "clase",
         "resultado", "valor_real", "ganancia"]
 
 
@@ -101,7 +101,7 @@ def registrar():
     nuevas = 0
     for p in m["props"]:
         st = p.get("stats")
-        if not st or (p.get("prob_justa") is None and p["tipo"] != "mas/menos"):
+        if not st or (p.get("prob_justa") is None and p["tipo"] != "mas/menos" and p.get("prob_modelo") is None):
             continue
         ini = datetime.fromisoformat(p["inicio"].replace("Z", "+00:00"))
         if ini <= ahora:
@@ -118,7 +118,9 @@ def registrar():
             "prob_justa": p.get("prob_justa") if p.get("prob_justa") is not None else "",
             "puntos": p.get("puntos") if p.get("puntos") is not None else "",
             "ev": p.get("ventaja") if p.get("ventaja") is not None else "",
-            "casas": len(p["casas_ref"]), "casas_dos": p.get("casas_dos", ""), "L10": st.get("L10"), "temporada": st.get("temporada"),
+            "casas": len(p["casas_ref"]), "casas_dos": p.get("casas_dos", ""),
+            "prob_modelo": p.get("prob_modelo") if p.get("prob_modelo") is not None else "",
+            "puntos_modelo": p.get("puntos_modelo") if p.get("puntos_modelo") is not None else "", "L10": st.get("L10"), "temporada": st.get("temporada"),
             "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
             "resultado": "", "valor_real": "", "ganancia": "",
         })
@@ -216,6 +218,10 @@ def resumen(filas):
         "ventaja_positiva_3casas": grupo([r for r in con_ref if float(r["puntos"]) > 0 and int(r["casas"]) >= 3]),
         "valor": grupo([r for r in liq if r["clase"] == "valor"]),
         "buena": grupo([r for r in liq if r["clase"] == "buena"]),
+        "modelo_propio_4pts": grupo([r for r in liq if r.get("puntos_modelo") not in (None, "") and float(r["puntos_modelo"]) >= 4]),
+        "modelo_propio_4pts_sin_ref": grupo([r for r in liq if r.get("puntos_modelo") not in (None, "") and float(r["puntos_modelo"]) >= 4 and r["puntos"] == ""]),
+        "robos_tapones_menos": grupo([r for r in liq if r["stat"] in ("rob", "tap") and r["lado"] == "menos"]),
+        "robos_tapones_mas": grupo([r for r in liq if r["stat"] in ("rob", "tap") and r["lado"] == "mas"]),
         "uno_por_jugador_ventaja": grupo(una_por_jugador(liq, 0.0001)),
         "uno_por_jugador_2pts": grupo(una_por_jugador(liq, 2)),
         "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),

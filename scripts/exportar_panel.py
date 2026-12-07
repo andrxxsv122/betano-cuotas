@@ -21,13 +21,13 @@ def frac(t):
 props = []
 for p in src["props"]:
     st = p.get("stats")
-    if not st or (p["ventaja"] is None and p["tipo"] != "mas/menos"):
+    if not st or (p["ventaja"] is None and p["tipo"] != "mas/menos" and p.get("prob_modelo") is None):
         continue
     props.append({
         "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
         "stat": p["stat"], "linea": p["linea"], "lado": p["lado"], "tipo": p["tipo"], "cuota": p["cuota"],
         "pj": p["prob_justa"], "puntos": p.get("puntos"), "ev": p["ventaja"], "casas": p["casas_ref"],
-        "c2": p.get("casas_dos", 0), "les": p.get("lesion"), "bajas": p.get("bajas_nuevas") or [],
+        "c2": p.get("casas_dos", 0), "pm": p.get("prob_modelo"), "ptm": p.get("puntos_modelo"), "les": p.get("lesion"), "bajas": p.get("bajas_nuevas") or [],
         "bj": p.get("betano_justa"), "mb": p.get("margen_betano"),
         "L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "T": frac(st["temporada"]),
         "u10": st["ult10"], "r10": st["rivales10"], "piso": st["piso10"], "prom": st["prom10"],
