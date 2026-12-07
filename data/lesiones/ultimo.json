@@ -1,0 +1,157 @@
+{
+ "generado": "2026-12-07T01:09-03:00",
+ "partidos": [
+  "SAC @ DEN",
+  "MIA @ IND",
+  "CHA @ TOR",
+  "BKN @ CHI",
+  "GS @ NO"
+ ],
+ "equipos": {
+  "DEN": [
+   {
+    "jugador": "Spencer Jones",
+    "estado": "Out",
+    "detalle": "Thumb Arm Sprain"
+   }
+  ],
+  "SAC": [
+   {
+    "jugador": "Zach LaVine",
+    "estado": "Out",
+    "detalle": "Knee Leg Soreness"
+   },
+   {
+    "jugador": "Ben Simmons",
+    "estado": "Out",
+    "detalle": "Achilles Leg Surgery"
+   }
+  ],
+  "IND": [
+   {
+    "jugador": "Johnny Furphy",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
+   {
+    "jugador": "Quenton Jackson",
+    "estado": "Out",
+    "detalle": "Foot Leg Fracture"
+   },
+   {
+    "jugador": "Ben Sheppard",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   }
+  ],
+  "MIA": [
+   {
+    "jugador": "Pelle Larsson",
+    "estado": "Day-To-Day",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Giannis Antetokounmpo",
+    "estado": "Day-To-Day",
+    "detalle": "Toe Leg Soreness"
+   }
+  ],
+  "TOR": [
+   {
+    "jugador": "Trayce Jackson-Davis",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "RJ Barrett",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Kawhi Leonard",
+    "estado": "Out",
+    "detalle": "Knee Leg Inflammation"
+   }
+  ],
+  "CHA": [
+   {
+    "jugador": "Coby White",
+    "estado": "Day-To-Day",
+    "detalle": "Back Torso Soreness"
+   },
+   {
+    "jugador": "Kon Knueppel",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "CHI": [
+   {
+    "jugador": "Norman Powell",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Caleb Wilson",
+    "estado": "Out",
+    "detalle": "Hand Arm"
+   }
+  ],
+  "BKN": [
+   {
+    "jugador": "Egor Demin",
+    "estado": "Day-To-Day",
+    "detalle": "Back Torso"
+   },
+   {
+    "jugador": "Moritz Wagner",
+    "estado": "Out",
+    "detalle": "Knee Leg Soreness"
+   },
+   {
+    "jugador": "Nolan Traore",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "NO": [
+   {
+    "jugador": "Bennedict Mathurin",
+    "estado": "Day-To-Day",
+    "detalle": "Foot Leg"
+   },
+   {
+    "jugador": "Karlo Matkovic",
+    "estado": "Day-To-Day",
+    "detalle": "Achilles Leg Soreness"
+   },
+   {
+    "jugador": "Julian Reese",
+    "estado": "Day-To-Day",
+    "detalle": "Knee Leg"
+   }
+  ],
+  "GS": [
+   {
+    "jugador": "Stephen Curry",
+    "estado": "Out",
+    "detalle": "Abdomen Torso"
+   },
+   {
+    "jugador": "Kristaps Porzingis",
+    "estado": "Out",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "Moses Moody",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   },
+   {
+    "jugador": "Jimmy Butler III",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ]
+ }
+}
