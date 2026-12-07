@@ -1,0 +1,1167 @@
+[
+ {
+  "eventID": "sLcXR7kNHXlZUSiZfYQb",
+  "liga": "UEFA_CHAMPIONS_LEAGUE",
+  "partido": "Villarreal vs Sabah FK",
+  "inicio": "2026-12-08T17:45:00.000Z",
+  "total_odds": 1750,
+  "mercados": {
+   "assists (jugador) [ou/game]": {
+    "props": 66,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 24,
+     "espnbet": 23
+    }
+   },
+   "assists (jugador) [ou/reg]": {
+    "props": 56,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "assists (jugador) [yn/game]": {
+    "props": 78,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 27,
+     "espnbet": 23
+    }
+   },
+   "assists (jugador) [yn/reg]": {
+    "props": 46,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "bothTeamsScored [yn/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "fanduel": 2,
+     "draftkings": 2
+    }
+   },
+   "bothTeamsScored [yn/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "bothTeamsScored [yn/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 2,
+     "fanduel": 2,
+     "draftkings": 2,
+     "espnbet": 2
+    }
+   },
+   "bothTeamsScored [yn/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "combinedCards (jugador) [yn/game]": {
+    "props": 88,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 34
+    }
+   },
+   "cornerKicks [eo/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ml3way/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "cornerKicks [ml3way/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "cornerKicks [ou/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "fanduel": 6,
+     "espnbet": 4,
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 6
+    }
+   },
+   "cornerKicks [sp/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "fantasyScore (jugador) [ou/game]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "firstToScore (jugador) [yn/game]": {
+    "props": 54,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 27
+    }
+   },
+   "firstToScore [yn/1h]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "firstToScore [yn/reg]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2
+    }
+   },
+   "goalie_saves (jugador) [ou/game]": {
+    "props": 8,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "goalie_saves (jugador) [ou/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "goalie_saves (jugador) [yn/reg]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "goalie_saves [ou/game]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2
+    }
+   },
+   "goalie_saves [yn/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 1
+    }
+   },
+   "goals+assists (jugador) [ou/game]": {
+    "props": 46,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "goals+assists (jugador) [yn/game]": {
+    "props": 80,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 26
+    }
+   },
+   "lastToScore (jugador) [yn/game]": {
+    "props": 48,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 31
+    }
+   },
+   "lastToScore (jugador) [yn/reg]": {
+    "props": 42,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 33
+    }
+   },
+   "lastToScore [yn/reg]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "points (jugador) [ou/game]": {
+    "props": 76,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 31,
+     "fanduel": 20
+    }
+   },
+   "points (jugador) [ou/reg]": {
+    "props": 66,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 33
+    }
+   },
+   "points (jugador) [yn/game]": {
+    "props": 77,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 31,
+     "fanduel": 27
+    }
+   },
+   "points (jugador) [yn/reg]": {
+    "props": 54,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 33
+    }
+   },
+   "points [eo/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [eo/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [eo/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "points [eo/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [ml/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2,
+     "draftkings": 2
+    }
+   },
+   "points [ml3way/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 3,
+     "draftkings": 3
+    }
+   },
+   "points [ml3way/1mx10]": {
+    "props": 5,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "points [ml3way/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "points [ml3way/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 6,
+     "betmgm": 3,
+     "espnbet": 3,
+     "pointsbet": 3,
+     "williamhill": 3,
+     "unibet": 3,
+     "draftkings": 3,
+     "bovada": 3,
+     "caesars": 3
+    }
+   },
+   "points [ou/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "fanduel": 6,
+     "draftkings": 6
+    }
+   },
+   "points [ou/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "fanduel": 6,
+     "draftkings": 6,
+     "betmgm": 2,
+     "espnbet": 2,
+     "unibet": 2,
+     "bovada": 2
+    }
+   },
+   "points [ou/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 6
+    }
+   },
+   "points [sp/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2,
+     "draftkings": 2
+    }
+   },
+   "points [sp/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [yn/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "fanduel": 6,
+     "draftkings": 6
+    }
+   },
+   "points [yn/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "points [yn/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "fanduel": 5,
+     "draftkings": 2
+    }
+   },
+   "points [yn/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "redCards (jugador) [yn/game]": {
+    "props": 44,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 34
+    }
+   },
+   "redCards [yn/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "redCards [yn/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "redCards [yn/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "shots (jugador) [ou/game]": {
+    "props": 78,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 27
+    }
+   },
+   "shots (jugador) [ou/reg]": {
+    "props": 56,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "shots (jugador) [yn/game]": {
+    "props": 76,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 25
+    }
+   },
+   "shots (jugador) [yn/reg]": {
+    "props": 44,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 22
+    }
+   },
+   "shots [ou/game]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2
+    }
+   },
+   "shots_onGoal (jugador) [ou/game]": {
+    "props": 82,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 27
+    }
+   },
+   "shots_onGoal (jugador) [ou/reg]": {
+    "props": 56,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "shots_onGoal (jugador) [yn/game]": {
+    "props": 82,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 27
+    }
+   },
+   "shots_onGoal (jugador) [yn/reg]": {
+    "props": 56,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "shots_onGoal [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 3
+    }
+   },
+   "tackles (jugador) [ou/reg]": {
+    "props": 56,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 28
+    }
+   },
+   "tackles (jugador) [yn/reg]": {
+    "props": 50,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 25
+    }
+   },
+   "weightedCards [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "weightedCards [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   }
+  }
+ },
+ {
+  "eventID": "wpXoOVyativBk7xtNIRG",
+  "liga": "UEFA_CHAMPIONS_LEAGUE",
+  "partido": "Viking FK vs Feyenoord",
+  "inicio": "2026-12-08T17:45:00.000Z",
+  "total_odds": 2243,
+  "mercados": {
+   "assists (jugador) [ou/game]": {
+    "props": 84,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 38,
+     "espnbet": 33
+    }
+   },
+   "assists (jugador) [ou/reg]": {
+    "props": 74,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "assists (jugador) [yn/game]": {
+    "props": 90,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 40,
+     "espnbet": 33,
+     "betmgm": 27
+    }
+   },
+   "assists (jugador) [yn/reg]": {
+    "props": 71,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "bothTeamsScored [yn/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 2,
+     "fanduel": 2,
+     "draftkings": 2
+    }
+   },
+   "bothTeamsScored [yn/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 2,
+     "draftkings": 2
+    }
+   },
+   "bothTeamsScored [yn/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 2,
+     "fanduel": 2,
+     "draftkings": 2,
+     "espnbet": 2
+    }
+   },
+   "bothTeamsScored [yn/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "combinedCards (jugador) [yn/game]": {
+    "props": 92,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 19
+    }
+   },
+   "cornerKicks [eo/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2
+    }
+   },
+   "cornerKicks [eo/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2
+    }
+   },
+   "cornerKicks [eo/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2
+    }
+   },
+   "cornerKicks [eo/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ml3way/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "cornerKicks [ml3way/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 3
+    }
+   },
+   "cornerKicks [ml3way/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 3
+    }
+   },
+   "cornerKicks [ou/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 6,
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 6,
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "fanduel": 6,
+     "espnbet": 6,
+     "betmgm": 6,
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [ou/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 6
+    }
+   },
+   "cornerKicks [sp/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "cornerKicks [sp/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "fantasyScore (jugador) [ou/game]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "firstToScore (jugador) [yn/game]": {
+    "props": 62,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 39,
+     "draftkings": 17
+    }
+   },
+   "firstToScore (jugador) [yn/reg]": {
+    "props": 47,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 38
+    }
+   },
+   "firstToScore [yn/1h]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "firstToScore [yn/reg]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2
+    }
+   },
+   "fouls (jugador) [ou/game]": {
+    "props": 42,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 21
+    }
+   },
+   "fouls (jugador) [yn/game]": {
+    "props": 44,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 22
+    }
+   },
+   "goalie_saves (jugador) [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "goalie_saves (jugador) [ou/reg]": {
+    "props": 8,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 4
+    }
+   },
+   "goals+assists (jugador) [ou/game]": {
+    "props": 70,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "goals+assists (jugador) [yn/game]": {
+    "props": 86,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 37
+    }
+   },
+   "lastToScore (jugador) [yn/game]": {
+    "props": 54,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 17
+    }
+   },
+   "lastToScore (jugador) [yn/reg]": {
+    "props": 47,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 38
+    }
+   },
+   "lastToScore [yn/reg]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "offsides (jugador) [yn/game]": {
+    "props": 14,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 6
+    }
+   },
+   "points (jugador) [ou/game]": {
+    "props": 82,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 26,
+     "betmgm": 21,
+     "draftkings": 17
+    }
+   },
+   "points (jugador) [ou/reg]": {
+    "props": 76,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 38
+    }
+   },
+   "points (jugador) [yn/game]": {
+    "props": 93,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 41,
+     "betmgm": 27,
+     "draftkings": 17
+    }
+   },
+   "points (jugador) [yn/reg]": {
+    "props": 61,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 38
+    }
+   },
+   "points [eo/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 2,
+     "draftkings": 2
+    }
+   },
+   "points [eo/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [eo/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2
+    }
+   },
+   "points [eo/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [ml/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2
+    }
+   },
+   "points [ml/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 2,
+     "fanduel": 2,
+     "draftkings": 2
+    }
+   },
+   "points [ml3way/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 3,
+     "fanduel": 3,
+     "draftkings": 3
+    }
+   },
+   "points [ml3way/1mx10]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "points [ml3way/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 3,
+     "draftkings": 3
+    }
+   },
+   "points [ml3way/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 6,
+     "betmgm": 3,
+     "espnbet": 3,
+     "pointsbet": 3,
+     "williamhill": 3,
+     "unibet": 3,
+     "draftkings": 3,
+     "bovada": 3,
+     "caesars": 3
+    }
+   },
+   "points [ou/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "betmgm": 6,
+     "fanduel": 6,
+     "draftkings": 6
+    }
+   },
+   "points [ou/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 1,
+    "casas": {
+     "betmgm": 6,
+     "draftkings": 2
+    }
+   },
+   "points [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "betmgm": 6,
+     "fanduel": 6,
+     "draftkings": 6,
+     "espnbet": 2,
+     "unibet": 2,
+     "bovada": 2,
+     "caesars": 2
+    }
+   },
+   "points [ou/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 6
+    }
+   },
+   "points [sp/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2,
+     "draftkings": 2,
+     "bovada": 2
+    }
+   },
+   "points [sp/reg]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "points [yn/1h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "betmgm": 6,
+     "fanduel": 6,
+     "draftkings": 6
+    }
+   },
+   "points [yn/2h]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "betmgm": 6
+    }
+   },
+   "points [yn/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 3,
+    "casas": {
+     "betmgm": 6,
+     "fanduel": 6,
+     "draftkings": 6
+    }
+   },
+   "points [yn/reg]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 6
+    }
+   },
+   "redCards (jugador) [yn/game]": {
+    "props": 46,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 19
+    }
+   },
+   "redCards [yn/1h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "redCards [yn/2h]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "redCards [yn/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {}
+   },
+   "shots (jugador) [ou/game]": {
+    "props": 92,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 40,
+     "betmgm": 25
+    }
+   },
+   "shots (jugador) [ou/reg]": {
+    "props": 74,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "shots (jugador) [yn/game]": {
+    "props": 88,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 37,
+     "betmgm": 19
+    }
+   },
+   "shots (jugador) [yn/reg]": {
+    "props": 62,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 31
+    }
+   },
+   "shots [ou/game]": {
+    "props": 4,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 2
+    }
+   },
+   "shots_onGoal (jugador) [ou/game]": {
+    "props": 92,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 40,
+     "betmgm": 20
+    }
+   },
+   "shots_onGoal (jugador) [ou/reg]": {
+    "props": 74,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "shots_onGoal (jugador) [yn/game]": {
+    "props": 92,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 40,
+     "betmgm": 21
+    }
+   },
+   "shots_onGoal (jugador) [yn/reg]": {
+    "props": 74,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "shots_onGoal [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "fanduel": 3
+    }
+   },
+   "tackles (jugador) [ou/reg]": {
+    "props": 74,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 37
+    }
+   },
+   "tackles (jugador) [yn/reg]": {
+    "props": 72,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 36
+    }
+   },
+   "weightedCards [ou/game]": {
+    "props": 6,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   },
+   "weightedCards [sp/game]": {
+    "props": 2,
+    "lineas_con_2+_casas_dos_lados": 0,
+    "casas": {
+     "draftkings": 2
+    }
+   }
+  }
+ }
+]

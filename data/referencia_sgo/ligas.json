@@ -1,0 +1,27 @@
+{
+ "success": true,
+ "data": [
+  {
+   "sportID": "SOCCER",
+   "leagueID": "MLS",
+   "enabled": true,
+   "name": "MLS",
+   "shortName": "MLS",
+   "longName": "Major League Soccer",
+   "teamType": "DEFAULT",
+   "countryName": "United States",
+   "countryCode": "US"
+  },
+  {
+   "sportID": "SOCCER",
+   "leagueID": "UEFA_CHAMPIONS_LEAGUE",
+   "enabled": true,
+   "name": "Champions League",
+   "shortName": "UCL",
+   "longName": "UEFA Champions League",
+   "teamType": "DEFAULT",
+   "countryName": null,
+   "countryCode": null
+  }
+ ]
+}
