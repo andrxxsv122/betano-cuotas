@@ -27,7 +27,7 @@ CHILE = timezone(timedelta(hours=-3))
 ET = timezone(timedelta(hours=-5))
 COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "stat", "linea", "lado", "tipo",
         "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "prob_modelo", "puntos_modelo", "L10", "temporada", "min5", "alarmas", "clase",
-        "resultado", "valor_real", "ganancia"]
+        "linea_mercado_dif", "resultado", "valor_real", "ganancia"]
 
 
 def norm(nombre):
@@ -124,6 +124,7 @@ def registrar():
             "prob_modelo": p.get("prob_modelo") if p.get("prob_modelo") is not None else "",
             "puntos_modelo": p.get("puntos_modelo") if p.get("puntos_modelo") is not None else "", "L10": st.get("L10"), "temporada": st.get("temporada"),
             "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
+            "linea_mercado_dif": ((abs(p["linea_mercado"]["dif"]) if p["linea_mercado"]["a_favor"] else -abs(p["linea_mercado"]["dif"])) if p.get("linea_mercado") else ""),
             "resultado": "", "valor_real": "", "ganancia": "",
         })
         vistos.add(k)
@@ -224,6 +225,8 @@ def resumen(filas):
         "modelo_propio_4pts_sin_ref": grupo([r for r in liq if r.get("puntos_modelo") not in (None, "") and float(r["puntos_modelo"]) >= 4 and r["puntos"] == ""]),
         "robos_tapones_menos": grupo([r for r in liq if r["stat"] in ("rob", "tap") and r["lado"] == "menos"]),
         "robos_tapones_mas": grupo([r for r in liq if r["stat"] in ("rob", "tap") and r["lado"] == "mas"]),
+        "linea_distinta_a_favor": grupo([r for r in liq if r.get("linea_mercado_dif") not in (None, "") and float(r["linea_mercado_dif"]) != 0 and not str(r["linea_mercado_dif"]).startswith("-")]),
+        "linea_distinta_a_favor_1pt": grupo([r for r in liq if r.get("linea_mercado_dif") not in (None, "") and not str(r["linea_mercado_dif"]).startswith("-") and abs(float(r["linea_mercado_dif"])) >= 1]),
         "uno_por_jugador_ventaja": grupo(una_por_jugador(liq, 0.0001)),
         "uno_por_jugador_2pts": grupo(una_por_jugador(liq, 2)),
         "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),

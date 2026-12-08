@@ -222,6 +222,7 @@ def bajas_nuevas(equipo, jugador):
 # ---------- Referencia (precio justo) ----------
 ref = defaultdict(list)  # (jugador, stat, linea) -> [(casa, p_mas_justa)]
 ref_info = {}
+lineas_mercado = defaultdict(list)  # (jug, stat) -> líneas principales (dos lados) de cada casa
 MARGEN_UN_LADO = 0.08  # margen mínimo supuesto cuando la casa solo publica el "más" (escaleras alternativas)
 if os.path.exists(REF):
     rj = json.load(open(REF, encoding="utf-8"))
@@ -238,6 +239,18 @@ if os.path.exists(REF):
                         continue
                     # si la línea ya vino con los dos lados en el mercado principal, no se mezcla con la alternativa
                     pares[(norm(o.get("description")), stat, float(o["point"]))].setdefault(o["name"].lower(), o["price"])
+            # línea principal de la casa (mercado no alternativo con los dos lados)
+            for m in b.get("markets", []):
+                stat = MERCADOS_REF.get(m["key"])
+                if not stat or m["key"].endswith("_alternate"):
+                    continue
+                lados_m = defaultdict(set)
+                for o in m["outcomes"]:
+                    if o.get("point") is not None:
+                        lados_m[(norm(o.get("description")), float(o["point"]))].add(o["name"].lower())
+                for (jug, pt), ls in lados_m.items():
+                    if len(ls) == 2:
+                        lineas_mercado[(jug, stat)].append(pt)
             # margen de la casa en sus líneas con los dos lados, por jugador y estadística
             margen = {}
             for (jug, stat, pt), lados in pares.items():
@@ -313,6 +326,15 @@ for p in props.values():
     p["stats"] = st
     p["lesion"] = lesiones.get(norm(p["jugador"]))
     p["historial_betano"] = historial(p["stat"], p["lado"], p["linea"], p["cuota"], p["tipo"])
+    p["linea_mercado"] = None
+    lm = lineas_mercado.get((norm(p["jugador"]), p["stat"]))
+    if p["tipo"] == "mas/menos" and lm and len(lm) >= 3:
+        med = sorted(lm)[len(lm) // 2] if len(lm) % 2 else (sorted(lm)[len(lm) // 2 - 1] + sorted(lm)[len(lm) // 2]) / 2
+        dif = round(p["linea"] - med, 1)
+        if abs(dif) >= 0.5:
+            # a favor: "más" con la línea de Betano más baja que el mercado, o "menos" con la línea más alta
+            p["linea_mercado"] = {"mediana": med, "casas": len(lm), "dif": dif,
+                                  "a_favor": (dif < 0 and p["lado"] == "mas") or (dif > 0 and p["lado"] == "menos")}
     pm = prob_modelo(p["jugador"], p["stat"], p["linea"], p["lado"])
     p["prob_modelo"] = pm
     p["puntos_modelo"] = round((pm - 1 / p["cuota"]) * 100, 1) if pm is not None else None
