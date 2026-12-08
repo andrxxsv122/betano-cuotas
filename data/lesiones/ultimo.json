@@ -1,140 +1,10 @@
 {
- "generado": "2026-12-07T16:51-03:00",
+ "generado": "2026-12-08T16:46-03:00",
  "partidos": [
-  "MIA @ IND",
-  "CHA @ TOR",
-  "BKN @ CHI",
-  "GS @ NO",
   "BOS @ ATL",
   "SA @ MEM"
  ],
  "equipos": {
-  "IND": [
-   {
-    "jugador": "Johnny Furphy",
-    "estado": "Out",
-    "detalle": "Knee Leg"
-   },
-   {
-    "jugador": "Quenton Jackson",
-    "estado": "Out",
-    "detalle": "Foot Leg Fracture"
-   },
-   {
-    "jugador": "Ben Sheppard",
-    "estado": "Out",
-    "detalle": "Knee Leg"
-   }
-  ],
-  "MIA": [
-   {
-    "jugador": "Pelle Larsson",
-    "estado": "Day-To-Day",
-    "detalle": "Ankle Leg Sprain"
-   },
-   {
-    "jugador": "Giannis Antetokounmpo",
-    "estado": "Day-To-Day",
-    "detalle": "Toe Leg Soreness"
-   }
-  ],
-  "TOR": [
-   {
-    "jugador": "Trayce Jackson-Davis",
-    "estado": "Out",
-    "detalle": "Ankle Leg Sprain"
-   },
-   {
-    "jugador": "RJ Barrett",
-    "estado": "Out",
-    "detalle": "Hamstring Leg Strain"
-   },
-   {
-    "jugador": "Kawhi Leonard",
-    "estado": "Out",
-    "detalle": "Knee Leg Inflammation"
-   }
-  ],
-  "CHA": [
-   {
-    "jugador": "Coby White",
-    "estado": "Day-To-Day",
-    "detalle": "Back Torso Soreness"
-   },
-   {
-    "jugador": "Kon Knueppel",
-    "estado": "Out",
-    "detalle": "Hamstring Leg Strain"
-   }
-  ],
-  "CHI": [
-   {
-    "jugador": "Norman Powell",
-    "estado": "Out",
-    "detalle": "Hamstring Leg Strain"
-   },
-   {
-    "jugador": "Caleb Wilson",
-    "estado": "Out",
-    "detalle": "Hand Arm"
-   }
-  ],
-  "BKN": [
-   {
-    "jugador": "Moritz Wagner",
-    "estado": "Out",
-    "detalle": "Knee Leg Soreness"
-   },
-   {
-    "jugador": "Nolan Traore",
-    "estado": "Out",
-    "detalle": "Hamstring Leg Strain"
-   }
-  ],
-  "NO": [
-   {
-    "jugador": "Karlo Matkovic",
-    "estado": "Out",
-    "detalle": "Achilles Leg Soreness"
-   },
-   {
-    "jugador": "Bennedict Mathurin",
-    "estado": "Out",
-    "detalle": "Foot Leg"
-   },
-   {
-    "jugador": "Julian Reese",
-    "estado": "Day-To-Day",
-    "detalle": "Knee Leg"
-   }
-  ],
-  "GS": [
-   {
-    "jugador": "Gary Payton II",
-    "estado": "Out",
-    "detalle": "Knee Leg"
-   },
-   {
-    "jugador": "Stephen Curry",
-    "estado": "Out",
-    "detalle": "Abdomen Torso"
-   },
-   {
-    "jugador": "Kristaps Porzingis",
-    "estado": "Out",
-    "detalle": "Illness Other"
-   },
-   {
-    "jugador": "Moses Moody",
-    "estado": "Out",
-    "detalle": "Knee Leg Surgery"
-   },
-   {
-    "jugador": "Jimmy Butler III",
-    "estado": "Out",
-    "detalle": "Knee Leg Surgery"
-   }
-  ],
   "ATL": [
    {
     "jugador": "Luguentz Dort",
@@ -165,6 +35,21 @@
   "BOS": [],
   "MEM": [
    {
+    "jugador": "Ty Jerome",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Cedric Coward",
+    "estado": "Day-To-Day",
+    "detalle": "Calf Leg Soreness"
+   },
+   {
+    "jugador": "Jerami Grant",
+    "estado": "Out",
+    "detalle": "Calf Leg Strain"
+   },
+   {
     "jugador": "Scotty Pippen Jr.",
     "estado": "Out",
     "detalle": "Back Torso Soreness"
@@ -173,24 +58,14 @@
     "jugador": "Cameron Boozer",
     "estado": "Out",
     "detalle": "Ankle Leg Sprain"
-   },
-   {
-    "jugador": "Jerami Grant",
-    "estado": "Out",
-    "detalle": "Calf Leg Not Specified"
-   },
-   {
-    "jugador": "GG Jackson",
-    "estado": "Out",
-    "detalle": "Foot Leg Surgery"
-   },
-   {
-    "jugador": "Richie Saunders",
-    "estado": "Out",
-    "detalle": "Knee Leg Surgery"
    }
   ],
   "SA": [
+   {
+    "jugador": "Luke Kornet",
+    "estado": "Out",
+    "detalle": "Personal Other"
+   },
    {
     "jugador": "Tobias Harris",
     "estado": "Out",
