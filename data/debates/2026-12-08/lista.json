@@ -1,0 +1,24 @@
+[
+ {
+  "n": 1,
+  "clave": "Atlanta Hawks - Boston Celtics|Sam Hauser|pts|6.5|mas",
+  "jugador": "Sam Hauser",
+  "stat": "pts",
+  "linea": 6.5,
+  "lado": "mas",
+  "cuota": 2.37,
+  "puntos": 2.1,
+  "partido": "Atlanta Hawks - Boston Celtics"
+ },
+ {
+  "n": 2,
+  "clave": "Atlanta Hawks - Boston Celtics|Neemias Queta|pts|10.5|mas",
+  "jugador": "Neemias Queta",
+  "stat": "pts",
+  "linea": 10.5,
+  "lado": "mas",
+  "cuota": 2.22,
+  "puntos": 0.7,
+  "partido": "Atlanta Hawks - Boston Celtics"
+ }
+]

@@ -1,0 +1,127 @@
+{
+ "generado": "2026-12-08 16:55 (Chile)",
+ "props": {
+  "Atlanta Hawks - Boston Celtics|Sam Hauser|pts|6.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 45
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 50
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 44
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 46
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 46
+    }
+   },
+   "bots": {
+    "pre": "La referencia (3 casas con los dos lados) da 44,3% justo contra 42,2% de Betano: 2,1 puntos a favor. Es ventaja chica pero positiva, y el precio justo con ventaja positiva compensa el historial caro del mercado. Apuesta marginal, stake mínimo.",
+    "rac": "Cumple la línea 6 de 10 en L10, 11 de 15 en L15 y 15 de 23 en la temporada (65%). Hizo 9, 12, 14 en tres de los últimos cuatro y 8 contra ATL. La forma acompaña: sigue.",
+    "reg": "Promedio L10 de 7,5 contra línea 6,5: no hay racha extrema que corregir, está cerca de su media. L5 3 de 5 es normal. Sin señal de regresión clara en ningún sentido, no hay nada que explotar. Paso.",
+    "min": "Solo 20 minutos promedio en L5 y piso de 2 puntos: el rol de suplente depende de la rotación. No figura en el reporte de lesiones y no hay bajas nuevas de titulares que le suban el uso. Oportunidad estable pero modesta, sin ventaja de rol. Paso.",
+    "riv": "Contra ATL hizo 8, por sobre la línea. Contra rivales recientes superó 6,5 en 6 de 10, con picos contra SAC, ORL y DEN. Una sola muestra directa, pero el cruce no lo perjudica. Leve a favor.",
+    "var": "Muy disperso: 2, 3, 4 y 6 en cuatro de diez partidos, con piso 2 y techo 14. Promedio 7,5 apenas 1 punto sobre la línea, y varios resultados cayeron cerca de ella. Riesgo alto para una ventaja de 2 puntos. Paso.",
+    "cal": "23 partidos de temporada, 3 casas de referencia y las 3 con los dos lados, sin alarmas. Es línea de escalera, pero la base alcanza para evaluar. Datos suficientes para un simple chico, no para más.",
+    "dia": "Hay varias fallas: 20 minutos y piso de 2, 4 de 10 partidos bajo la línea, ventaja de apenas 2,1 puntos que se come con un error de la referencia, y Betano tiene ROI de -18,5% en 4.221 casos de este mercado. Un solo dato contra ATL no sostiene nada.",
+    "con": "Ventaja de 2,1 puntos es la parte baja del rango de Buena, no es Valor. El historial del mercado es caro (-18,5%) y el jugador es volátil con minutos moderados. Sin ventaja clara, ante la duda paso.",
+    "agr": "El valor esperado es positivo: 44,3% contra 42,2% implícito, con 3 casas de acuerdo. Cumple 65% en la temporada y 60% en L10. Aunque la ventaja es chica, aceptable como simple de stake bajo."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "texto": "Probabilidad estimada 43% a 48%. Con el extremo bajo (43%) la ventaja contra el 42,2% de Betano es de apenas 0,8 puntos; con la referencia (44,3%) son 2,1. A favor: 3 casas con los dos lados coinciden en un precio justo sobre la cuota, y cumple la línea en 6 de 10 y 15 de 23 sin alarmas. En contra: la volatilidad es alta (piso 2, solo 20 minutos) y Betano tiene ROI de -18,5% en este mercado con 4.221 casos, aunque aquí hay precio justo positivo. Es 'Buena' en prueba, solo simple, stake 0,25 a 0,5 u. Revisar: cuota al cierre, minutos y que no aparezca en el reporte de lesiones. No es recomendación de apuesta."
+   }
+  },
+  "Atlanta Hawks - Boston Celtics|Neemias Queta|pts|10.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 44
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 51
+    }
+   },
+   "bots": {
+    "pre": "Prob. justa 45,8 % contra 45,0 % implícita: 0,7 puntos de ventaja es ruido. Además Betano tiene ROI histórico de -18,5 % en 4.221 casos de este mercado (caro). No hay precio que justifique entrar. PASAR.",
+    "rac": "Cumple 4 de 5 y 7 de 10 en esta línea, con 11 o más en cuatro partidos seguidos recientes. La forma acompaña. Pero la temporada es 12 de 22 (55 %) y L15 solo 9 de 15, así que la racha no es tan sólida. Voto a favor con convicción moderada.",
+    "reg": "Promedio L10 de 12,4 está inflado por el 21 y el 17; la mediana ronda 11,5, cerca de la línea 10,5. L5 de 4/5 está sobre su 55 % de temporada, así que algo de corrección es esperable. Sin edge claro. PASAR.",
+    "min": "Promedio de 23,6 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol está estable. Piso de 6 puntos muestra riesgo de noches bajas, pero la oportunidad existe. Me inclino a favor.",
+    "riv": "Solo hay una muestra contra ATL: 11 puntos, apenas sobre la línea. Los 7 sobres vinieron contra rivales muy distintos. Con un cruce tan poco informativo no puedo confirmar ventaja por el rival. PASAR.",
+    "var": "Cinco de los diez últimos (10, 11, 12, 12, 12) están a menos de 1,5 puntos de la línea: un resultado de 10 o 11 pierde. Piso 6 y techo 21 indican dispersión alta. La línea está en la zona de moneda al aire. PASAR.",
+    "cal": "22 partidos es muestra mediana, solo 2 casas con los dos lados (mínimo justo) y línea de escalera. El historial de Betano la marca como mercado caro. Base débil para decidir. PASAR.",
+    "dia": "Ventaja de 0,7 puntos no cubre el margen de error. Betano rinde -18,5 % en este mercado (n=4221). Temporada 12/22 y L15 9/15 no confirman la racha. Cinco de los diez últimos quedaron a un punto o menos de la línea y el 21 infla el promedio. En contra.",
+    "con": "Ventaja de 0,7 puntos, solo 2 casas con los dos lados y mercado marcado como caro en el historial de Betano. No cumple mi exigencia de ventaja clara y sin alarmas. Ante la duda, PASAR.",
+    "agr": "Si la prob. real es cercana a 52 % (temporada, L10 y L5 apuntan arriba de 45), el EV rondaría +15 % con cuota 2,22. Aunque la referencia diga 45,8 %, acepto el riesgo con stake mínimo. A favor, sin entusiasmo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada 46 a 52 %. Contra la cuota 2,22 (45,0 % implícita) la ventaja con el extremo bajo es de apenas 1 punto, lejos de los 2 de Buena. A favor: 7 de 10 en L10 con 4 de 5 en L5, y rol estable con 23,6 minutos y sin reporte de lesiones. En contra: temporada 12/22 y L15 9/15, con promedio inflado por el 21; cinco de los diez últimos quedaron a 1,5 puntos o menos de la línea. Además Betano muestra ROI -18,5 % (n=4221) en este mercado, marcado caro, y solo 2 casas con los dos lados. Sin edge confirmado. Stake: 0 u, como máximo 0,1 u si el usuario insiste, solo simple. Revisar: cuota en otras casas y minutos esperados si el partido se desbalancea. Registro de prueba, no recomendación."
+   }
+  }
+ }
+}

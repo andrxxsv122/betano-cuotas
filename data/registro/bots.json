@@ -1,42 +1,144 @@
 {
- "generado": "2026-12-07 17:05 Chile",
- "nota": "Votos A FAVOR liquidados por bot (ronda 2 si existe). Muestra muy chica.",
+ "generado": "2026-12-08 17:00 Chile",
+ "nota": "Votos A FAVOR liquidados por bot (ronda 2 si existe; si no, ronda 1). Muestra muy chica.",
+ "casos": [
+  [
+   "20261206234300-9z6z8.json",
+   "Trey Lyles",
+   "pts",
+   9.5,
+   "menos",
+   "perdida"
+  ],
+  [
+   "20261206234339-xhx11.json",
+   "Trey Lyles",
+   "pts",
+   9.5,
+   "menos",
+   "perdida"
+  ],
+  [
+   "20261206235129-pv7lg.json",
+   "Domantas Sabonis",
+   "reb",
+   9.5,
+   "mas",
+   "ganada"
+  ],
+  [
+   "20261206235203-xa0kp.json",
+   "Domantas Sabonis",
+   "reb",
+   9.5,
+   "mas",
+   "ganada"
+  ],
+  [
+   "20261206235900-claude1.json",
+   "Domantas Sabonis",
+   "pts",
+   15.5,
+   "menos",
+   "ganada"
+  ],
+  [
+   "20261207000800-claude2.json",
+   "Jamal Murray",
+   "pts",
+   25.5,
+   "menos",
+   "ganada"
+  ],
+  [
+   "20261207000900-claude3.json",
+   "DeMar DeRozan",
+   "pts",
+   10.5,
+   "mas",
+   "ganada"
+  ],
+  [
+   "202612071700-tarea-1.json",
+   "Bam Adebayo",
+   "ast",
+   3.5,
+   "menos",
+   "ganada"
+  ],
+  [
+   "202612071700-tarea-2.json",
+   "Michael Porter Jr.",
+   "ast",
+   2.5,
+   "menos",
+   "ganada"
+  ],
+  [
+   "202612071700-tarea-3.json",
+   "Obi Toppin",
+   "triples",
+   1.5,
+   "menos",
+   "perdida"
+  ],
+  [
+   "202612071700-tarea-4.json",
+   "Danny Wolf",
+   "triples",
+   1.5,
+   "menos",
+   "perdida"
+  ]
+ ],
  "bots": [
   {
-   "bot": "Minutos y rol",
-   "id": "min",
+   "bot": "Agresivo",
+   "id": "agr",
    "origen": "todos",
-   "n": 4,
+   "n": 6,
    "pct": 50.0,
-   "prob_media": 73.2,
-   "unidades": -1.44,
+   "prob_media": 58.8,
+   "unidades": -0.09,
    "en_contra_n": 3,
    "en_contra_acierta": 0,
-   "pasar": 0
+   "pasar": 2
   },
   {
    "bot": "Regresión",
    "id": "reg",
    "origen": "todos",
-   "n": 4,
+   "n": 6,
    "pct": 50.0,
-   "prob_media": 72.5,
-   "unidades": -0.79,
-   "en_contra_n": 1,
-   "en_contra_acierta": 0,
+   "prob_media": 67.3,
+   "unidades": -0.81,
+   "en_contra_n": 3,
+   "en_contra_acierta": 1,
    "pasar": 2
   },
   {
-   "bot": "Agresivo",
-   "id": "agr",
+   "bot": "Rachas",
+   "id": "rac",
    "origen": "todos",
-   "n": 3,
-   "pct": 33.3,
-   "prob_media": 63.7,
-   "unidades": -1.22,
+   "n": 5,
+   "pct": 40.0,
+   "prob_media": 67.4,
+   "unidades": -1.57,
    "en_contra_n": 3,
    "en_contra_acierta": 0,
-   "pasar": 1
+   "pasar": 3
+  },
+  {
+   "bot": "Minutos y rol",
+   "id": "min",
+   "origen": "todos",
+   "n": 5,
+   "pct": 40.0,
+   "prob_media": 70.6,
+   "unidades": -2.44,
+   "en_contra_n": 3,
+   "en_contra_acierta": 0,
+   "pasar": 3
   },
   {
    "bot": "Precio",
@@ -48,19 +150,7 @@
    "unidades": -1.07,
    "en_contra_n": 2,
    "en_contra_acierta": 0,
-   "pasar": 2
-  },
-  {
-   "bot": "Rachas",
-   "id": "rac",
-   "origen": "todos",
-   "n": 3,
-   "pct": 33.3,
-   "prob_media": 73.0,
-   "unidades": -1.72,
-   "en_contra_n": 3,
-   "en_contra_acierta": 0,
-   "pasar": 1
+   "pasar": 6
   },
   {
    "bot": "Varianza",
@@ -70,9 +160,9 @@
    "pct": 33.3,
    "prob_media": 72.7,
    "unidades": -1.72,
-   "en_contra_n": 3,
-   "en_contra_acierta": 0,
-   "pasar": 1
+   "en_contra_n": 5,
+   "en_contra_acierta": 1,
+   "pasar": 3
   },
   {
    "bot": "Abogado del diablo",
@@ -82,9 +172,21 @@
    "pct": 0.0,
    "prob_media": 66.5,
    "unidades": -2.0,
-   "en_contra_n": 4,
-   "en_contra_acierta": 0,
+   "en_contra_n": 8,
+   "en_contra_acierta": 2,
    "pasar": 1
+  },
+  {
+   "bot": "Calidad de datos",
+   "id": "cal",
+   "origen": "todos",
+   "n": 1,
+   "pct": 100.0,
+   "prob_media": 48.0,
+   "unidades": 1.15,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 10
   },
   {
    "bot": "Rival",
@@ -96,7 +198,7 @@
    "unidades": -1.0,
    "en_contra_n": 2,
    "en_contra_acierta": 0,
-   "pasar": 4
+   "pasar": 8
   },
   {
    "bot": "Juez",
@@ -108,19 +210,7 @@
    "unidades": -1.0,
    "en_contra_n": 4,
    "en_contra_acierta": 0,
-   "pasar": 2
-  },
-  {
-   "bot": "Calidad de datos",
-   "id": "cal",
-   "origen": "todos",
-   "n": 0,
-   "pct": null,
-   "prob_media": null,
-   "unidades": 0.0,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 7
+   "pasar": 6
   },
   {
    "bot": "Conservador",
@@ -132,21 +222,7 @@
    "unidades": 0.0,
    "en_contra_n": 0,
    "en_contra_acierta": 0,
-   "pasar": 7
-  }
- ],
- "por_origen": [
-  {
-   "bot": "Agresivo",
-   "id": "agr",
-   "origen": "Claude",
-   "n": 1,
-   "pct": 100.0,
-   "prob_media": 57.0,
-   "unidades": 0.78,
-   "en_contra_n": 1,
-   "en_contra_acierta": 0,
-   "pasar": 1
+   "pasar": 11
   },
   {
    "bot": "Precio",
@@ -173,6 +249,18 @@
    "pasar": 1
   },
   {
+   "bot": "Agresivo",
+   "id": "agr",
+   "origen": "Claude",
+   "n": 1,
+   "pct": 100.0,
+   "prob_media": 57.0,
+   "unidades": 0.78,
+   "en_contra_n": 1,
+   "en_contra_acierta": 0,
+   "pasar": 1
+  },
+  {
    "bot": "Calidad de datos",
    "id": "cal",
    "origen": "Claude",
@@ -267,6 +355,138 @@
    "en_contra_n": 2,
    "en_contra_acierta": 0,
    "pasar": 1
+  },
+  {
+   "bot": "Agresivo",
+   "id": "agr",
+   "origen": "tarea diaria",
+   "n": 3,
+   "pct": 66.7,
+   "prob_media": 54.0,
+   "unidades": 1.13,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 1
+  },
+  {
+   "bot": "Rachas",
+   "id": "rac",
+   "origen": "tarea diaria",
+   "n": 2,
+   "pct": 50.0,
+   "prob_media": 59.0,
+   "unidades": 0.15,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 2
+  },
+  {
+   "bot": "Regresión",
+   "id": "reg",
+   "origen": "tarea diaria",
+   "n": 2,
+   "pct": 50.0,
+   "prob_media": 57.0,
+   "unidades": -0.02,
+   "en_contra_n": 2,
+   "en_contra_acierta": 1,
+   "pasar": 0
+  },
+  {
+   "bot": "Calidad de datos",
+   "id": "cal",
+   "origen": "tarea diaria",
+   "n": 1,
+   "pct": 100.0,
+   "prob_media": 48.0,
+   "unidades": 1.15,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 3
+  },
+  {
+   "bot": "Minutos y rol",
+   "id": "min",
+   "origen": "tarea diaria",
+   "n": 1,
+   "pct": 0.0,
+   "prob_media": 60.0,
+   "unidades": -1.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 3
+  },
+  {
+   "bot": "Conservador",
+   "id": "con",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 4
+  },
+  {
+   "bot": "Abogado del diablo",
+   "id": "dia",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 4,
+   "en_contra_acierta": 2,
+   "pasar": 0
+  },
+  {
+   "bot": "Precio",
+   "id": "pre",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 4
+  },
+  {
+   "bot": "Rival",
+   "id": "riv",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 4
+  },
+  {
+   "bot": "Varianza",
+   "id": "var",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 2,
+   "en_contra_acierta": 1,
+   "pasar": 2
+  },
+  {
+   "bot": "Juez",
+   "id": "juez",
+   "origen": "tarea diaria",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 4
   },
   {
    "bot": "Minutos y rol",
@@ -399,129 +619,6 @@
    "en_contra_n": 0,
    "en_contra_acierta": 0,
    "pasar": 4
-  }
- ],
- "debates": [
-  {
-   "id": "20261206234300-9z6z8",
-   "origen": "usuario",
-   "jugador": "Trey Lyles",
-   "stat": "pts",
-   "linea": 9.5,
-   "lado": "menos",
-   "cuota": 1.8,
-   "resultado": "perdida",
-   "valor_real": "17"
-  },
-  {
-   "id": "20261206234339-xhx11",
-   "origen": "usuario",
-   "jugador": "Trey Lyles",
-   "stat": "pts",
-   "linea": 9.5,
-   "lado": "menos",
-   "cuota": 1.8,
-   "resultado": "perdida",
-   "valor_real": "17"
-  },
-  {
-   "id": "20261206235129-pv7lg",
-   "origen": "usuario",
-   "jugador": "Domantas Sabonis",
-   "stat": "reb",
-   "linea": 9.5,
-   "lado": "mas",
-   "cuota": 1.28,
-   "resultado": "ganada",
-   "valor_real": "13"
-  },
-  {
-   "id": "20261206235203-xa0kp",
-   "origen": "usuario",
-   "jugador": "Domantas Sabonis",
-   "stat": "reb",
-   "linea": 9.5,
-   "lado": "mas",
-   "cuota": 1.28,
-   "resultado": "ganada",
-   "valor_real": "13"
-  },
-  {
-   "id": "20261206235900-claude1",
-   "origen": "Claude",
-   "jugador": "Domantas Sabonis",
-   "stat": "pts",
-   "linea": 15.5,
-   "lado": "menos",
-   "cuota": 1.78,
-   "resultado": "ganada",
-   "valor_real": "8"
-  },
-  {
-   "id": "20261207000800-claude2",
-   "origen": "Claude",
-   "jugador": "Jamal Murray",
-   "stat": "pts",
-   "linea": 25.5,
-   "lado": "menos",
-   "cuota": 1.93,
-   "resultado": "ganada",
-   "valor_real": "15"
-  },
-  {
-   "id": "20261207000900-claude3",
-   "origen": "Claude",
-   "jugador": "DeMar DeRozan",
-   "stat": "pts",
-   "linea": 10.5,
-   "lado": "mas",
-   "cuota": 2.72,
-   "resultado": "ganada",
-   "valor_real": "19"
-  },
-  {
-   "id": "202612071700-tarea-1",
-   "origen": "tarea diaria",
-   "jugador": "Bam Adebayo",
-   "stat": "ast",
-   "linea": 3.5,
-   "lado": "menos",
-   "cuota": 2.15,
-   "resultado": "",
-   "valor_real": null
-  },
-  {
-   "id": "202612071700-tarea-2",
-   "origen": "tarea diaria",
-   "jugador": "Michael Porter Jr.",
-   "stat": "ast",
-   "linea": 2.5,
-   "lado": "menos",
-   "cuota": 1.98,
-   "resultado": "",
-   "valor_real": null
-  },
-  {
-   "id": "202612071700-tarea-3",
-   "origen": "tarea diaria",
-   "jugador": "Obi Toppin",
-   "stat": "triples",
-   "linea": 1.5,
-   "lado": "menos",
-   "cuota": 1.67,
-   "resultado": "",
-   "valor_real": null
-  },
-  {
-   "id": "202612071700-tarea-4",
-   "origen": "tarea diaria",
-   "jugador": "Danny Wolf",
-   "stat": "triples",
-   "linea": 1.5,
-   "lado": "menos",
-   "cuota": 1.72,
-   "resultado": "",
-   "valor_real": null
   }
  ]
 }
