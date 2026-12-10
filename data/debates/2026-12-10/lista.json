@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Orlando Magic - Chicago Bulls|Tristan da Silva|ast|1.5|menos",
+  "jugador": "Tristan da Silva",
+  "stat": "ast",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.8,
+  "puntos": 2.8,
+  "partido": "Orlando Magic - Chicago Bulls"
+ },
+ {
+  "n": 2,
+  "clave": "Orlando Magic - Chicago Bulls|Desmond Bane|ast|3.5|menos",
+  "jugador": "Desmond Bane",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.72,
+  "puntos": 2.1,
+  "partido": "Orlando Magic - Chicago Bulls"
+ },
+ {
+  "n": 3,
+  "clave": "Miami Heat - Cleveland Cavaliers|Bam Adebayo|ast|3.5|menos",
+  "jugador": "Bam Adebayo",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 2.07,
+  "puntos": 1.9,
+  "partido": "Miami Heat - Cleveland Cavaliers"
+ },
+ {
+  "n": 4,
+  "clave": "Charlotte Hornets - New York Knicks|Mikal Bridges|ast|2.5|menos",
+  "jugador": "Mikal Bridges",
+  "stat": "ast",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 2.27,
+  "puntos": 1.8,
+  "partido": "Charlotte Hornets - New York Knicks"
+ }
+]

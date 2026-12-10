@@ -1,0 +1,249 @@
+{
+ "generado": "2026-12-10 16:55 (Chile)",
+ "props": {
+  "Orlando Magic - Chicago Bulls|Tristan da Silva|ast|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1.80 implica 55,6% y la referencia justa es 58,3% con 4 casas con los dos lados: 2,8 puntos de ventaja. Historial de Betano en este mercado: ROI -6,7% en 536 casos, sin marca de caro. Hay precio, pero es un margen fino.",
+    "rac": "Menos de 1,5 va 5/10 en L10 y 3/5 en L5, pero solo 9/19 en la temporada (47%). Eso es una moneda al aire, no una racha. Con un ultimo partido en 2 y uno en 3, la forma reciente no empuja claro a ningun lado. Paso.",
+    "reg": "Promedio L10 de 1,4 contra una linea de 1,5: esta justo en el borde. La temporada (9/19) y el L10 (5/10) estan cerca del 50%, asi que no hay extremo que corregir. Si algo, el 3/5 reciente sugiere leve inclinacion al menos. Favor suave.",
+    "min": "Promedia 30 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares en ORL. El rol parece estable, sin motivo para esperar mas asistencias por una baja ajena. La oportunidad no contradice el menos. Descanso de 4 dias sin problema.",
+    "riv": "No hay datos contra CHI, asi que no puedo juzgar el cruce. Contra los rivales recientes alterna 0, 1, 2 y 3 sin patron claro por rival. Sin base para el cruce de hoy, desconfio del promedio solo. Paso.",
+    "var": "Piso 0 y techo 3 en L10, con 5 partidos en 2 o mas y 5 en 0 o 1. Los valores 1 y 2 rodean la linea: cuatro partidos en 2 quedan a una asistencia de perder. Dispersion alta para una linea tan baja; el riesgo es real. Paso.",
+    "cal": "19 partidos de temporada, 6 casas de referencia con 4 con los dos lados, linea mas/menos normal y sin alarmas. Muestra de temporada algo corta, pero la base de precio es suficiente. No hay motivo para descartar; los datos alcanzan para una apuesta chica.",
+    "dia": "Por que perderia: en la temporada el menos solo cumple 9/19 (47%), por debajo del 55,6% que exige la cuota. Cuatro de los ultimos diez partidos terminaron en 2 asistencias y hubo un 3. Sin dato contra CHI, la ventaja de 2,8 puntos es muy delgada. Paso.",
+    "con": "Hay 2,8 puntos de ventaja y ninguna alarma, pero un margen asi no es claro. La temporada contradice el precio (47% vs 55,6%). Con ventaja chica y sin cruce contra CHI, ante la duda paso. No es un Valor.",
+    "agr": "EV positivo: 58,3% justo contra 55,6% de la cuota, sin alarmas y con 4 casas con los dos lados. Aunque la temporada pese en contra, el precio manda y el EV pequeno vale una apuesta chica. A favor con stake bajo."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "texto": "Cumple los criterios de Buena en prueba: 2,8 puntos de ventaja, 6 casas de referencia (4 con los dos lados) y sin alarmas. Probabilidad estimada 54%-59%; con el extremo bajo (54%) la ventaja contra la cuota (55,6%) es casi nula, asi que es un edge fino. A favor: precio justo 58,3% sobre el implicito, y L10 5/10 y L5 3/5 con promedio 1,4. En contra: temporada 9/19 (47%), dispersion alta (piso 0, techo 3, cuatro partidos en 2) y ROI de Betano en este mercado de -6,7% (n=536). Sin dato contra CHI. Stake 0,25 u, solo simple. Revisar alineacion y minutos antes del salto inicial. Registro de prueba, no recomendacion."
+   }
+  },
+  "Orlando Magic - Chicago Bulls|Desmond Bane|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 59
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 60,3 % justo contra 58,1 % de Betano: 2,1 puntos de ventaja con 4 casas con los dos lados. Es poca, pero positiva. En este mercado Betano rinde -6,7 % (n=536), sin marca de caro. Apuesto, con stake mínimo.",
+    "rac": "Menos de 3,5 se cumplió 6 de 10 y 3 de 5 en los últimos cinco. La forma es dispareja: tres 5 en los últimos 10. Hay una leve inclinación al Under, pero no una racha clara. Voto a favor con poca convicción.",
+    "reg": "Promedio L10 de 3,6, casi pegado a la línea de 3,5. En la temporada el Under va 13 de 20 (65 %), sobre el 60 % de los últimos 10. Los 5 recientes tienden a corregirse hacia su media de temporada. Leve a favor del Under.",
+    "min": "Juega 33,6 minutos de promedio en los últimos cinco, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol es estable y no veo cambio de oportunidad. Piso de 2 asistencias. A favor del Under, sin argumento fuerte.",
+    "riv": "No hay registro de asistencias contra CHI, así que el cruce no se puede evaluar. Los 5 vinieron contra WSH (x2), DET y BOS, y los 2-3 contra otros rivales, sin patrón claro. Sin datos del rival no tomo posición: PASAR.",
+    "var": "Dispersión moderada: valores de 2 a 5, con cuatro 5 en diez partidos. El promedio (3,6) queda sobre la línea y el 3 queda justo debajo, así que los 3 y los 5 definen la apuesta. Piso 2, techo 5. Riesgo medio-alto para un margen tan fino: PASAR.",
+    "cal": "20 partidos de temporada, 6 casas de referencia, 4 con los dos lados, línea más/menos y sin alarmas. La base es suficiente, no abundante. A favor, con ventaja pequeña.",
+    "dia": "Por qué pierde: el promedio L10 (3,6) está sobre la línea, hay cuatro partidos de 5 en diez y solo 2,1 puntos de ventaja que se borran con cualquier ajuste. Betano rinde -6,7 % en este mercado. Cuatro de las seis casas usan el mismo mercado. En contra.",
+    "con": "Sin alarmas y con 4 casas con los dos lados, pero 2,1 puntos de ventaja es el borde bajo de lo aceptable y el L5 es 3 de 5. No hay margen claro de seguridad. Ante la duda, PASAR.",
+    "agr": "El EV es positivo (60,3 % justo contra 58,1 % implícito) y no hay alarmas. La racha no acompaña del todo, pero el valor esperado alcanza. A favor, con stake chico."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "texto": "Probabilidad estimada 56-61 %. Con el extremo bajo (56 %) la ventaja contra el 58,1 % de Betano es cercana a cero o levemente negativa; solo con el punto central (60,3 %) llega a +2,1. Entra como Buena, de la categoría en prueba y en el borde inferior. A favor: 4 casas con los dos lados, sin alarmas ni lesiones, y 13 de 20 en la temporada. En contra: promedio L10 de 3,6 sobre la línea, cuatro 5 en diez partidos y ROI de Betano de -6,7 % en el mercado (n=536). Sin datos contra CHI. Stake 0,25 u, solo simple, fuera de combinadas. Revisar: la línea al cierre, la alineación de ORL y que Bane no tenga minutos menores. Registro de prueba, no recomendación de apuesta."
+   }
+  },
+  "Miami Heat - Cleveland Cavaliers|Bam Adebayo|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 53
+    }
+   },
+   "bots": {
+    "pre": "Prob justa 50,2 % contra 48,3 % implícita: 1,9 puntos, bajo los 2 de 'Buena'. El historial de Betano en este mercado (ROI -6,7 %, n=536) no ayuda. Es precio justo, no hay margen real. Paso.",
+    "rac": "Cumplió el menos 3,5 en 3 de los últimos 5 y 6 de 10 (60 %). Temporada 12 de 22 (55 %). La forma reciente acompaña levemente el lado menos. A favor, sin fervor.",
+    "reg": "El promedio L10 es 4,1 pero lo inflan el 12 y el 9. La mediana ronda 2,5. Se espera regresión hacia valores bajos; temporada 55 % y L10 60 % apuntan al menos. A favor.",
+    "min": "36 minutos de promedio, no figura en reporte y no hay bajas nuevas de titulares. El rol es estable, pero el piso de 0 y el techo de 12 muestran que sus asistencias dependen del juego, no de los minutos. Sin ventaja de rol: paso.",
+    "riv": "Contra CLE hizo 3 y 3, ambos bajo 3,5, y 3 vs CLE en el reciente. Frente a los rivales recientes, 6 de 10 quedaron bajo la línea. Muestra mínima, pero el cruce favorece el menos. A favor.",
+    "var": "Muy disperso: de 0 a 12 en diez partidos. Varios valores cerca de la línea (3, 3, 4, 5) y dos picos de 9 y 12. Un solo pico rompe la apuesta. Riesgo alto para una ventaja de 1,9 puntos: paso.",
+    "cal": "22 partidos, 7 casas y 6 con los dos lados, línea mas/menos estándar y sin alarmas. La base es suficiente. Muestra de temporada moderada, pero datos aptos para decidir. A favor, sin entusiasmo.",
+    "dia": "La ventaja es 1,9 puntos, bajo el mínimo de 2. El historial de Betano en este mercado da ROI -6,7 %. Los picos de 9 y 12 muestran que una noche de playmaking lo rompe. En contra por falta de margen.",
+    "con": "Ventaja menor a 2 puntos, jugador muy disperso, historial de Betano negativo. No hay ventaja clara. Ante la duda, pasar.",
+    "agr": "EV pequeño pero positivo si la justa es 50,2 % y la cuota 2,07 (~+4 % contra la justa). Con 6 de 10 y 2 de 2 contra CLE, acepto el riesgo. A favor, con stake mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada 49 a 55 %. Con el extremo bajo (49 %) contra 48,3 % implícita, la ventaja queda en torno a 0,7 puntos, y la referencia da 1,9, bajo los 2 de 'Buena'. A favor: 6 de 10 en L10 bajo la línea y 3 y 3 contra CLE (muestra mínima). En contra: dispersión alta (0 a 12, con 9 y 12 recientes) y ROI histórico de Betano -6,7 % (n=536) en este mercado. Sin alarmas, pero sin margen suficiente: precio justo, no recomendación. Stake 0 u (como mucho 0,25 u en prueba). Revisar si la cuota sube a 2,15 o más, y la alineación de MIA y CLE antes del partido. Es registro de prueba."
+   }
+  },
+  "Charlotte Hornets - New York Knicks|Mikal Bridges|ast|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 42
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 42
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 41
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 46
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 45,9% contra 44,1% implícito de Betano: 1,8 puntos, bajo los 2 que pide 'Buena'. Con el extremo bajo del rango la ventaja se diluye. El historial de Betano en este mercado (ROI -6,7%, n=536) tampoco ayuda. Precio justo, no hay margen para apostar.",
+    "rac": "Cumplió el menos de 2,5 solo 2 de los últimos 5, 5 de 10 y 7 de 15. La forma reciente es mixta y los dos partidos más recientes son 8 y 2 asistencias. No hay racha que respalde este lado, así que voto en contra.",
+    "reg": "Promedia 3,4 en los últimos 10, sobre la línea de 2,5, y en la temporada el menos acierta 12 de 23 (52%). El 8 y el 7 inflan el promedio, pero la mediana es 2,5. La regresión no aporta una dirección clara; me inclino levemente en contra.",
+    "min": "Juega 33,2 minutos de promedio en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol está estable, pero eso no inclina el menos ni el más. El piso de 1 asistencia muestra que su volumen es bajo. Sin ventaja de oportunidad, paso.",
+    "riv": "No hay partidos previos contra CHA en los últimos 10, así que no puedo medir el cruce. Contra los rivales recientes los valores van de 1 a 8 sin patrón por tipo de rival. Sin datos del rival de hoy no tengo base para opinar.",
+    "var": "Es disperso: valores entre 1 y 8, con dos picos (8 y 7) que mueven el promedio. La línea de 2,5 está cerca de la mediana y hay varios partidos en 2 y 3, justo al lado. Alto riesgo de caer en 3 con poca diferencia. Voto en contra por la dispersión.",
+    "cal": "Hay 23 partidos de temporada, 7 casas de referencia y 6 con los dos lados, línea mas/menos y sin alarmas. La base es aceptable, pero la ventaja es de solo 1,8 puntos y la muestra de 10 partidos es chica. Los datos permiten una lectura, no una apuesta clara. Paso.",
+    "dia": "Promedia 3,4 y tuvo 8, 7 y 5 en los últimos 10: cualquier partido con juego de creación lo deja en 3 o más. La ventaja de 1,8 puntos es mínima y puede ser ruido de las casas. El menos solo acertó 2 de 5 en L5 y el historial de Betano en el mercado es negativo (-6,7%).",
+    "con": "La ventaja de 1,8 puntos no es clara y queda bajo el umbral de 2 de 'Buena'. Con el extremo bajo del rango no hay valor. Aunque no hay alarmas, la forma reciente no acompaña (2 de 5). Ante la duda, PASAR.",
+    "agr": "El valor esperado con 45,9% y cuota 2,27 es cercano a +4%, positivo aunque pequeño, y hay 6 casas con los dos lados que sostienen la referencia. La racha no acompaña, pero tomo el riesgo con stake mínimo. Voto a favor con poca convicción."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada 42% a 46%. Ventaja contra la cuota 2,27 (implícito 44,1%): +1,8 puntos con la referencia, pero con el extremo bajo del rango (42%) es negativa. No llega a 2 puntos, así que no es 'Buena'. A favor: 6 casas con los dos lados y sin alarmas; el menos acertó 12 de 23 en la temporada. En contra: promedia 3,4 en L10 con picos de 8 y 7; solo 2 de 5 en L5; ROI de Betano en este mercado -6,7% (n=536). Stake: 0 u; como mucho precio justo, fuera de combinadas. Revisar: línea y cuota al cierre, y minutos del partido contra CHA. Registro de prueba, no recomendación de apuesta."
+   }
+  }
+ }
+}
