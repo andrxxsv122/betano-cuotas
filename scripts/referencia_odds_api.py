@@ -47,7 +47,7 @@ if not KEY:
 credito = {}
 
 
-def get(url):
+def get(url, salir=True):
     try:
         with urllib.request.urlopen(url, timeout=60) as r:
             credito["usados"] = r.headers.get("x-requests-used")
@@ -56,6 +56,8 @@ def get(url):
             return json.loads(r.read())
     except urllib.error.HTTPError as e:
         print(f"Error {e.code}: {e.read().decode('utf-8', 'replace')[:500]}", file=sys.stderr)
+        if not salir:
+            return None
         sys.exit(1)
 
 
@@ -82,7 +84,12 @@ for ev in proximos[:MAX]:
     donde = f"bookmakers={CASAS}" if CASAS != "-" else f"regions={REGIONES}"
     url = (f"{BASE}/events/{ev['id']}/odds?apiKey={KEY}&{donde}"
            f"&markets={MERCADOS}&oddsFormat=decimal")
-    salida["partidos"].append(get(url))
+    res = get(url, salir=(CASAS == "-"))
+    if res is None:  # si la API rechaza la lista de casas, se vuelve a la región "us" de antes
+        print("La lista de casas falló; se usa la región us.", file=sys.stderr)
+        CASAS = "-"
+        res = get(f"{BASE}/events/{ev['id']}/odds?apiKey={KEY}&regions={REGIONES}&markets={MERCADOS}&oddsFormat=decimal")
+    salida["partidos"].append(res)
 salida["credito"] = credito
 salida["partidos_disponibles"] = len(proximos)
 
