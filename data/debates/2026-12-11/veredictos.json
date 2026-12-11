@@ -1,0 +1,127 @@
+{
+ "generado": "2026-12-11 16:55 (Chile)",
+ "props": {
+  "Boston Celtics - San Antonio Spurs|Paul George|triples|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 50
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 49
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 53
+    }
+   },
+   "bots": {
+    "pre": "La referencia de 7 casas, todas con los dos lados, da 53,0% justo contra 51,8% de Betano: 1,2 puntos de ventaja. Es poco, pero positivo, y el historial de Betano en este mercado (ROI +3,9%, n=565) no lo muestra caro. Apuesta chica y marginal; no se la puede llamar valor.",
+    "rac": "Viene cumpliendo el menos de 2,5 en 4 de las últimas 5 y 7 de 10. Esa forma reciente sostiene el lado. Pero en 15 partidos baja a 8/15 y en la temporada a 10/20, así que la racha es corta y no confirmada por el largo plazo.",
+    "reg": "La temporada marca 10/20 (50%) y el último tramo está inflado: 4/5 y 7/10. Lo normal es que vuelva hacia el 50%. Con ese 50% la cuota de 1,93 (51,8%) queda levemente cara. Más bien en contra o neutral: sin ventaja real.",
+    "min": "Promedia 31,2 minutos en L5, descanso de 3 días, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol parece estable y sin aumento de uso que empuje los triples hacia arriba. Contexto neutro a levemente favorable al menos; el piso de 0 ayuda.",
+    "riv": "Contra SA solo hay un dato: 1 triple, una muestra demasiado chica para concluir. Entre los rivales recientes hay picos de 6 contra WSH y 5 contra ORL, y bajos contra DET (0) y DEN (1). No hay un patrón de cruce claro. Sin información del rival, PASAR.",
+    "var": "Promedio de 2,2 con línea en 2,5: está muy pegada a la media. El rango va de 0 a 6, con dos picos (6 y 5) que rompen el menos. Hubo 2 partidos exactamente en 2 y 1 en 3, o sea varios cerca de la línea. Alta dispersión y poco margen: no hay colchón. PASAR.",
+    "cal": "Base aceptable: 7 casas de referencia, las 7 con los dos lados, línea mas/menos estándar y sin alarmas. Pero son solo 20 partidos en la temporada y 10 en la muestra reciente. Los datos alcanzan para decidir, aunque la ventaja medida es mínima. Voto débil a favor.",
+    "dia": "El extremo bajo da -1,8 puntos: con la casa más pesimista la apuesta ya es negativa. La temporada es solo 10/20 y L15 8/15, o sea que la racha 4/5 es ruido. Dos partidos de 5 y 6 triples en los últimos 10 muestran que puede explotar. Un solo triple extra en un mal día lo rompe.",
+    "con": "Ventaja de 1,2 puntos con el promedio, pero -1,8 con el extremo bajo, que es lo que cuenta. No hay alarmas, pero tampoco ventaja clara. Muestra de temporada en 50%. Ante la duda, PASAR y cuidar la banca.",
+    "agr": "Con la probabilidad justa de referencia (53%) el valor esperado es levemente positivo: 1,93 x 0,53 = 1,02, o sea cerca de +2%. Sumado al historial de Betano (+3,9% ROI), acepto el riesgo con stake mínimo. No es un gran valor, pero el EV no es negativo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada: 49-55%. Con el extremo bajo la ventaja es -1,8 puntos (promedio de casas +1,2), así que no califica como Valor, Buena ni Limpia (que exigen 0 o más con el extremo bajo). Sin alarmas, el máximo es precio justo. A favor: 7 casas con los dos lados dan 53% justo vs 51,8% de Betano; forma reciente 4/5 y 7/10 en el menos, y Betano no figura caro en este mercado (ROI +3,9%, n=565). En contra: la temporada está en 10/20 y L15 en 8/15, por lo que la racha es ruido; la línea está pegada al promedio de 2,2 y hay picos de 5 y 6 triples. Contra SA solo 1 dato. Stake: 0 u; si se quiere jugar, no más de 0,1 u en simple y fuera de combinadas. Revisar: movimiento de la línea y cuota antes del partido, minutos y reporte oficial de lesiones del día."
+   }
+  },
+  "Boston Celtics - San Antonio Spurs|Payton Pritchard|triples|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 59
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 59
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 59
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 55
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 59
+    }
+   },
+   "bots": {
+    "pre": "La prob. justa de referencia es 59,2% contra 58,8% de la cuota 1,70: solo 0,4 puntos de ventaja y -1,5 con el extremo bajo. Con las 7 casas en acuerdo, el precio es justo y no paga extra. Sin ventaja no apuesto. PASAR.",
+    "rac": "La forma es mixta: 3 de 5 en L5, 6 de 10 en L10, 8 de 15 en L15 y 14 de 24 en la temporada. No hay racha clara del menos. Los últimos 3 partidos subieron a 3, 0 y 3 triples, nada que empuje fuerte hacia un lado. PASAR.",
+    "reg": "Promedio L10 de 2,2, bajo la línea de 2,5, y temporada en 14/24 (58%), muy alineada con la cuota. L5 de 3/5 no es extremo. Todo apunta a que vuelve al promedio, algo favorable al menos, pero la cuota ya lo refleja. A FAVOR leve, sin entusiasmo.",
+    "min": "Sin lesiones en el reporte ni bajas nuevas de titulares en BOS, 29,2 minutos en L5 y 3 días de descanso. La oportunidad es estable y no hay cambio de rol que mueva el volumen de triples. Contexto neutro, ligeramente favorable al menos. A FAVOR débil.",
+    "riv": "Contra SA hoy hay un solo dato: 3 triples (sobre la línea). Contra los 10 rivales recientes salieron 4 vs DAL y 4 vs WSH, y 0, 1 y 1 contra otros. Muestra del cruce demasiado chica para sostener el menos; sin ventaja de cruce clara. PASAR.",
+    "var": "Piso de 0 y techo de 4 en 10 partidos, con promedio 2,2 y línea 2,5: muy cerca del límite. Hay 4 partidos de 2 o 3 más a 1 de la línea; basta un triple extra para perder. Alta dispersión y sin colchón. PASAR.",
+    "cal": "Base decente: 24 partidos, 7 casas con los dos lados, línea más/menos y sin alarmas. Pero la ventaja con el extremo bajo es -1,5, así que no entra en ningún nivel de las reglas. Datos suficientes, resultado sin ventaja. PASAR.",
+    "dia": "La ventaja es 0,4 puntos y -1,5 con la casa más pesimista: el precio es justo, no hay edge. Solo 3 de los últimos 5 y 3 triples vs SA. Un jugador de 4 triples en 2 de los últimos 10 puede explotar. Perder es perfectamente plausible. EN CONTRA.",
+    "con": "Sin alarmas y 7 casas con los dos lados, pero el extremo bajo da -1,5 puntos: no hay ventaja clara. Ni 'limpia' ni 'buena' ni 'valor' aplican. Ante la duda, cuido la banca. PASAR.",
+    "agr": "Busco EV positivo, y aquí es ~0 con la referencia (+0,4) y negativo con el extremo bajo (-1,5). El historial de Betano en este mercado (ROI 3,9%, n=565) ayuda algo, pero no basta. No hay valor para justificar el riesgo. PASAR."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada del menos de 2,5: 56 a 60%. Contra la cuota 1,70 (58,8% implícita) la ventaja es +0,4 con la referencia y -1,5 con el extremo bajo, así que no alcanza ni 'limpia' (0 a 2). A favor: promedio L10 de 2,2 bajo la línea, y rol estable (29,2 min, sin lesiones ni bajas, sin alarmas). En contra: solo 6/10 en L10 y 8/15 en L15, con 3, 0 y 3 en los últimos tres partidos; y 3 triples en el único cruce vs SA, más alta dispersión (techo de 4). Stake: 0 u. Es un precio justo, no una apuesta. Revisar antes del partido: movimiento de la línea y de la cuota, confirmación de minutos y alineación de BOS, y si el extremo bajo mejora a positivo."
+   }
+  }
+ }
+}

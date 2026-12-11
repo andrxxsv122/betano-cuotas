@@ -1,0 +1,24 @@
+[
+ {
+  "n": 1,
+  "clave": "Boston Celtics - San Antonio Spurs|Paul George|triples|2.5|menos",
+  "jugador": "Paul George",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.93,
+  "puntos": 1.2,
+  "partido": "Boston Celtics - San Antonio Spurs"
+ },
+ {
+  "n": 2,
+  "clave": "Boston Celtics - San Antonio Spurs|Payton Pritchard|triples|2.5|menos",
+  "jugador": "Payton Pritchard",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.7,
+  "puntos": 0.4,
+  "partido": "Boston Celtics - San Antonio Spurs"
+ }
+]
