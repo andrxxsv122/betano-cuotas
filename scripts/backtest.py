@@ -49,25 +49,29 @@ with open(os.path.join(ROOT, "data", "estadisticas", "jugadores_partidos.csv"), 
         por_jug[norm(r["jugador"])].append(r)
 for k in por_jug:
     por_jug[k].sort(key=lambda x: x["fecha"])
-tot_min, tot = 0.0, defaultdict(float)
-for xs in por_jug.values():
-    for x in xs:
-        if x["no_jugo"] == "0" and x["min"]:
-            tot_min += float(x["min"])
-            for k in ("rob", "tap", "triples"):
-                tot[k] += float(x[k] or 0)
-TASA = {k: tot[k] / tot_min for k in tot}
+_todas = [x for xs in por_jug.values() for x in xs if x["no_jugo"] == "0" and x["min"]]
+_tasa_cache = {}
+
+
+def tasa_liga(fecha):
+    """Tasa de liga por minuto usando SOLO partidos anteriores a la fecha (antes del 11/12/2026 usaba todos:
+    pequeña fuga de datos futuros)."""
+    if fecha not in _tasa_cache:
+        xs = [x for x in _todas if x["fecha"] < fecha]
+        m = sum(float(x["min"]) for x in xs)
+        _tasa_cache[fecha] = {k: (sum(float(x[k] or 0) for x in xs) / m if m else 0.0) for k in ("rob", "tap", "triples")}
+    return _tasa_cache[fecha]
 
 
 def previos(jug, fecha):
     return [x for x in por_jug.get(norm(jug), []) if x["fecha"] < fecha and x["no_jugo"] == "0" and x["min"]]
 
 
-def modelo(xs, stat, linea, lado):
+def modelo(xs, stat, linea, lado, fecha):
     if stat not in ("rob", "tap", "triples") or len(xs) < 5:
         return None
     mins = [float(x["min"]) for x in xs]
-    tasa = (sum(float(x[stat] or 0) for x in xs) + TASA[stat] * 300) / (sum(mins) + 300)
+    tasa = (sum(float(x[stat] or 0) for x in xs) + tasa_liga(fecha)[stat] * 300) / (sum(mins) + 300)
     lam = tasa * (0.5 * sum(mins[-5:]) / len(mins[-5:]) + 0.5 * sum(mins) / len(mins))
     cdf = sum(math.exp(-lam) * lam ** i / math.factorial(i) for i in range(int(math.floor(linea)) + 1))
     return 1 - cdf if lado == "mas" else cdf
@@ -128,7 +132,7 @@ for (nombre, inicio), lst in copias.items():
         vals = [y for y in vals if y is not None]
         ok = lambda y: (y > v["linea"]) if v["lado"] == "mas" else (y < v["linea"])  # noqa: E731
         l10 = vals[-10:]
-        pm = modelo(xs, v["stat"], v["linea"], v["lado"])
+        pm = modelo(xs, v["stat"], v["linea"], v["lado"], fecha)
         gano = ok(real)
         filas.append({**v, "partido": nombre, "fecha": fecha, "real": real, "gano": gano,
                       "ganancia": v["cuota"] - 1 if gano else -1.0, "impl": 1 / v["cuota"],

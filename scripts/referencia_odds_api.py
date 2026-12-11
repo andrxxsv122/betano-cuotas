@@ -8,6 +8,11 @@ Variables:
   MERCADOS      por defecto player_points,player_rebounds,player_assists
   ALTERNAS      "1" agrega las líneas alternativas (duplica el gasto por partido)
   REGIONES      por defecto us (FanDuel, DraftKings...). Cada región y cada mercado gasta crédito.
+  CASAS         (desde el 11/12/2026) lista de casas; reemplaza a REGIONES. Hasta 10 casas cuestan lo mismo
+                que una región. Por defecto, las 7 de EE. UU. que traen props + Caesars + Pinnacle y LowVig
+                (casas "sharp", que pesan más en el precio justo si publican la prop). CASAS=- usa REGIONES.
+  CIERRE        "1": corrida de cierre (cerca del inicio). Baja solo los partidos que tienen props
+                "Valor"/"Buena"/"Limpia" registradas hoy y sin las líneas alternativas (gasta poco crédito).
   MAX_PARTIDOS  máximo de partidos a bajar (por defecto 8). Cada partido gasta (mercados x regiones) créditos.
   SOLO_BETANO   "1" (por defecto): baja solo los partidos que están en data/ultimo_nba.json de Betano.
 """
@@ -27,6 +32,11 @@ if (os.environ.get("ALTERNAS") or "0") == "1":
     # líneas alternativas (X+) de FanDuel/DraftKings: más créditos, mejor precio justo en cuotas bajas
     MERCADOS += ",player_points_alternate,player_rebounds_alternate,player_assists_alternate"
 REGIONES = os.environ.get("REGIONES") or "us"
+CASAS = os.environ.get("CASAS") or ("fanduel,draftkings,betmgm,betrivers,bovada,betonlineag,mybookieag,"
+                                    "williamhill_us,pinnacle,lowvig")
+CIERRE = (os.environ.get("CIERRE") or "0") == "1"
+if CIERRE:
+    MERCADOS = ",".join(m for m in MERCADOS.split(",") if not m.endswith("_alternate"))
 MAX = int(os.environ.get("MAX_PARTIDOS") or 8)
 SOLO_BETANO = (os.environ.get("SOLO_BETANO") or "1") == "1"
 
@@ -58,10 +68,19 @@ if SOLO_BETANO:
                           for t in (ev.get("homeTeam"), ev.get("awayTeam")) if t}
     proximos = [e for e in proximos if e["home_team"].lower() in equipos_betano
                 or e["away_team"].lower() in equipos_betano]
+if CIERRE:
+    import csv
+    hoy_et = datetime.now(timezone(timedelta(hours=-5))).date().isoformat()
+    with open(os.path.join(ROOT, "data", "registro", "props.csv"), encoding="utf-8") as f:
+        con_pick = {r["partido"].lower() for r in csv.DictReader(f)
+                    if r["fecha_et"] == hoy_et and r["clase"] in ("valor", "buena", "limpia") and not r["resultado"]}
+    proximos = [e for e in proximos if any(e["home_team"].lower() in pt and e["away_team"].lower() in pt for pt in con_pick)]
+    print(f"Cierre: {len(proximos)} partidos con props Valor/Buena/Limpia")
 salida = {"descargado": datetime.now(CHILE).isoformat(), "mercados": MERCADOS,
-          "regiones": REGIONES, "partidos": []}
+          "regiones": REGIONES, "casas_pedidas": CASAS, "cierre": CIERRE, "partidos": []}
 for ev in proximos[:MAX]:
-    url = (f"{BASE}/events/{ev['id']}/odds?apiKey={KEY}&regions={REGIONES}"
+    donde = f"bookmakers={CASAS}" if CASAS != "-" else f"regions={REGIONES}"
+    url = (f"{BASE}/events/{ev['id']}/odds?apiKey={KEY}&{donde}"
            f"&markets={MERCADOS}&oddsFormat=decimal")
     salida["partidos"].append(get(url))
 salida["credito"] = credito
@@ -70,7 +89,7 @@ salida["partidos_disponibles"] = len(proximos)
 hoy = datetime.now(CHILE)
 carpeta = os.path.join(ROOT, "data", "referencia", hoy.strftime("%Y-%m-%d"))
 os.makedirs(carpeta, exist_ok=True)
-with open(os.path.join(carpeta, hoy.strftime("%H%M") + "_nba_props.json"), "w", encoding="utf-8") as f:
+with open(os.path.join(carpeta, hoy.strftime("%H%M") + ("_nba_props_cierre.json" if CIERRE else "_nba_props.json")), "w", encoding="utf-8") as f:
     json.dump(salida, f, ensure_ascii=False, indent=1)
 with open(os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json"), "w", encoding="utf-8") as f:
     json.dump(salida, f, ensure_ascii=False, indent=1)

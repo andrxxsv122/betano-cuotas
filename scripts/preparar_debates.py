@@ -33,7 +33,7 @@ BOTS = [
 ]
 REGLAS = ('Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo (hasta 1 u). '
           '"Buena" (en prueba): 2 a 6 puntos con 3+ casas de referencia (al menos 2 con los dos lados) y sin alarmas, '
-          'solo simple, hasta 0,5 u. "Limpia" (en prueba): 0 a 2 puntos con 3+ casas (al menos 2 con los dos lados) y sin alarmas, solo simple, hasta 0,25 u. Con cualquier alarma, máximo "precio justo" y fuera de combinadas. '
+          'solo simple, hasta 0,5 u. "Limpia" (en prueba): 0 a 2 puntos con 3+ casas (al menos 2 con los dos lados) y sin alarmas, solo simple, hasta 0,25 u. La ventaja con el extremo bajo (casa más pesimista) viene en los datos como puntos_ventaja_extremo_bajo: úsala, no la recalcules. Con cualquier alarma, máximo "precio justo" y fuera de combinadas. '
           'Muestra los datos en contra; no presentes posibilidades como certezas; stake con 1/4 de Kelly y tope de 1 u.')
 
 
@@ -69,7 +69,7 @@ def datos(p, st, area):
     dias = (datetime.now(CHILE).date() - datetime.fromisoformat(st["ultimo_partido"]).date()).days
     if area == "precio":
         return {**base, "prob_justa_referencia": round(100 * p["prob_justa"], 1), "casas_referencia": p["casas_ref"],
-                "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos"),
+                "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos"), "puntos_ventaja_extremo_bajo": p.get("puntos_bajo"),
                 "historial_betano_en_este_mercado": p.get("historial_betano")}
     if area == "rachas":
         return {**base, "aciertos_de_este_lado": ac, "ultimos10_del_mas_reciente": st["ult10"]}
@@ -91,7 +91,7 @@ def datos(p, st, area):
                 "casas_referencia": len(p["casas_ref"]), "casas_con_los_dos_lados": p.get("casas_dos", 0),
                 "tipo_linea": p["tipo"], "alarmas": alarmas(p, st), "dias_desde_ultimo_partido": dias}
     return {**base, "prob_justa_referencia": round(100 * p["prob_justa"], 1), "casas_referencia": p["casas_ref"],
-            "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos"),
+            "casas_con_los_dos_lados": p.get("casas_dos", 0), "puntos_ventaja": p.get("puntos"), "puntos_ventaja_extremo_bajo": p.get("puntos_bajo"),
             "aciertos_de_este_lado": ac, "ultimos10_del_mas_reciente": st["ult10"], "rivales10": st["rivales10"],
             "rival_hoy": st.get("rival_hoy"), "valores_contra_rival_hoy": st.get("vs_rival"), "piso10": st["piso10"],
             "promedio10": st["prom10"], "minutos_L5": st["min5"], "dias_desde_ultimo_partido": dias,

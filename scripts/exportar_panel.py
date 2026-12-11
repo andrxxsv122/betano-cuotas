@@ -26,7 +26,7 @@ for p in src["props"]:
     props.append({
         "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
         "stat": p["stat"], "linea": p["linea"], "lado": p["lado"], "tipo": p["tipo"], "cuota": p["cuota"],
-        "pj": p["prob_justa"], "puntos": p.get("puntos"), "ev": p["ventaja"], "casas": p["casas_ref"],
+        "pj": p["prob_justa"], "puntos": p.get("puntos"), "pb": p.get("puntos_bajo"), "ev": p["ventaja"], "casas": p["casas_ref"],
         "c2": p.get("casas_dos", 0), "pm": p.get("prob_modelo"), "ptm": p.get("puntos_modelo"), "hb": p.get("historial_betano"), "lm": p.get("linea_mercado"), "les": p.get("lesion"), "bajas": p.get("bajas_nuevas") or [],
         "bj": p.get("betano_justa"), "mb": p.get("margen_betano"),
         "L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "T": frac(st["temporada"]),

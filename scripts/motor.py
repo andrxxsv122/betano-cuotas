@@ -10,7 +10,10 @@ Salida:
 Para cada prop (jugador, estadística, línea, lado):
   - aciertos en los últimos 5, 10 y 15 partidos jugados y en la temporada
   - piso (mínimo de los últimos 10) y minutos promedio de los últimos 5
-  - probabilidad justa: promedio de las casas de referencia sin margen en la MISMA línea
+  - probabilidad justa: promedio (ponderado: las casas sharp pesan más) de las casas de referencia sin
+    margen en la MISMA línea. Margen quitado con el método de potencia (scripts/precio.py, desde el 11/12/2026;
+    antes, proporcional, que inflaba las escaleras de cuota alta)
+  - extremo bajo: la probabilidad de la casa más pesimista para ese lado
   - ventaja = probabilidad justa x cuota Betano - 1
 """
 import csv
@@ -220,58 +223,20 @@ def bajas_nuevas(equipo, jugador):
 
 
 # ---------- Referencia (precio justo) ----------
+import precio as PRECIO  # noqa: E402  (método de potencia y extremo bajo, desde el 11/12/2026)
 ref = defaultdict(list)  # (jugador, stat, linea) -> [(casa, p_mas_justa)]
 ref_info = {}
 lineas_mercado = defaultdict(list)  # (jug, stat) -> líneas principales (dos lados) de cada casa
-MARGEN_UN_LADO = 0.08  # margen mínimo supuesto cuando la casa solo publica el "más" (escaleras alternativas)
 if os.path.exists(REF):
     rj = json.load(open(REF, encoding="utf-8"))
-    ref_info = {"descargado": rj.get("descargado"), "credito": rj.get("credito")}
-    for p in rj.get("partidos", []):
-        for b in p.get("bookmakers", []):
-            pares = defaultdict(dict)  # (jug, stat, linea) -> {"over": cuota, "under": cuota}
-            for m in b.get("markets", []):
-                stat = MERCADOS_REF.get(m["key"])
-                if not stat:
-                    continue
-                for o in m["outcomes"]:
-                    if o.get("point") is None:
-                        continue
-                    # si la línea ya vino con los dos lados en el mercado principal, no se mezcla con la alternativa
-                    pares[(norm(o.get("description")), stat, float(o["point"]))].setdefault(o["name"].lower(), o["price"])
-            # línea principal de la casa (mercado no alternativo con los dos lados)
-            for m in b.get("markets", []):
-                stat = MERCADOS_REF.get(m["key"])
-                if not stat or m["key"].endswith("_alternate"):
-                    continue
-                lados_m = defaultdict(set)
-                for o in m["outcomes"]:
-                    if o.get("point") is not None:
-                        lados_m[(norm(o.get("description")), float(o["point"]))].add(o["name"].lower())
-                for (jug, pt), ls in lados_m.items():
-                    if len(ls) == 2:
-                        lineas_mercado[(jug, stat)].append(pt)
-            # margen de la casa en sus líneas con los dos lados, por jugador y estadística
-            margen = {}
-            for (jug, stat, pt), lados in pares.items():
-                if "over" in lados and "under" in lados:
-                    margen[(jug, stat)] = max(margen.get((jug, stat), 0), 1 / lados["over"] + 1 / lados["under"] - 1)
-            for (jug, stat, pt), lados in pares.items():
-                if "over" in lados and "under" in lados:
-                    io, iu = 1 / lados["over"], 1 / lados["under"]
-                    ref[(jug, stat, pt)].append((b["key"], io / (io + iu)))
-                elif "over" in lados:  # solo el "más": se descuenta un margen estimado
-                    mg = max(margen.get((jug, stat), 0), MARGEN_UN_LADO)
-                    ref[(jug, stat, pt)].append((b["key"] + "*", min(0.97, (1 / lados["over"]) / (1 + mg))))
+    ref_info = {"descargado": rj.get("descargado"), "credito": rj.get("credito"), "metodo": PRECIO.METODO,
+                "casas": sorted({b["key"] for p in rj.get("partidos", []) for b in p.get("bookmakers", [])})}
+    ref, lineas_mercado = PRECIO.construir_ref(rj)
 
 
 def precio_justo(jugador, stat, linea, lado):
-    xs = ref.get((norm(jugador), stat, float(linea)))
-    if not xs:
-        return None, []
-    p_mas = sum(p for _, p in xs) / len(xs)
-    return (p_mas if lado == "mas" else 1 - p_mas), [c for c, _ in xs]
-
+    pj, baja, casas = PRECIO.precio_justo(ref, jugador, stat, linea, lado)
+    return pj, baja, casas
 
 # ---------- Props de Betano ----------
 bj = json.load(open(BETANO, encoding="utf-8"))
@@ -315,7 +280,7 @@ for (jn, stat, linea, lado), p in props.items():
 
 filas = []
 for p in props.values():
-    pj, casas = precio_justo(p["jugador"], p["stat"], p["linea"], p["lado"])
+    pj, baja, casas = precio_justo(p["jugador"], p["stat"], p["linea"], p["lado"])
     st = resumen_stats(p["jugador"], p["stat"], p["linea"], p["lado"], p["partido"])
     p["prob_justa"] = round(pj, 3) if pj is not None else None
     p["casas_ref"] = casas
@@ -323,6 +288,9 @@ for p in props.values():
     p["ventaja"] = round(pj * p["cuota"] - 1, 3) if pj is not None else None
     # puntos de probabilidad sobre lo que paga Betano (regla del proyecto: "valor" con 6-8 puntos)
     p["puntos"] = round((pj - 1 / p["cuota"]) * 100, 1) if pj is not None else None
+    # extremo bajo: la casa más pesimista para este lado (regla del proyecto para "Valor")
+    p["prob_baja"] = round(baja, 3) if baja is not None else None
+    p["puntos_bajo"] = round((baja - 1 / p["cuota"]) * 100, 1) if baja is not None else None
     p["stats"] = st
     p["lesion"] = lesiones.get(norm(p["jugador"]))
     p["historial_betano"] = historial(p["stat"], p["lado"], p["linea"], p["cuota"], p["tipo"])

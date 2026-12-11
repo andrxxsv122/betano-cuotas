@@ -27,7 +27,12 @@ CHILE = timezone(timedelta(hours=-3))
 ET = timezone(timedelta(hours=-5))
 COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "stat", "linea", "lado", "tipo",
         "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "prob_modelo", "puntos_modelo", "L10", "temporada", "min5", "alarmas", "clase",
-        "linea_mercado_dif", "resultado", "valor_real", "ganancia"]
+        "linea_mercado_dif", "resultado", "valor_real", "ganancia",
+        # desde el 11/12/2026 (auditoría): extremo bajo, versión del método y de las reglas, y cuota de cierre (CLV)
+        "prob_baja", "puntos_bajo", "metodo", "reglas", "cuota_cierre", "prob_cierre", "clv"]
+# Reglas congeladas (ver REGLAS_PROP_LAB.md). Solo se evalúan "fuera de muestra" las filas con esta versión.
+REGLAS = "v2-2026-12-11"
+INICIO_V2 = "2026-12-11"
 
 
 def norm(nombre):
@@ -88,7 +93,8 @@ def alarmas(p, st):
 def clase(p, al):
     if p.get("puntos") is None:
         return "sin referencia"
-    if p["puntos"] >= 6 and len(p["casas_ref"]) >= 3 and not al:
+    # "Valor": regla del proyecto, 6+ puntos usando el EXTREMO BAJO (casa más pesimista), desde el 11/12/2026
+    if p["puntos"] >= 6 and (p.get("puntos_bajo") or -99) >= 6 and len(p["casas_ref"]) >= 3 and not al:
         return "valor"
     if p["puntos"] >= 2 and len(p["casas_ref"]) >= 3 and not al:
         return "buena"  # categoría en prueba desde el 06/12/2026
@@ -128,6 +134,10 @@ def registrar():
             "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
             "linea_mercado_dif": ((abs(p["linea_mercado"]["dif"]) if p["linea_mercado"]["a_favor"] else -abs(p["linea_mercado"]["dif"])) if p.get("linea_mercado") else ""),
             "resultado": "", "valor_real": "", "ganancia": "",
+            "prob_baja": p.get("prob_baja") if p.get("prob_baja") is not None else "",
+            "puntos_bajo": p.get("puntos_bajo") if p.get("puntos_bajo") is not None else "",
+            "metodo": (m.get("referencia") or {}).get("metodo") or "proporcional", "reglas": REGLAS,
+            "cuota_cierre": "", "prob_cierre": "", "clv": "",
         })
         vistos.add(k)
         nuevas += 1
@@ -148,19 +158,23 @@ def valor(f, stat):
 def liquidar():
     filas = leer()
     box = defaultdict(list)  # (jugador, equipo) -> filas ESPN
+    por_nombre = defaultdict(list)  # (jugador, fecha) -> filas ESPN (para traspasos: el equipo registrado puede ser el viejo)
     fechas_con_datos = set()
     with open(STATS, encoding="utf-8") as f:
         for r in csv.DictReader(f):
             box[(norm(r["jugador"]), r["equipo"])].append(r)
+            por_nombre[(norm(r["jugador"]), r["fecha"])].append(r)
             fechas_con_datos.add((r["fecha"], r["equipo"]))
     hechas = 0
     for r in filas:
         if r["resultado"]:
             continue
         fe = r["fecha_et"]
-        if (fe, r["equipo"]) not in fechas_con_datos:
-            continue  # el partido de su equipo aún no está en la base
         partido = [x for x in box.get((norm(r["jugador"]), r["equipo"]), []) if x["fecha"] == fe]
+        if not partido and len(por_nombre.get((norm(r["jugador"]), fe), [])) == 1:
+            partido = por_nombre[(norm(r["jugador"]), fe)]  # cambió de equipo (traspaso)
+        elif (fe, r["equipo"]) not in fechas_con_datos:
+            continue  # el partido de su equipo aún no está en la base
         if not partido or partido[0]["no_jugo"] == "1":
             r["resultado"], r["ganancia"] = "anulada", "0"
         else:
@@ -176,6 +190,47 @@ def liquidar():
     escribir(filas)
     resumen(filas)
     print(f"Liquidadas {hechas}")
+
+
+def clv_resumen(filas):
+    """CLV = (prob. justa de cierre - prob. implícita de la cuota registrada) en puntos. Positivo = le ganamos al cierre."""
+    out = {}
+    con = [r for r in filas if r.get("clv") not in (None, "")]
+    for nombre, xs in [("todas", con), ("valor", [r for r in con if r["clase"] == "valor"]),
+                       ("buena", [r for r in con if r["clase"] == "buena"]), ("limpia", [r for r in con if r["clase"] == "limpia"])]:
+        if xs:
+            v = [float(r["clv"]) for r in xs]
+            out[nombre] = {"n": len(xs), "clv_medio": round(sum(v) / len(v), 2),
+                           "pct_positivo": round(100 * sum(1 for x in v if x > 0) / len(v), 1)}
+        else:
+            out[nombre] = {"n": 0}
+    return out
+
+
+def cierre():
+    """Con una corrida del motor cerca del inicio, guarda la cuota de Betano y el precio justo de cierre
+    de las props de hoy que aún no empiezan (la última corrida antes del inicio es la que queda)."""
+    filas = leer()
+    m = json.load(open(MOTOR, encoding="utf-8"))
+    ahora = datetime.now(timezone.utc)
+    idx = {(norm(p["jugador"]), p["stat"], float(p["linea"]), p["lado"]): p for p in m["props"]}
+    hechas = 0
+    for r in filas:
+        if r["resultado"] or not r.get("inicio"):
+            continue
+        if datetime.fromisoformat(r["inicio"].replace("Z", "+00:00")) <= ahora:
+            continue
+        p = idx.get((norm(r["jugador"]), r["stat"], float(r["linea"]), r["lado"]))
+        if not p:
+            continue
+        r["cuota_cierre"] = p["cuota"]
+        if p.get("prob_justa") is not None:
+            r["prob_cierre"] = p["prob_justa"]
+            r["clv"] = round((p["prob_justa"] - 1 / float(r["cuota"])) * 100, 1)
+        hechas += 1
+    escribir(filas)
+    resumen(filas)
+    print(f"Cierre: {hechas} props actualizadas")
 
 
 def resumen(filas):
@@ -236,6 +291,21 @@ def resumen(filas):
         "uno_por_jugador_2pts": grupo(una_por_jugador(liq, 2)),
         "sin_alarmas_ventaja_positiva": grupo([r for r in con_ref if float(r["puntos"]) > 0 and not r["alarmas"]]),
         "racha_L10_70_mas": grupo([r for r in liq if r["L10"] and frac(r["L10"]) is not None and frac(r["L10"]) >= 0.7]),
+        # --- Fuera de muestra: solo filas con las reglas congeladas v2 (desde el 11/12/2026) ---
+        "v2_fuera_de_muestra": {
+            "desde": INICIO_V2,
+            "todas": grupo([r for r in liq if r.get("reglas") == REGLAS]),
+            "valor": grupo([r for r in liq if r.get("reglas") == REGLAS and r["clase"] == "valor"]),
+            "buena": grupo([r for r in liq if r.get("reglas") == REGLAS and r["clase"] == "buena"]),
+            "limpia": grupo([r for r in liq if r.get("reglas") == REGLAS and r["clase"] == "limpia"]),
+            "uno_por_jugador_ventaja": grupo(una_por_jugador([r for r in liq if r.get("reglas") == REGLAS], 0.0001)),
+            # props correlacionadas: una sola "Buena"/"Limpia" por partido (la de más puntos), para no contar dos veces el mismo guion
+            "buena_limpia_una_por_partido": grupo(list({(r["fecha_et"], r["partido"]): r for r in sorted(
+                [r for r in liq if r.get("reglas") == REGLAS and r["clase"] in ("buena", "limpia")], key=lambda r: float(r["puntos"]))}.values())),
+            "ventaja_extremo_bajo_positiva": grupo([r for r in liq if r.get("reglas") == REGLAS and r.get("puntos_bajo") not in (None, "") and float(r["puntos_bajo"]) > 0]),
+        },
+        # --- CLV: ventaja contra el precio justo cerca del inicio (prob_cierre) ---
+        "clv": clv_resumen(filas),
         "por_puntos": [{"tramo": n, **grupo([r for r in con_ref if a <= float(r["puntos"]) < b])} for n, a, b in tramos],
         "calibracion": calib,
         "por_stat": {s: grupo([r for r in liq if r["stat"] == s]) for s in sorted({r["stat"] for r in liq})},
@@ -248,4 +318,4 @@ def resumen(filas):
 
 
 if __name__ == "__main__":
-    {"registrar": registrar, "liquidar": liquidar}[sys.argv[1] if len(sys.argv) > 1 else "registrar"]()
+    {"registrar": registrar, "liquidar": liquidar, "cierre": cierre}[sys.argv[1] if len(sys.argv) > 1 else "registrar"]()

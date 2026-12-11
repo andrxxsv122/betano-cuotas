@@ -1,0 +1,56 @@
+name: Prop Lab NBA cierre
+
+# Corrida de cierre (desde el 11/12/2026): cerca del inicio de los partidos vuelve a bajar Betano y la
+# referencia SOLO de los partidos con props "Valor"/"Buena"/"Limpia" registradas hoy, y guarda en el registro
+# la cuota y el precio justo de cierre (CLV: ¿le ganamos al precio de cierre?).
+# Gasto: una corrida de Apify y ~6 créditos de The Odds API por partido con props elegidas.
+on:
+  push:
+    branches: [prop-lab]
+    paths: [".github/ejecutar_cierre"]  # editar ese archivo dispara el cierre
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cuotas
+  cancel-in-progress: false
+
+jobs:
+  cierre:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 1) Props de Betano (partidos de las próximas horas)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          DEPORTE: nba
+          MODO: completo
+          HORAS: "6"
+        run: python scripts/fetch_odds.py
+      - name: 2) Reporte de lesiones (ESPN)
+        run: python scripts/lesiones_espn.py
+      - name: 3) Referencia de cierre (solo partidos con props elegidas, sin alternativas)
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          SOLO_BETANO: "1"
+          CIERRE: "1"
+        run: python scripts/referencia_odds_api.py
+      - name: 4) Motor
+        run: python scripts/motor.py
+      - name: 5) Guardar cuota y precio de cierre en el registro
+        run: python scripts/registro.py cierre
+      - name: Guardar en el repositorio
+        if: always()
+        run: |
+          git config user.name "cuotas-bot"
+          git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Prop Lab NBA cierre $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
