@@ -92,6 +92,8 @@ def clase(p, al):
         return "valor"
     if p["puntos"] >= 2 and len(p["casas_ref"]) >= 3 and not al:
         return "buena"  # categoría en prueba desde el 06/12/2026
+    if p["puntos"] > 0 and len(p["casas_ref"]) >= 3 and not al:
+        return "limpia"  # categoría en prueba desde el 11/12/2026 (decisión del usuario): 0-2 pts, 3+ casas, sin alarmas
     return "leve" if p["puntos"] > 0 else "sin ventaja"
 
 
@@ -221,6 +223,9 @@ def resumen(filas):
         "ventaja_positiva_3casas": grupo([r for r in con_ref if float(r["puntos"]) > 0 and int(r["casas"]) >= 3]),
         "valor": grupo([r for r in liq if r["clase"] == "valor"]),
         "buena": grupo([r for r in liq if r["clase"] == "buena"]),
+        # "limpia": 0-2 pts, 3+ casas, sin alarmas. Incluye las filas anteriores al 11/12 que cumplían la condición (clase "leve" sin alarmas).
+        "limpia": grupo([r for r in con_ref if r["clase"] in ("limpia", "leve") and float(r["puntos"]) > 0 and int(r["casas"]) >= 3 and not r["alarmas"]]),
+        "limpia_desde_0712": grupo([r for r in con_ref if r["fecha_et"] >= "2026-12-07" and r["clase"] in ("limpia", "leve") and float(r["puntos"]) > 0 and int(r["casas"]) >= 3 and not r["alarmas"]]),
         "modelo_propio_4pts": grupo([r for r in liq if r.get("puntos_modelo") not in (None, "") and float(r["puntos_modelo"]) >= 4]),
         "modelo_propio_4pts_sin_ref": grupo([r for r in liq if r.get("puntos_modelo") not in (None, "") and float(r["puntos_modelo"]) >= 4 and r["puntos"] == ""]),
         "robos_tapones_menos": grupo([r for r in liq if r["stat"] in ("rob", "tap") and r["lado"] == "menos"]),

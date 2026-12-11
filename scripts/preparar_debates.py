@@ -33,7 +33,7 @@ BOTS = [
 ]
 REGLAS = ('Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo (hasta 1 u). '
           '"Buena" (en prueba): 2 a 6 puntos con 3+ casas de referencia (al menos 2 con los dos lados) y sin alarmas, '
-          'solo simple, hasta 0,5 u. Con cualquier alarma, máximo "precio justo" y fuera de combinadas. '
+          'solo simple, hasta 0,5 u. "Limpia" (en prueba): 0 a 2 puntos con 3+ casas (al menos 2 con los dos lados) y sin alarmas, solo simple, hasta 0,25 u. Con cualquier alarma, máximo "precio justo" y fuera de combinadas. '
           'Muestra los datos en contra; no presentes posibilidades como certezas; stake con 1/4 de Kelly y tope de 1 u.')
 
 
