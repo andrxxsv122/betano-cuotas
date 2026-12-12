@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-11 17:00 Chile",
- "nota": "Votos A FAVOR liquidados por bot (ronda 2 si existe; si no, ronda 1). Muestra muy chica.",
+ "generado": "2026-12-12 17:00 Chile",
+ "nota": "Votos A FAVOR liquidados por bot (ronda 2 si existe; si no, ronda 1). Juez: Valor/Buena = a favor, No apostar = en contra, Precio justo = pasar. Muestra muy chica.",
  "casos": [
   [
    "20261206234300-9z6z8",
@@ -154,6 +154,24 @@
    "menos",
    "ganada",
    "2"
+  ],
+  [
+   "202612111655-tarea-1",
+   "Paul George",
+   "triples",
+   2.5,
+   "menos",
+   "perdida",
+   "4"
+  ],
+  [
+   "202612111655-tarea-2",
+   "Payton Pritchard",
+   "triples",
+   2.5,
+   "menos",
+   "ganada",
+   "1"
   ]
  ],
  "bots": [
@@ -161,73 +179,73 @@
    "bot": "Agresivo",
    "id": "agr",
    "origen": "todos",
-   "n": 12,
-   "pct": 50.0,
-   "prob_media": 55.5,
-   "unidades": -0.3,
+   "n": 13,
+   "pct": 46.2,
+   "prob_media": 55.3,
+   "unidades": -1.3,
    "en_contra_n": 3,
    "en_contra_acierta": 0,
-   "pasar": 2
+   "pasar": 3
   },
   {
    "bot": "Regresión",
    "id": "reg",
    "origen": "todos",
-   "n": 9,
-   "pct": 55.6,
-   "prob_media": 63.7,
-   "unidades": -0.29,
-   "en_contra_n": 4,
-   "en_contra_acierta": 1,
-   "pasar": 4
-  },
-  {
-   "bot": "Rachas",
-   "id": "rac",
-   "origen": "todos",
-   "n": 9,
-   "pct": 33.3,
-   "prob_media": 62.8,
-   "unidades": -3.85,
-   "en_contra_n": 4,
-   "en_contra_acierta": 0,
+   "n": 10,
+   "pct": 60.0,
+   "prob_media": 63.2,
+   "unidades": 0.41,
+   "en_contra_n": 5,
+   "en_contra_acierta": 2,
    "pasar": 4
   },
   {
    "bot": "Minutos y rol",
    "id": "min",
    "origen": "todos",
-   "n": 8,
+   "n": 10,
    "pct": 50.0,
-   "prob_media": 65.0,
-   "unidades": -1.92,
+   "prob_media": 63.3,
+   "unidades": -2.22,
    "en_contra_n": 3,
    "en_contra_acierta": 0,
    "pasar": 6
   },
   {
+   "bot": "Rachas",
+   "id": "rac",
+   "origen": "todos",
+   "n": 10,
+   "pct": 30.0,
+   "prob_media": 62.7,
+   "unidades": -4.85,
+   "en_contra_n": 4,
+   "en_contra_acierta": 0,
+   "pasar": 5
+  },
+  {
    "bot": "Precio",
    "id": "pre",
    "origen": "todos",
-   "n": 6,
-   "pct": 50.0,
-   "prob_media": 55.7,
-   "unidades": -0.55,
+   "n": 7,
+   "pct": 42.9,
+   "prob_media": 55.3,
+   "unidades": -1.55,
    "en_contra_n": 2,
    "en_contra_acierta": 0,
-   "pasar": 9
+   "pasar": 10
   },
   {
    "bot": "Calidad de datos",
    "id": "cal",
    "origen": "todos",
-   "n": 5,
-   "pct": 60.0,
+   "n": 6,
+   "pct": 50.0,
    "prob_media": 52.0,
-   "unidades": 0.67,
+   "unidades": -0.33,
    "en_contra_n": 0,
    "en_contra_acierta": 0,
-   "pasar": 12
+   "pasar": 13
   },
   {
    "bot": "Juez",
@@ -239,7 +257,7 @@
    "unidades": -0.48,
    "en_contra_n": 4,
    "en_contra_acierta": 0,
-   "pasar": 9
+   "pasar": 11
   },
   {
    "bot": "Varianza",
@@ -251,7 +269,7 @@
    "unidades": -1.72,
    "en_contra_n": 6,
    "en_contra_acierta": 1,
-   "pasar": 8
+   "pasar": 10
   },
   {
    "bot": "Rival",
@@ -263,7 +281,7 @@
    "unidades": -3.0,
    "en_contra_n": 2,
    "en_contra_acierta": 0,
-   "pasar": 12
+   "pasar": 14
   },
   {
    "bot": "Abogado del diablo",
@@ -273,8 +291,8 @@
    "pct": 0.0,
    "prob_media": 66.5,
    "unidades": -2.0,
-   "en_contra_n": 13,
-   "en_contra_acierta": 5,
+   "en_contra_n": 15,
+   "en_contra_acierta": 6,
    "pasar": 2
   },
   {
@@ -287,7 +305,139 @@
    "unidades": 0.0,
    "en_contra_n": 0,
    "en_contra_acierta": 0,
-   "pasar": 17
+   "pasar": 19
+  },
+  {
+   "bot": "Agresivo",
+   "id": "agr",
+   "origen": "tarea",
+   "n": 10,
+   "pct": 50.0,
+   "prob_media": 52.8,
+   "unidades": -0.08,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 2
+  },
+  {
+   "bot": "Rachas",
+   "id": "rac",
+   "origen": "tarea",
+   "n": 7,
+   "pct": 28.6,
+   "prob_media": 58.3,
+   "unidades": -3.13,
+   "en_contra_n": 1,
+   "en_contra_acierta": 0,
+   "pasar": 4
+  },
+  {
+   "bot": "Regresión",
+   "id": "reg",
+   "origen": "tarea",
+   "n": 6,
+   "pct": 66.7,
+   "prob_media": 57.0,
+   "unidades": 1.2,
+   "en_contra_n": 4,
+   "en_contra_acierta": 2,
+   "pasar": 2
+  },
+  {
+   "bot": "Calidad de datos",
+   "id": "cal",
+   "origen": "tarea",
+   "n": 6,
+   "pct": 50.0,
+   "prob_media": 52.0,
+   "unidades": -0.33,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 6
+  },
+  {
+   "bot": "Minutos y rol",
+   "id": "min",
+   "origen": "tarea",
+   "n": 6,
+   "pct": 50.0,
+   "prob_media": 56.7,
+   "unidades": -0.78,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 6
+  },
+  {
+   "bot": "Precio",
+   "id": "pre",
+   "origen": "tarea",
+   "n": 4,
+   "pct": 50.0,
+   "prob_media": 54.0,
+   "unidades": -0.48,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 8
+  },
+  {
+   "bot": "Juez",
+   "id": "juez",
+   "origen": "tarea",
+   "n": 3,
+   "pct": 66.7,
+   "prob_media": null,
+   "unidades": 0.52,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 9
+  },
+  {
+   "bot": "Rival",
+   "id": "riv",
+   "origen": "tarea",
+   "n": 2,
+   "pct": 0.0,
+   "prob_media": 53.0,
+   "unidades": -2.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 10
+  },
+  {
+   "bot": "Conservador",
+   "id": "con",
+   "origen": "tarea",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 12
+  },
+  {
+   "bot": "Abogado del diablo",
+   "id": "dia",
+   "origen": "tarea",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 11,
+   "en_contra_acierta": 6,
+   "pasar": 1
+  },
+  {
+   "bot": "Varianza",
+   "id": "var",
+   "origen": "tarea",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0.0,
+   "en_contra_n": 3,
+   "en_contra_acierta": 1,
+   "pasar": 9
   },
   {
    "bot": "Precio",
@@ -420,138 +570,6 @@
    "en_contra_n": 2,
    "en_contra_acierta": 0,
    "pasar": 1
-  },
-  {
-   "bot": "Agresivo",
-   "id": "agr",
-   "origen": "tarea",
-   "n": 9,
-   "pct": 55.6,
-   "prob_media": 52.8,
-   "unidades": 0.92,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 1
-  },
-  {
-   "bot": "Rachas",
-   "id": "rac",
-   "origen": "tarea",
-   "n": 6,
-   "pct": 33.3,
-   "prob_media": 57.7,
-   "unidades": -2.13,
-   "en_contra_n": 1,
-   "en_contra_acierta": 0,
-   "pasar": 3
-  },
-  {
-   "bot": "Calidad de datos",
-   "id": "cal",
-   "origen": "tarea",
-   "n": 5,
-   "pct": 60.0,
-   "prob_media": 52.0,
-   "unidades": 0.67,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 5
-  },
-  {
-   "bot": "Regresión",
-   "id": "reg",
-   "origen": "tarea",
-   "n": 5,
-   "pct": 60.0,
-   "prob_media": 56.6,
-   "unidades": 0.5,
-   "en_contra_n": 3,
-   "en_contra_acierta": 1,
-   "pasar": 2
-  },
-  {
-   "bot": "Minutos y rol",
-   "id": "min",
-   "origen": "tarea",
-   "n": 4,
-   "pct": 50.0,
-   "prob_media": 56.8,
-   "unidades": -0.48,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 6
-  },
-  {
-   "bot": "Precio",
-   "id": "pre",
-   "origen": "tarea",
-   "n": 3,
-   "pct": 66.7,
-   "prob_media": 54.3,
-   "unidades": 0.52,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 7
-  },
-  {
-   "bot": "Juez",
-   "id": "juez",
-   "origen": "tarea",
-   "n": 3,
-   "pct": 66.7,
-   "prob_media": null,
-   "unidades": 0.52,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 7
-  },
-  {
-   "bot": "Rival",
-   "id": "riv",
-   "origen": "tarea",
-   "n": 2,
-   "pct": 0.0,
-   "prob_media": 53.0,
-   "unidades": -2.0,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 8
-  },
-  {
-   "bot": "Conservador",
-   "id": "con",
-   "origen": "tarea",
-   "n": 0,
-   "pct": null,
-   "prob_media": null,
-   "unidades": 0.0,
-   "en_contra_n": 0,
-   "en_contra_acierta": 0,
-   "pasar": 10
-  },
-  {
-   "bot": "Abogado del diablo",
-   "id": "dia",
-   "origen": "tarea",
-   "n": 0,
-   "pct": null,
-   "prob_media": null,
-   "unidades": 0.0,
-   "en_contra_n": 9,
-   "en_contra_acierta": 5,
-   "pasar": 1
-  },
-  {
-   "bot": "Varianza",
-   "id": "var",
-   "origen": "tarea",
-   "n": 0,
-   "pct": null,
-   "prob_media": null,
-   "unidades": 0.0,
-   "en_contra_n": 3,
-   "en_contra_acierta": 1,
-   "pasar": 7
   },
   {
    "bot": "Minutos y rol",

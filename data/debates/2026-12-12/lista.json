@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Cleveland Cavaliers - Golden State Warriors|Jaylon Tyson|triples|1.5|menos",
+  "jugador": "Jaylon Tyson",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.85,
+  "puntos": 1.9,
+  "partido": "Cleveland Cavaliers - Golden State Warriors"
+ },
+ {
+  "n": 2,
+  "clave": "Philadelphia 76ers - Orlando Magic|Jalen Suggs|triples|1.5|menos",
+  "jugador": "Jalen Suggs",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.85,
+  "puntos": 1.5,
+  "partido": "Philadelphia 76ers - Orlando Magic"
+ },
+ {
+  "n": 3,
+  "clave": "Philadelphia 76ers - Orlando Magic|Kentavious Caldwell-Pope|triples|1.5|menos",
+  "jugador": "Kentavious Caldwell-Pope",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.5,
+  "puntos": 1.2,
+  "partido": "Philadelphia 76ers - Orlando Magic"
+ },
+ {
+  "n": 4,
+  "clave": "Philadelphia 76ers - Orlando Magic|Franz Wagner|ast|6.5|mas",
+  "jugador": "Franz Wagner",
+  "stat": "ast",
+  "linea": 6.5,
+  "lado": "mas",
+  "cuota": 2.25,
+  "puntos": 0.8,
+  "partido": "Philadelphia 76ers - Orlando Magic"
+ }
+]

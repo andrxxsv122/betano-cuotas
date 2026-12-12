@@ -1,0 +1,249 @@
+{
+ "generado": "2026-12-12 16:55 (Chile)",
+ "props": {
+  "Cleveland Cavaliers - Golden State Warriors|Jaylon Tyson|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "dia": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 55
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1.85 implica 54,1% y la referencia justa de 7 casas con los dos lados da 55,9%. Con el extremo bajo la ventaja es de solo 0,7 puntos. El historial de Betano en este mercado es sano (57,7% con n=579). Hay un edge mínimo pero real; no es para apostar fuerte.",
+    "rac": "Menos de 1.5 se cumplió 3 de 5 en L5, 5 de 10 en L10 y 9 de 15 en la temporada (60%). La racha no es fuerte, pero el lado está por sobre el 54% de la cuota. En los últimos 10 hubo 5 partidos de 0 o 1 triple. Apoyo suave.",
+    "reg": "El promedio de L10 es 1,5, igual que la línea, y la temporada marca 60% para el menos. Los 3 y 4 triples recientes son colas que tienden a volver. La media está sobre la línea, así que la corrección favorece levemente al menos. Sin extremos que corregir.",
+    "min": "Promedia 27,4 min en L5, descansó 2 días, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol parece estable, sin cambios que justifiquen mover la línea. Sin alertas de oportunidad, pero nada empuja claramente hacia un lado.",
+    "riv": "No hay datos contra GS, y los 10 rivales recientes (MIA, ORL, CHI, IND, NY, DAL) no dicen cómo defiende GS el triple. Con 0 observaciones del cruce, el promedio no sirve para este rival. Sin información del matchup, prefiero no opinar a favor.",
+    "var": "Muy disperso: 0 a 4 triples en 10 partidos, con piso 0 y promedio 1,5, justo en la línea. Los valores de 2 o más se repiten (5 de 10) y los 3 y 4 son colas que pueden volver. Cualquier 2 liquida la apuesta. Es una moneda al aire sin colchón.",
+    "cal": "Siete casas de referencia, las siete con los dos lados, línea más/menos y sin alarmas. La muestra de temporada es de 15 partidos, algo corta, pero el consenso de mercado compensa. La base alcanza para una apuesta pequeña de categoría limpia.",
+    "dia": "El promedio es 1,5, igual a la línea, y la ventaja con el extremo bajo es de 0,7 puntos, casi nada. En L5 hay un 3 y un 4 en los últimos 10, y no hay datos contra GS. Un solo partido de 2 triples lo pierde. Veo fragilidad, pero no una falla clara.",
+    "con": "No hay alarmas, pero la ventaja de 0,7 puntos con el extremo bajo no es clara. La banca no gana nada con un edge que cae en el ruido. Ante la duda, paso: no cumple mi umbral de ventaja clara aunque tampoco esté mal.",
+    "agr": "El valor esperado es positivo en todas las lecturas: 55,9% justo contra 54,1% de la cuota. Aunque la ventaja sea chica, el historial de Betano en el mercado (ROI 3,5%) acompaña. Apuesto una cantidad mínima y acepto la varianza."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "texto": "Ventaja con el extremo bajo: 0,7 puntos (54,8% frente al 54,1% de la cuota); el rango justo va de 54,8% a 55,9%. Cae en la categoría Limpia (0 a 2 puntos, 7 casas con los dos lados, sin alarmas), no en Buena, así que el veredicto honesto es Limpia/precio justo con un sesgo leve a favor. A favor: 9 de 15 en la temporada (60%) y historial de Betano 57,7% con n=579. En contra: promedio L10 de 1,5, igual a la línea, con 3 y 4 triples recientes; y sin datos contra GS. Solo simple, nunca combinada. Stake: hasta 0,25 u (1/4 de Kelly da cerca de 0,1 u). Revisar: confirmar que siga sin figurar en el reporte de lesiones, que los minutos sigan cerca de 27 y que la cuota no baje de 1,85."
+   }
+  },
+  "Philadelphia 76ers - Orlando Magic|Jalen Suggs|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 59
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 46
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 56
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 55,6% justo contra 54,1% de Betano: 1,5 puntos a favor con el promedio, pero -1,8 con la casa más pesimista. Con el extremo bajo el precio está levemente caro. El ROI histórico de Betano en este mercado (+3,5%, n=579) no alcanza para compensar. Sin ventaja robusta, paso.",
+    "rac": "Viene cumpliendo el Menos en 9 de 14 en la temporada (64%) y 3 de 5 en los últimos 5. Aunque en los últimos 10 baja a 5 de 10, la tendencia larga favorece el under. Voto a favor con confianza moderada, sin entusiasmo.",
+    "reg": "El promedio de los últimos 10 (1,7) está sobre la línea de 1,5, pero lo inflan el 5 y los dos 3 y 2 sueltos. La temporada (9/14) dice que lo normal es quedarse en 0 a 2. Hay tirón hacia ambos lados y no veo desvío extremo que corregir. Paso.",
+    "min": "Promedia 26,4 minutos en los últimos 5, descansó 2 días, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol está estable, así que no hay un factor de oportunidad que empuje los triples al alza. Me inclino levemente al Menos.",
+    "riv": "Contra PHI metió 5 triples, el único dato directo. Es una muestra de un partido, pero es justo el rival de hoy y va en contra del Menos. Contra rivales recientes los valores fueron bajos en general, aunque no veo un patrón claro de cruce que lo respalde.",
+    "var": "La línea en 1,5 queda pegada a los valores 1 y 2, que aparecen 6 veces en 10. Piso 0, pero techo de 5: la dispersión es alta y un partido caliente rompe el boleto. Con tanta masa junto a la línea, la ventaja es frágil. Paso.",
+    "cal": "Hay 7 casas de referencia, todas con los dos lados, línea mas/menos y sin alarmas: esa parte está sólida. La debilidad es la muestra: solo 14 partidos de temporada y 10 recientes. Además la ventaja con el extremo bajo es negativa (-1,8). Base insuficiente para apostar.",
+    "dia": "Promedio de 1,7 sobre línea de 1,5, 5 triples contra este mismo rival y solo 5 de 10 en los últimos 10. Con el extremo bajo la ventaja es negativa (-1,8): el mercado más pesimista dice que la cuota es cara. Basta un partido de 2 triples para perder.",
+    "con": "Sin alarmas, pero tampoco ventaja clara: el extremo bajo da -1,8 puntos, fuera de cualquier categoría de apuesta. El 5 contra PHI y el promedio sobre la línea me bastan para no arriesgar banca. Ante la duda, paso.",
+    "agr": "Con la probabilidad justa de 55,6% y cuota 1,85, el valor esperado es de unos +3%. Más el ROI histórico positivo de Betano en el mercado. Es poco, pero positivo y sin alarmas. Entraría con stake mínimo, aceptando que la racha de 10 no acompaña."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada 52-58% contra 54,1% de equilibrio de la cuota 1,85. Con el promedio de las casas hay +1,5 puntos, pero con el extremo bajo da -1,8: no califica como Valor, Buena ni Limpia. A favor: 9 de 14 en la temporada en el Menos y rol estable (26,4 min, sin lesiones ni bajas nuevas). En contra: 5 triples contra PHI y promedio de 1,7 sobre la línea de 1,5, con solo 5 de 10 en los últimos 10. Los votos a favor se apoyan en rachas y los en contra en el extremo bajo, que pesa más. Precio justo, no una apuesta. Stake: 0 u. Revisar: confirmar titularidad y minutos antes del salto, si la cuota sube a 1,95 o más, y si más casas mueven la línea."
+   }
+  },
+  "Philadelphia 76ers - Orlando Magic|Kentavious Caldwell-Pope|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 35
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 40
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,50 implica 66,7% y la referencia justa es 67,9%: +1,2 puntos promedio. Pero con la casa más pesimista la ventaja es -1,7. Con el extremo bajo negativo no hay precio que cobrar. El ROI histórico de Betano (3,5%, n=579) ayuda, pero no alcanza. Paso.",
+    "rac": "El Menos de 1,5 viene cumpliéndose 3 de 5 en L5, pero solo 5 de 10 en L10 y 7 de 15 en L15. No hay racha clara a favor del under; la forma reciente es una moneda al aire. La temporada (15/25, 60%) queda bajo el 66,7% que exige la cuota. En contra.",
+    "reg": "El promedio de L10 es 1,5, justo la línea, así que no hay nada extremo que corregir. La temporada (60%) está bajo lo que paga la cuota (66,7%), y L10 (50%) aún más bajo. Si regresa a la media, queda cerca de un 55-62%. Sin ventaja de regresión. Paso.",
+    "min": "25,8 minutos en L5, descanso de 2 días, no figura en el reporte de lesiones y sin bajas nuevas de titulares. Rol estable, sin sorpresas de oportunidad. Los minutos moderados favorecen levemente el under, pero tampoco lo aseguran. Ligera inclinación a favor.",
+    "riv": "Contra ORL tiene un solo dato: 2 triples (pierde el under). Ese valor es una muestra mínima, no sirve para concluir. Los últimos 10 rivales muestran 4 partidos con 2 triples y uno con 3, o sea mucha mezcla sin patrón por rival. Datos insuficientes del cruce. Paso.",
+    "var": "Últimos 10: [1,1,2,1,2,2,1,0,3,2], promedio 1,5, igual a la línea. Cinco partidos en 2 o más y cinco en 1 o menos: la línea está justo en el centro de la dispersión. Un solo 3 y un 0 de piso. Con tanta cercanía a la línea, 66,7% me parece caro. Paso.",
+    "cal": "Muestra de 25 partidos, 3 casas de referencia con los dos lados, línea más/menos, sin alarmas: la base es aceptable. Pero la ventaja con el extremo bajo es negativa (-1,7), así que los datos no respaldan una apuesta aunque sean confiables. Paso.",
+    "dia": "El historial reciente no sostiene la cuota: L10 5/10 y temporada 15/25 (60%), ambos bajo 66,7%. Ya se pasó con 2 triples contra ORL. Un promedio igual a la línea implica que cualquier noche caliente de 2+ triples lo pierde. Con extremo bajo -1,7, el precio es peor que el justo. En contra.",
+    "con": "Sin alarmas, pero la ventaja con el extremo bajo es -1,7, no hay margen de 6 a 8 puntos ni de 0 a 2. Los aciertos reales (50% en L10, 60% en temporada) quedan bajo la cuota. Ante la duda, banca protegida. Paso.",
+    "agr": "Con la probabilidad justa de 67,9%, el valor esperado es apenas +1,8% (1,50 x 0,679). Es positivo en promedio y el ROI histórico de Betano en este mercado es +3,5% con n=579. Acepto el riesgo aunque la racha no acompañe, con stake mínimo. A favor, sin entusiasmo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "Probabilidad estimada: 60-68%. La cuota 1,50 exige 66,7%. Con la referencia promedio hay +1,2 puntos, pero con el extremo bajo (casa más pesimista) la ventaja es -1,7, fuera incluso del tramo Limpia (0 a 2). A favor: sin alarmas, 3 casas con los dos lados, y rol estable (25,8 min, no figura en lesiones). En contra: aciertos de este lado de 5/10 en L10 y 15/25 en la temporada, ambos bajo 66,7%; promedio L10 igual a la línea (1,5) y un 2 ya registrado contra ORL. Es un precio justo, no una ventaja. Stake: 0 u. Revisar: que la cuota no baje de 1,50, titulares y minutos de PHI antes del salto inicial, y las líneas de FanDuel, BetRivers y Pinnacle por si mejoran la ventaja con el extremo bajo."
+   }
+  },
+  "Philadelphia 76ers - Orlando Magic|Franz Wagner|ast|6.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 70
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 55
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 65
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 62
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 80
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 60
+    }
+   },
+   "bots": {
+    "pre": "La cuota 2.25 implica 44,4% y la referencia da 45,3%: +0,8 puntos, pero con el extremo bajo es -0,4. Eso es precio justo, sin ventaja. Además Betano en este mercado viene caro (ROI -22,1% en 2970 apuestas). No hay motivo de precio para entrar. PASAR.",
+    "rac": "Cumple 6 de 10 y 10 de 15, con 3 de 5 en los últimos cinco. Los dos últimos partidos fueron 11 y 9, una tendencia al alza. La forma reciente acompaña, aunque 13 de 22 en la temporada es un 59%, nada extremo. Voto a favor, con confianza moderada.",
+    "reg": "El promedio de los últimos 10 es 7,2 contra una línea de 6,5, y la temporada marca 59% de aciertos. El 11 y el 9 recientes inflan el promedio; sin ellos queda en torno a 6,5, justo la línea. No hay una racha extrema que corregir en ninguna dirección. PASAR.",
+    "min": "Promedia 35,8 minutos en los últimos cinco, tiene 2 días de descanso, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol está estable y los minutos no son un problema. La oportunidad es sólida, aunque sin un salto de uso que la mejore. A favor.",
+    "riv": "Contra PHI hizo 11 asistencias en su único cruce, un dato a favor pero con muestra de un solo partido. Contra rivales recientes anotó entre 6 y 7 casi siempre (CHI, CLE, DAL, DET, WSH). Los 6 caen un punto debajo de la línea. Ligera inclinación a favor, con poco respaldo.",
+    "var": "Está muy pegado a la línea: cuatro de los últimos 10 partidos fueron 6, a una asistencia de la línea, y el piso es 6. Los 7 pasan por una sola. Los picos de 11 y 9 son los que sostienen el promedio. Varianza alta para 6,5; el riesgo de quedar corto es real. En contra.",
+    "cal": "Hay 22 partidos de muestra y 8 casas de referencia, 7 de ellas con los dos lados. La línea es de escalera, no principal, y no hay alarmas. La base alcanza para fijar la probabilidad, pero el dato central es una ventaja de -0,4 con el extremo bajo: no hay nada que decidir. PASAR.",
+    "dia": "Va a perder porque cuatro de los últimos 10 fueron 6 y quedaron a una asistencia de la línea. La ventaja con el extremo bajo es negativa (-0,4). Betano está caro en este mercado (33,9% de acierto contra 39,3% implícito, ROI -22,1%). El 11 contra PHI es un solo partido. No hay colchón.",
+    "con": "La ventaja es negativa con el extremo bajo (-0,4) y Betano viene caro en este mercado, con ROI -22,1%. No hay alarmas, pero sin ventaja clara no se apuesta. Ante la duda, PASAR. Cuidar la banca vale más que forzar una simple sin valor.",
+    "agr": "Busco valor esperado positivo, y aquí no lo hay: 45,3% justo contra 44,4% implícito deja menos de un punto, y con el extremo bajo es negativo. La racha acompaña, pero la edge matemática no existe. No vale el riesgo por un EV prácticamente cero. PASAR."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "texto": "La cuota 2.25 (44,4%) está prácticamente en la probabilidad justa de referencia (45,3%); con el extremo bajo la ventaja es -0,4 puntos, por lo que no llega ni a Limpia. Estimo la probabilidad en 43-47%. A favor: minutos estables (35,8 promedio L5, sin lesiones ni bajas) y promedio de 7,2 en L10 con 13 de 22 en la temporada. En contra: cuatro de los últimos 10 fueron 6, a una asistencia de la línea, y Betano viene caro en este mercado (33,9% real contra 39,3% implícito, ROI -22,1% en 2970). El 11 contra PHI es un solo partido. Stake: 0 u. Revisar: si la cuota sube de 2.25 hasta que la ventaja con el extremo bajo sea positiva, y la confirmación de minutos y alineación antes del partido."
+   }
+  }
+ }
+}
