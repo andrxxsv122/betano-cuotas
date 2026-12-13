@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "clave": "Chicago Bulls - Houston Rockets|Alperen Sengun|ast|6.5|mas",
+  "jugador": "Alperen Sengun",
+  "stat": "ast",
+  "linea": 6.5,
+  "lado": "mas",
+  "cuota": 1.91,
+  "puntos": 0.8,
+  "partido": "Chicago Bulls - Houston Rockets"
+ },
+ {
+  "n": 2,
+  "clave": "Brooklyn Nets - Boston Celtics|Mikel Brown Jr|ast|3.5|menos",
+  "jugador": "Mikel Brown Jr",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 2.05,
+  "puntos": 0.6,
+  "partido": "Brooklyn Nets - Boston Celtics"
+ },
+ {
+  "n": 3,
+  "clave": "Chicago Bulls - Houston Rockets|Fred VanVleet|triples|2.5|menos",
+  "jugador": "Fred VanVleet",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.78,
+  "puntos": 0.2,
+  "partido": "Chicago Bulls - Houston Rockets"
+ }
+]
