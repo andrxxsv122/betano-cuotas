@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Chicago Bulls - Miami Heat|Isaac Okoro|triples|1.5|menos",
+  "jugador": "Isaac Okoro",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.6,
+  "puntos": 3.6,
+  "partido": "Chicago Bulls - Miami Heat"
+ },
+ {
+  "n": 2,
+  "clave": "Orlando Magic - Philadelphia 76ers|Kentavious Caldwell-Pope|triples|1.5|menos",
+  "jugador": "Kentavious Caldwell-Pope",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.67,
+  "puntos": 3.0,
+  "partido": "Orlando Magic - Philadelphia 76ers"
+ },
+ {
+  "n": 3,
+  "clave": "Memphis Grizzlies - Golden State Warriors|Stephen Curry|ast|4.5|menos",
+  "jugador": "Stephen Curry",
+  "stat": "ast",
+  "linea": 4.5,
+  "lado": "menos",
+  "cuota": 1.78,
+  "puntos": 2.4,
+  "partido": "Memphis Grizzlies - Golden State Warriors"
+ },
+ {
+  "n": 4,
+  "clave": "Chicago Bulls - Miami Heat|Bam Adebayo|ast|3.5|menos",
+  "jugador": "Bam Adebayo",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.93,
+  "puntos": 1.4,
+  "partido": "Chicago Bulls - Miami Heat"
+ }
+]
