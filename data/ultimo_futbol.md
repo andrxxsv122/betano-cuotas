@@ -1,202 +1,883 @@
-# Cuotas Betano Chile — futbol — 14/12/2026 17:46 (hora Chile)
-Modo: completo · Eventos: 1
+# Cuotas Betano Chile — futbol — 14/12/2026 17:49 (hora Chile)
+Modo: completo · Eventos: 3
 
-## Liga de Primera
-### Universidad Catolica - Everton de Vina Del Mar · 14/12 20:00
-- **Match Result SuperOdds**: 1 1.88 | X 4.05 | 2 4.05
-- **Match Result**: 1 1.85 | X 3.9 | 2 3.9
-- **To Qualify**: Universidad Catolica 1.5 | Everton de Vina Del Mar 2.6
-- **Method Of Qualification**: Universidad Catolica in Regular Time 1.85 | Everton de Vina Del Mar in Regular Time 3.9 | Universidad Catolica on Penalties 6.9 | Everton de Vina Del Mar on Penalties 6.9
-- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 10.5 | Over 1.5 1.25 | Under 1.5 4.05 | Over 2.5 1.72 | Under 2.5 2.12 | Over 3.5 2.77 | Under 3.5 1.45 | Over 4.5 5 | Under 4.5 1.18 | Over 5.5 9 | Under 5.5 1.07 | Over 6.5 14 | Under 6.5 1.02
-- **Double Chance**: Universidad Catolica or Draw 1.28 | Universidad Catolica or Everton de Vina Del Mar 1.25 | Everton de Vina Del Mar or Draw 1.98
-- **Both Teams to Score**: Yes 1.67 | No 2.12
-- **Over/Under Corners**: Over 5.5 1.05 | Under 5.5 8.5 | Over 6.5 1.11 | Under 6.5 5.9 | Over 7.5 1.22 | Under 7.5 3.95 | Over 8.5 1.4 | Under 8.5 2.8 | Over 9.5 1.7 | Under 9.5 2.07 | Over 10.5 2.15 | Under 10.5 1.65 | Over 11.5 2.85 | Under 11.5 1.39 | Over 12.5 3.9 | Under 12.5 1.23 | Over 13.5 5.3 | Under 13.5 1.13 | Over 14.5 7.1 | Under 14.5 1.08 | Over 15.5 9.25 | Under 15.5 1.04 | Over 16.5 11.25 | Under 16.5 1.02
-- **Universidad Catolica Over/Under Corners**: Over 2.5 1.08 | Over 3.5 1.21 | Over 4.5 1.47 | Over 5.5 1.91 | Over 6.5 2.72 | Over 7.5 4 | Over 8.5 5.9
-- **Everton de Vina Del Mar Over/Under Corners**: Over 1.5 1.05 | Over 2.5 1.18 | Over 3.5 1.45 | Over 4.5 1.98 | Over 5.5 2.87 | Over 6.5 4.5 | Over 7.5 7.1
-- **Total Cards Over/Under**: Over 5.5 1.53 | Under 5.5 2.4 | Over 6.5 1.93 | Under 6.5 1.8 | Over 7.5 2.55 | Under 7.5 1.47
-- **Both teams to receive a card**: Yes 1.06 | No 7.8
-- **Score Anytime**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 0 1.87 | Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 0 3.8 | Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 0 3.8 | Justo Giani: Justo Giani (Universidad Catolica) 0 2.15 | Justo Giani: Justo Giani (Universidad Catolica) 0 4.6 | Justo Giani: Justo Giani (Universidad Catolica) 0 4.6 | Diego Valencia: Diego Valencia (Universidad Catolica) 0 2.32 | Diego Valencia: Diego Valencia (Universidad Catolica) 0 5.1 | Diego Valencia: Diego Valencia (Universidad Catolica) 0 5.1 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 0 2.62 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 0 5.9 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 0 5.9 | Amaro Perez: Amaro Perez (Universidad Catolica) 0 2.85 | Amaro Perez: Amaro Perez (Universidad Catolica) 0 6.6 | Amaro Perez: Amaro Perez (Universidad Catolica) 0 6.6 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 0 2.95 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 0 7 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 0 7 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 0 2.95 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 0 7 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 0 7 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 0 3 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 0 7 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 0 7 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 0 3.45 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 0 8.5 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 0 8.5 | Clemente Montes: Clemente Montes (Universidad Catolica) 0 3.65 | Clemente Montes: Clemente Montes (Universidad Catolica) 0 8.75 | Clemente Montes: Clemente Montes (Universidad Catolica) 0 8.75 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 0 3.75 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 0 9 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 0 9.25 | Martín Gomez: Martín Gomez (Universidad Catolica) 0 3.75 | Martín Gomez: Martín Gomez (Universidad Catolica) 0 9 | Martín Gomez: Martín Gomez (Universidad Catolica) 0 9.25 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 0 3.75 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 0 9 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 0 9.25 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 0 3.9 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 0 9.5 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 0 9.75 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 0 3.9 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 0 9.5 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 0 9.75 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 0 4 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 0 10 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 0 10 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 0 4.4 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 0 11 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 0 11.25 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 0 4.4 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 0 11 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 0 11.25 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 0 4.4 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 0 11 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 0 11.25 | Diego Corral: Diego Corral (Universidad Catolica) 0 4.5 | Diego Corral: Diego Corral (Universidad Catolica) 0 11 | Diego Corral: Diego Corral (Universidad Catolica) 0 11.25 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 0 4.5 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 0 11 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 0 11.25 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 0 5.6 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 0 14.5 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 0 14.5 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 0 5.6 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 0 14.5 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 0 14.5 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 0 5.6 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 0 14.5 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 0 14.5 | Alfred Canales: Alfred Canales (Universidad Catolica) 0 5.9 | Alfred Canales: Alfred Canales (Universidad Catolica) 0 15 | Alfred Canales: Alfred Canales (Universidad Catolica) 0 15 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 0 5.9 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 0 15 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 0 15 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 0 5.9 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 0 15 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 0 15 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 0 6.7 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 0 17.5 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 0 17.5 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 0 7.4 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 0 19.5 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 0 20 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 0 7.4 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 0 19.5 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 0 20 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 0 8 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 0 21 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 0 22 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 0 8 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 0 21 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 0 22 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 0 8 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 0 21 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 0 22 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 0 8.75 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 0 23 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 0 24 | Francisco Daza: Francisco Daza (Universidad Catolica) 0 8.75 | Francisco Daza: Francisco Daza (Universidad Catolica) 0 23 | Francisco Daza: Francisco Daza (Universidad Catolica) 0 24 | Daniel González: Daniel González (Universidad Catolica) 0 8.75 | Daniel González: Daniel González (Universidad Catolica) 0 23 | Daniel González: Daniel González (Universidad Catolica) 0 24 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 0 8.75 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 0 23 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 0 24 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 0 8.75 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 0 23 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 0 24 | Jose Salas: Jose Salas (Universidad Catolica) 0 8.75 | Jose Salas: Jose Salas (Universidad Catolica) 0 23 | Jose Salas: Jose Salas (Universidad Catolica) 0 24 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 0 8.75 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 0 23 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 0 24 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 0 9.5 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 0 25 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 0 26 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 0 9.5 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 0 25 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 0 26 | Agustin Farias: Agustin Farias (Universidad Catolica) 0 10.75 | Agustin Farias: Agustin Farias (Universidad Catolica) 0 28 | Agustin Farias: Agustin Farias (Universidad Catolica) 0 29 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 0 10.75 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 0 28 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 0 29 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 0 10.75 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 0 28 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 0 29 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 0 11.5 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 0 30 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 0 32 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 0 11.5 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 0 30 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 0 32 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 0 11.5 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 0 30 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 0 32 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 0 11.5 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 0 30 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 0 32 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 0 11.5 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 0 30 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 0 32 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 0 11.5 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 0 30 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 0 32 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 0 14 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 0 37 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 0 40 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 0 14 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 0 37 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 0 40 | No Score 0 10.5 | No Score 0 10.5
-- **First-Half Result**: Universidad Catolica 2.37 | Draw 2.35 | Everton de Vina Del Mar 4.15
-- **Over/Under First Half Goals**: Over 0.5 1.33 | Under 0.5 3.25 | Over 1.5 2.45 | Under 1.5 1.53 | Over 2.5 5.4 | Under 2.5 1.14 | Over 3.5 10.75 | Under 3.5 1.03
-- **Over/Under 1st Half Corners**: Over 2.5 1.13 | Under 2.5 5.5 | Over 3.5 1.33 | Under 3.5 3.15 | Over 4.5 1.75 | Under 4.5 2 | Over 5.5 2.5 | Under 5.5 1.5 | Over 6.5 3.85 | Under 6.5 1.23 | Over 7.5 6.1 | Under 7.5 1.1 | Over 8.5 8.75 | Under 8.5 1.05
-- **Total Cards (Over/Under) First Half**: Over 2.5 2.15 | Under 2.5 1.65
-- **Universidad Catolica - Over/Under Total Goals**: Over 0.5 1.17 | Under 0.5 4.6 | Over 1.5 1.78 | Under 1.5 1.98 | Over 2.5 3.3 | Under 2.5 1.31 | Over 3.5 6.4 | Under 3.5 1.09 | Over 4.5 10.75 | Under 4.5 1.025
-- **Everton de Vina Del Mar - Over/Under Total Goals**: Over 0.5 1.42 | Under 0.5 2.77 | Over 1.5 2.82 | Under 1.5 1.39 | Over 2.5 6.4 | Under 2.5 1.09 | Over 3.5 11.25 | Under 3.5 1.02
-- **Both Teams to Score or Over 2.5**: Yes 1.44 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.67
-- **Draw No Bet**: Universidad Catolica 1.4 | Everton de Vina Del Mar 2.8
-- **Handicap Match Result**: Universidad Catolica -3 0 13.5 | Draw -3 0 8.5 | Everton de Vina Del Mar +3 0 1.12 | Universidad Catolica -2 0 6.4 | Draw -2 0 5.3 | Everton de Vina Del Mar +2 0 1.36 | Universidad Catolica -1 0 3.15 | Draw -1 0 3.85 | Everton de Vina Del Mar +1 0 1.98 | Universidad Catolica +1 0 1.28 | Draw +1 0 5.5 | Everton de Vina Del Mar -1 0 8.5 | Universidad Catolica +2 0 1.08 | Draw +2 0 9.5 | Everton de Vina Del Mar -2 0 19.5
-- **Halftime/Full Time**: Universidad Catolica / Universidad Catolica 2.77 | Universidad Catolica / Draw 14.5 | Universidad Catolica / Everton de Vina Del Mar 40 | Draw / Universidad Catolica 5 | Draw / Draw 6 | Draw / Everton de Vina Del Mar 9 | Everton de Vina Del Mar / Universidad Catolica 24 | Everton de Vina Del Mar / Draw 15 | Everton de Vina Del Mar / Everton de Vina Del Mar 6.2
-- **Correct Score**: 1 - 0 8 | 2 - 0 10 | 2 - 1 8.75 | 3 - 0 16.5 | 3 - 1 14.5 | 3 - 2 25 | 4 - 0 35 | 4 - 1 32 | 4 - 2 55 | 4 - 3 120 | 5 - 0 100 | 5 - 1 80 | 5 - 2 150 | 5 - 3 350 | 5 - 4 1250 | 6 - 0 300 | 6 - 1 250 | 6 - 2 450 | 6 - 3 1250 | 7 - 0 1250 | 7 - 1 1000 | 0 - 0 10.5 | 1 - 1 7.8 | 2 - 2 15 | 3 - 3 60 | 4 - 4 450 | 0 - 1 12 | 0 - 2 23 | 1 - 2 13.5 | 0 - 3 60 | 1 - 3 35 | 2 - 3 37 | 0 - 4 200 | 1 - 4 120 | 2 - 4 120 | 3 - 4 200 | 0 - 5 800 | 1 - 5 500 | 2 - 5 500 | 3 - 5 900
-- **Next Team to Score (Goal 1)**: Universidad Catolica 1.62 | No Score 10.5 | Everton de Vina Del Mar 2.47
-- **Over/Under First Half Goals Universidad Catolica**: Over 0.5 1.72 | Under 0.5 2.05 | Over 1.5 4.2 | Under 1.5 1.2 | Over 2.5 9.5 | Under 2.5 1.04
-- **Over/Under First Half Goals Everton de Vina Del Mar**: Over 0.5 2.3 | Under 0.5 1.57 | Over 1.5 6.9 | Under 1.5 1.08
-- **Over/Under Second Half Goals**: Over 0.5 1.22 | Under 0.5 4.15 | Over 1.5 1.98 | Under 1.5 1.8 | Over 2.5 3.9 | Under 2.5 1.24
-- **Goals**: 0-2 2.12 | 0-3 1.45 | 0-4 1.18 | 1-2 2.15 | 1-3 1.47 | 1-4 1.23 | 1-5 1.12 | 2-4 1.47 | 2-5 1.32 | 2-6 1.25 | 3-4 2.15 | 3-5 1.82 | 3-6 1.7 | 5-6 4.9
-- **Goals (extra)**: 0-1 4.05 | 2-3 2.02 | 4-6 2.9 | 7+ 14
-- **Method of Goal Score (Goal 1)**: Shot 1.45 | Header 5.6 | Penalty 6.9 | Own Goal 29 | Free Kick 15 | No Score 10.5
-- **Total Goals Odd/Even**: Odd 1.9 | Even 1.88
-- **First Team to Score 2 Goals**: Universidad Catolica 2 2.02 | Neither 2 2.75 | Everton de Vina Del Mar 2 3.95 | Universidad Catolica 3 3.4 | Neither 3 1.44 | Everton de Vina Del Mar 3 8.5
-- **Universidad Catolica Goals**: 0 4.6 | 0 2.77 | 1 0 2.95 | 1 0 2.45 | 2 0 3.3 | 2 0 4.1 | 3 0 5.4 | 3 0 10 | 4+ 6.4 | 4+ 11.25
-- **Total Red Cards**: Over 0.5 2.57 | Under 0.5 1.47 | Over 1.5 8.5 | Under 1.5 1.05
-- **Both teams to receive 2+ cards**: Yes 1.34 | No 3.1
-- **To score 2+ Goals**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 5.2 | Justo Giani: Justo Giani (Universidad Catolica) 7 | Diego Valencia: Diego Valencia (Universidad Catolica) 8.25 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 10.5 | Amaro Perez: Amaro Perez (Universidad Catolica) 12.5 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 13.5 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 13.5 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 13.5 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 17.5 | Clemente Montes: Clemente Montes (Universidad Catolica) 19.5 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 20 | Martín Gomez: Martín Gomez (Universidad Catolica) 20 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 20 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 22 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 22 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 23 | Diego Corral: Diego Corral (Universidad Catolica) 27 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 27 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 27 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 27 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 27 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 37 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 37 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 37 | Alfred Canales: Alfred Canales (Universidad Catolica) 40 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 40 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 40 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 45 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 55 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 55 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 60 | Francisco Daza: Francisco Daza (Universidad Catolica) 60 | Daniel González: Daniel González (Universidad Catolica) 60 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 60 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 60 | Jose Salas: Jose Salas (Universidad Catolica) 60 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 60 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 60 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 60 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 60 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 65 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 65 | Agustin Farias: Agustin Farias (Universidad Catolica) 70 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 70 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 70 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 75 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 75 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 75 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 75 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 75 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 75 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 80 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 80
-- **Player Hat-Trick**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 18 | Justo Giani: Justo Giani (Universidad Catolica) 27 | Diego Valencia: Diego Valencia (Universidad Catolica) 32 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 45 | Amaro Perez: Amaro Perez (Universidad Catolica) 50 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 55 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 55 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 55 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 65 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 70 | Clemente Montes: Clemente Montes (Universidad Catolica) 70 | Martín Gomez: Martín Gomez (Universidad Catolica) 70 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 70 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 75 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 75 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 75 | Diego Corral: Diego Corral (Universidad Catolica) 80 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 80 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 80 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 80 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 80 | Alfred Canales: Alfred Canales (Universidad Catolica) 90 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 90 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 90 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 90 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 90 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 90 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 90 | Agustin Farias: Agustin Farias (Universidad Catolica) 100 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 100 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 100 | Francisco Daza: Francisco Daza (Universidad Catolica) 100 | Daniel González: Daniel González (Universidad Catolica) 100 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 100 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 100 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 100 | Jose Salas: Jose Salas (Universidad Catolica) 100 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 100 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 100 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 100 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 100 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 100 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 100 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 100 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 100 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 100 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 100 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 100 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 100 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 100 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 100 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 100 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 100
-- **To Score From outside the box**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 7.64 | Justo Giani: Justo Giani (Universidad Catolica) 8.8 | Diego Valencia: Diego Valencia (Universidad Catolica) 9.6 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 10.8 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 11.48 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 11.48 | Amaro Perez: Amaro Perez (Universidad Catolica) 11.8 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 12.4 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 13.4 | Clemente Montes: Clemente Montes (Universidad Catolica) 15 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 15 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 15 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 15.6 | Martín Gomez: Martín Gomez (Universidad Catolica) 15.6 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 15.6 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 15.6 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 17 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 17 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 17 | Diego Corral: Diego Corral (Universidad Catolica) 18.6 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 18.6 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 21.6 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 21.6 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 21.6 | Alfred Canales: Alfred Canales (Universidad Catolica) 24.4 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 24.4 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 24.4 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 26 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 28.8 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 28.8 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 31.2 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 31.2 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 31.2 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 37 | Francisco Daza: Francisco Daza (Universidad Catolica) 37 | Daniel González: Daniel González (Universidad Catolica) 37 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 37 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 37 | Jose Salas: Jose Salas (Universidad Catolica) 37 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 37 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 37 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 37 | Agustin Farias: Agustin Farias (Universidad Catolica) 44 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 44 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 44 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 44 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 44 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 44 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 44 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 44 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 44 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 54 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 54
-- **Score Anytime - First Half**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 3 | Justo Giani: Justo Giani (Universidad Catolica) 3.4 | Diego Valencia: Diego Valencia (Universidad Catolica) 3.6 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 4 | Amaro Perez: Amaro Perez (Universidad Catolica) 4.25 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 4.4 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 4.4 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 4.45 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 5 | Clemente Montes: Clemente Montes (Universidad Catolica) 5.2 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 5.4 | Martín Gomez: Martín Gomez (Universidad Catolica) 5.4 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 5.4 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 5.5 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 5.5 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 5.7 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 6.1 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 6.1 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 6.1 | Diego Corral: Diego Corral (Universidad Catolica) 6.2 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 6.2 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 7.4 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 7.4 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 7.4 | Alfred Canales: Alfred Canales (Universidad Catolica) 7.8 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 7.8 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 7.8 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 8.75 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 9.5 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 9.5 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 10.25 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 10.25 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 10.25 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 11 | Francisco Daza: Francisco Daza (Universidad Catolica) 11 | Daniel González: Daniel González (Universidad Catolica) 11 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 11 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 11 | Jose Salas: Jose Salas (Universidad Catolica) 11 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 11 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 11.75 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 11.75 | Agustin Farias: Agustin Farias (Universidad Catolica) 13 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 13 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 13 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 14 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 14 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 14 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 14 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 14 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 14 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 16.5 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 16.5
-- **Player to Score in Both Halves**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 10 | Justo Giani: Justo Giani (Universidad Catolica) 13 | Diego Valencia: Diego Valencia (Universidad Catolica) 15 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 19 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 21 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 21 | Amaro Perez: Amaro Perez (Universidad Catolica) 23 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 26 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 29 | Clemente Montes: Clemente Montes (Universidad Catolica) 35 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 35 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 35 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 40 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 50 | Martín Gomez: Martín Gomez (Universidad Catolica) 50 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 50 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 50 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 50 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 50 | Diego Corral: Diego Corral (Universidad Catolica) 65 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 65 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 100 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 100 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 100 | Alfred Canales: Alfred Canales (Universidad Catolica) 150 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 150 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 150 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 200 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 300 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 300 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 300 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 300 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 300
-- **First Home Team Goalscorer**: Fernando Zampedri: Fernando Zampedri (Universidad Catolica) 2.75 | Justo Giani: Justo Giani (Universidad Catolica) 3.35 | Diego Valencia: Diego Valencia (Universidad Catolica) 3.7 | Juan Francisco Rossel: Juan Francisco Rossel (Universidad Catolica) 4.3 | No Score 4.6 | Amaro Perez: Amaro Perez (Universidad Catolica) 4.75 | Nicolas Giron: Nicolas Giron (Universidad Catolica) 5.1 | Clemente Montes: Clemente Montes (Universidad Catolica) 6.4 | Cristian Cuevas: Cristian Cuevas (Universidad Catolica) 6.6 | Martín Gomez: Martín Gomez (Universidad Catolica) 6.6 | Jimmy Martinez: Jimmy Martinez (Universidad Catolica) 6.6 | Diego Corral: Diego Corral (Universidad Catolica) 8 | Matias Palavecino: Matias Palavecino (Universidad Catolica) 8 | Alfred Canales: Alfred Canales (Universidad Catolica) 11 | Jhojan Valencia: Jhojan Valencia (Universidad Catolica) 11 | Fernando Zuqui: Fernando Zuqui (Universidad Catolica) 11 | Tomas Asta Buruaga: Tomas Asta Buruaga (Universidad Catolica) 17 | Francisco Daza: Francisco Daza (Universidad Catolica) 17 | Daniel González: Daniel González (Universidad Catolica) 17 | Nicolas L'Huillier: Nicolas L'Huillier (Universidad Catolica) 17 | Eugenio Mena: Eugenio Mena (Universidad Catolica) 17 | Jose Salas: Jose Salas (Universidad Catolica) 17 | Juan Ignacio Diaz: Juan Ignacio Diaz (Universidad Catolica) 17 | Agustin Farias: Agustin Farias (Universidad Catolica) 21 | Branco Ampuero: Branco Ampuero (Universidad Catolica) 21 | Ignacio Perez: Ignacio Perez (Universidad Catolica) 21
-- **First Away Team Goalscorer**: No Score 2.77 | Cristian Palacios: Cristian Palacios (Everton de Vina Del Mar) 4 | Nicolas Montiel: Nicolas Montiel (Everton de Vina Del Mar) 4 | Alan Medina: Alan Medina (Everton de Vina Del Mar) 4.8 | Martín Cárcamo: Martín Cárcamo (Everton de Vina Del Mar) 5.5 | Julian Alfaro: Julian Alfaro (Everton de Vina Del Mar) 5.5 | Braian Martinez: Braian Martinez (Everton de Vina Del Mar) 5.7 | Andrés Arroyo: Andrés Arroyo (Everton de Vina Del Mar) 6.3 | Josue Ovalle: Josue Ovalle (Everton de Vina Del Mar) 6.3 | Lucas Soto: Lucas Soto (Everton de Vina Del Mar) 6.3 | Cristobal Chadwick: Cristobal Chadwick (Everton de Vina Del Mar) 8.25 | Bastian Tapia Gomes: Bastian Tapia Gomes (Everton de Vina Del Mar) 8.25 | Emiliano Ramos: Emiliano Ramos (Everton de Vina Del Mar) 8.25 | Joaquin Moya: Joaquin Moya (Everton de Vina Del Mar) 10 | Gustavo Charrupi: Gustavo Charrupi (Everton de Vina Del Mar) 11.25 | Cristopher Barrera: Cristopher Barrera (Everton de Vina Del Mar) 11.25 | Ricardo Rebolledo: Ricardo Rebolledo (Everton de Vina Del Mar) 12.5 | Jose Tomas Hernandez Cantillana: Jose Tomas Hernandez Cantillana (Everton de Vina Del Mar) 12.5 | Amaro Leon: Amaro Leon (Everton de Vina Del Mar) 12.5 | Vicente Fernandez: Vicente Fernandez (Everton de Vina Del Mar) 14.5 | Nicolas Baeza: Nicolas Baeza (Everton de Vina Del Mar) 14.5 | Ramiro Gonzalez: Ramiro Gonzalez (Everton de Vina Del Mar) 18 | Vicente Vega: Vicente Vega (Everton de Vina Del Mar) 18 | Benjamin Berrios: Benjamin Berrios (Everton de Vina Del Mar) 18 | Martin Guzman: Martin Guzman (Everton de Vina Del Mar) 18 | Byron Navarro: Byron Navarro (Everton de Vina Del Mar) 18 | Oscar Opazo: Oscar Opazo (Everton de Vina Del Mar) 18 | Valentin Vidal: Valentin Vidal (Everton de Vina Del Mar) 22 | Diego Oyarzun: Diego Oyarzun (Everton de Vina Del Mar) 22
-- **Over/Under 2nd Half Corners**: Over 2.5 1.09 | Under 2.5 6.4 | Over 3.5 1.26 | Under 3.5 3.65 | Over 4.5 1.57 | Under 4.5 2.32 | Over 5.5 2.15 | Under 5.5 1.65 | Over 6.5 3.15 | Under 6.5 1.33 | Over 7.5 4.9 | Under 7.5 1.16 | Over 8.5 7.4 | Under 8.5 1.07
-- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.47 | Under 0.5 2.37 | Over 1.5 3.1 | Under 1.5 1.29
-- **Universidad Catolica Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2 | Under 0.5 1.67 | Over 1.5 5.4 | Under 1.5 1.09
-- **Everton de Vina Del Mar Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.5 | Under 0.5 1.42 | Over 1.5 6.8 | Under 1.5 1.05
-- **Corners 3-Way**: Over 5 1.05 | Exactly 5 11.5 | Under 5 14.5 | Over 6 1.11 | Exactly 6 9.75 | Under 6 8.5 | Over 7 1.22 | Exactly 7 8 | Under 7 5.9 | Over 8 1.4 | Exactly 8 6.8 | Under 8 3.95 | Over 9 1.7 | Exactly 9 6.5 | Under 9 2.8 | Over 10 2.15 | Exactly 10 6.2 | Under 10 2.07 | Over 11 2.85 | Exactly 11 6.6 | Under 11 1.65 | Over 12 3.9 | Exactly 12 7.6 | Under 12 1.39 | Over 13 5.3 | Exactly 13 9.25 | Under 13 1.23 | Over 14 7.1 | Exactly 14 11.25 | Under 14 1.13 | Over 15 9.25 | Exactly 15 13 | Under 15 1.08 | Over 16 11.25 | Exactly 16 15 | Under 16 1.04
-- **First Half Team With Most Corners**: Universidad Catolica 1.72 | Tie 4.15 | Everton de Vina Del Mar 2.65
-- **First Half Universidad Catolica Over/Under Corners**: Over 0.5 1.05 | Under 0.5 8.25 | Over 1.5 1.27 | Under 1.5 3.5 | Over 2.5 1.83 | Under 2.5 1.91 | Over 3.5 2.95 | Under 3.5 1.36 | Over 4.5 5.2 | Under 4.5 1.14 | Over 5.5 8.5 | Under 5.5 1.05 | Over 6.5 11.75 | Under 6.5 1.015
-- **First Half Everton de Vina Del Mar Over/Under Corners**: Over 0.5 1.11 | Under 0.5 5.9 | Over 1.5 1.53 | Under 1.5 2.42 | Over 2.5 2.5 | Under 2.5 1.5 | Over 3.5 4.7 | Under 3.5 1.17 | Over 4.5 8.5 | Under 4.5 1.05 | Over 5.5 11.75 | Under 5.5 1.015
-- **First Half Corners 3-Way**: Over 2 1.13 | Exactly 2 5.4 | Under 2 9 | Over 3 1.33 | Exactly 3 4.6 | Under 3 5.5 | Over 4 1.75 | Exactly 4 3.95 | Under 4 3.15 | Over 5 2.5 | Exactly 5 4.15 | Under 5 2 | Over 6 3.85 | Exactly 6 4.7 | Under 6 1.5 | Over 7 6.1 | Exactly 7 5.8 | Under 7 1.23 | Over 8 8.75 | Exactly 8 7.3 | Under 8 1.1
-- **Team With Most Corners**: Universidad Catolica 1.65 | Tie 6.6 | Everton de Vina Del Mar 2.72
-- **Race to X Corners**: Universidad Catolica to 3 1.47 | Everton de Vina Del Mar to 3 2.07 | Neither to 3 24 | Universidad Catolica to 5 1.7 | Everton de Vina Del Mar to 5 2.7 | Neither to 5 4.2 | Universidad Catolica to 7 2.65 | Everton de Vina Del Mar to 7 4.8 | Neither to 7 1.62 | Universidad Catolica to 9 4.7 | Everton de Vina Del Mar to 9 10.5 | Neither to 9 1.12 | Universidad Catolica to 11 6.7 | Everton de Vina Del Mar to 11 15.5 | Neither to 11 1.015
-- **Next Corner Team (Corner 1)**: Universidad Catolica 1.65 | Everton de Vina Del Mar 2.15
-- **Asian (Over/Under) Total Corners**: Over 10.0 1.88 | Under 10.0 1.85
-- **Asian (Over/Under) - First Half Total Corners**: Over 4.5 1.75 | Under 4.5 2
-- **Corners Handicap (2-Way)**: Universidad Catolica -1.5 2.02 | Everton de Vina Del Mar +1.5 1.67
-- **Corners Handicap 3-Way**: Universidad Catolica -1 2.02 | Tie -1 6.4 | Everton de Vina Del Mar +1 2.1
-- **Half With Most Corners**: First Half 2.35 | Tie 6.5 | Second Half 1.93
-- **Total Corners**: 0-5 8.5 | 6-8 3.4 | 9-11 2.45 | 12-14 3.85 | 15+ 7.1
-- **Corner Ranges**: 0 1250 | 1-3 32 | 4-6 5.1 | 7-9 2.32 | 10-12 2.18 | 13-15 3.85 | 16-18 10.25 | 19+ 37
-- **Corners Correct Score**: 5 - 4 24 | 6 - 4 25 | 4 - 4 26 | 5 - 5 27 | 5 - 3 27 | 6 - 5 27 | 4 - 3 28 | 6 - 3 29 | 4 - 5 29 | 7 - 3 32 | 5 - 6 32 | 7 - 4 32 | 7 - 5 35 | 4 - 6 35 | 6 - 6 35 | 6 - 2 37 | 3 - 4 37 | 5 - 2 40 | 3 - 3 40 | 3 - 5 40 | 4 - 2 45 | 8 - 3 45 | 7 - 6 45 | 5 - 7 45 | 8 - 4 45 | 8 - 5 50 | 7 - 2 50 | 3 - 6 50 | 4 - 7 50 | 6 - 7 55 | 3 - 7 60 | 8 - 2 65 | 3 - 2 65 | 2 - 4 65 | 7 - 7 65 | 9 - 4 70 | 9 - 3 70 | 9 - 5 70 | 8 - 6 70 | 2 - 3 70 | 2 - 5 70 | 2 - 6 75 | 6 - 1 80 | 5 - 1 80 | 9 - 2 80 | 9 - 6 90 | 4 - 8 90 | 5 - 8 90 | 7 - 1 90 | 4 - 1 90 | 6 - 8 100 | 3 - 8 100 | 10 - 3 110 | 2 - 2 110 | 10 - 4 110 | 7 - 8 110 | 2 - 7 110 | 8 - 1 120 | 8 - 7 150
-- **Universidad Catolica Total Cards Over/Under**: Over 2.5 1.62 | Under 2.5 2.2
-- **Everton de Vina Del Mar Total Cards Over/Under**: Over 3.5 1.93 | Under 3.5 1.8
-- **Handicap - Cards**: Universidad Catolica +0.5 1.9 | Everton de Vina Del Mar -0.5 1.85
-- **Team with Most Cards**: Universidad Catolica 3 | Draw 4.9 | Everton de Vina Del Mar 1.85
-- **Universidad Catolica Red Card**: Yes 4.5 | No 1.18
-- **Everton de Vina Del Mar Red Card**: Yes 3.8 | No 1.24
-- **First Card Before 23:00**: Card Before Minute 23 1.87 | No Card Before Minute 23 1.8
-- **Team to Receive Next Booking 1**: Universidad Catolica 1.95 | No Bookings 120 | Everton de Vina Del Mar 1.7
-- **Universidad Catolica First Half Total Cards Over/Under**: Over 0.5 1.44 | Under 0.5 2.67
-- **Everton de Vina Del Mar First Half Total Cards Over/Under**: Over 1.5 2.42 | Under 1.5 1.52
-- **Race to X Cards**: Universidad Catolica to 2 2.02 | Everton de Vina Del Mar to 2 1.65 | Neither to 2 13 | Universidad Catolica to 3 2.4 | Everton de Vina Del Mar to 3 1.85 | Neither to 3 4.5 | Universidad Catolica to 4 3.2 | Everton de Vina Del Mar to 4 2.32 | Neither to 4 2.27 | Universidad Catolica to 5 4.65 | Everton de Vina Del Mar to 5 3.3 | Neither to 5 1.52 | Universidad Catolica to 6 7 | Everton de Vina Del Mar to 6 4.85 | Neither to 6 1.2 | Universidad Catolica to 7 9.75 | Everton de Vina Del Mar to 7 6.9 | Neither to 7 1.07 | Universidad Catolica to 8 11.5 | Everton de Vina Del Mar to 8 8.5 | Neither to 8 1.025 | Universidad Catolica to 9 14.5 | Everton de Vina Del Mar to 9 11 | Neither to 9 1.008
-- **Card/Card on both First Half/Second Half**: Yes 2.25
-- **Universidad Catolica Second Half Total Cards Over/Under**: Over 1.5 1.65 | Under 1.5 2.15
-- **Everton de Vina Del Mar Second Half Total Cards Over/Under**: Over 2.5 2.3 | Under 2.5 1.57
-- **Red Card First Half**: Yes 7.6 | No 1.07
-- **Red Card and Penalty Awarded**: Yes 5.9 | No 1.11
-- **Red Card or Penalty Awarded**: Yes 1.67
-- **Straight Red Card**: Yes 3.7 | No 1.25
-- **Next Team to get Red Card**: Universidad Catolica 5.2 | No Red Cards 1.47 | Everton de Vina Del Mar 4.3
-- **Universidad Catolica Total Cards First Half**: 0-1 1.37 | 2+ 2.92
-- **Everton de Vina Del Mar Total Cards First Half**: 0-1 1.52 | 2+ 2.42
-- **Last Carded Team**: Universidad Catolica 1.95 | No Bookings 120 | Everton de Vina Del Mar 1.7
-- **Cards Ranges**: 0 120 | 1-2 9 | 3-4 3.6 | 5-6 2.7 | 7-8 3 | 9-10 4.4 | 11+ 6
-- **Half-Time/Full-Time Cards**: Universidad Catolica / Universidad Catolica 5 | Universidad Catolica / Draw 14.5 | Universidad Catolica / Everton de Vina Del Mar 14 | Draw / Universidad Catolica 8 | Draw / Draw 10 | Draw / Everton de Vina Del Mar 5.5 | Everton de Vina Del Mar / Universidad Catolica 19.5 | Everton de Vina Del Mar / Draw 14.5 | Everton de Vina Del Mar / Everton de Vina Del Mar 3
-- **Cards Correct Score**: 2 - 1 25 | 3 - 1 30 | 3 - 2 17.5 | 4 - 1 50 | 4 - 2 26 | 4 - 3 19.5 | 5 - 2 45 | 5 - 3 32 | 5 - 4 30 | 6 - 4 60 | 1 - 1 30 | 2 - 2 15.5 | 3 - 3 14.5 | 4 - 4 20 | 5 - 5 37 | 0 - 2 50 | 1 - 2 20 | 0 - 3 55 | 1 - 3 20 | 2 - 3 14 | 1 - 4 27 | 2 - 4 17 | 3 - 4 16 | 1 - 5 45 | 2 - 5 25 | 3 - 5 22 | 4 - 5 25 | 2 - 6 45 | 3 - 6 35 | 4 - 6 37 | 5 - 6 50
-- **Halftime Double Chance**: Universidad Catolica or Draw 1.24 | Universidad Catolica or Everton de Vina Del Mar 1.53 | Everton de Vina Del Mar or Draw 1.57
-- **Handicap First Half**: Universidad Catolica -2 0 19 | Draw -2 0 7.2 | Everton de Vina Del Mar +2 0 1.12 | Universidad Catolica -1 0 6.5 | Draw -1 0 3.4 | Everton de Vina Del Mar +1 0 1.57 | Universidad Catolica +1 0 1.24 | Draw +1 0 4.9 | Everton de Vina Del Mar -1 0 15
-- **Win Either Half**: Universidad Catolica 1.44 | Everton de Vina Del Mar 2.2
-- **Half- or Full-Time Result**: Universidad Catolica 1.57 | Draw 1.82 | Everton de Vina Del Mar 2.65
-- **Halftime/Full Time - Double Chance**: Universidad Catolica or Draw / Universidad Catolica or Draw 1.42 | Universidad Catolica or Draw / Universidad Catolica or Everton de Vina Del Mar 1.62 | Universidad Catolica or Draw / Everton de Vina Del Mar or Draw 3.1 | Universidad Catolica or Everton de Vina Del Mar / Universidad Catolica or Draw 2.1 | Universidad Catolica or Everton de Vina Del Mar / Universidad Catolica or Everton de Vina Del Mar 1.9 | Universidad Catolica or Everton de Vina Del Mar / Everton de Vina Del Mar or Draw 3.6 | Everton de Vina Del Mar or Draw / Universidad Catolica or Draw 2.42 | Everton de Vina Del Mar or Draw / Universidad Catolica or Everton de Vina Del Mar 2.25 | Everton de Vina Del Mar or Draw / Everton de Vina Del Mar or Draw 2.3
-- **Next Team to Score First Half (Goal 1)**: Universidad Catolica 2.1 | No Score 3.25 | Everton de Vina Del Mar 3.2
-- **Both Teams to Score in First Half**: Yes 3.75 | No 1.25
-- **Correct Score in the First Half**: 1 - 0 3.9 | 2 - 0 8.75 | 2 - 1 15.5 | 3 - 0 28 | 3 - 1 50 | 3 - 2 175 | 4 - 0 120 | 4 - 1 200 | 0 - 0 3.25 | 1 - 1 6.9 | 2 - 2 55 | 0 - 1 5.8 | 0 - 2 20 | 1 - 2 24 | 0 - 3 100 | 1 - 3 120 | 2 - 3 250
-- **Halftime Draw No Bet**: Universidad Catolica 1.47 | Everton de Vina Del Mar 2.52
-- **Goal Scored in both Halves**: Yes 1.62 | No 2.2
-- **Both Teams to Score in First Half/Second Half**: Yes and Yes 12 | Yes and No 5.3 | No and Yes 3.8 | No and No 1.7
-- **Half With Most Goals**: First Half 2.82 | Second Half 2.05 | Tie 3.45
-- **Universidad Catolica to Win Both Halves**: Yes 4.25 | No 1.16
-- **Everton de Vina Del Mar to Win Both Halves**: Yes 7.6 | No 1.03
-- **Second-Half Result**: Universidad Catolica 2.18 | Draw 2.62 | Everton de Vina Del Mar 3.85
-- **Second-Half Double Chance**: Universidad Catolica or Draw 1.25 | Universidad Catolica or Everton de Vina Del Mar 1.44 | Everton de Vina Del Mar or Draw 1.62
-- **Both Teams to Score in Second Half**: Yes 3 | No 1.36
-- **First Half Universidad Catolica Exact Total Goals**: 0 2.05 | 1 2.42 | 2+ 4.2
-- **First Half Everton de Vina Del Mar Exact Total Goals**: 0 1.57 | 1 2.72 | 2+ 6.9
-- **Second Half - Over/Under Total Goals Universidad Catolica**: Over 0.5 1.53 | Under 0.5 2.4 | Over 1.5 3.35 | Under 1.5 1.3 | Over 2.5 7.7 | Under 2.5 1.06 | Over 3.5 12.5 | Under 3.5 1.01
-- **Second Half - Over/Under Total Goals Everton de Vina Del Mar**: Over 0.5 2 | Under 0.5 1.75 | Over 1.5 5.5 | Under 1.5 1.12 | Over 2.5 11.5 | Under 2.5 1.015
-- **First Half Total Goals**: 0 3.25 | 1 2.57 | 2 3.75 | 3 8 | 4+ 10.75
-- **Total Goals Range First Half**: 0-1 1.53 | 0-2 1.14 | 1-2 1.55 | 2-3 2.45
-- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 1.5 3.2 | Universidad Catolica / Universidad Catolica and Under 1.5 18.5 | Universidad Catolica / Draw and Over 1.5 15.5 | Draw / Universidad Catolica and Over 1.5 7.3 | Draw / Universidad Catolica and Under 1.5 15 | Draw / Draw and Over 1.5 10 | Draw / Draw and Under 1.5 10.5 | Draw / Everton de Vina Del Mar and Over 1.5 14.5 | Draw / Everton de Vina Del Mar and Under 1.5 23 | Everton de Vina Del Mar / Draw and Over 1.5 16 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 1.5 7.9 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 1.5 27
-- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 2.5 4.05 | Universidad Catolica / Universidad Catolica and Under 2.5 8.25 | Universidad Catolica / Draw and Over 2.5 32 | Universidad Catolica / Draw and Under 2.5 28 | Draw / Universidad Catolica and Over 2.5 9.5 | Draw / Universidad Catolica and Under 2.5 10.5 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 7.6 | Draw / Everton de Vina Del Mar and Over 2.5 18 | Draw / Everton de Vina Del Mar and Under 2.5 18 | Everton de Vina Del Mar / Draw and Over 2.5 35 | Everton de Vina Del Mar / Draw and Under 2.5 28 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 2.5 10.25 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 2.5 15.5
-- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 3.5 6.4 | Universidad Catolica / Universidad Catolica and Under 3.5 4.65 | Universidad Catolica / Draw and Over 3.5 32 | Universidad Catolica / Draw and Under 3.5 28 | Draw / Universidad Catolica and Over 3.5 19 | Draw / Universidad Catolica and Under 3.5 6.8 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 7.6 | Draw / Everton de Vina Del Mar and Over 3.5 40 | Draw / Everton de Vina Del Mar and Under 3.5 11.75 | Everton de Vina Del Mar / Draw and Over 3.5 35 | Everton de Vina Del Mar / Draw and Under 3.5 28 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 3.5 19 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 3.5 9.25
-- **Match Result with Over/Under (1.5)**: Universidad Catolica and Over 1.5 2.15 | Universidad Catolica and Under 1.5 8 | Everton de Vina Del Mar and Over 1.5 4.7 | Everton de Vina Del Mar and Under 1.5 12 | Draw and Over 1.5 4.55 | Draw and Under 1.5 10.5
-- **Match Result with Over/Under (2.5)**: Universidad Catolica and Over 2.5 2.65 | Universidad Catolica and Under 2.5 4.65 | Everton de Vina Del Mar and Over 2.5 5.8 | Everton de Vina Del Mar and Under 2.5 8.25 | Draw and Over 2.5 11 | Draw and Under 2.5 5
-- **Match Result with Over/Under (3.5)**: Universidad Catolica and Over 3.5 4.4 | Universidad Catolica and Under 3.5 2.72 | Everton de Vina Del Mar and Over 3.5 11.25 | Everton de Vina Del Mar and Under 3.5 4.9 | Draw and Over 3.5 11 | Draw and Under 3.5 5
-- **Match Result with Over/Under (4.5)**: Universidad Catolica and Over 4.5 7 | Universidad Catolica and Under 4.5 2.2 | Everton de Vina Del Mar and Over 4.5 17 | Everton de Vina Del Mar and Under 4.5 4.2 | Draw and Over 4.5 45 | Draw and Under 4.5 3.75
-- **Match Result with Over/Under (5.5)**: Universidad Catolica and Over 5.5 15 | Universidad Catolica and Under 5.5 1.91 | Everton de Vina Del Mar and Over 5.5 45 | Everton de Vina Del Mar and Under 5.5 3.65 | Draw and Over 5.5 40 | Draw and Under 5.5 3.75
-- **Double Chance with Over/Under (1.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 1.5 1.6 | Universidad Catolica or Everton de Vina Del Mar and Under 1.5 5.3 | Universidad Catolica or Draw and Over 1.5 1.57 | Universidad Catolica or Draw and Under 1.5 5.6 | Everton de Vina Del Mar or Draw and Over 1.5 2.55 | Everton de Vina Del Mar or Draw and Under 1.5 6.9
-- **Double Chance with Over/Under (2.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 2.5 1.95 | Universidad Catolica or Everton de Vina Del Mar and Under 2.5 3.25 | Universidad Catolica or Draw and Over 2.5 2.27 | Universidad Catolica or Draw and Under 2.5 2.65 | Everton de Vina Del Mar or Draw and Over 2.5 4.15 | Everton de Vina Del Mar or Draw and Under 2.5 3.4
-- **Double Chance with Over/Under (3.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 3.5 3.45 | Universidad Catolica or Everton de Vina Del Mar and Under 3.5 1.88 | Universidad Catolica or Draw and Over 3.5 3.45 | Universidad Catolica or Draw and Under 3.5 1.9 | Everton de Vina Del Mar or Draw and Over 3.5 6.2 | Everton de Vina Del Mar or Draw and Under 3.5 2.7
-- **Double Chance with Over/Under (4.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 4.5 5.4 | Universidad Catolica or Everton de Vina Del Mar and Under 4.5 1.57 | Universidad Catolica or Draw and Over 4.5 6.5 | Universidad Catolica or Draw and Under 4.5 1.5 | Everton de Vina Del Mar or Draw and Over 4.5 14 | Everton de Vina Del Mar or Draw and Under 4.5 2.18
-- **Double Chance with Over/Under (5.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 5.5 12 | Universidad Catolica or Everton de Vina Del Mar and Under 5.5 1.36 | Universidad Catolica or Draw and Over 5.5 12 | Universidad Catolica or Draw and Under 5.5 1.37 | Everton de Vina Del Mar or Draw and Over 5.5 23 | Everton de Vina Del Mar or Draw and Under 5.5 2.02
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.05 | No and Over 2.5 7.9 | Yes and Under 2.5 7.8 | No and Under 2.5 2.67
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3 | No and Over 3.5 19.5 | Yes and Under 3.5 3.2 | No and Under 3.5 2.3
-- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 5.2 | No and Over 4.5 50 | Yes and Under 4.5 2.2 | No and Under 4.5 2.15
-- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 10 | No and Over 5.5 150 | Yes and Under 5.5 1.85 | No and Under 5.5 2.07
-- **Match Result / Both Teams to Score**: Universidad Catolica / Yes 3.4 | Universidad Catolica / No 3.3 | Draw / Yes 4.55 | Draw / No 10.5 | Everton de Vina Del Mar / Yes 6.5 | Everton de Vina Del Mar / No 7.1
-- **Double Chance / Both Teams to Score**: Universidad Catolica or Everton de Vina Del Mar and Yes 2.45 | Universidad Catolica or Everton de Vina Del Mar and No 2.47 | Universidad Catolica or Draw and Yes 2.15 | Universidad Catolica or Draw and No 2.87 | Everton de Vina Del Mar or Draw and Yes 3 | Everton de Vina Del Mar or Draw and No 5.1
-- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
-- **Penalty Awarded**: Yes 2.62 | No 1.45
-- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.2 | Under 27:59 minutes 1.78 | No Score 10.5
-- **Universidad Catolica to Score in Both Halves**: Yes 2.6 | No 1.45
-- **Everton de Vina Del Mar to Score in Both Halves**: Yes 4.3 | No 1.19
-- **Own Goal**: Yes 9 | No 1.04
-- **Winning Margin**: Universidad Catolica to win by exactly 1 goal 3.85 | Universidad Catolica to win by exactly 2 goals 5.3 | Universidad Catolica to win by 3 or more goals 6.4 | Draw 3.9 | Everton de Vina Del Mar to win by exactly 1 goal 5.5 | Everton de Vina Del Mar to win by exactly 2 goals 9.5 | Everton de Vina Del Mar to win by 3 or more goals 19.5
-- **Penalty Awarded First Half**: Yes 4.55 | No 1.18
-- **Team to Score a Penalty**: Universidad Catolica 5.1 | Everton de Vina Del Mar 6.2
-- **Team to Miss a Penalty**: Universidad Catolica 14.5 | Everton de Vina Del Mar 17.5
-- **Universidad Catolica Penalty Awarded**: Yes 3.95
-- **Everton de Vina Del Mar Penalty Awarded**: Yes 4.6
-- **Two Penalties Awarded**: Yes 8
-- **Both teams to win a penalty**: Yes 17
-- **Run of Play**: Universidad Catolica to score first and win 2.1 | Universidad Catolica to score first and draw 8.5 | Universidad Catolica to score first and lose 18.5 | Everton de Vina Del Mar to score first and win 4.3 | Everton de Vina Del Mar to score first and draw 8.75 | Everton de Vina Del Mar to score first and lose 10.75 | No Score 10.5
-- **Universidad Catolica Wins From Behind**: Yes 6.9 | No 1.07
-- **Everton de Vina Del Mar Wins From Behind**: Yes 9 | No 1.03
-- **Match Result or Both Teams to Score**: Universidad Catolica or GG 1.15 | Universidad Catolica or NG 1.32 | Draw or GG 1.44 | Draw or NG 1.44 | Everton de Vina Del Mar or GG 1.34 | Everton de Vina Del Mar or NG 1.55
-- **Match Result or Over/Under Total Goals 2.5**: Universidad Catolica or Under 2.5 1.2 | Universidad Catolica or Over 2.5 1.26 | Draw or Over 2.5 1.28 | Everton de Vina Del Mar or Over 2.5 1.39 | Everton de Vina Del Mar or Under 2.5 1.5 | Draw or Under 2.5 1.65
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.8 | (0-1) (0-2) or (0-3) 7.5 | (4-0) (5-0) or (6-0) 23 | (0-4) (0-5) or (0-6) 150 | (2-1) (3-1) or (4-1) 4.75 | (1-2) (1-3) or (1-4) 9 | (3-2) (4-2) (4-3) or (5-1) 12.5 | (2-3) (2-4) (3-4) or (1-5) 24 | Universidad Catolica to win by any other score 45 | Everton de Vina Del Mar to win by any other score 200 | Score Draw 4.55 | No Score 10.5
-- **Anytime Correct Score**: 1 - 0 1.62 | 2 - 0 2.92 | 2 - 1 3.4 | 3 - 0 6.1 | 3 - 1 6.4 | 3 - 2 11.75 | 4 - 0 15 | 4 - 1 14.5 | 4 - 2 26 | 4 - 3 70 | 5 - 0 45 | 5 - 1 40 | 5 - 2 75 | 5 - 3 200 | 6 - 0 175 | 6 - 1 150 | 6 - 2 300 | 1 - 1 2.32 | 2 - 2 6.6 | 3 - 3 30 | 4 - 4 250 | 0 - 1 2.47 | 0 - 2 6.4 | 1 - 2 5.1 | 0 - 3 21 | 1 - 3 14.5 | 2 - 3 18 | 0 - 4 80 | 1 - 4 50 | 2 - 4 65 | 3 - 4 110 | 1 - 5 250 | 2 - 5 350
-- **Asian Handicap (Current Score 0 - 0)**: Universidad Catolica -1.5 3.2 | Everton de Vina Del Mar +1.5 1.37 | Universidad Catolica -1.0 2.52 | Everton de Vina Del Mar +1.0 1.55 | Universidad Catolica -0.5 1.85 | Everton de Vina Del Mar +0.5 2 | Universidad Catolica 0.0 1.42 | Everton de Vina Del Mar 0.0 2.95
-- **Asian (Over/Under) Goals**: Over 2.0 1.36 | Under 2.0 3.3 | Over 2.5 1.75 | Under 2.5 2.15 | Over 3.0 2.25 | Under 3.0 1.67 | Over 3.5 2.82 | Under 3.5 1.45
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Universidad Catolica -0.5 2.37 | Everton de Vina Del Mar +0.5 1.6 | Universidad Catolica 0.0 1.5 | Everton de Vina Del Mar 0.0 2.62
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.65 | Under 1.0 2.25 | Over 1.5 2.47 | Under 1.5 1.55
-- **First Goal Before 26:00**: Goal Before Minute 26 1.87 | No Goal Before Minute 26 1.87
-- **Goal Scored After Minute 74:00**: Goal After Minute 74 1.88 | No Goal After Minute 74 1.85
-- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.8 | No Goal Before Minute 10:00 1.24 | Goal Before Minute 20:00 2.25 | No Goal Before Minute 20:00 1.6 | Goal Before Minute 30:00 1.7 | No Goal Before Minute 30:00 2.07 | Goal Before Minute 40:00 1.44 | No Goal Before Minute 40:00 2.67 | Goal Before Minute 50:00 1.27 | No Goal Before Minute 50:00 3.55 | Goal Before Minute 60:00 1.18 | No Goal Before Minute 60:00 4.55 | Goal Before Minute 70:00 1.12 | No Goal Before Minute 70:00 5.7 | Goal Before Minute 80:00 1.08 | No Goal Before Minute 80:00 7
-- **Universidad Catolica Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.3 | No Goal Before Minute 10 10:00 1.13 | Goal Before Minute 20 20:00 3.15 | No Goal Before Minute 20 20:00 1.33 | Goal Before Minute 30 30:00 2.32 | No Goal Before Minute 30 30:00 1.57 | Goal Before Minute 40 40:00 1.9 | No Goal Before Minute 40 40:00 1.85 | Goal Before Minute 50 50:00 1.62 | No Goal Before Minute 50 50:00 2.22 | Goal Before Minute 60 60:00 1.45 | No Goal Before Minute 60 60:00 2.62 | Goal Before Minute 70 70:00 1.34 | No Goal Before Minute 70 70:00 3.1 | Goal Before Minute 80 80:00 1.25 | No Goal Before Minute 80 80:00 3.65
-- **Everton de Vina Del Mar Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.35 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.2 | No Goal Before Minute 30 30:00 1.32 | Goal Before Minute 40 40:00 2.55 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.12 | No Goal Before Minute 50 50:00 1.67 | Goal Before Minute 60 60:00 1.88 | No Goal Before Minute 60 60:00 1.87 | Goal Before Minute 70 70:00 1.7 | No Goal Before Minute 70 70:00 2.07 | Goal Before Minute 80 80:00 1.55 | No Goal Before Minute 80 80:00 2.35
-- **Result By Minute 00:00 - 09:59**: Universidad Catolica 6.5 | Draw 1.22 | Everton de Vina Del Mar 10.25
-- **Result By Minute 00:00 - 19:59**: Universidad Catolica 3.95 | Draw 1.52 | Everton de Vina Del Mar 6.4
-- **Result By Minute 00:00 - 29:59**: Universidad Catolica 3.05 | Draw 1.83 | Everton de Vina Del Mar 5.1
-- **Result By Minute 00:00 - 39:59**: Universidad Catolica 2.6 | Draw 2.18 | Everton de Vina Del Mar 4.5
-- **Result By Minute 00:00 - 49:59**: Universidad Catolica 2.3 | Draw 2.52 | Everton de Vina Del Mar 4.15
-- **Result By Minute 00:00 - 59:59**: Universidad Catolica 2.15 | Draw 2.85 | Everton de Vina Del Mar 4
-- **Result By Minute 00:00 - 69:59**: Universidad Catolica 2.02 | Draw 3.15 | Everton de Vina Del Mar 3.9
-- **Result By Minute 00:00 - 79:59**: Universidad Catolica 1.93 | Draw 3.45 | Everton de Vina Del Mar 3.85
-- **Result per Minute Range (00:00 - 14:59)**: Universidad Catolica 4.75 | Draw 1.37 | Everton de Vina Del Mar 7.6
-- **Result per Minute Range (15:00 - 29:59)**: Universidad Catolica 4.4 | Draw 1.42 | Everton de Vina Del Mar 7.1
-- **Result per Minute Range (30:00 - 45:00)**: Universidad Catolica 4 | Draw 1.5 | Everton de Vina Del Mar 6.5
-- **Result per Minute Range (45:00 - 59:59)**: Universidad Catolica 4.25 | Draw 1.45 | Everton de Vina Del Mar 6.8
-- **Result per Minute Range (60:00 - 74:59)**: Universidad Catolica 4.05 | Draw 1.5 | Everton de Vina Del Mar 6.6
-- **Result per Minute Range (75:00 - 90:00)**: Universidad Catolica 3.45 | Draw 1.65 | Everton de Vina Del Mar 5.7
-- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.8 | Under 0.5 1.4
-- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.57 | Under 0.5 1.47
-- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.32 | Under 0.5 1.57
+## LaLiga
+### RCD Espanyol - RC Celta de Vigo · 14/12 17:00 · EN VIVO
+- **Match Result**: 1 1.52 | X 3.65 | 2 7.2
+- **Over/Under Total Goals**: Over 1.5 1.2 | Under 1.5 4.2
+- **Over/Under Total Goals**: Over 2.5 1.98 | Under 2.5 1.78
+- **Over/Under Total Goals**: Over 3.5 3.9 | Under 3.5 1.23
+- **Over/Under Total Goals**: Over 4.5 8.25 | Under 4.5 1.05
+- **Over/Under Total Goals**: Over 5.5 11.75 | Under 5.5 1.015
+- **Next Team to Score (Goal 2)**: RCD Espanyol 2.55 | No Score 4.2 | RC Celta de Vigo 2.15
+- **Double Chance**: RCD Espanyol or Draw 1.11 | RCD Espanyol or RC Celta de Vigo 1.28 | RC Celta de Vigo or Draw 2.55
+- **Both Teams to Score**: Yes 1.62 | No 2.22
+- **Draw No Bet**: RCD Espanyol 1.14 | RC Celta de Vigo 5.2
+- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol -0.5 3.2 | RC Celta de Vigo +0.5 1.35
+- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol 0.0 2.18 | RC Celta de Vigo 0.0 1.7
+- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol +0.5 1.53 | RC Celta de Vigo -0.5 2.55
+- **Asian (Over/Under) Goals**: Over 2.0 1.38 | Under 2.0 3.1
+- **Asian (Over/Under) Goals**: Over 2.5 2.02 | Under 2.5 1.8
+- **Asian (Over/Under) Goals**: Over 3.0 3.15 | Under 3.0 1.37
+- **RCD Espanyol - Over/Under Total Goals**: Over 1.5 1.78 | Under 1.5 1.95
+- **RCD Espanyol - Over/Under Total Goals**: Over 2.5 5 | Under 2.5 1.15
+- **RCD Espanyol - Over/Under Total Goals**: Over 3.5 10.75 | Under 3.5 1.025
+- **RC Celta de Vigo - Over/Under Total Goals**: Over 0.5 1.62 | Under 0.5 2.22
+- **RC Celta de Vigo - Over/Under Total Goals**: Over 1.5 4 | Under 1.5 1.22
+- **RC Celta de Vigo - Over/Under Total Goals**: Over 2.5 9.5 | Under 2.5 1.04
+- **RC Celta de Vigo - Over/Under Total Goals**: Over 3.5 13 | Under 3.5 1.006
+- **Correct Score**: 1 - 0 4.05 | 2 - 0 5.7 | 2 - 1 6.4 | 3 - 0 14.5 | 3 - 1 16 | 3 - 2 32 | 4 - 0 50 | 4 - 1 60 | 4 - 2 120 | 4 - 3 350 | 5 - 0 250 | 5 - 1 300 | 5 - 2 600 | 1 - 1 4.75 | 2 - 2 12.5 | 3 - 3 90 | 1 - 2 11 | 1 - 3 35 | 2 - 3 40 | 1 - 4 150 | 2 - 4 175 | 3 - 4 350 | 1 - 5 800 | 2 - 5 800
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 2.25 | (4-0) (5-0) or (6-0) 40 | (2-1) (3-1) or (4-1) 4.4 | (1-2) (1-3) or (1-4) 8 | (3-2) (4-2) (4-3) or (5-1) 22 | (2-3) (2-4) (3-4) or (1-5) 28 | RCD Espanyol to win by any other score 300 | RC Celta de Vigo to win by any other score 400 | Score Draw 3.65
+- **Anytime Correct Score**: 2 - 0 2.55 | 2 - 1 3.6 | 3 - 0 8 | 3 - 1 10 | 3 - 2 21 | 4 - 0 32 | 4 - 1 40 | 4 - 2 90 | 4 - 3 250 | 5 - 0 175 | 5 - 1 200 | 1 - 1 2.15 | 2 - 2 7.7 | 3 - 3 60 | 1 - 2 5.4 | 1 - 3 19 | 2 - 3 24 | 1 - 4 90 | 2 - 4 110 | 3 - 4 250
+- **Match Result with Over/Under (2.5)**: RCD Espanyol and Over 2.5 3.05 | RCD Espanyol and Under 2.5 2.55 | RC Celta de Vigo and Over 2.5 6.7 | Draw and Over 2.5 10.75 | Draw and Under 2.5 4.6
+- **Match Result with Over/Under (3.5)**: RCD Espanyol and Over 3.5 7.4 | RCD Espanyol and Under 3.5 1.75 | RC Celta de Vigo and Over 3.5 15 | RC Celta de Vigo and Under 3.5 10.5 | Draw and Over 3.5 10.5 | Draw and Under 3.5 4.6
+- **Match Result with Over/Under (4.5)**: RCD Espanyol and Over 4.5 14.5 | RCD Espanyol and Under 4.5 1.57 | RC Celta de Vigo and Over 4.5 22 | RC Celta de Vigo and Under 4.5 8 | Draw and Over 4.5 70 | Draw and Under 4.5 3.4
+- **Match Result with Over/Under (5.5)**: RCD Espanyol and Over 5.5 45 | RCD Espanyol and Under 5.5 1.5 | RC Celta de Vigo and Over 5.5 65 | RC Celta de Vigo and Under 5.5 6.4 | Draw and Over 5.5 60 | Draw and Under 5.5 3.4
+- **Match Result or Over/Under Total Goals 2.5**: RCD Espanyol or Over 2.5 1.16 | RCD Espanyol or Under 2.5 1.17 | Draw or Over 2.5 1.39 | Draw or Under 2.5 1.47 | RC Celta de Vigo or Over 2.5 1.78 | RC Celta de Vigo or Under 2.5 1.4
+- **Match Result / Both Teams to Score**: RCD Espanyol / Yes 3.8 | RCD Espanyol / No 2.15 | Draw / Yes 3.65 | RC Celta de Vigo / Yes 7.2
+- **Match Result or Both Teams to Score**: RCD Espanyol or NG 1.42 | Draw or GG 1.5 | Draw or NG 1.36 | RC Celta de Vigo or GG 1.5 | RC Celta de Vigo or NG 1.62
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.27 | No and Over 2.5 11.25 | Yes and Under 2.5 4.75 | No and Under 2.5 2.6
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 4.1 | No and Over 3.5 45 | Yes and Under 3.5 2.37 | No and Under 3.5 2.25
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 9.25 | No and Over 4.5 175 | Yes and Under 4.5 1.82 | No and Under 4.5 2.15
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 23 | Yes and Under 5.5 1.65 | No and Under 5.5 2.1
+- **Both Teams to Score or Over 2.5**: Yes 1.47 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.57
+- **Double Chance with Over/Under (2.5)**: RCD Espanyol or RC Celta de Vigo and Over 2.5 2.3 | RCD Espanyol or RC Celta de Vigo and Under 2.5 2.65 | RCD Espanyol or Draw and Over 2.5 2.6 | RCD Espanyol or Draw and Under 2.5 1.8 | RC Celta de Vigo or Draw and Over 2.5 4.7 | RC Celta de Vigo or Draw and Under 2.5 4.9
+- **Double Chance with Over/Under (3.5)**: RCD Espanyol or RC Celta de Vigo and Over 3.5 5.5 | RCD Espanyol or RC Celta de Vigo and Under 3.5 1.6 | RCD Espanyol or Draw and Over 3.5 4.9 | RCD Espanyol or Draw and Under 3.5 1.37 | RC Celta de Vigo or Draw and Over 3.5 7 | RC Celta de Vigo or Draw and Under 3.5 3.55
+- **Double Chance with Over/Under (4.5)**: RCD Espanyol or RC Celta de Vigo and Over 4.5 10 | RCD Espanyol or RC Celta de Vigo and Under 4.5 1.4 | RCD Espanyol or Draw and Over 4.5 13.5 | RCD Espanyol or Draw and Under 4.5 1.18 | RC Celta de Vigo or Draw and Over 4.5 18.5 | RC Celta de Vigo or Draw and Under 4.5 2.65
+- **Double Chance with Over/Under (5.5)**: RCD Espanyol or RC Celta de Vigo and Over 5.5 30 | RCD Espanyol or RC Celta de Vigo and Under 5.5 1.3 | RCD Espanyol or Draw and Over 5.5 29 | RCD Espanyol or Draw and Under 5.5 1.13 | RC Celta de Vigo or Draw and Over 5.5 35 | RC Celta de Vigo or Draw and Under 5.5 2.4
+- **Double Chance / Both Teams to Score**: RCD Espanyol or RC Celta de Vigo and Yes 2.7 | RCD Espanyol or RC Celta de Vigo and No 2.22 | RCD Espanyol or Draw and Yes 2 | RCD Espanyol or Draw and No 2.22 | RC Celta de Vigo or Draw and Yes 2.5
+- **Win Rest of Match [1 - 0]**: RCD Espanyol 3.25 | Draw 2.62 | RC Celta de Vigo 2.55
+- **Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50:00 5.3 | No Goal Before Minute 50:00 1.1
+- **Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60:00 2.37 | No Goal Before Minute 60:00 1.47
+- **Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70:00 1.67 | No Goal Before Minute 70:00 1.98
+- **Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80:00 1.38 | No Goal Before Minute 80:00 2.67
+- **RCD Espanyol Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50 7.7 | No Goal Before Minute 50 1.03
+- **RCD Espanyol Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60 4.2 | No Goal Before Minute 60 1.16
+- **RCD Espanyol Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70 2.85 | No Goal Before Minute 70 1.34
+- **RCD Espanyol Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80 2.2 | No Goal Before Minute 80 1.55
+- **RC Celta de Vigo Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 7.3 | No Goal Before Minute 50 1.04
+- **RC Celta de Vigo Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 3.65 | No Goal Before Minute 60 1.21
+- **RC Celta de Vigo Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 2.5 | No Goal Before Minute 70 1.42
+- **RC Celta de Vigo Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 1.95 | No Goal Before Minute 80 1.7
+- **Time of Next Goal (Goal 2)**: 40:00 - 49:59 6.3 | 50:00 - 59:59 3.7 | 60:00 - 69:59 4.85 | 70:00 - 79:59 6.3 | 80:00 - 90+ 6.5 | No Score 4.2
+- **Time of Next Goal RCD Espanyol (Goal 2)**: 40:00 - 49:59 11.75 | 50:00 - 59:59 6.3 | 60:00 - 69:59 6.9 | 70:00 - 79:59 7.7 | 80:00 - 90+ 6.6 | No Score 1.95
+- **Time of Next Goal RC Celta de Vigo (Goal 1)**: 40:00 - 49:59 10.25 | 50:00 - 59:59 5.5 | 60:00 - 69:59 6.3 | 70:00 - 79:59 7.2 | 80:00 - 90+ 6.3 | No Score 2.22
+- **Method of Goal Score (Goal 2)**: Shot 1.7 | Header 6.7 | Penalty 8.25 | Own Goal 32 | Free Kick 18 | No Score 4.2
+- **Next Corner Team (Corner 12)**: RCD Espanyol 2.37 | RC Celta de Vigo 1.52
+- **Over/Under Corners**: Over 14.5 1.3 | Under 14.5 3.25
+- **Over/Under Corners**: Over 15.5 1.67 | Under 15.5 2.07
+- **Over/Under Corners**: Over 16.5 2.37 | Under 16.5 1.52
+- **Over/Under Corners**: Over 17.5 3.5 | Under 17.5 1.26
+- **Over/Under Corners**: Over 18.5 5.5 | Under 18.5 1.11
+- **Corners 3-Way**: Over 14 1.3 | Exactly 14 5.5 | Under 14 5.6
+- **Corners 3-Way**: Over 15 1.67 | Exactly 15 4.6 | Under 15 3.25
+- **Corners 3-Way**: Over 16 2.37 | Exactly 16 4.65 | Under 16 2.07
+- **Corners 3-Way**: Over 17 3.5 | Exactly 17 5.5 | Under 17 1.52
+- **Corners 3-Way**: Over 18 5.5 | Exactly 18 6.8 | Under 18 1.26
+- **RCD Espanyol Over/Under Corners**: Over 6.5 1.13 | Under 6.5 4.8
+- **RCD Espanyol Over/Under Corners**: Over 7.5 1.62 | Under 7.5 2.1
+- **RCD Espanyol Over/Under Corners**: Over 8.5 2.8 | Under 8.5 1.36
+- **RC Celta de Vigo Over/Under Corners**: Over 7.5 1.57 | Under 7.5 2.2
+- **RC Celta de Vigo Over/Under Corners**: Over 8.5 2.37 | Under 8.5 1.5
+- **RC Celta de Vigo Over/Under Corners**: Over 9.5 3.95 | Under 9.5 1.2
+- **Second Half RCD Espanyol Over/Under Corners**: Over 1.5 1.65 | Under 1.5 2.15
+- **Second Half RC Celta de Vigo Over/Under Corners**: Over 2.5 1.6 | Under 2.5 2.25
+- **Team With Most Corners**: RCD Espanyol 2.22 | Tie 4.55 | RC Celta de Vigo 2.07
+- **Race to X Corners**: RCD Espanyol to 9 3.5 | RC Celta de Vigo to 9 2.87 | Neither to 9 2.15
+- **Race to X Corners**: RCD Espanyol to 11 13 | RC Celta de Vigo to 11 7.9 | Neither to 11 1.12
+- **Corners Odd/Even**: Odd 1.83 | Even 1.83
+- **Corners Correct Score**: 7 - 8 12.5 | 8 - 7 13 | 7 - 7 13.5 | 8 - 8 14 | 7 - 9 14.5 | 8 - 9 17 | 8 - 6 19.5 | 9 - 8 19.5 | 7 - 6 20 | 9 - 7 20 | 6 - 8 23 | 6 - 7 24 | 7 - 10 25 | 8 - 10 25 | 9 - 9 26 | 9 - 6 28 | 6 - 9 29 | 10 - 8 37 | 6 - 6 40 | 6 - 10 40 | 9 - 10 40 | 10 - 7 40 | 7 - 11 45 | 8 - 11 50 | 10 - 9 50 | 8 - 5 55 | 10 - 6 55 | 7 - 5 60 | 9 - 5 80 | 6 - 11 90 | 9 - 11 90 | 10 - 10 90 | 11 - 7 90 | 7 - 12 100 | 11 - 8 100 | 6 - 5 110 | 8 - 12 110 | 11 - 9 110
+- **Corner Ranges**: 10-12 9.5 | 13-15 1.82 | 16-18 1.72 | 19+ 5.5
+- **Timed Corners Over/Under (40:00 - 49:59)**: Over 4.5 2.32 | Under 4.5 1.5
+- **Total Cards Over/Under**: Over 3.5 1.5 | Under 3.5 2.47
+- **Total Cards Over/Under**: Over 4.5 2.07 | Under 4.5 1.7
+- **Total Cards Over/Under**: Over 5.5 3.1 | Under 5.5 1.34
+- **Asian (Over/Under) Total Cards**: Over 4.0 1.72 | Under 4.0 2.07
+- **Total Red Cards**: Over 0.5 4.55 | Under 0.5 1.18
+- **Total Red Cards**: Over 1.5 12.5 | Under 1.5 1.01
+- **To Get a Card**: Yoel Lago: Yoel Lago (RC Celta de Vigo) 3.15 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 3.15 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 3.3 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 3.55 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 3.8 | Angel Fortuno: Angel Fortuno (RCD Espanyol) 4 | Javi Galan: Javi Galan (RC Celta de Vigo) 4.2 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 4.55 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 4.65 | Edu Exposito: Edu Exposito (RCD Espanyol) 4.7 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 4.75 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 5 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 5.3 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 5.5 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 5.6 | Ionut Radu: Ionut Radu (RC Celta de Vigo) 5.8 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 5.8 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 6.2 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 6.3 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 6.5 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 6.9
+- **Team to Receive Next Booking 2**: RCD Espanyol 1.95 | No Bookings 9 | RC Celta de Vigo 1.85
+- **Straight Red Card**: Yes 6
+- **RCD Espanyol Red Card**: Yes 7.4 | No 1.06
+- **RC Celta de Vigo Red Card**: Yes 5.4 | No 1.12
+- **RCD Espanyol Total Cards Over/Under**: Over 1.5 1.88 | Under 1.5 1.87
+- **RC Celta de Vigo Total Cards Over/Under**: Over 2.5 1.78 | Under 2.5 1.98
+- **Handicap - Cards**: RCD Espanyol +1.5 1.5 | RC Celta de Vigo -1.5 2.25
+- **Handicap - Cards**: RCD Espanyol +0.5 2.47 | RC Celta de Vigo -0.5 1.42
+- **Handicap - Cards**: RCD Espanyol +2.5 1.16 | RC Celta de Vigo -2.5 4.05
+- **Race to X Cards (Card 3)**: RCD Espanyol 4.35 | RC Celta de Vigo 2.05 | Neither 2.15
+- **Race to X Cards (Card 4)**: RCD Espanyol 6.5 | RC Celta de Vigo 3.55 | Neither 1.34
+- **Race to X Cards (Card 5)**: RCD Espanyol 9.75 | RC Celta de Vigo 6 | Neither 1.1
+- **Race to X Cards (Card 6)**: RCD Espanyol 12 | RC Celta de Vigo 8.25 | Neither 1.025
+- **Cards Correct Score**: 1 - 2 7.6 | 1 - 3 9.25 | 2 - 2 10 | 2 - 3 10.25 | 0 - 2 11.25 | 1 - 1 12 | 0 - 1 14 | 2 - 4 16 | 3 - 3 17 | 1 - 4 17 | 0 - 3 17 | 2 - 1 19.5 | 3 - 2 20 | 3 - 4 23 | 2 - 5 35 | 0 - 4 37 | 4 - 3 40 | 1 - 5 40 | 4 - 4 45 | 3 - 5 45 | 3 - 1 50 | 4 - 2 50
+- **Cards Ranges**: 1-2 4.35 | 3-4 2.05 | 5-6 2.52 | 7-8 4.75 | 9-10 12 | 11+ 32
+- **Both teams to receive a card**: Yes 1.2 | No 4.25
+- **Both teams to receive 2+ cards**: Yes 2.07 | No 1.7
+- **Card shown in both halves**: Yes 1.03 | No 9.75
+- **Penalty Awarded**: Yes 5.2 | No 1.14
+- **RCD Espanyol Penalty Awarded**: Yes 8 | No 1.06
+- **RC Celta de Vigo Penalty Awarded**: Yes 8.25 | No 1.05
+- **Two Penalties Awarded**: Yes 13 | No 1.008
+- **Team to Score a Penalty**: RCD Espanyol 11.75 | RC Celta de Vigo 12.5
+- **Team to Miss a Penalty**: RCD Espanyol 35 | RC Celta de Vigo 35
+- **Red Card and Penalty Awarded**: Yes 11.5 | No 1.02
+- **Team with Most Cards**: RCD Espanyol 4.55 | Draw 4.3 | RC Celta de Vigo 1.42
+- **Next Player to Score (Goal 2)**: Roberto Fernández: Roberto Fernández (RCD Espanyol) 7 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 7.2 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 7.4 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 9.25 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 11.25 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 12.5 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 13.5 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 13.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 15 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 18 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 19 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 19 | Javi Galan: Javi Galan (RC Celta de Vigo) 24 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 25 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 26 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 27 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 32 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 35 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 37 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 50
+- **Score Anytime**: Roberto Fernández: Roberto Fernández (RCD Espanyol) 4.05 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 4.25 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 4.4 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 5.3 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 6.5 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 7 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 7.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 8.25 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 10.25 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 10.5 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 10.75 | Javi Galan: Javi Galan (RC Celta de Vigo) 13.5 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 14.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 14.5 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 15 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 18.5 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 19.5 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 21 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 30
+- **To score 2+ Goals**: Javi Hernandez: Javi Hernandez (RCD Espanyol) 6.9 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 22 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 24 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 25 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 32 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 45 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 45 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 50 | Edu Exposito: Edu Exposito (RCD Espanyol) 55 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 65 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 70 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 70 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 80 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 80 | Javi Galan: Javi Galan (RC Celta de Vigo) 80 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 80 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 90 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 90 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 90 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 100
+- **Player Hat-Trick**: Javi Hernandez: Javi Hernandez (RCD Espanyol) 50 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 75 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 75 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 80 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 90 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 90 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 90 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 100 | Edu Exposito: Edu Exposito (RCD Espanyol) 100 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 100 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 100 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 100 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 100 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 100 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 100 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 100 | Javi Galan: Javi Galan (RC Celta de Vigo) 100 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 100 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 100 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 100
+- **Player to Score or Give an Assist**: Marcos Fernández: Marcos Fernández (RCD Espanyol) 3.85 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 4.1 | Edu Exposito: Edu Exposito (RCD Espanyol) 4.8 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 11 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 8 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 7.2 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 10.75 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 4.75 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 2.95 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 3 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 6.3 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 6 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 9.25 | Javi Galan: Javi Galan (RC Celta de Vigo) 6.4 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 10.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 9.75 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 5.1 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 4.3
+- **Ferran Jutgla Shots On Target**: Ferran Jutgla: 2+ 1.6 | Ferran Jutgla: 3+ 3.8 | Ferran Jutgla: 4+ 10 | Ferran Jutgla: 5+ 19
+- **Roberto Fernández Shots On Target**: Roberto Fernández: 2+ 2 | Roberto Fernández: 3+ 6 | Roberto Fernández: 4+ 15.5 | Roberto Fernández: 5+ 23
+- **Javi Hernandez Shots On Target**: Javi Hernandez: 2+ 2.72 | Javi Hernandez: 3+ 10.25 | Javi Hernandez: 4+ 21
+- **Pablo Duran Shots On Target**: Pablo Duran: 2+ 3.3 | Pablo Duran: 3+ 7.2 | Pablo Duran: 4+ 17.5 | Pablo Duran: 5+ 23
+- **Roger Hinojo Shots On Target**: Roger Hinojo: 2+ 5.1 | Roger Hinojo: 3+ 20
+- **Clemens Riedel Shots On Target**: Clemens Riedel: 2+ 6.1 | Clemens Riedel: 3+ 22
+- **Hugo Alvarez Antunez Shots On Target**: Hugo Alvarez Antunez: 1+ 2.1 | Hugo Alvarez Antunez: 2+ 6.6 | Hugo Alvarez Antunez: 3+ 16.5 | Hugo Alvarez Antunez: 4+ 23
+- **Marcos Fernández Shots On Target**: Marcos Fernández: 1+ 2.4 | Marcos Fernández: 2+ 8.25 | Marcos Fernández: 3+ 19.5 | Marcos Fernández: 4+ 24
+- **Bryan Zaragoza Shots On Target**: Bryan Zaragoza: 1+ 2.55 | Bryan Zaragoza: 2+ 7.6 | Bryan Zaragoza: 3+ 20
+- **Alejandro Santiago Shots On Target**: Alejandro Santiago: 1+ 2.72 | Alejandro Santiago: 2+ 10.25 | Alejandro Santiago: 3+ 21
+- **Edu Exposito Shots On Target**: Edu Exposito: 1+ 3.35 | Edu Exposito: 2+ 13.5 | Edu Exposito: 3+ 23
+- **Aleix Febas Shots On Target**: Aleix Febas: 1+ 3.5 | Aleix Febas: 2+ 14.5 | Aleix Febas: 3+ 24
+- **Javi Galan Shots On Target**: Javi Galan: 1+ 3.75 | Javi Galan: 2+ 15.5 | Javi Galan: 3+ 24
+- **Javi Rueda Shots On Target**: Javi Rueda: 1+ 3.85 | Javi Rueda: 2+ 16 | Javi Rueda: 3+ 24
+- **Hugo Burcio Shots On Target**: Hugo Burcio: 1+ 3.9 | Hugo Burcio: 2+ 16 | Hugo Burcio: 3+ 24
+- **Marcos Alonso Shots On Target**: Marcos Alonso: 1+ 4.7 | Marcos Alonso: 2+ 19 | Marcos Alonso: 3+ 25
+- **Javi Rodriguez Shots On Target**: Javi Rodriguez: 1+ 4.9 | Javi Rodriguez: 2+ 19.5 | Javi Rodriguez: 3+ 25
+- **Yoel Lago Shots On Target**: Yoel Lago: 1+ 6.1 | Yoel Lago: 2+ 22
+- **Vanja Drkušić Shots On Target**: Vanja Drkušić: 1+ 6.8 | Vanja Drkušić: 2+ 23
+- **Quilindschy Hartman Shots On Target**: Quilindschy Hartman: 1+ 7.8 | Quilindschy Hartman: 2+ 24
+- **Pablo Duran Total shots**: Pablo Duran: 4+ 1.12 | Pablo Duran: 5+ 1.57 | Pablo Duran: 6+ 2.57 | Pablo Duran: 7+ 5.2 | Pablo Duran: 8+ 10 | Pablo Duran: 9+ 16.5 | Pablo Duran: 10+ 22
+- **Roberto Fernández Total shots**: Roberto Fernández: 3+ 1.29 | Roberto Fernández: 4+ 2.27 | Roberto Fernández: 5+ 4.15 | Roberto Fernández: 6+ 11 | Roberto Fernández: 7+ 18.5
+- **Bryan Zaragoza Total shots**: Bryan Zaragoza: 3+ 1.52 | Bryan Zaragoza: 4+ 3.05 | Bryan Zaragoza: 5+ 8.25 | Bryan Zaragoza: 6+ 16.5 | Bryan Zaragoza: 7+ 23
+- **Roger Hinojo Total shots**: Roger Hinojo: 3+ 2.65 | Roger Hinojo: 4+ 10 | Roger Hinojo: 5+ 21
+- **Clemens Riedel Total shots**: Clemens Riedel: 3+ 3.2 | Clemens Riedel: 4+ 13.5 | Clemens Riedel: 5+ 23
+- **Ferran Jutgla Total shots**: Ferran Jutgla: 2+ 1.13 | Ferran Jutgla: 3+ 1.62 | Ferran Jutgla: 4+ 2.82 | Ferran Jutgla: 5+ 5.6 | Ferran Jutgla: 6+ 10.75 | Ferran Jutgla: 7+ 17.5 | Ferran Jutgla: 8+ 22
+- **Marcos Fernández Total shots**: Marcos Fernández: 2+ 1.4 | Marcos Fernández: 3+ 2.77 | Marcos Fernández: 4+ 6.5 | Marcos Fernández: 5+ 14 | Marcos Fernández: 6+ 21
+- **Javi Hernandez Total shots**: Javi Hernandez: 2+ 1.42 | Javi Hernandez: 3+ 2.67 | Javi Hernandez: 4+ 6.6 | Javi Hernandez: 5+ 14 | Javi Hernandez: 6+ 21
+- **Hugo Burcio Total shots**: Hugo Burcio: 2+ 1.9 | Hugo Burcio: 3+ 5.4 | Hugo Burcio: 4+ 14 | Hugo Burcio: 5+ 22
+- **Marcos Alonso Total shots**: Marcos Alonso: 2+ 2 | Marcos Alonso: 3+ 6 | Marcos Alonso: 4+ 15 | Marcos Alonso: 5+ 23
+- **Hugo Alvarez Antunez Total shots**: Hugo Alvarez Antunez: 1+ 1.25 | Hugo Alvarez Antunez: 2+ 2.12 | Hugo Alvarez Antunez: 3+ 4.5 | Hugo Alvarez Antunez: 4+ 9.75 | Hugo Alvarez Antunez: 5+ 17 | Hugo Alvarez Antunez: 6+ 22
+- **Alejandro Santiago Total shots**: Alejandro Santiago: 1+ 1.45 | Alejandro Santiago: 2+ 2.82 | Alejandro Santiago: 3+ 7.2 | Alejandro Santiago: 4+ 15 | Alejandro Santiago: 5+ 22
+- **Edu Exposito Total shots**: Edu Exposito: 1+ 1.7 | Edu Exposito: 2+ 3.7 | Edu Exposito: 3+ 11 | Edu Exposito: 4+ 20
+- **Aleix Febas Total shots**: Aleix Febas: 1+ 1.85 | Aleix Febas: 2+ 5.1 | Aleix Febas: 3+ 13 | Aleix Febas: 4+ 22
+- **Javi Rueda Total shots**: Javi Rueda: 1+ 1.85 | Javi Rueda: 2+ 5.1 | Javi Rueda: 3+ 13 | Javi Rueda: 4+ 21
+- **Javi Galan Total shots**: Javi Galan: 1+ 1.95 | Javi Galan: 2+ 5.7 | Javi Galan: 3+ 14.5 | Javi Galan: 4+ 22
+- **Javi Rodriguez Total shots**: Javi Rodriguez: 1+ 2.35 | Javi Rodriguez: 2+ 8 | Javi Rodriguez: 3+ 18.5
+- **Yoel Lago Total shots**: Yoel Lago: 1+ 2.85 | Yoel Lago: 2+ 11.25 | Yoel Lago: 3+ 22
+- **Vanja Drkušić Total shots**: Vanja Drkušić: 1+ 3.4 | Vanja Drkušić: 2+ 14.5 | Vanja Drkušić: 3+ 23
+- **Quilindschy Hartman Total shots**: Quilindschy Hartman: 1+ 3.65 | Quilindschy Hartman: 2+ 16 | Quilindschy Hartman: 3+ 24
+- **Roberto Fernández Total Assists**: Roberto Fernández: 2+ 6.9 | Roberto Fernández: 3+ 23
+- **Ferran Jutgla Total Assists**: Ferran Jutgla: 1+ 5.7 | Ferran Jutgla: 2+ 21
+- **Pablo Duran Total Assists**: Pablo Duran: 1+ 5.7 | Pablo Duran: 2+ 21
+- **Bryan Zaragoza Total Assists**: Bryan Zaragoza: 1+ 6.2 | Bryan Zaragoza: 2+ 22
+- **Javi Rueda Total Assists**: Javi Rueda: 1+ 6.4 | Javi Rueda: 2+ 22
+- **Edu Exposito Total Assists**: Edu Exposito: 1+ 6.9 | Edu Exposito: 2+ 23
+- **Quilindschy Hartman Total Assists**: Quilindschy Hartman: 1+ 7 | Quilindschy Hartman: 2+ 23
+- **Javi Hernandez Total Assists**: Javi Hernandez: 1+ 7 | Javi Hernandez: 2+ 23
+- **Hugo Alvarez Antunez Total Assists**: Hugo Alvarez Antunez: 1+ 7.2 | Hugo Alvarez Antunez: 2+ 23
+- **Javi Galan Total Assists**: Javi Galan: 1+ 7.3 | Javi Galan: 2+ 23
+- **Alejandro Santiago Total Assists**: Alejandro Santiago: 1+ 7.3 | Alejandro Santiago: 2+ 23
+- **Marcos Fernández Total Assists**: Marcos Fernández: 1+ 7.4 | Marcos Fernández: 2+ 23
+- **Roger Hinojo Total Assists**: Roger Hinojo: 1+ 7.7 | Roger Hinojo: 2+ 24
+- **Aleix Febas Total Assists**: Aleix Febas: 1+ 7.8 | Aleix Febas: 2+ 24
+- **Hugo Burcio Total Assists**: Hugo Burcio: 1+ 8 | Hugo Burcio: 2+ 24
+- **Vanja Drkušić Total Assists**: Vanja Drkušić: 1+ 9.25
+- **Yoel Lago Total Assists**: Yoel Lago: 1+ 9.25
+- **Marcos Alonso Total Assists**: Marcos Alonso: 1+ 9.75
+- **Clemens Riedel Total Assists**: Clemens Riedel: 1+ 9.75
+- **Javi Rodriguez Total Assists**: Javi Rodriguez: 1+ 10
+- **Ionut Radu Goalkeeper Saves**: Ionut Radu: 4+ 1.23 | Ionut Radu: 5+ 2.02 | Ionut Radu: 6+ 4.05 | Ionut Radu: 7+ 8.75 | Ionut Radu: 8+ 16
+- **Angel Fortuno Goalkeeper Saves**: Angel Fortuno: 3+ 1.35 | Angel Fortuno: 4+ 2.02 | Angel Fortuno: 5+ 3.5 | Angel Fortuno: 6+ 6.5 | Angel Fortuno: 7+ 11.75
+- **Hugo Burcio Total Tackles**: Hugo Burcio: 4+ 1.39 | Hugo Burcio: 5+ 2.6 | Hugo Burcio: 6+ 6.3 | Hugo Burcio: 7+ 13.5
+- **Clemens Riedel Total Tackles**: Clemens Riedel: 4+ 1.53 | Clemens Riedel: 5+ 3.4 | Clemens Riedel: 6+ 8.5 | Clemens Riedel: 7+ 17
+- **Quilindschy Hartman Total Tackles**: Quilindschy Hartman: 3+ 1.39 | Quilindschy Hartman: 4+ 2.62 | Quilindschy Hartman: 5+ 6.4 | Quilindschy Hartman: 6+ 13.5
+- **Marcos Alonso Total Tackles**: Marcos Alonso: 3+ 1.72 | Marcos Alonso: 4+ 4.4 | Marcos Alonso: 5+ 11.5 | Marcos Alonso: 6+ 20
+- **Roger Hinojo Total Tackles**: Roger Hinojo: 2+ 1.32 | Roger Hinojo: 3+ 2.35 | Roger Hinojo: 4+ 5.3 | Roger Hinojo: 5+ 11.5 | Roger Hinojo: 6+ 19
+- **Javi Galan Total Tackles**: Javi Galan: 2+ 1.35 | Javi Galan: 3+ 2.47 | Javi Galan: 4+ 5.8 | Javi Galan: 5+ 12.5
+- **Aleix Febas Total Tackles**: Aleix Febas: 2+ 1.4 | Aleix Febas: 3+ 2.65 | Aleix Febas: 4+ 6.4 | Aleix Febas: 5+ 13.5
+- **Edu Exposito Total Tackles**: Edu Exposito: 2+ 1.5 | Edu Exposito: 3+ 3 | Edu Exposito: 4+ 8 | Edu Exposito: 5+ 16.5
+- **Yoel Lago Total Tackles**: Yoel Lago: 2+ 1.6 | Yoel Lago: 3+ 3.75 | Yoel Lago: 4+ 9.5 | Yoel Lago: 5+ 18.5
+- **Javi Hernandez Total Tackles**: Javi Hernandez: 2+ 1.67 | Javi Hernandez: 3+ 3.6 | Javi Hernandez: 4+ 5.9 | Javi Hernandez: 5+ 11.25
+- **Bryan Zaragoza Total Tackles**: Bryan Zaragoza: 2+ 1.72 | Bryan Zaragoza: 3+ 4.35 | Bryan Zaragoza: 4+ 11.25 | Bryan Zaragoza: 5+ 20
+- **Alejandro Santiago Total Tackles**: Alejandro Santiago: 2+ 1.75 | Alejandro Santiago: 3+ 4.6 | Alejandro Santiago: 4+ 12 | Alejandro Santiago: 5+ 21
+- **Ferran Jutgla Total Tackles**: Ferran Jutgla: 2+ 2.07 | Ferran Jutgla: 3+ 6.5 | Ferran Jutgla: 4+ 16 | Ferran Jutgla: 5+ 23
+- **Marcos Fernández Total Tackles**: Marcos Fernández: 2+ 2.32 | Marcos Fernández: 3+ 7.9 | Marcos Fernández: 4+ 18.5
+- **Javi Rueda Total Tackles**: Javi Rueda: 1+ 1.6 | Javi Rueda: 2+ 3.4 | Javi Rueda: 3+ 9.5 | Javi Rueda: 4+ 18.5
+- **Vanja Drkušić Total Tackles**: Vanja Drkušić: 1+ 1.67 | Vanja Drkušić: 2+ 3.6 | Vanja Drkušić: 3+ 10.5 | Vanja Drkušić: 4+ 19.5
+- **Hugo Alvarez Antunez Total Tackles**: Hugo Alvarez Antunez: 1+ 1.75 | Hugo Alvarez Antunez: 2+ 3.9 | Hugo Alvarez Antunez: 3+ 12 | Hugo Alvarez Antunez: 4+ 21
+- **Javi Rodriguez Total Tackles**: Javi Rodriguez: 1+ 1.78 | Javi Rodriguez: 2+ 3.95 | Javi Rodriguez: 3+ 12 | Javi Rodriguez: 4+ 21
+- **Roberto Fernández Total Tackles**: Roberto Fernández: 1+ 2.4 | Roberto Fernández: 2+ 8.25 | Roberto Fernández: 3+ 19
+- **Pablo Duran Total Tackles**: Pablo Duran: 1+ 2.55 | Pablo Duran: 2+ 9.25 | Pablo Duran: 3+ 20
+- **To Get a Red Card**: Yoel Lago: Yoel Lago (RC Celta de Vigo) 14.5 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 14.5 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 15.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 17 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 17.5 | Javi Galan: Javi Galan (RC Celta de Vigo) 19 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 21 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 22 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 24 | Ionut Radu: Ionut Radu (RC Celta de Vigo) 25 | Angel Fortuno: Angel Fortuno (RCD Espanyol) 25 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 26 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 27 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 27 | Edu Exposito: Edu Exposito (RCD Espanyol) 28 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 28 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 30 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 32 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 32 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 32 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 35 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 37
+- **Clemens Riedel Fouls Committed**: Clemens Riedel: 5+ 1.7 | Clemens Riedel: 6+ 4.2 | Clemens Riedel: 7+ 11 | Clemens Riedel: 8+ 19.5
+- **Edu Exposito Fouls Committed**: Edu Exposito: 3+ 1.55 | Edu Exposito: 4+ 3.5 | Edu Exposito: 5+ 8.75 | Edu Exposito: 6+ 17.5 | Edu Exposito: 7+ 23
+- **Javi Hernandez Fouls Committed**: Javi Hernandez: 3+ 1.62 | Javi Hernandez: 4+ 3.85 | Javi Hernandez: 5+ 10 | Javi Hernandez: 6+ 18.5
+- **Javi Rodriguez Fouls Committed**: Javi Rodriguez: 3+ 1.67 | Javi Rodriguez: 4+ 4.15 | Javi Rodriguez: 5+ 10.75 | Javi Rodriguez: 6+ 19.5
+- **Marcos Alonso Fouls Committed**: Marcos Alonso: 3+ 1.95 | Marcos Alonso: 4+ 5.5 | Marcos Alonso: 5+ 14 | Marcos Alonso: 6+ 22
+- **Hugo Burcio Fouls Committed**: Hugo Burcio: 2+ 1.45 | Hugo Burcio: 3+ 2.85 | Hugo Burcio: 4+ 7.3 | Hugo Burcio: 5+ 15 | Hugo Burcio: 6+ 22
+- **Quilindschy Hartman Fouls Committed**: Quilindschy Hartman: 2+ 1.95 | Quilindschy Hartman: 3+ 5.6 | Quilindschy Hartman: 4+ 14.5 | Quilindschy Hartman: 5+ 22
+- **Marcos Fernández Fouls Committed**: Marcos Fernández: 1+ 1.36 | Marcos Fernández: 2+ 2.5 | Marcos Fernández: 3+ 4.55 | Marcos Fernández: 4+ 12.5 | Marcos Fernández: 5+ 20
+- **Yoel Lago Fouls Committed**: Yoel Lago: 1+ 1.44 | Yoel Lago: 2+ 2.8 | Yoel Lago: 3+ 7 | Yoel Lago: 4+ 15 | Yoel Lago: 5+ 22
+- **Javi Galan Fouls Committed**: Javi Galan: 1+ 1.47 | Javi Galan: 2+ 2.95 | Javi Galan: 3+ 7.7 | Javi Galan: 4+ 16 | Javi Galan: 5+ 22
+- **Roberto Fernández Fouls Committed**: Roberto Fernández: 1+ 1.5 | Roberto Fernández: 2+ 3 | Roberto Fernández: 3+ 8 | Roberto Fernández: 4+ 16.5 | Roberto Fernández: 5+ 22
+- **Pablo Duran Fouls Committed**: Pablo Duran: 1+ 1.6 | Pablo Duran: 2+ 3.3 | Pablo Duran: 3+ 9.25 | Pablo Duran: 4+ 18
+- **Roger Hinojo Fouls Committed**: Roger Hinojo: 1+ 1.62 | Roger Hinojo: 2+ 3.45 | Roger Hinojo: 3+ 10 | Roger Hinojo: 4+ 19
+- **Javi Rueda Fouls Committed**: Javi Rueda: 1+ 1.67 | Javi Rueda: 2+ 3.65 | Javi Rueda: 3+ 10.75 | Javi Rueda: 4+ 19.5
+- **Aleix Febas Fouls Committed**: Aleix Febas: 1+ 1.72 | Aleix Febas: 2+ 3.75 | Aleix Febas: 3+ 11.25 | Aleix Febas: 4+ 20
+- **Alejandro Santiago Fouls Committed**: Alejandro Santiago: 1+ 1.72 | Alejandro Santiago: 2+ 3.75 | Alejandro Santiago: 3+ 11.25 | Alejandro Santiago: 4+ 20
+- **Bryan Zaragoza Fouls Committed**: Bryan Zaragoza: 1+ 1.78 | Bryan Zaragoza: 2+ 3.95 | Bryan Zaragoza: 3+ 12 | Bryan Zaragoza: 4+ 21
+- **Ferran Jutgla Fouls Committed**: Ferran Jutgla: 1+ 1.78 | Ferran Jutgla: 2+ 3.95 | Ferran Jutgla: 3+ 12 | Ferran Jutgla: 4+ 21
+- **Hugo Alvarez Antunez Fouls Committed**: Hugo Alvarez Antunez: 1+ 1.87 | Hugo Alvarez Antunez: 2+ 4.2 | Hugo Alvarez Antunez: 3+ 13.5 | Hugo Alvarez Antunez: 4+ 22
+- **Vanja Drkušić Fouls Committed**: Vanja Drkušić: 1+ 1.91 | Vanja Drkušić: 2+ 4.3 | Vanja Drkušić: 3+ 14 | Vanja Drkušić: 4+ 22
+- **Hugo Alvarez Antunez Fouls Won**: Hugo Alvarez Antunez: 4+ 1.52 | Hugo Alvarez Antunez: 5+ 3.35 | Hugo Alvarez Antunez: 6+ 8.25 | Hugo Alvarez Antunez: 7+ 17 | Hugo Alvarez Antunez: 8+ 23
+- **Aleix Febas Fouls Won**: Aleix Febas: 3+ 1.2 | Aleix Febas: 4+ 1.91 | Aleix Febas: 5+ 3.75 | Aleix Febas: 6+ 7.9 | Aleix Febas: 7+ 15 | Aleix Febas: 8+ 21
+- **Roberto Fernández Fouls Won**: Roberto Fernández: 3+ 1.44 | Roberto Fernández: 4+ 2.92 | Roberto Fernández: 5+ 7 | Roberto Fernández: 6+ 14.5 | Roberto Fernández: 7+ 22
+- **Ferran Jutgla Fouls Won**: Ferran Jutgla: 3+ 1.5 | Ferran Jutgla: 4+ 3.2 | Ferran Jutgla: 5+ 7.9 | Ferran Jutgla: 6+ 16 | Ferran Jutgla: 7+ 22
+- **Marcos Fernández Fouls Won**: Marcos Fernández: 3+ 1.6 | Marcos Fernández: 4+ 3.7 | Marcos Fernández: 5+ 9.5 | Marcos Fernández: 6+ 18
+- **Javi Galan Fouls Won**: Javi Galan: 2+ 1.3 | Javi Galan: 3+ 2.32 | Javi Galan: 4+ 5.2 | Javi Galan: 5+ 11.25 | Javi Galan: 6+ 19
+- **Edu Exposito Fouls Won**: Edu Exposito: 2+ 1.5 | Edu Exposito: 3+ 3.25 | Edu Exposito: 4+ 8 | Edu Exposito: 5+ 16.5 | Edu Exposito: 6+ 23
+- **Javi Rodriguez Fouls Won**: Javi Rodriguez: 2+ 1.91 | Javi Rodriguez: 3+ 5.5 | Javi Rodriguez: 4+ 14 | Javi Rodriguez: 5+ 22
+- **Bryan Zaragoza Fouls Won**: Bryan Zaragoza: 1+ 1.33 | Bryan Zaragoza: 2+ 2.42 | Bryan Zaragoza: 3+ 5.6 | Bryan Zaragoza: 4+ 12 | Bryan Zaragoza: 5+ 19.5
+- **Javi Rueda Fouls Won**: Javi Rueda: 1+ 1.6 | Javi Rueda: 2+ 3.8 | Javi Rueda: 3+ 9.75 | Javi Rueda: 4+ 18.5
+- **Javi Hernandez Fouls Won**: Javi Hernandez: 1+ 1.6 | Javi Hernandez: 2+ 3.75 | Javi Hernandez: 3+ 9.5 | Javi Hernandez: 4+ 18.5
+- **Hugo Burcio Fouls Won**: Hugo Burcio: 1+ 1.62 | Hugo Burcio: 2+ 3.85 | Hugo Burcio: 3+ 9.75 | Hugo Burcio: 4+ 18.5
+- **Alejandro Santiago Fouls Won**: Alejandro Santiago: 1+ 1.65 | Alejandro Santiago: 2+ 4 | Alejandro Santiago: 3+ 10.25 | Alejandro Santiago: 4+ 19
+- **Pablo Duran Fouls Won**: Pablo Duran: 1+ 1.7 | Pablo Duran: 2+ 4.25 | Pablo Duran: 3+ 11 | Pablo Duran: 4+ 20
+- **Yoel Lago Fouls Won**: Yoel Lago: 1+ 1.72 | Yoel Lago: 2+ 4.4 | Yoel Lago: 3+ 11.5 | Yoel Lago: 4+ 20
+- **Clemens Riedel Fouls Won**: Clemens Riedel: 1+ 2.2 | Clemens Riedel: 2+ 7.1 | Clemens Riedel: 3+ 17.5 | Clemens Riedel: 4+ 24
+- **Roger Hinojo Fouls Won**: Roger Hinojo: 1+ 2.2 | Roger Hinojo: 2+ 7.2 | Roger Hinojo: 3+ 17.5 | Roger Hinojo: 4+ 24
+- **Vanja Drkušić Fouls Won**: Vanja Drkušić: 1+ 2.42 | Vanja Drkušić: 2+ 8.5 | Vanja Drkušić: 3+ 19.5
+- **Marcos Alonso Fouls Won**: Marcos Alonso: 1+ 2.45 | Marcos Alonso: 2+ 8.75 | Marcos Alonso: 3+ 19.5
+- **Quilindschy Hartman Fouls Won**: Quilindschy Hartman: 1+ 2.5 | Quilindschy Hartman: 2+ 9 | Quilindschy Hartman: 3+ 20
+- **First Team to Score 3 Goals**: RCD Espanyol 4.7 | Neither 1.22 | RC Celta de Vigo 12.5
+- **Handicap Match Result**: RCD Espanyol -4 40 | Draw -4 15 | RC Celta de Vigo +4 1.01
+- **Handicap Match Result**: RCD Espanyol -3 26 | Draw -3 9.25 | RC Celta de Vigo +3 1.07
+- **Handicap Match Result**: RCD Espanyol -2 9.5 | Draw -2 4.3 | RC Celta de Vigo +2 1.35
+- **Handicap Match Result**: RCD Espanyol -1 3.25 | Draw -1 2.62 | RC Celta de Vigo +1 2.55
+- **Handicap Match Result**: RCD Espanyol +1 1.11 | Draw +1 7.7 | RC Celta de Vigo -1 20
+- **Handicap Match Result**: RCD Espanyol +2 1.02 | Draw +2 13.5 | RC Celta de Vigo -2 37
+- **Winning Margin**: RCD Espanyol to win by exactly 1 goal 2.62 | RCD Espanyol to win by exactly 2 goals 4.3 | RCD Espanyol to win by 3 or more goals 9.5 | Draw 3.65 | RC Celta de Vigo to win by exactly 1 goal 7.7 | RC Celta de Vigo to win by exactly 2 goals 13.5 | RC Celta de Vigo to win by 3 or more goals 37
+- **Goals**: 0-1 4.2 | 2-3 1.62 | 4-6 3.85 | 7+ 17.5
+- **Goals (extra)**: 0-2 1.78 | 0-3 1.23 | 0-4 1.05 | 1-2 1.78 | 1-3 1.23 | 1-4 1.05 | 1-5 1.015 | 2-4 1.31 | 2-5 1.23 | 2-6 1.21 | 3-4 2.15 | 3-5 1.91 | 3-6 1.85 | 5-6 8.25
+- **Exact Total Goals**: 1 4.2 | 2 2.72 | 3 3.45 | 4 5.8 | 5 13.5 | 6 35 | 7+ 17.5
+- **RCD Espanyol Goals**: 1 1.95 | 2 2.5 | 3 6.2 | 4+ 10.75
+- **RC Celta de Vigo Goals**: 0 2.22 | 1 2.47 | 2 5.2 | 3 16 | 4+ 13
+- **Result per Minute Range (45:00 - 59:59)**: RCD Espanyol 5.8 | Draw 1.45 | RC Celta de Vigo 4.75
+- **Result per Minute Range (60:00 - 74:59)**: RCD Espanyol 5.6 | Draw 1.5 | RC Celta de Vigo 4.55
+- **Result per Minute Range (75:00 - 90:00)**: RCD Espanyol 4.75 | Draw 1.67 | RC Celta de Vigo 3.85
 - **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.47 | Under 0.5 1.5
 - **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.35 | Under 0.5 1.55
-- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.8 | 10:00 - 19:59 4.75 | 20:00 - 29:59 5.9 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9 | 50:00 - 59:59 13 | 60:00 - 69:59 17 | 70:00 - 79:59 23 | 80:00 - 90+ 23 | No Score 10.5
-- **Time of Next Goal Universidad Catolica (Goal 1)**: 00:00 - 09:59 5.3 | 10:00 - 19:59 6.5 | 20:00 - 29:59 7.3 | 30:00 - 39:59 8.25 | 40:00 - 49:59 9 | 50:00 - 59:59 11.5 | 60:00 - 69:59 13.5 | 70:00 - 79:59 16 | 80:00 - 90+ 14 | No Score 4.6
-- **Time of Next Goal Everton de Vina Del Mar (Goal 1)**: 00:00 - 09:59 7 | 10:00 - 19:59 9 | 20:00 - 29:59 9.75 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10.5 | 50:00 - 59:59 12.5 | 60:00 - 69:59 13.5 | 70:00 - 79:59 15 | 80:00 - 90+ 12.5 | No Score 2.77
-- **Exact Total Goals**: 0 10.5 | 1 5.4 | 2 3.8 | 3 3.95 | 4 5.3 | 5 8.75 | 6 17 | 7+ 14
-- **Win Rest of Match [0 - 0]**: Universidad Catolica 1.85 | Draw 3.9 | Everton de Vina Del Mar 3.9
-- **Half-Time/Full-Time Corners**: Universidad Catolica / Universidad Catolica 2.18 | Universidad Catolica / Draw 16.5 | Universidad Catolica / Everton de Vina Del Mar 14 | Draw / Universidad Catolica 9.5 | Draw / Draw 22 | Draw / Everton de Vina Del Mar 12 | Everton de Vina Del Mar / Universidad Catolica 11.75 | Everton de Vina Del Mar / Draw 18.5 | Everton de Vina Del Mar / Everton de Vina Del Mar 4.25
-- **Second-Half Draw No Bet**: Universidad Catolica 1.47 | Everton de Vina Del Mar 2.57
-- **Over 1.5 Goals Scored in Both Halves**: Yes 4.4 | No 1.19
-- **Under 1.5 Goals Scored in Both Halves**: Yes 2.72 | No 1.42
-- **Next Set Piece after min (01:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
-- **Next Set Piece after min (02:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
-- **Next Set Piece after min (03:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
-- **What will happen at (00:00 - 00:59)**: Corner Kick 6.7 | Offside 12.5 | Booking 23 | Goal 25
-- **What will happen at (01:00 - 01:59)**: Corner Kick 6.7 | Offside 12.5 | Booking 23 | Goal 19.5
-- **What will happen at (02:00 - 02:59)**: Corner Kick 6.9 | Offside 12.5 | Booking 23 | Goal 16.5
-- **What will happen at (00:00 - 04:59)**: Corner Kick 2.2 | Offside 3.95 | Booking 7.8 | Goal 5.9
-- **What will happen at (05:00 - 09:59)**: Corner Kick 2.02 | Offside 4.1 | Booking 5.9 | Goal 5.2
-- **What will happen at (10:00 - 14:59)**: Corner Kick 2.05 | Offside 4.1 | Booking 4.45 | Goal 5.1
+- **Result By Minute 00:00 - 49:59**: RCD Espanyol 1.06 | Draw 8.5 | RC Celta de Vigo 120
+- **Result By Minute 00:00 - 59:59**: RCD Espanyol 1.2 | Draw 4.9 | RC Celta de Vigo 30
+- **Result By Minute 00:00 - 69:59**: RCD Espanyol 1.32 | Draw 4.05 | RC Celta de Vigo 15.5
+- **Result By Minute 00:00 - 79:59**: RCD Espanyol 1.42 | Draw 3.75 | RC Celta de Vigo 10.5
+- **Over/Under Second Half Goals**: Over 1.5 1.98 | Under 1.5 1.8
+- **Over/Under Second Half Goals**: Over 0.5 1.22 | Under 0.5 4.15
+- **Over/Under Second Half Goals**: Over 2.5 3.85 | Under 2.5 1.25
+- **Over/Under Second Half Goals**: Over 3.5 7.9 | Under 3.5 1.07
+- **Over/Under Second Half Goals**: Over 4.5 13 | Under 4.5 1.02
+- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 0.5 1.78 | Under 0.5 1.95
+- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 1.5 4.65 | Under 1.5 1.17
+- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 2.5 10.5 | Under 2.5 1.025
+- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 0.5 1.62 | Under 0.5 2.2
+- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 1.5 3.8 | Under 1.5 1.24
+- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 2.5 8.75 | Under 2.5 1.05
+- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 3.5 13.5 | Under 3.5 1.007
+- **Second-Half Result**: RCD Espanyol 3.2 | Draw 2.57 | RC Celta de Vigo 2.5
+- **Second-Half Double Chance**: RCD Espanyol or Draw 1.5 | RCD Espanyol or RC Celta de Vigo 1.45 | RC Celta de Vigo or Draw 1.33
+- **Second-Half Draw No Bet**: RCD Espanyol 2.12 | RC Celta de Vigo 1.67
+- **Both Teams to Score in Second Half**: Yes 2.9 | No 1.38
+- **Total Shots**: Over 30.5 1.98 | Under 30.5 1.75
+- **RCD Espanyol Total Shots**: Over 15.5 1.65 | Under 15.5 2.1
+- **RC Celta de Vigo Total Shots**: Over 14.5 2.07 | Under 14.5 1.67
+- **Shots On Target**: Over 10.5 1.87 | Under 10.5 1.85
+- **Shots on target Ranges**: 4-6 13.5 | 7-9 2.22 | 10-12 1.72 | 13-15 3.25 | 16+ 11.25
+- **RCD Espanyol Shots On Target**: Over 6.5 2.25 | Under 6.5 1.57
+- **RC Celta de Vigo Shots On Target**: Over 4.5 2.1 | Under 4.5 1.65
+- **Total Offsides**: Over 1.5 1.6 | Under 1.5 2.22
+- **First Offside**: RCD Espanyol 2.57 | RC Celta de Vigo 1.45
+- **Second Half Injury Time Goal Scored**: Yes 5.2 | No 1.14
+- **Total Goals Odd/Even**: Odd 1.83 | Even 1.93
+- **To Score With A Header**: Pablo Duran: Pablo Duran (RC Celta de Vigo) 7.11 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 8.61 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 9.15 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 11.7 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 13.5 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 15.6 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 16.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 18.3 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 23.4 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 27.75 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 27.75 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 27.75 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 29.25 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 33.75 | Javi Galan: Javi Galan (RC Celta de Vigo) 36 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 42 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 48 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 51
+- **To Score From outside the box**: Pablo Duran: Pablo Duran (RC Celta de Vigo) 9.48 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 11.48 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 12.2 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 15.6 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 18 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 20.8 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 22 | Edu Exposito: Edu Exposito (RCD Espanyol) 24.4 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 31.2 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 37 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 37 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 37 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 39 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 45 | Javi Galan: Javi Galan (RC Celta de Vigo) 48 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 56 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 64 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 68
+- **Total Red Cards**: Over 0.5 5
+- **Score Anytime**: Marcos Fernández (RCD Espanyol) 5.8
+- **Score Anytime**: Pablo Duran (RC Celta de Vigo) 4.7
+- **Score Anytime**: Ferran Jutgla (RC Celta de Vigo) 4.85
+
+## Premier League
+### Hull City - Tottenham Hotspur · 14/12 17:00 · EN VIVO
+- **Match Result**: 1 1.31 | X 5 | 2 9.75
+- **Over/Under Total Goals**: Over 2.5 1.19 | Under 2.5 4.4
+- **Over/Under Total Goals**: Over 3.5 1.91 | Under 3.5 1.83
+- **Over/Under Total Goals**: Over 4.5 3.9 | Under 4.5 1.23
+- **Over/Under Total Goals**: Over 5.5 8.25 | Under 5.5 1.05
+- **Over/Under Total Goals**: Over 6.5 11.75 | Under 6.5 1.015
+- **Next Team to Score (Goal 3)**: Hull City 4.05 | No Score 4.4 | Tottenham Hotspur 1.6
+- **Double Chance**: Hull City or Draw 1.07 | Hull City or Tottenham Hotspur 1.17 | Tottenham Hotspur or Draw 3.55
+- **Both Teams to Score**: Yes 1.36 | No 3
+- **Draw No Bet**: Hull City 1.07 | Tottenham Hotspur 7.4
+- **Asian Handicap (Current Score 2 - 0)**: Hull City 0.0 4.4 | Tottenham Hotspur 0.0 1.22
+- **Asian Handicap (Current Score 2 - 0)**: Hull City +0.5 2.12 | Tottenham Hotspur -0.5 1.72
+- **Asian Handicap (Current Score 2 - 0)**: Hull City +1.0 1.52 | Tottenham Hotspur -1.0 2.55
+- **Asian Handicap (Current Score 2 - 0)**: Hull City +1.5 1.31 | Tottenham Hotspur -1.5 3.5
+- **Asian (Over/Under) Goals**: Over 3.0 1.35 | Under 3.0 3.25
+- **Asian (Over/Under) Goals**: Over 3.5 1.95 | Under 3.5 1.87
+- **Asian (Over/Under) Goals**: Over 4.0 3.05 | Under 4.0 1.39
+- **Hull City - Over/Under Total Goals**: Over 2.5 2.57 | Under 2.5 1.47
+- **Hull City - Over/Under Total Goals**: Over 3.5 8.75 | Under 3.5 1.05
+- **Hull City - Over/Under Total Goals**: Over 4.5 14 | Under 4.5 1.005
+- **Tottenham Hotspur - Over/Under Total Goals**: Over 0.5 1.36 | Under 0.5 3
+- **Tottenham Hotspur - Over/Under Total Goals**: Over 1.5 2.67 | Under 1.5 1.44
+- **Tottenham Hotspur - Over/Under Total Goals**: Over 2.5 6.6 | Under 2.5 1.09
+- **Tottenham Hotspur - Over/Under Total Goals**: Over 3.5 11.25 | Under 3.5 1.02
+- **Correct Score**: 2 - 0 4.4 | 2 - 1 3.7 | 3 - 0 9.25 | 3 - 1 7.8 | 3 - 2 12.5 | 4 - 0 37 | 4 - 1 30 | 4 - 2 50 | 4 - 3 110 | 5 - 0 200 | 5 - 1 175 | 5 - 2 300 | 5 - 3 700 | 2 - 2 5.7 | 3 - 3 27 | 4 - 4 350 | 2 - 3 14 | 2 - 4 45 | 3 - 4 90 | 2 - 5 175 | 3 - 5 350 | 2 - 6 800
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.1 | (4-0) (5-0) or (6-0) 30 | (2-1) (3-1) or (4-1) 2.47 | (3-2) (4-2) (4-3) or (5-1) 9 | (2-3) (2-4) (3-4) or (1-5) 9.75 | Hull City to win by any other score 150 | Tottenham Hotspur to win by any other score 90 | Score Draw 5
+- **Anytime Correct Score**: 2 - 1 1.6 | 3 - 0 4.05 | 3 - 1 4.75 | 3 - 2 7.9 | 4 - 0 22 | 4 - 1 20 | 4 - 2 32 | 4 - 3 80 | 5 - 0 150 | 5 - 1 120 | 5 - 2 200 | 2 - 2 3.3 | 3 - 3 18.5 | 4 - 4 250 | 2 - 3 8.25 | 2 - 4 27 | 3 - 4 60 | 2 - 5 120 | 3 - 5 250
+- **Match Result with Over/Under (2.5)**: Hull City and Over 2.5 1.67 | Hull City and Under 2.5 4.15 | Tottenham Hotspur and Over 2.5 8.5 | Draw and Over 2.5 4.55
+- **Match Result with Over/Under (3.5)**: Hull City and Over 3.5 3.5 | Hull City and Under 3.5 1.78 | Tottenham Hotspur and Over 3.5 8.5 | Draw and Over 3.5 4.55
+- **Match Result with Over/Under (4.5)**: Hull City and Over 4.5 6.5 | Hull City and Under 4.5 1.5 | Tottenham Hotspur and Over 4.5 8.5 | Draw and Over 4.5 22 | Draw and Under 4.5 5.2
+- **Match Result with Over/Under (5.5)**: Hull City and Over 5.5 22 | Hull City and Under 5.5 1.32 | Tottenham Hotspur and Over 5.5 20 | Tottenham Hotspur and Under 5.5 11.75 | Draw and Over 5.5 21 | Draw and Under 5.5 5.2
+- **Match Result or Over/Under Total Goals 2.5**: Hull City or Under 2.5 1.25 | Draw or Over 2.5 1.18 | Draw or Under 2.5 2.15 | Tottenham Hotspur or Over 2.5 1.18 | Tottenham Hotspur or Under 2.5 2.67
+- **Match Result / Both Teams to Score**: Hull City / Yes 2.02 | Hull City / No 2.85 | Draw / Yes 5 | Tottenham Hotspur / Yes 9.75
+- **Match Result or Both Teams to Score**: Hull City or NG 1.25 | Draw or GG 1.31 | Draw or NG 1.78 | Tottenham Hotspur or GG 1.31 | Tottenham Hotspur or NG 2.07
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.35 | No and Over 2.5 6.8 | No and Under 2.5 4.1
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 1.98 | No and Over 3.5 30 | Yes and Under 3.5 3.65 | No and Under 3.5 3.15
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 3.85 | No and Over 4.5 175 | Yes and Under 4.5 1.91 | No and Under 4.5 2.95
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 8.75 | Yes and Under 5.5 1.5 | No and Under 5.5 2.85
+- **Both Teams to Score or Over 2.5**: Yes 1.2 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 4.2
+- **Double Chance with Over/Under (2.5)**: Hull City or Tottenham Hotspur and Over 2.5 1.5 | Hull City or Tottenham Hotspur and Under 2.5 4.35 | Hull City or Draw and Over 2.5 1.33 | Hull City or Draw and Under 2.5 4.35 | Tottenham Hotspur or Draw and Over 2.5 3.4
+- **Double Chance with Over/Under (3.5)**: Hull City or Tottenham Hotspur and Over 3.5 2.85 | Hull City or Tottenham Hotspur and Under 3.5 1.85 | Hull City or Draw and Over 3.5 2.27 | Hull City or Draw and Under 3.5 1.85 | Tottenham Hotspur or Draw and Over 3.5 3.4
+- **Double Chance with Over/Under (4.5)**: Hull City or Tottenham Hotspur and Over 4.5 4.35 | Hull City or Tottenham Hotspur and Under 4.5 1.52 | Hull City or Draw and Over 4.5 5.9 | Hull City or Draw and Under 4.5 1.26 | Tottenham Hotspur or Draw and Over 4.5 7.2 | Tottenham Hotspur or Draw and Under 4.5 5.7
+- **Double Chance with Over/Under (5.5)**: Hull City or Tottenham Hotspur and Over 5.5 12.5 | Hull City or Tottenham Hotspur and Under 5.5 1.25 | Hull City or Draw and Over 5.5 13 | Hull City or Draw and Under 5.5 1.13 | Tottenham Hotspur or Draw and Over 5.5 12 | Tottenham Hotspur or Draw and Under 5.5 4.05
+- **Double Chance / Both Teams to Score**: Hull City or Tottenham Hotspur and Yes 1.78 | Hull City or Tottenham Hotspur and No 3 | Hull City or Draw and Yes 1.55 | Hull City or Draw and No 3 | Tottenham Hotspur or Draw and Yes 3.4
+- **Win Rest of Match [2 - 0]**: Hull City 6.3 | Draw 2.95 | Tottenham Hotspur 1.72
+- **Next Goal Before 50:00 (Goal 3)**: Goal Before Minute 50:00 4.3 | No Goal Before Minute 50:00 1.15
+- **Next Goal Before 60:00 (Goal 3)**: Goal Before Minute 60:00 2.2 | No Goal Before Minute 60:00 1.55
+- **Next Goal Before 70:00 (Goal 3)**: Goal Before Minute 70:00 1.62 | No Goal Before Minute 70:00 2.07
+- **Next Goal Before 80:00 (Goal 3)**: Goal Before Minute 80:00 1.35 | No Goal Before Minute 80:00 2.8
+- **Hull City Next Goal Before 50:00 (Goal 3)**: Goal Before Minute 50 8 | No Goal Before Minute 50 1.025
+- **Hull City Next Goal Before 60:00 (Goal 3)**: Goal Before Minute 60 5.6 | No Goal Before Minute 60 1.08
+- **Hull City Next Goal Before 70:00 (Goal 3)**: Goal Before Minute 70 4 | No Goal Before Minute 70 1.18
+- **Hull City Next Goal Before 80:00 (Goal 3)**: Goal Before Minute 80 3.15 | No Goal Before Minute 80 1.28
+- **Tottenham Hotspur Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 5.3 | No Goal Before Minute 50 1.1
+- **Tottenham Hotspur Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 2.75 | No Goal Before Minute 60 1.36
+- **Tottenham Hotspur Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 1.95 | No Goal Before Minute 70 1.7
+- **Tottenham Hotspur Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 1.6 | No Goal Before Minute 80 2.12
+- **Time of Next Goal (Goal 3)**: 40:00 - 49:59 4.85 | 50:00 - 59:59 3.9 | 60:00 - 69:59 5.1 | 70:00 - 79:59 6.7 | 80:00 - 90+ 6.9 | No Score 4.4
+- **Time of Next Goal Hull City (Goal 3)**: 40:00 - 49:59 13 | 50:00 - 59:59 9.25 | 60:00 - 69:59 9.75 | 70:00 - 79:59 10.25 | 80:00 - 90+ 8.25 | No Score 1.47
+- **Time of Next Goal Tottenham Hotspur (Goal 1)**: 40:00 - 49:59 6.2 | 50:00 - 59:59 4.7 | 60:00 - 69:59 5.7 | 70:00 - 79:59 6.8 | 80:00 - 90+ 6.4 | No Score 3
+- **Method of Goal Score (Goal 3)**: Shot 1.67 | Header 6.6 | Penalty 8 | Own Goal 35 | Free Kick 17.5 | No Score 4.4
+- **Next Corner Team (Corner 5)**: Hull City 3.3 | Tottenham Hotspur 1.29
+- **Over/Under Corners**: Over 8.5 1.33 | Under 8.5 3.05
+- **Over/Under Corners**: Over 9.5 1.67 | Under 9.5 2.07
+- **Over/Under Corners**: Over 10.5 2.25 | Under 10.5 1.57
+- **Over/Under Corners**: Over 11.5 3.3 | Under 11.5 1.29
+- **Over/Under Corners**: Over 12.5 4.85 | Under 12.5 1.14
+- **Corners 3-Way**: Over 8 1.33 | Exactly 8 5.6 | Under 8 5.1
+- **Corners 3-Way**: Over 9 1.67 | Exactly 9 5.1 | Under 9 3.05
+- **Corners 3-Way**: Over 10 2.25 | Exactly 10 5.2 | Under 10 2.07
+- **Corners 3-Way**: Over 11 3.3 | Exactly 11 5.6 | Under 11 1.57
+- **Corners 3-Way**: Over 12 4.85 | Exactly 12 7 | Under 12 1.29
+- **Hull City Over/Under Corners**: Over 2.5 1.21 | Under 2.5 3.75
+- **Hull City Over/Under Corners**: Over 3.5 1.93 | Under 3.5 1.75
+- **Hull City Over/Under Corners**: Over 4.5 3.7 | Under 4.5 1.22
+- **Tottenham Hotspur Over/Under Corners**: Over 5.5 1.45 | Under 5.5 2.5
+- **Tottenham Hotspur Over/Under Corners**: Over 6.5 1.98 | Under 6.5 1.72
+- **Tottenham Hotspur Over/Under Corners**: Over 7.5 2.92 | Under 7.5 1.34
+- **Second Half Hull City Over/Under Corners**: Over 1.5 2.02 | Under 1.5 1.75
+- **Second Half Tottenham Hotspur Over/Under Corners**: Over 4.5 2.07 | Under 4.5 1.7
+- **Team With Most Corners**: Hull City 7.4 | Tie 6.9 | Tottenham Hotspur 1.15
+- **Race to X Corners**: Hull City to 5 7.7 | Tottenham Hotspur to 5 1.25 | Neither to 5 5.8
+- **Race to X Corners**: Hull City to 7 32 | Tottenham Hotspur to 7 2 | Neither to 7 1.75
+- **Race to X Corners**: Hull City to 9 75 | Tottenham Hotspur to 9 4.65 | Neither to 9 1.15
+- **Race to X Corners**: Hull City to 11 90 | Tottenham Hotspur to 11 9.75 | Neither to 11 1.015
+- **Corners Odd/Even**: Odd 1.83 | Even 1.83
+- **Corners Correct Score**: 3 - 6 12.5 | 3 - 5 14 | 3 - 7 14.5 | 4 - 6 15.5 | 4 - 7 17 | 4 - 5 18.5 | 2 - 6 19 | 3 - 8 19 | 2 - 5 21 | 2 - 7 21 | 3 - 4 22 | 4 - 8 22 | 4 - 4 23 | 2 - 8 27 | 5 - 6 28 | 3 - 9 28 | 5 - 5 32 | 5 - 7 32 | 2 - 4 35 | 4 - 9 37 | 5 - 4 40 | 2 - 9 40 | 3 - 3 45 | 5 - 8 45 | 3 - 10 45 | 4 - 3 55 | 6 - 5 60 | 6 - 7 65 | 5 - 9 65 | 4 - 10 65 | 2 - 10 70 | 6 - 6 75 | 2 - 3 75 | 5 - 3 80 | 6 - 8 100 | 6 - 4 110 | 5 - 10 110 | 3 - 11 110
+- **Corner Ranges**: 4-6 8.5 | 7-9 1.93 | 10-12 1.85 | 13-15 4.1 | 16-18 16.5 | 19+ 120
+- **Timed Corners Over/Under (40:00 - 49:59)**: Over 1.5 1.87 | Under 1.5 1.78
+- **Total Cards Over/Under**: Over 5.5 1.57 | Under 5.5 2.32
+- **Total Cards Over/Under**: Over 6.5 2.25 | Under 6.5 1.6
+- **Total Cards Over/Under**: Over 7.5 3.4 | Under 7.5 1.29
+- **Asian (Over/Under) Total Cards**: Over 6.0 1.85 | Under 6.0 1.93
+- **Total Red Cards**: Over 0.5 3.7 | Under 0.5 1.25
+- **To Get a Card**: Nobel Mendy: Nobel Mendy (Hull City) 2.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 2.35 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 3.85 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 4.4 | James Maddison: James Maddison (Tottenham Hotspur) 4.6 | Archie Gray: Archie Gray (Tottenham Hotspur) 4.6 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 4.9 | Semi Ajayi: Semi Ajayi (Hull City) 5 | Lewie Coyle: Lewie Coyle (Hull City) 5.1 | Regan Slater: Regan Slater (Hull City) 5.3 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 5.4 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 5.6 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 5.9 | Ryan Giles: Ryan Giles (Hull City) 6.1 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 6.1 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 7.3 | Konstantinos Tzolakis: Konstantinos Tzolakis (Hull City) 8.25 | Sorba Thomas: Sorba Thomas (Hull City) 9 | Antonin Kinsky: Antonin Kinsky (Tottenham Hotspur) 16
+- **Team to Receive Next Booking 4**: Hull City 1.75 | No Bookings 8.75 | Tottenham Hotspur 2.1
+- **Straight Red Card**: Yes 5.1
+- **Hull City Red Card**: Yes 3.8 | No 1.23
+- **Tottenham Hotspur Red Card**: Yes 9.5 | No 1.025
+- **Hull City Total Cards Over/Under**: Over 4.5 1.75 | Under 4.5 2.02
+- **Tottenham Hotspur Total Cards Over/Under**: Over 1.5 2.12 | Under 1.5 1.67
+- **Hull City Second Half Total Cards Over/Under**: Over 1.5 1.78 | Under 1.5 1.98
+- **Tottenham Hotspur Second Half Total Cards Over/Under**: Over 1.5 2.2 | Under 1.5 1.62
+- **Handicap - Cards**: Hull City -3.5 1.98 | Tottenham Hotspur +3.5 1.65
+- **Handicap - Cards**: Hull City -4.5 3.5 | Tottenham Hotspur +4.5 1.21
+- **Handicap - Cards**: Hull City -2.5 1.31 | Tottenham Hotspur +2.5 2.87
+- **Race to X Cards (Card 5)**: Hull City 1.72 | Tottenham Hotspur 14.5 | Neither 1.88
+- **Race to X Cards (Card 6)**: Hull City 2.92 | Tottenham Hotspur 18 | Neither 1.28
+- **Race to X Cards (Card 7)**: Hull City 4.75 | Tottenham Hotspur 21 | Neither 1.08
+- **Race to X Cards (Card 8)**: Hull City 6.5 | Tottenham Hotspur 21 | Neither 1.02
+- **Cards Correct Score**: 4 - 1 7.3 | 5 - 1 8.5 | 4 - 0 9.5 | 5 - 2 10.75 | 4 - 2 11 | 3 - 1 12.5 | 3 - 0 12.5 | 5 - 0 13.5 | 6 - 1 14.5 | 6 - 2 16 | 5 - 3 21 | 3 - 2 23 | 4 - 3 25 | 6 - 3 26 | 6 - 0 27 | 7 - 2 32 | 7 - 1 35 | 7 - 3 45 | 5 - 4 55 | 3 - 3 60 | 6 - 4 60
+- **Cards Ranges**: 3-4 4.05 | 5-6 1.98 | 7-8 2.55 | 9-10 5 | 11+ 11.5
+- **Both teams to receive a card**: Yes 1.26 | No 3.6
+- **Both teams to receive 2+ cards**: Yes 2.12 | No 1.67
+- **Card shown in both halves**: Yes 1.04 | No 9.25
+- **Tottenham Hotspur Penalty Awarded**: Yes 8.5 | No 1.05
+- **Two Penalties Awarded**: Yes 6.9 | No 1.08
+- **Team to Score a Penalty**: Tottenham Hotspur 13
+- **Team to Miss a Penalty**: Hull City 75 | Tottenham Hotspur 37
+- **Red Card and Penalty Awarded**: Yes 3.7 | No 1.25
+- **Team with Most Cards**: Hull City 1.02 | Draw 13 | Tottenham Hotspur 13
+- **Next Player to Score (Goal 3)**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 5.7 | James Maddison: James Maddison (Tottenham Hotspur) 6.1 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 7.3 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 8 | O. McBurnie: O. McBurnie (Hull City) 11.75 | Sorba Thomas: Sorba Thomas (Hull City) 14.5 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 17.5 | Archie Gray: Archie Gray (Tottenham Hotspur) 19 | Matt Crooks: Matt Crooks (Hull City) 20 | Regan Slater: Regan Slater (Hull City) 21 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 25 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 26 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 27 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 30 | Lewie Coyle: Lewie Coyle (Hull City) 32 | Ryan Giles: Ryan Giles (Hull City) 32 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 37 | Nobel Mendy: Nobel Mendy (Hull City) 40 | Semi Ajayi: Semi Ajayi (Hull City) 60 | John Egan: John Egan (Hull City) 60
+- **Score Anytime**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 3.4 | James Maddison: James Maddison (Tottenham Hotspur) 3.6 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 4.25 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 4.65 | Sorba Thomas: Sorba Thomas (Hull City) 8 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 10 | Archie Gray: Archie Gray (Tottenham Hotspur) 10.5 | Matt Crooks: Matt Crooks (Hull City) 11.25 | Regan Slater: Regan Slater (Hull City) 11.5 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 14 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 14.5 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 15 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 17 | Lewie Coyle: Lewie Coyle (Hull City) 18.5 | Ryan Giles: Ryan Giles (Hull City) 18.5 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 21 | Nobel Mendy: Nobel Mendy (Hull City) 24 | John Egan: John Egan (Hull City) 35 | Semi Ajayi: Semi Ajayi (Hull City) 35
+- **To score 2+ Goals**: O. McBurnie: O. McBurnie (Hull City) 6.1 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 16.5 | James Maddison: James Maddison (Tottenham Hotspur) 18 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 24 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 27 | Sorba Thomas: Sorba Thomas (Hull City) 55 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 65 | Matt Crooks: Matt Crooks (Hull City) 70 | Regan Slater: Regan Slater (Hull City) 70 | Archie Gray: Archie Gray (Tottenham Hotspur) 70 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 80 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 80 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 80 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 90 | Lewie Coyle: Lewie Coyle (Hull City) 90 | Ryan Giles: Ryan Giles (Hull City) 90 | Nobel Mendy: Nobel Mendy (Hull City) 90 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 90 | Semi Ajayi: Semi Ajayi (Hull City) 100 | John Egan: John Egan (Hull City) 100
+- **Player Hat-Trick**: O. McBurnie: O. McBurnie (Hull City) 45 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 65 | James Maddison: James Maddison (Tottenham Hotspur) 65 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 80 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 80 | Sorba Thomas: Sorba Thomas (Hull City) 100 | Matt Crooks: Matt Crooks (Hull City) 100 | Regan Slater: Regan Slater (Hull City) 100 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 100 | Semi Ajayi: Semi Ajayi (Hull City) 100 | Lewie Coyle: Lewie Coyle (Hull City) 100 | John Egan: John Egan (Hull City) 100 | Ryan Giles: Ryan Giles (Hull City) 100 | Nobel Mendy: Nobel Mendy (Hull City) 100 | Archie Gray: Archie Gray (Tottenham Hotspur) 100 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 100 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 100 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 100 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 100 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 100
+- **Player to Score or Give an Assist**: Matt Crooks: Matt Crooks (Hull City) 6 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 7.2 | Regan Slater: Regan Slater (Hull City) 6 | Sorba Thomas: Sorba Thomas (Hull City) 5 | Lewie Coyle: Lewie Coyle (Hull City) 8 | Ryan Giles: Ryan Giles (Hull City) 6.7 | Archie Gray: Archie Gray (Tottenham Hotspur) 5.8 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 2.65 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 2.85 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 5.3 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 2.6 | James Maddison: James Maddison (Tottenham Hotspur) 2.72 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 6.3 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 5.8
+- **O. McBurnie Shots On Target**: O. McBurnie: 2+ 2.77 | O. McBurnie: 3+ 10.5 | O. McBurnie: 4+ 21
+- **Regan Slater Shots On Target**: Regan Slater: 2+ 4.7 | Regan Slater: 3+ 19 | Regan Slater: 4+ 25
+- **James Maddison Shots On Target**: James Maddison: 1+ 1.53 | James Maddison: 2+ 3.3 | James Maddison: 3+ 8.75 | James Maddison: 4+ 17.5 | James Maddison: 5+ 23
+- **Dominic Solanke Shots On Target**: Dominic Solanke: 1+ 1.67 | Dominic Solanke: 2+ 3.95 | Dominic Solanke: 3+ 11 | Dominic Solanke: 4+ 20
+- **Luca Williams Barnett Shots On Target**: Luca Williams Barnett: 1+ 1.75 | Luca Williams Barnett: 2+ 4.25 | Luca Williams Barnett: 3+ 12 | Luca Williams Barnett: 4+ 21
+- **Mohammed Kudus Shots On Target**: Mohammed Kudus: 1+ 1.98 | Mohammed Kudus: 2+ 5.9 | Mohammed Kudus: 3+ 15 | Mohammed Kudus: 4+ 23
+- **Sorba Thomas Shots On Target**: Sorba Thomas: 1+ 3.25 | Sorba Thomas: 2+ 13 | Sorba Thomas: 3+ 23
+- **Archie Gray Shots On Target**: Archie Gray: 1+ 3.7 | Archie Gray: 2+ 15 | Archie Gray: 3+ 24
+- **Rodrigo Bentancur Shots On Target**: Rodrigo Bentancur: 1+ 3.85 | Rodrigo Bentancur: 2+ 16 | Rodrigo Bentancur: 3+ 24
+- **Pedro Porro Shots On Target**: Pedro Porro: 1+ 3.95 | Pedro Porro: 2+ 16 | Pedro Porro: 3+ 24
+- **Matt Crooks Shots On Target**: Matt Crooks: 1+ 4.55 | Matt Crooks: 2+ 18.5 | Matt Crooks: 3+ 24
+- **Andrew Robertson Shots On Target**: Andrew Robertson: 1+ 4.65 | Andrew Robertson: 2+ 18.5 | Andrew Robertson: 3+ 25
+- **Lucas Gourna-Douath Shots On Target**: Lucas Gourna-Douath: 1+ 5.6 | Lucas Gourna-Douath: 2+ 21
+- **Tosin Adarabioyo Shots On Target**: Tosin Adarabioyo: 1+ 5.9 | Tosin Adarabioyo: 2+ 22
+- **Micky van de Ven Shots On Target**: Micky van de Ven: 1+ 6.1 | Micky van de Ven: 2+ 22
+- **Lewie Coyle Shots On Target**: Lewie Coyle: 1+ 6.3 | Lewie Coyle: 2+ 22
+- **Ryan Giles Shots On Target**: Ryan Giles: 1+ 6.3 | Ryan Giles: 2+ 22
+- **Semi Ajayi Shots On Target**: Semi Ajayi: 1+ 7.2 | Semi Ajayi: 2+ 23
+- **John Egan Shots On Target**: John Egan: 1+ 7.4 | John Egan: 2+ 23
+- **Nobel Mendy Shots On Target**: Nobel Mendy: 1+ 7.6 | Nobel Mendy: 2+ 24
+- **O. McBurnie Total shots**: O. McBurnie: 4+ 1.7 | O. McBurnie: 5+ 3.65 | O. McBurnie: 6+ 11 | O. McBurnie: 7+ 19.5
+- **James Maddison Total shots**: James Maddison: 3+ 1.4 | James Maddison: 4+ 2.12 | James Maddison: 5+ 3.85 | James Maddison: 6+ 7.3 | James Maddison: 7+ 13 | James Maddison: 8+ 19
+- **Regan Slater Total shots**: Regan Slater: 3+ 2.3 | Regan Slater: 4+ 7.7 | Regan Slater: 5+ 18
+- **Luca Williams Barnett Total shots**: Luca Williams Barnett: 2+ 1.08 | Luca Williams Barnett: 3+ 1.5 | Luca Williams Barnett: 4+ 2.35 | Luca Williams Barnett: 5+ 4.5 | Luca Williams Barnett: 6+ 8.75 | Luca Williams Barnett: 7+ 15 | Luca Williams Barnett: 8+ 21
+- **Mohammed Kudus Total shots**: Mohammed Kudus: 2+ 1.13 | Mohammed Kudus: 3+ 1.6 | Mohammed Kudus: 4+ 2.65 | Mohammed Kudus: 5+ 5.4 | Mohammed Kudus: 6+ 10.5 | Mohammed Kudus: 7+ 17 | Mohammed Kudus: 8+ 22
+- **Rodrigo Bentancur Total shots**: Rodrigo Bentancur: 2+ 1.53 | Rodrigo Bentancur: 3+ 3.15 | Rodrigo Bentancur: 4+ 8.5 | Rodrigo Bentancur: 5+ 17 | Rodrigo Bentancur: 6+ 23
+- **Tosin Adarabioyo Total shots**: Tosin Adarabioyo: 2+ 2.15 | Tosin Adarabioyo: 3+ 6.7 | Tosin Adarabioyo: 4+ 16.5 | Tosin Adarabioyo: 5+ 23
+- **Matt Crooks Total shots**: Matt Crooks: 2+ 2.25 | Matt Crooks: 3+ 7.5 | Matt Crooks: 4+ 18 | Matt Crooks: 5+ 24
+- **Dominic Solanke Total shots**: Dominic Solanke: 1+ 1.07 | Dominic Solanke: 2+ 1.42 | Dominic Solanke: 3+ 2.2 | Dominic Solanke: 4+ 4.05 | Dominic Solanke: 5+ 7.7 | Dominic Solanke: 6+ 13.5 | Dominic Solanke: 7+ 19.5
+- **Pedro Porro Total shots**: Pedro Porro: 1+ 1.31 | Pedro Porro: 2+ 2.35 | Pedro Porro: 3+ 5.3 | Pedro Porro: 4+ 11.5 | Pedro Porro: 5+ 19
+- **Archie Gray Total shots**: Archie Gray: 1+ 1.75 | Archie Gray: 2+ 4.55 | Archie Gray: 3+ 11.75 | Archie Gray: 4+ 21
+- **Sorba Thomas Total shots**: Sorba Thomas: 1+ 1.82 | Sorba Thomas: 2+ 4.05 | Sorba Thomas: 3+ 12.5 | Sorba Thomas: 4+ 21
+- **Andrew Robertson Total shots**: Andrew Robertson: 1+ 1.95 | Andrew Robertson: 2+ 5.6 | Andrew Robertson: 3+ 14.5 | Andrew Robertson: 4+ 22
+- **Micky van de Ven Total shots**: Micky van de Ven: 1+ 2.27 | Micky van de Ven: 2+ 7.6 | Micky van de Ven: 3+ 18
+- **Lucas Gourna-Douath Total shots**: Lucas Gourna-Douath: 1+ 2.7 | Lucas Gourna-Douath: 2+ 10.25 | Lucas Gourna-Douath: 3+ 21
+- **Lewie Coyle Total shots**: Lewie Coyle: 1+ 3.1 | Lewie Coyle: 2+ 13 | Lewie Coyle: 3+ 23
+- **Ryan Giles Total shots**: Ryan Giles: 1+ 3.15 | Ryan Giles: 2+ 13 | Ryan Giles: 3+ 23
+- **John Egan Total shots**: John Egan: 1+ 3.4 | John Egan: 2+ 14.5 | John Egan: 3+ 24
+- **Nobel Mendy Total shots**: Nobel Mendy: 1+ 3.45 | Nobel Mendy: 2+ 15 | Nobel Mendy: 3+ 24
+- **Semi Ajayi Total shots**: Semi Ajayi: 1+ 3.55 | Semi Ajayi: 2+ 15.5 | Semi Ajayi: 3+ 24
+- **Either Player to Score Anytime**: Dominic Solanke or James Maddison 2.05 | Mohammed Kudus or Luca Williams Barnett 2.5 | Sorba Thomas or Dominic Solanke 2.62 | Sorba Thomas or James Maddison 2.72 | Luca Williams Barnett or Matt Crooks 3.3 | Mohammed Kudus or Matt Crooks 3.5 | Luca Williams Barnett or Ryan Giles 3.6 | Mohammed Kudus or Ryan Giles 3.85 | Ryan Giles or Matt Crooks 7.5
+- **Either Player to Score or Assist**: Dominic Solanke or James Maddison 1.83 | Dominic Solanke or Luca Williams Barnett 1.9 | James Maddison or Luca Williams Barnett 1.9 | Mohammed Kudus or Sorba Thomas 2.02 | Dominic Solanke or Ryan Giles 2.18 | James Maddison or Ryan Giles 2.22 | Luca Williams Barnett or Ryan Giles 2.3
+- **Either Player to Get a Card**: Nobel Mendy or Rodrigo Bentancur 1.7 | Pedro Porro or James Maddison 2.52 | Pedro Porro or Andrew Robertson 2.6 | James Maddison or Andrew Robertson 2.65 | Pedro Porro or Regan Slater 2.67 | Regan Slater or James Maddison 2.75 | Regan Slater or Andrew Robertson 2.85
+- **Either Player to Assist**: Mohammed Kudus or Luca Williams Barnett 3 | Mohammed Kudus or James Maddison 3.2 | Luca Williams Barnett or James Maddison 3.9 | Andrew Robertson or Dominic Solanke 4.6 | Dominic Solanke or O. McBurnie 4.65 | Andrew Robertson or O. McBurnie 4.75 | Dominic Solanke or Sorba Thomas 5.1 | Andrew Robertson or Sorba Thomas 5.2 | Sorba Thomas or O. McBurnie 5.2
+- **Mohammed Kudus Total Assists**: Mohammed Kudus: 1+ 4.1 | Mohammed Kudus: 2+ 17 | Mohammed Kudus: 3+ 24
+- **Luca Williams Barnett Total Assists**: Luca Williams Barnett: 1+ 5.3 | Luca Williams Barnett: 2+ 20
+- **James Maddison Total Assists**: James Maddison: 1+ 6.1 | James Maddison: 2+ 22
+- **Dominic Solanke Total Assists**: Dominic Solanke: 1+ 6.3 | Dominic Solanke: 2+ 22
+- **Andrew Robertson Total Assists**: Andrew Robertson: 1+ 6.5 | Andrew Robertson: 2+ 22
+- **O. McBurnie Total Assists**: O. McBurnie: 1+ 6.5 | O. McBurnie: 2+ 23
+- **Ryan Giles Total Assists**: Ryan Giles: 1+ 6.8 | Ryan Giles: 2+ 23
+- **Rodrigo Bentancur Total Assists**: Rodrigo Bentancur: 1+ 7 | Rodrigo Bentancur: 2+ 23
+- **Pedro Porro Total Assists**: Pedro Porro: 1+ 7 | Pedro Porro: 2+ 23
+- **Regan Slater Total Assists**: Regan Slater: 1+ 7.3 | Regan Slater: 2+ 23
+- **Sorba Thomas Total Assists**: Sorba Thomas: 1+ 7.3 | Sorba Thomas: 2+ 23
+- **Matt Crooks Total Assists**: Matt Crooks: 1+ 7.4 | Matt Crooks: 2+ 23
+- **Lucas Gourna-Douath Total Assists**: Lucas Gourna-Douath: 1+ 7.4 | Lucas Gourna-Douath: 2+ 23
+- **Archie Gray Total Assists**: Archie Gray: 1+ 7.4 | Archie Gray: 2+ 23
+- **Lewie Coyle Total Assists**: Lewie Coyle: 1+ 7.9 | Lewie Coyle: 2+ 24
+- **Konstantinos Tzolakis Goalkeeper Saves**: Konstantinos Tzolakis: 2+ 1.33 | Konstantinos Tzolakis: 3+ 2.02 | Konstantinos Tzolakis: 4+ 3.4 | Konstantinos Tzolakis: 5+ 6.6 | Konstantinos Tzolakis: 6+ 12
+- **Antonin Kinsky Goalkeeper Saves**: Antonin Kinsky: 2+ 1.47 | Antonin Kinsky: 3+ 3.05 | Antonin Kinsky: 4+ 7.8 | Antonin Kinsky: 5+ 16
+- **Lewie Coyle Total Tackles**: Lewie Coyle: 3+ 1.21 | Lewie Coyle: 4+ 1.91 | Lewie Coyle: 5+ 3.75 | Lewie Coyle: 6+ 7.9 | Lewie Coyle: 7+ 14.5
+- **Pedro Porro Total Tackles**: Pedro Porro: 3+ 1.42 | Pedro Porro: 4+ 2.85 | Pedro Porro: 5+ 6.7 | Pedro Porro: 6+ 14
+- **Lucas Gourna-Douath Total Tackles**: Lucas Gourna-Douath: 2+ 1.18 | Lucas Gourna-Douath: 3+ 1.87 | Lucas Gourna-Douath: 4+ 3.25 | Lucas Gourna-Douath: 5+ 7.5 | Lucas Gourna-Douath: 6+ 14
+- **Matt Crooks Total Tackles**: Matt Crooks: 2+ 1.19 | Matt Crooks: 3+ 1.85 | Matt Crooks: 4+ 3.55 | Matt Crooks: 5+ 7.4 | Matt Crooks: 6+ 14
+- **Nobel Mendy Total Tackles**: Nobel Mendy: 2+ 1.39 | Nobel Mendy: 3+ 2.6 | Nobel Mendy: 4+ 6.3 | Nobel Mendy: 5+ 13.5
+- **James Maddison Total Tackles**: James Maddison: 2+ 1.5 | James Maddison: 3+ 3.25 | James Maddison: 4+ 8 | James Maddison: 5+ 16.5
+- **Micky van de Ven Total Tackles**: Micky van de Ven: 2+ 1.67 | Micky van de Ven: 3+ 3.6 | Micky van de Ven: 4+ 10.5 | Micky van de Ven: 5+ 19.5
+- **Regan Slater Total Tackles**: Regan Slater: 1+ 1.22 | Regan Slater: 2+ 2 | Regan Slater: 3+ 3.6 | Regan Slater: 4+ 8.75 | Regan Slater: 5+ 16
+- **Semi Ajayi Total Tackles**: Semi Ajayi: 1+ 1.26 | Semi Ajayi: 2+ 2.18 | Semi Ajayi: 3+ 3.95 | Semi Ajayi: 4+ 10 | Semi Ajayi: 5+ 17.5
+- **Ryan Giles Total Tackles**: Ryan Giles: 1+ 1.28 | Ryan Giles: 2+ 2.22 | Ryan Giles: 3+ 4.05 | Ryan Giles: 4+ 10.5 | Ryan Giles: 5+ 18
+- **Rodrigo Bentancur Total Tackles**: Rodrigo Bentancur: 1+ 1.31 | Rodrigo Bentancur: 2+ 2.35 | Rodrigo Bentancur: 3+ 4.25 | Rodrigo Bentancur: 4+ 11.5 | Rodrigo Bentancur: 5+ 19
+- **John Egan Total Tackles**: John Egan: 1+ 1.44 | John Egan: 2+ 2.77 | John Egan: 3+ 6.9 | John Egan: 4+ 14.5 | John Egan: 5+ 22
+- **Archie Gray Total Tackles**: Archie Gray: 1+ 1.52 | Archie Gray: 2+ 3.1 | Archie Gray: 3+ 8.25 | Archie Gray: 4+ 17 | Archie Gray: 5+ 23
+- **Andrew Robertson Total Tackles**: Andrew Robertson: 1+ 1.53 | Andrew Robertson: 2+ 3.15 | Andrew Robertson: 3+ 8.5 | Andrew Robertson: 4+ 17 | Andrew Robertson: 5+ 23
+- **Luca Williams Barnett Total Tackles**: Luca Williams Barnett: 1+ 1.7 | Luca Williams Barnett: 2+ 3.7 | Luca Williams Barnett: 3+ 11 | Luca Williams Barnett: 4+ 20
+- **Mohammed Kudus Total Tackles**: Mohammed Kudus: 1+ 1.75 | Mohammed Kudus: 2+ 3.9 | Mohammed Kudus: 3+ 12 | Mohammed Kudus: 4+ 21
+- **Tosin Adarabioyo Total Tackles**: Tosin Adarabioyo: 1+ 1.8 | Tosin Adarabioyo: 2+ 4 | Tosin Adarabioyo: 3+ 12.5 | Tosin Adarabioyo: 4+ 21
+- **O. McBurnie Total Tackles**: O. McBurnie: 1+ 1.83 | O. McBurnie: 2+ 4.1 | O. McBurnie: 3+ 13 | O. McBurnie: 4+ 21
+- **Sorba Thomas Total Tackles**: Sorba Thomas: 1+ 1.91 | Sorba Thomas: 2+ 4.35 | Sorba Thomas: 3+ 14 | Sorba Thomas: 4+ 22
+- **Dominic Solanke Total Tackles**: Dominic Solanke: 1+ 2.22 | Dominic Solanke: 2+ 7.3 | Dominic Solanke: 3+ 17.5 | Dominic Solanke: 4+ 24
+- **To Get a Red Card**: Matt Crooks: Matt Crooks (Hull City) 7.7 | Nobel Mendy: Nobel Mendy (Hull City) 8.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 8.5 | John Egan: John Egan (Hull City) 14 | O. McBurnie: O. McBurnie (Hull City) 15 | Semi Ajayi: Semi Ajayi (Hull City) 16.5 | Lewie Coyle: Lewie Coyle (Hull City) 17 | Regan Slater: Regan Slater (Hull City) 17.5 | Ryan Giles: Ryan Giles (Hull City) 19.5 | Konstantinos Tzolakis: Konstantinos Tzolakis (Hull City) 25 | Sorba Thomas: Sorba Thomas (Hull City) 27 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 32 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 37 | James Maddison: James Maddison (Tottenham Hotspur) 37 | Archie Gray: Archie Gray (Tottenham Hotspur) 40 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 40 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 45 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 45 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 45 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 50 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 55 | Antonin Kinsky: Antonin Kinsky (Tottenham Hotspur) 100
+- **Matt Crooks Fouls Committed**: Matt Crooks: 4+ 1.26 | Matt Crooks: 5+ 2.12 | Matt Crooks: 6+ 4.45 | Matt Crooks: 7+ 9.5 | Matt Crooks: 8+ 17 | Matt Crooks: 9+ 22
+- **Nobel Mendy Fouls Committed**: Nobel Mendy: 3+ 1.32 | Nobel Mendy: 4+ 2.37 | Nobel Mendy: 5+ 5.4 | Nobel Mendy: 6+ 11.5 | Nobel Mendy: 7+ 19
+- **Mohammed Kudus Fouls Committed**: Mohammed Kudus: 3+ 1.75 | Mohammed Kudus: 4+ 4.45 | Mohammed Kudus: 5+ 11.5 | Mohammed Kudus: 6+ 20
+- **Lucas Gourna-Douath Fouls Committed**: Lucas Gourna-Douath: 2+ 1.22 | Lucas Gourna-Douath: 3+ 1.98 | Lucas Gourna-Douath: 4+ 3.95 | Lucas Gourna-Douath: 5+ 8.5 | Lucas Gourna-Douath: 6+ 15.5 | Lucas Gourna-Douath: 7+ 21
+- **Sorba Thomas Fouls Committed**: Sorba Thomas: 2+ 1.7 | Sorba Thomas: 3+ 4.3 | Sorba Thomas: 4+ 11 | Sorba Thomas: 5+ 20
+- **John Egan Fouls Committed**: John Egan: 2+ 1.88 | John Egan: 3+ 5.2 | John Egan: 4+ 13.5 | John Egan: 5+ 22
+- **Semi Ajayi Fouls Committed**: Semi Ajayi: 2+ 2.12 | Semi Ajayi: 3+ 6.6 | Semi Ajayi: 4+ 16.5 | Semi Ajayi: 5+ 23
+- **Regan Slater Fouls Committed**: Regan Slater: 2+ 3.85 | Regan Slater: 3+ 11.75 | Regan Slater: 4+ 21
+- **Rodrigo Bentancur Fouls Committed**: Rodrigo Bentancur: 1+ 1.39 | Rodrigo Bentancur: 2+ 2.6 | Rodrigo Bentancur: 3+ 4.7 | Rodrigo Bentancur: 4+ 13.5 | Rodrigo Bentancur: 5+ 21
+- **O. McBurnie Fouls Committed**: O. McBurnie: 1+ 1.47 | O. McBurnie: 2+ 2.92 | O. McBurnie: 3+ 7.6 | O. McBurnie: 4+ 15.5 | O. McBurnie: 5+ 22
+- **Archie Gray Fouls Committed**: Archie Gray: 1+ 1.57 | Archie Gray: 2+ 3.3 | Archie Gray: 3+ 9.25 | Archie Gray: 4+ 18 | Archie Gray: 5+ 23
+- **Dominic Solanke Fouls Committed**: Dominic Solanke: 1+ 1.7 | Dominic Solanke: 2+ 3.7 | Dominic Solanke: 3+ 11 | Dominic Solanke: 4+ 20
+- **Lewie Coyle Fouls Committed**: Lewie Coyle: 1+ 1.7 | Lewie Coyle: 2+ 3.7 | Lewie Coyle: 3+ 11 | Lewie Coyle: 4+ 20
+- **James Maddison Fouls Committed**: James Maddison: 1+ 1.7 | James Maddison: 2+ 3.7 | James Maddison: 3+ 11 | James Maddison: 4+ 20
+- **Pedro Porro Fouls Committed**: Pedro Porro: 1+ 1.72 | Pedro Porro: 2+ 3.8 | Pedro Porro: 3+ 11.5 | Pedro Porro: 4+ 20
+- **Luca Williams Barnett Fouls Committed**: Luca Williams Barnett: 1+ 1.83 | Luca Williams Barnett: 2+ 4.05 | Luca Williams Barnett: 3+ 13 | Luca Williams Barnett: 4+ 21
+- **Ryan Giles Fouls Committed**: Ryan Giles: 1+ 2.07 | Ryan Giles: 2+ 6.3 | Ryan Giles: 3+ 16 | Ryan Giles: 4+ 23
+- **Andrew Robertson Fouls Committed**: Andrew Robertson: 1+ 2.12 | Andrew Robertson: 2+ 6.7 | Andrew Robertson: 3+ 16.5 | Andrew Robertson: 4+ 23
+- **Micky van de Ven Fouls Committed**: Micky van de Ven: 1+ 2.15 | Micky van de Ven: 2+ 6.9 | Micky van de Ven: 3+ 17 | Micky van de Ven: 4+ 23
+- **Tosin Adarabioyo Fouls Committed**: Tosin Adarabioyo: 1+ 2.35 | Tosin Adarabioyo: 2+ 8 | Tosin Adarabioyo: 3+ 18.5
+- **Dominic Solanke Fouls Won**: Dominic Solanke: 4+ 1.6 | Dominic Solanke: 5+ 3.7 | Dominic Solanke: 6+ 9.5 | Dominic Solanke: 7+ 18
+- **Mohammed Kudus Fouls Won**: Mohammed Kudus: 3+ 1.39 | Mohammed Kudus: 4+ 2.72 | Mohammed Kudus: 5+ 6.4 | Mohammed Kudus: 6+ 13.5 | Mohammed Kudus: 7+ 21
+- **James Maddison Fouls Won**: James Maddison: 2+ 1.21 | James Maddison: 3+ 1.98 | James Maddison: 4+ 4 | James Maddison: 5+ 8.5 | James Maddison: 6+ 15.5 | James Maddison: 7+ 22
+- **Luca Williams Barnett Fouls Won**: Luca Williams Barnett: 2+ 1.38 | Luca Williams Barnett: 3+ 2.57 | Luca Williams Barnett: 4+ 6.2 | Luca Williams Barnett: 5+ 13 | Luca Williams Barnett: 6+ 21
+- **Rodrigo Bentancur Fouls Won**: Rodrigo Bentancur: 2+ 1.82 | Rodrigo Bentancur: 3+ 4.9 | Rodrigo Bentancur: 4+ 12.5 | Rodrigo Bentancur: 5+ 21
+- **Micky van de Ven Fouls Won**: Micky van de Ven: 2+ 1.91 | Micky van de Ven: 3+ 5.5 | Micky van de Ven: 4+ 14 | Micky van de Ven: 5+ 22
+- **Lucas Gourna-Douath Fouls Won**: Lucas Gourna-Douath: 1+ 1.26 | Lucas Gourna-Douath: 2+ 2.18 | Lucas Gourna-Douath: 3+ 4.7 | Lucas Gourna-Douath: 4+ 10 | Lucas Gourna-Douath: 5+ 17.5 | Lucas Gourna-Douath: 6+ 23
+- **O. McBurnie Fouls Won**: O. McBurnie: 1+ 1.42 | O. McBurnie: 2+ 2.87 | O. McBurnie: 3+ 6.8 | O. McBurnie: 4+ 14.5 | O. McBurnie: 5+ 21
+- **Pedro Porro Fouls Won**: Pedro Porro: 1+ 1.65 | Pedro Porro: 2+ 4 | Pedro Porro: 3+ 10.25 | Pedro Porro: 4+ 19
+- **Sorba Thomas Fouls Won**: Sorba Thomas: 1+ 1.7 | Sorba Thomas: 2+ 4.25 | Sorba Thomas: 3+ 11 | Sorba Thomas: 4+ 20
+- **Lewie Coyle Fouls Won**: Lewie Coyle: 1+ 1.75 | Lewie Coyle: 2+ 4.55 | Lewie Coyle: 3+ 11.75 | Lewie Coyle: 4+ 20
+- **Regan Slater Fouls Won**: Regan Slater: 1+ 1.8 | Regan Slater: 2+ 4.8 | Regan Slater: 3+ 12.5 | Regan Slater: 4+ 21
+- **Archie Gray Fouls Won**: Archie Gray: 1+ 1.8 | Archie Gray: 2+ 4.85 | Archie Gray: 3+ 12.5 | Archie Gray: 4+ 21
+- **Matt Crooks Fouls Won**: Matt Crooks: 1+ 1.91 | Matt Crooks: 2+ 5.4 | Matt Crooks: 3+ 14 | Matt Crooks: 4+ 22
+- **Andrew Robertson Fouls Won**: Andrew Robertson: 1+ 2 | Andrew Robertson: 2+ 5.9 | Andrew Robertson: 3+ 15 | Andrew Robertson: 4+ 23
+- **Semi Ajayi Fouls Won**: Semi Ajayi: 1+ 2.37 | Semi Ajayi: 2+ 8.25 | Semi Ajayi: 3+ 19
+- **Ryan Giles Fouls Won**: Ryan Giles: 1+ 2.4 | Ryan Giles: 2+ 8.5 | Ryan Giles: 3+ 19
+- **John Egan Fouls Won**: John Egan: 1+ 2.45 | John Egan: 2+ 8.75 | John Egan: 3+ 19.5
+- **Tosin Adarabioyo Fouls Won**: Tosin Adarabioyo: 1+ 2.55 | Tosin Adarabioyo: 2+ 9.25 | Tosin Adarabioyo: 3+ 20
+- **Nobel Mendy Fouls Won**: Nobel Mendy: 1+ 2.6 | Nobel Mendy: 2+ 9.5 | Nobel Mendy: 3+ 20
+- **Handicap Match Result**: Hull City -4 45 | Draw -4 13 | Tottenham Hotspur +4 1.02
+- **Handicap Match Result**: Hull City -3 23 | Draw -3 6.6 | Tottenham Hotspur +3 1.13
+- **Handicap Match Result**: Hull City -2 6.3 | Draw -2 2.95 | Tottenham Hotspur +2 1.72
+- **Handicap Match Result**: Hull City -1 2.12 | Draw -1 3.05 | Tottenham Hotspur +1 3.55
+- **Handicap Match Result**: Hull City +1 1.07 | Draw +1 9.5 | Tottenham Hotspur -1 23
+- **Handicap Match Result**: Hull City +2 1.015 | Draw +2 15 | Tottenham Hotspur -2 37
+- **Winning Margin**: Hull City to win by exactly 1 goal 3.05 | Hull City to win by exactly 2 goals 2.95 | Hull City to win by 3 or more goals 6.3 | Draw 5 | Tottenham Hotspur to win by exactly 1 goal 9.5 | Tottenham Hotspur to win by exactly 2 goals 15 | Tottenham Hotspur to win by 3 or more goals 37
+- **Goals**: 2-3 1.83 | 4-6 1.9 | 7+ 11.75
+- **Goals (extra)**: 0-2 4.4 | 0-3 1.83 | 0-4 1.23 | 1-2 4.4 | 1-3 1.83 | 1-4 1.23 | 1-5 1.05 | 2-4 1.23 | 2-5 1.05 | 2-6 1.015 | 3-4 1.55 | 3-5 1.3 | 3-6 1.22 | 5-6 3.7
+- **Exact Total Goals**: 2 4.4 | 3 2.8 | 4 3.25 | 5 5.8 | 6 13 | 7+ 11.75
+- **Hull City Goals**: 2 1.47 | 3 2.95 | 4+ 8.75
+- **Tottenham Hotspur Goals**: 0 3 | 1 2.52 | 2 3.9 | 3 9.5 | 4+ 11.25
+- **Result per Minute Range (45:00 - 59:59)**: Hull City 9.75 | Draw 1.47 | Tottenham Hotspur 3.5
+- **Result per Minute Range (60:00 - 74:59)**: Hull City 9.5 | Draw 1.5 | Tottenham Hotspur 3.35
+- **Result per Minute Range (75:00 - 90:00)**: Hull City 8.25 | Draw 1.7 | Tottenham Hotspur 2.8
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.47 | Under 0.5 1.5
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.35 | Under 0.5 1.55
+- **Result By Minute 00:00 - 49:59**: Hull City 1.005 | Draw 15.5 | Tottenham Hotspur 100
+- **Result By Minute 00:00 - 59:59**: Hull City 1.04 | Draw 11.25 | Tottenham Hotspur 55
+- **Result By Minute 00:00 - 69:59**: Hull City 1.1 | Draw 8 | Tottenham Hotspur 30
+- **Result By Minute 00:00 - 79:59**: Hull City 1.18 | Draw 6.2 | Tottenham Hotspur 17.5
+- **Over/Under Second Half Goals**: Over 1.5 2.02 | Under 1.5 1.78
+- **Over/Under Second Half Goals**: Over 0.5 1.22 | Under 0.5 4.15
+- **Over/Under Second Half Goals**: Over 2.5 4.05 | Under 2.5 1.23
+- **Over/Under Second Half Goals**: Over 3.5 8.5 | Under 3.5 1.06
+- **Over/Under Second Half Goals**: Over 4.5 13.5 | Under 4.5 1.015
+- **Second Half - Over/Under Total Goals Hull City**: Over 0.5 2.57 | Under 0.5 1.47
+- **Second Half - Over/Under Total Goals Hull City**: Over 1.5 8 | Under 1.5 1.06
+- **Second Half - Over/Under Total Goals Hull City**: Over 2.5 14 | Under 2.5 1.005
+- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 1.5 2.72 | Under 1.5 1.42
+- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 0.5 1.39 | Under 0.5 2.85
+- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 2.5 6.2 | Under 2.5 1.1
+- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 3.5 11.25 | Under 3.5 1.02
+- **Second-Half Result**: Hull City 6.1 | Draw 2.82 | Tottenham Hotspur 1.72
+- **Second-Half Double Chance**: Hull City or Draw 1.98 | Hull City or Tottenham Hotspur 1.39 | Tottenham Hotspur or Draw 1.13
+- **Second-Half Draw No Bet**: Hull City 4.3 | Tottenham Hotspur 1.19
+- **Both Teams to Score in Second Half**: Yes 3.6 | No 1.26
+- **Total Shots**: Over 25.5 1.87 | Under 25.5 1.83
+- **Hull City Total Shots**: Over 9.5 1.82 | Under 9.5 1.88
+- **Tottenham Hotspur Total Shots**: Over 15.5 1.78 | Under 15.5 1.93
+- **Shots On Target**: Over 6.5 1.65 | Under 6.5 2.12
+- **Shots on target Ranges**: 1-3 9.25 | 4-6 1.9 | 7-9 1.78 | 10-12 4.1 | 13-15 18.5 | 16+ 120
+- **Hull City Shots On Target**: Over 3.5 2.15 | Under 3.5 1.62
+- **Tottenham Hotspur Shots On Target**: Over 3.5 1.88 | Under 3.5 1.83
+- **Total Offsides**: Over 2.5 1.53 | Under 2.5 2.32
+- **Second Half Injury Time Goal Scored**: Yes 5.3 | No 1.14
+- **Total Goals Odd/Even**: Odd 1.95 | Even 1.82
+- **To Score With A Header**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 6.6 | James Maddison: James Maddison (Tottenham Hotspur) 6.6 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 8.85 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 11.7 | Sorba Thomas: Sorba Thomas (Hull City) 18.6 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 20.4 | Archie Gray: Archie Gray (Tottenham Hotspur) 21.6 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 22.5 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 23.4 | Matt Crooks: Matt Crooks (Hull City) 25.5 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 25.5 | Regan Slater: Regan Slater (Hull City) 26.25 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 29.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 39 | Ryan Giles: Ryan Giles (Hull City) 42 | Lewie Coyle: Lewie Coyle (Hull City) 43.5 | Nobel Mendy: Nobel Mendy (Hull City) 55.5
+- **To Score From outside the box**: James Maddison: James Maddison (Tottenham Hotspur) 8.8 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 10.4 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 11.8 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 15.6 | Sorba Thomas: Sorba Thomas (Hull City) 24.8 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 27.2 | Archie Gray: Archie Gray (Tottenham Hotspur) 28.8 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 30 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 31.2 | Matt Crooks: Matt Crooks (Hull City) 34 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 34 | Regan Slater: Regan Slater (Hull City) 35 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 39 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 52 | Ryan Giles: Ryan Giles (Hull City) 56 | Lewie Coyle: Lewie Coyle (Hull City) 58 | Nobel Mendy: Nobel Mendy (Hull City) 74
+
+## Serie A
+### Juventus FC - AC Monza · 14/12 16:45 · EN VIVO
+- **Match Result**: 1 1.15 | X 6.5 | 2 23
+- **Over/Under Total Goals**: Over 1.5 1.19 | Under 1.5 4.35
+- **Over/Under Total Goals**: Over 2.5 1.93 | Under 2.5 1.82
+- **Over/Under Total Goals**: Over 3.5 3.85 | Under 3.5 1.23
+- **Over/Under Total Goals**: Over 4.5 8.25 | Under 4.5 1.05
+- **Over/Under Total Goals**: Over 5.5 11.75 | Under 5.5 1.015
+- **Next Team to Score (Goal 2)**: Juventus FC 1.65 | No Score 4.35 | AC Monza 3.85
+- **Double Chance**: Juventus FC or Draw 1.02 | Juventus FC or AC Monza 1.11 | AC Monza or Draw 5.9
+- **Both Teams to Score**: Yes 2.47 | No 1.5
+- **Draw No Bet**: Juventus FC 1.02 | AC Monza 11.25
+- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -1.5 3.65 | AC Monza +1.5 1.29
+- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -1.0 2.7 | AC Monza +1.0 1.47
+- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -0.5 1.78 | AC Monza +0.5 2.05
+- **Asian Handicap (Current Score 1 - 0)**: Juventus FC 0.0 1.24 | AC Monza 0.0 4.05
+- **Asian (Over/Under) Goals**: Over 2.0 1.35 | Under 2.0 3.2
+- **Asian (Over/Under) Goals**: Over 2.5 1.95 | Under 2.5 1.85
+- **Asian (Over/Under) Goals**: Over 3.0 3.05 | Under 3.0 1.39
+- **Juventus FC - Over/Under Total Goals**: Over 1.5 1.38 | Under 1.5 2.92
+- **Juventus FC - Over/Under Total Goals**: Over 2.5 2.77 | Under 2.5 1.42
+- **Juventus FC - Over/Under Total Goals**: Over 3.5 6.7 | Under 3.5 1.08
+- **Juventus FC - Over/Under Total Goals**: Over 4.5 11.25 | Under 4.5 1.02
+- **AC Monza - Over/Under Total Goals**: Over 0.5 2.47 | Under 0.5 1.5
+- **AC Monza - Over/Under Total Goals**: Over 1.5 8.5 | Under 1.5 1.05
+- **AC Monza - Over/Under Total Goals**: Over 2.5 13 | Under 2.5 1.006
+- **Correct Score**: 1 - 0 3.9 | 2 - 0 3.8 | 2 - 1 7.6 | 3 - 0 6.1 | 3 - 1 12.5 | 3 - 2 40 | 4 - 0 14.5 | 4 - 1 29 | 4 - 2 110 | 4 - 3 600 | 5 - 0 45 | 5 - 1 90 | 5 - 2 350 | 6 - 0 175 | 6 - 1 350 | 7 - 0 700 | 1 - 1 8.75 | 2 - 2 28 | 3 - 3 250 | 1 - 2 35 | 1 - 3 200 | 2 - 3 150
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 1.65 | (4-0) (5-0) or (6-0) 10 | (2-1) (3-1) or (4-1) 4.2 | (1-2) (1-3) or (1-4) 26 | (3-2) (4-2) (4-3) or (5-1) 23 | (2-3) (2-4) (3-4) or (1-5) 110 | Juventus FC to win by any other score 100 | Score Draw 6.5
+- **Anytime Correct Score**: 2 - 0 1.65 | 2 - 1 4.05 | 3 - 0 3.45 | 3 - 1 7.5 | 3 - 2 29 | 4 - 0 9 | 4 - 1 19 | 4 - 2 75 | 5 - 0 29 | 5 - 1 60 | 5 - 2 250 | 6 - 0 120 | 6 - 1 250 | 1 - 1 3.85 | 2 - 2 16 | 3 - 3 200 | 1 - 2 15 | 1 - 3 100 | 2 - 3 100
+- **Match Result with Over/Under (2.5)**: Juventus FC and Over 2.5 2.07 | Juventus FC and Under 2.5 2.1 | AC Monza and Over 2.5 22 | Draw and Over 2.5 22 | Draw and Under 2.5 7.9
+- **Match Result with Over/Under (3.5)**: Juventus FC and Over 3.5 4.1 | Juventus FC and Under 3.5 1.42 | AC Monza and Over 3.5 60 | AC Monza and Under 3.5 28 | Draw and Over 3.5 21 | Draw and Under 3.5 7.9
+- **Match Result with Over/Under (4.5)**: Juventus FC and Over 4.5 8.25 | Juventus FC and Under 4.5 1.22 | AC Monza and Over 4.5 75 | AC Monza and Under 4.5 22 | Draw and Over 4.5 120 | Draw and Under 4.5 5.8
+- **Match Result with Over/Under (5.5)**: Juventus FC and Over 5.5 19.5 | Juventus FC and Under 5.5 1.15 | AC Monza and Over 5.5 250 | AC Monza and Under 5.5 16.5 | Draw and Over 5.5 110 | Draw and Under 5.5 5.8
+- **Match Result or Over/Under Total Goals 2.5**: Juventus FC or Over 2.5 1.07 | Juventus FC or Under 2.5 1.04 | Draw or Over 2.5 1.52 | Draw or Under 2.5 1.6 | AC Monza or Over 2.5 1.72 | AC Monza or Under 2.5 1.6
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 3.15 | No and Over 2.5 4.15 | Yes and Under 2.5 8.75 | No and Under 2.5 2.18
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 5.4 | No and Over 3.5 10.5 | Yes and Under 3.5 3.95 | No and Under 3.5 1.67
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 11 | No and Over 4.5 32 | Yes and Under 4.5 2.8 | No and Under 4.5 1.53
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 27 | No and Over 5.5 100 | Yes and Under 5.5 2.42 | No and Under 5.5 1.5
+- **Both Teams to Score or Over 2.5**: Yes 1.65 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.15
+- **Double Chance with Over/Under (2.5)**: Juventus FC or AC Monza and Over 2.5 2.05 | Juventus FC or AC Monza and Under 2.5 2.18 | Juventus FC or Draw and Over 2.5 2.05 | Juventus FC or Draw and Under 2.5 1.83 | AC Monza or Draw and Over 2.5 13.5 | AC Monza or Draw and Under 2.5 9
+- **Double Chance with Over/Under (3.5)**: Juventus FC or AC Monza and Over 3.5 4.25 | Juventus FC or AC Monza and Under 3.5 1.4 | Juventus FC or Draw and Over 3.5 3.9 | Juventus FC or Draw and Under 3.5 1.29 | AC Monza or Draw and Over 3.5 20 | AC Monza or Draw and Under 3.5 7.2
+- **Double Chance with Over/Under (4.5)**: Juventus FC or AC Monza and Over 4.5 8.5 | Juventus FC or AC Monza and Under 4.5 1.21 | Juventus FC or Draw and Over 4.5 8.75 | Juventus FC or Draw and Under 4.5 1.1 | AC Monza or Draw and Over 4.5 65 | AC Monza or Draw and Under 4.5 5.4
+- **Double Chance with Over/Under (5.5)**: Juventus FC or AC Monza and Over 5.5 20 | Juventus FC or AC Monza and Under 5.5 1.13 | Juventus FC or Draw and Over 5.5 19 | Juventus FC or Draw and Under 5.5 1.04 | AC Monza or Draw and Over 5.5 100 | AC Monza or Draw and Under 5.5 4.7
+- **Win Rest of Match [1 - 0]**: Juventus FC 1.78 | Draw 2.9 | AC Monza 5.9
+- **Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50:00 5.6 | No Goal Before Minute 50:00 1.08
+- **Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60:00 2.37 | No Goal Before Minute 60:00 1.47
+- **Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70:00 1.67 | No Goal Before Minute 70:00 2
+- **Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80:00 1.37 | No Goal Before Minute 80:00 2.72
+- **Juventus FC Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50 6.9 | No Goal Before Minute 50 1.05
+- **Juventus FC Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60 3 | No Goal Before Minute 60 1.3
+- **Juventus FC Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70 2.05 | No Goal Before Minute 70 1.62
+- **Juventus FC Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80 1.65 | No Goal Before Minute 80 2.05
+- **AC Monza Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 8.5 | No Goal Before Minute 50 1.02
+- **AC Monza Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 5.8 | No Goal Before Minute 60 1.08
+- **AC Monza Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 4 | No Goal Before Minute 70 1.18
+- **AC Monza Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 3.05 | No Goal Before Minute 80 1.29
+- **Time of Next Goal (Goal 2)**: 40:00 - 49:59 6.8 | 50:00 - 59:59 3.6 | 60:00 - 69:59 4.7 | 70:00 - 79:59 6.2 | 80:00 - 90+ 6.5 | No Score 4.35
+- **Time of Next Goal Juventus FC (Goal 2)**: 40:00 - 49:59 9 | 50:00 - 59:59 4.45 | 60:00 - 69:59 5.4 | 70:00 - 79:59 6.5 | 80:00 - 90+ 6.1 | No Score 2.92
+- **Time of Next Goal AC Monza (Goal 1)**: 40:00 - 49:59 18 | 50:00 - 59:59 8.5 | 60:00 - 69:59 9 | 70:00 - 79:59 9.5 | 80:00 - 90+ 7.7 | No Score 1.5
+- **Method of Goal Score (Goal 2)**: Shot 1.67 | Header 6.6 | Penalty 8.25 | Own Goal 35 | Free Kick 17.5 | No Score 4.35
+- **Next Corner Team (Corner 2)**: Juventus FC 1.57 | AC Monza 2.25
+- **Over/Under Corners**: Over 3.5 1.14 | Under 3.5 5
+- **Over/Under Corners**: Over 4.5 1.36 | Under 4.5 2.9
+- **Over/Under Corners**: Over 5.5 1.8 | Under 5.5 1.91
+- **Over/Under Corners**: Over 6.5 2.6 | Under 6.5 1.44
+- **Over/Under Corners**: Over 7.5 4 | Under 7.5 1.21
+- **Corners 3-Way**: Over 4 1.36 | Exactly 4 5.1 | Under 4 5
+- **Corners 3-Way**: Over 5 1.8 | Exactly 5 4.55 | Under 5 2.9
+- **Corners 3-Way**: Over 6 2.6 | Exactly 6 4.65 | Under 6 1.91
+- **Corners 3-Way**: Over 7 4 | Exactly 7 5.7 | Under 7 1.44
+- **Corners 3-Way**: Over 8 6.1 | Exactly 8 7.4 | Under 8 1.21
+- **Juventus FC Over/Under Corners**: Over 2.5 1.23 | Under 2.5 3.6
+- **Juventus FC Over/Under Corners**: Over 3.5 1.7 | Under 3.5 2
+- **Juventus FC Over/Under Corners**: Over 4.5 2.65 | Under 4.5 1.4
+- **AC Monza Over/Under Corners**: Over 0.5 1.14 | Under 0.5 4.65
+- **AC Monza Over/Under Corners**: Over 1.5 1.65 | Under 1.5 2.05
+- **AC Monza Over/Under Corners**: Over 2.5 2.92 | Under 2.5 1.34
+- **Team With Most Corners**: Juventus FC 1.25 | Tie 5.7 | AC Monza 5.7
+- **Race to X Corners**: Juventus FC to 3 1.35 | AC Monza to 3 5.9 | Neither to 3 5.3
+- **Race to X Corners**: Juventus FC to 5 2.75 | AC Monza to 5 18.5 | Neither to 5 1.47
+- **Race to X Corners**: Juventus FC to 7 7.7 | AC Monza to 7 55 | Neither to 7 1.05
+- **Corners Odd/Even**: Odd 1.83 | Even 1.83
+- **Corners Correct Score**: 3 - 1 12 | 4 - 2 12.5 | 4 - 1 12.5 | 3 - 2 12.5 | 2 - 1 16 | 5 - 1 16.5 | 5 - 2 17.5 | 2 - 2 18 | 3 - 3 19.5 | 4 - 3 21 | 4 - 0 22 | 3 - 0 23 | 2 - 3 27 | 5 - 3 28 | 6 - 1 28 | 6 - 2 29 | 5 - 0 30 | 2 - 0 32 | 3 - 4 37 | 4 - 4 40 | 6 - 3 45 | 1 - 2 45 | 6 - 0 50 | 1 - 1 50 | 5 - 4 55 | 7 - 1 55 | 2 - 4 55 | 7 - 2 60 | 1 - 3 70 | 1 - 0 80 | 7 - 3 100 | 6 - 4 100 | 3 - 5 100 | 4 - 5 110 | 7 - 0 110 | 2 - 5 110 | 8 - 2 120
+- **Corner Ranges**: 1-3 5 | 4-6 1.55 | 7-9 2.3 | 10-12 7.8 | 13-15 50
+- **Timed Corners Over/Under (40:00 - 49:59)**: Over 0.5 2.67 | Under 0.5 1.38
+- **Total Cards Over/Under**: Over 3.5 1.18 | Under 3.5 4.55
+- **Total Cards Over/Under**: Over 4.5 1.67 | Under 4.5 2.12
+- **Total Cards Over/Under**: Over 5.5 2.67 | Under 5.5 1.44
+- **Asian (Over/Under) Total Cards**: Over 5.0 2.15 | Under 5.0 1.67
+- **Total Red Cards**: Over 0.5 6.7 | Under 0.5 1.09
+- **To Get a Card**: Leonardo Colombo: Leonardo Colombo (AC Monza) 3.3 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 4.7 | Andrea Carboni: Andrea Carboni (AC Monza) 4.8 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 5 | Eddy Kouadio: Eddy Kouadio (AC Monza) 5.1 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 5.1 | Weston McKennie: Weston McKennie (Juventus FC) 5.5 | Matteo Pessina: Matteo Pessina (AC Monza) 5.6 | Zeki Çelik: Zeki Çelik (Juventus FC) 6.3 | Bremer: Bremer (Juventus FC) 6.4 | Idrissa Toure: Idrissa Toure (AC Monza) 6.8 | Ricardo Mangas: Ricardo Mangas (AC Monza) 6.8 | Francisco Conceição: Francisco Conceição (Juventus FC) 6.8 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 7.6 | Dany Mota: Dany Mota (AC Monza) 9 | Nick Woltemade: Nick Woltemade (Juventus FC) 10.25 | Gustavo Varela: Gustavo Varela (AC Monza) 16.5 | Demba Thiam: Demba Thiam (AC Monza) 16.5 | Guglielmo Vicario: Guglielmo Vicario (Juventus FC) 35
+- **Team to Receive Next Booking 4**: Juventus FC 2.45 | No Bookings 4.55 | AC Monza 1.95
+- **Straight Red Card**: Yes 8
+- **Juventus FC Red Card**: Yes 9.5 | No 1.025
+- **AC Monza Red Card**: Yes 6.9 | No 1.07
+- **Juventus FC Total Cards Over/Under**: Over 1.5 1.62 | Under 1.5 2.22
+- **AC Monza Total Cards Over/Under**: Over 2.5 1.42 | Under 2.5 2.75
+- **Handicap - Cards**: Juventus FC +1.5 1.52 | AC Monza -1.5 2.2
+- **Handicap - Cards**: Juventus FC +0.5 3.2 | AC Monza -0.5 1.26
+- **Handicap - Cards**: Juventus FC +2.5 1.12 | AC Monza -2.5 4.6
+- **Race to X Cards (Card 4)**: Juventus FC 8 | AC Monza 2.95 | Neither 1.4
+- **Race to X Cards (Card 5)**: Juventus FC 12.5 | AC Monza 5.5 | Neither 1.09
+- **Race to X Cards (Card 6)**: Juventus FC 15 | AC Monza 7.8 | Neither 1.015
+- **Cards Correct Score**: 1 - 2 4.75 | 1 - 3 5.3 | 2 - 3 5.7 | 2 - 2 7.2 | 2 - 4 9.25 | 1 - 4 11.25 | 3 - 3 12.5 | 3 - 4 16 | 3 - 2 20 | 2 - 5 23 | 1 - 5 32 | 3 - 5 32 | 4 - 3 40 | 4 - 4 50
+- **Cards Ranges**: 3-4 2.12 | 5-6 1.83 | 7-8 3.75 | 9-10 11 | 11+ 40
+- **Both teams to receive 2+ cards**: Yes 1.62 | No 2.22
+- **Card shown in both halves**: Yes 1.16 | No 4.8
+- **Penalty Awarded**: Yes 4.25 | No 1.2
+- **Juventus FC Penalty Awarded**: Yes 5.9 | No 1.11
+- **AC Monza Penalty Awarded**: Yes 8.5 | No 1.05
+- **Two Penalties Awarded**: Yes 12 | No 1.015
+- **Team to Score a Penalty**: Juventus FC 7.7 | AC Monza 12.5
+- **Team to Miss a Penalty**: Juventus FC 22 | AC Monza 37
+- **Red Card and Penalty Awarded**: Yes 12 | No 1.015
+- **Team with Most Cards**: Juventus FC 6.5 | Draw 4.55 | AC Monza 1.26
+- **Next Player to Score (Goal 2)**: Nick Woltemade: Nick Woltemade (Juventus FC) 6 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 7 | Francisco Conceição: Francisco Conceição (Juventus FC) 8.5 | Gustavo Varela: Gustavo Varela (AC Monza) 9.5 | Weston McKennie: Weston McKennie (Juventus FC) 11.25 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 12.5 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 16.5 | Dany Mota: Dany Mota (AC Monza) 16.5 | Jay Robinson: Jay Robinson (AC Monza) 17.5 | Zeki Çelik: Zeki Çelik (Juventus FC) 18 | Bremer: Bremer (Juventus FC) 21 | Idrissa Toure: Idrissa Toure (AC Monza) 21 | Matteo Pessina: Matteo Pessina (AC Monza) 26 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 27 | Ricardo Mangas: Ricardo Mangas (AC Monza) 29 | Leonardo Colombo: Leonardo Colombo (AC Monza) 32 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 35 | Andrea Carboni: Andrea Carboni (AC Monza) 40 | Eddy Kouadio: Eddy Kouadio (AC Monza) 45 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 50
+- **Score Anytime**: Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 4.1 | Francisco Conceição: Francisco Conceição (Juventus FC) 4.9 | Gustavo Varela: Gustavo Varela (AC Monza) 5.4 | Weston McKennie: Weston McKennie (Juventus FC) 6.4 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 7.1 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 9 | Dany Mota: Dany Mota (AC Monza) 9.25 | Jay Robinson: Jay Robinson (AC Monza) 9.75 | Zeki Çelik: Zeki Çelik (Juventus FC) 10 | Bremer: Bremer (Juventus FC) 12 | Idrissa Toure: Idrissa Toure (AC Monza) 12 | Matteo Pessina: Matteo Pessina (AC Monza) 14.5 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 15 | Ricardo Mangas: Ricardo Mangas (AC Monza) 16 | Leonardo Colombo: Leonardo Colombo (AC Monza) 18.5 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 19.5 | Andrea Carboni: Andrea Carboni (AC Monza) 22 | Eddy Kouadio: Eddy Kouadio (AC Monza) 26 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 29
+- **To score 2+ Goals**: Nick Woltemade: Nick Woltemade (Juventus FC) 3.4 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 22 | Francisco Conceição: Francisco Conceição (Juventus FC) 29 | Gustavo Varela: Gustavo Varela (AC Monza) 32 | Weston McKennie: Weston McKennie (Juventus FC) 40 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 45 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 60 | Dany Mota: Dany Mota (AC Monza) 60 | Jay Robinson: Jay Robinson (AC Monza) 65 | Zeki Çelik: Zeki Çelik (Juventus FC) 65 | Bremer: Bremer (Juventus FC) 75 | Idrissa Toure: Idrissa Toure (AC Monza) 75 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 80 | Matteo Pessina: Matteo Pessina (AC Monza) 80 | Ricardo Mangas: Ricardo Mangas (AC Monza) 80 | Leonardo Colombo: Leonardo Colombo (AC Monza) 90 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 90 | Andrea Carboni: Andrea Carboni (AC Monza) 90 | Eddy Kouadio: Eddy Kouadio (AC Monza) 90 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 100
+- **Player Hat-Trick**: Nick Woltemade: Nick Woltemade (Juventus FC) 17.5 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 75 | Francisco Conceição: Francisco Conceição (Juventus FC) 80 | Gustavo Varela: Gustavo Varela (AC Monza) 90 | Weston McKennie: Weston McKennie (Juventus FC) 90 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 90 | Bremer: Bremer (Juventus FC) 100 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 100 | Zeki Çelik: Zeki Çelik (Juventus FC) 100 | Dany Mota: Dany Mota (AC Monza) 100 | Jay Robinson: Jay Robinson (AC Monza) 100 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 100 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 100 | Matteo Pessina: Matteo Pessina (AC Monza) 100 | Andrea Carboni: Andrea Carboni (AC Monza) 100 | Ricardo Mangas: Ricardo Mangas (AC Monza) 100 | Eddy Kouadio: Eddy Kouadio (AC Monza) 100 | Leonardo Colombo: Leonardo Colombo (AC Monza) 100 | Idrissa Toure: Idrissa Toure (AC Monza) 100 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 100
+- **Player to Score or Give an Assist**: Francisco Conceição: Francisco Conceição (Juventus FC) 2.9 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 2.55 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 4.15 | Bremer: Bremer (Juventus FC) 7.2 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 3.6 | Zeki Çelik: Zeki Çelik (Juventus FC) 4.15 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 5.1 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 8 | Dany Mota: Dany Mota (AC Monza) 4.8 | Gustavo Varela: Gustavo Varela (AC Monza) 3.75 | Jay Robinson: Jay Robinson (AC Monza) 5.6 | Matteo Pessina: Matteo Pessina (AC Monza) 7.4 | Andrea Carboni: Andrea Carboni (AC Monza) 11.75 | Ricardo Mangas: Ricardo Mangas (AC Monza) 6.4 | Eddy Kouadio: Eddy Kouadio (AC Monza) 12.5 | Leonardo Colombo: Leonardo Colombo (AC Monza) 9.25 | Idrissa Toure: Idrissa Toure (AC Monza) 6.7 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 13
+- **Andrea Cambiaso Shots On Target**: Andrea Cambiaso: 3+ 2.57 | Andrea Cambiaso: 4+ 9.25 | Andrea Cambiaso: 5+ 20
+- **Nick Woltemade Shots On Target**: Nick Woltemade: 2+ 1.7 | Nick Woltemade: 3+ 4.25 | Nick Woltemade: 4+ 11.25 | Nick Woltemade: 5+ 20
+- **Gustavo Varela Shots On Target**: Gustavo Varela: 2+ 1.78 | Gustavo Varela: 3+ 4.75 | Gustavo Varela: 4+ 12.5 | Gustavo Varela: 5+ 21
+- **Francisco Conceição Shots On Target**: Francisco Conceição: 1+ 1.78 | Francisco Conceição: 2+ 4.75 | Francisco Conceição: 3+ 12.5 | Francisco Conceição: 4+ 21
+- **Kerim Alajbegovic Shots On Target**: Kerim Alajbegovic: 1+ 1.78 | Kerim Alajbegovic: 2+ 4.75 | Kerim Alajbegovic: 3+ 12.5 | Kerim Alajbegovic: 4+ 21
+- **Jay Robinson Shots On Target**: Jay Robinson: 1+ 2.55 | Jay Robinson: 2+ 9.25 | Jay Robinson: 3+ 20
+- **Weston McKennie Shots On Target**: Weston McKennie: 1+ 2.57 | Weston McKennie: 2+ 9.25 | Weston McKennie: 3+ 20
+- **Dany Mota Shots On Target**: Dany Mota: 1+ 2.72 | Dany Mota: 2+ 10.25 | Dany Mota: 3+ 21
+- **Teun Koopmeiners Shots On Target**: Teun Koopmeiners: 1+ 3.2 | Teun Koopmeiners: 2+ 13 | Teun Koopmeiners: 3+ 23
+- **Zeki Çelik Shots On Target**: Zeki Çelik: 1+ 3.8 | Zeki Çelik: 2+ 15.5 | Zeki Çelik: 3+ 24
+- **Idrissa Toure Shots On Target**: Idrissa Toure: 1+ 3.9 | Idrissa Toure: 2+ 16 | Idrissa Toure: 3+ 24
+- **Pierre Kalulu Shots On Target**: Pierre Kalulu: 1+ 4.35 | Pierre Kalulu: 2+ 18 | Pierre Kalulu: 3+ 24
+- **Ricardo Mangas Shots On Target**: Ricardo Mangas: 1+ 4.55 | Ricardo Mangas: 2+ 18.5 | Ricardo Mangas: 3+ 25
+- **Leonardo Colombo Shots On Target**: Leonardo Colombo: 1+ 4.7 | Leonardo Colombo: 2+ 19 | Leonardo Colombo: 3+ 25
+- **Bremer Shots On Target**: Bremer: 1+ 4.8 | Bremer: 2+ 19 | Bremer: 3+ 25
+- **Matteo Pessina Shots On Target**: Matteo Pessina: 1+ 5.5 | Matteo Pessina: 2+ 21
+- **Jhon Lucumí Shots On Target**: Jhon Lucumí: 1+ 5.8 | Jhon Lucumí: 2+ 22
+- **Andrea Carboni Shots On Target**: Andrea Carboni: 1+ 5.9 | Andrea Carboni: 2+ 22
+- **Eddy Kouadio Shots On Target**: Eddy Kouadio: 1+ 6 | Eddy Kouadio: 2+ 22
+- **Jan Ziolkowski Shots On Target**: Jan Ziolkowski: 1+ 7.3 | Jan Ziolkowski: 2+ 23
+- **Andrea Cambiaso Total shots**: Andrea Cambiaso: 3+ 1.78 | Andrea Cambiaso: 4+ 4.75 | Andrea Cambiaso: 5+ 12.5 | Andrea Cambiaso: 6+ 21
+- **Bremer Total shots**: Bremer: 3+ 2.02 | Bremer: 4+ 6.1 | Bremer: 5+ 15.5 | Bremer: 6+ 23
+- **Kerim Alajbegovic Total shots**: Kerim Alajbegovic: 2+ 1.13 | Kerim Alajbegovic: 3+ 1.67 | Kerim Alajbegovic: 4+ 2.82 | Kerim Alajbegovic: 5+ 6 | Kerim Alajbegovic: 6+ 11.5 | Kerim Alajbegovic: 7+ 18.5
+- **Gustavo Varela Total shots**: Gustavo Varela: 2+ 1.14 | Gustavo Varela: 3+ 1.62 | Gustavo Varela: 4+ 2.85 | Gustavo Varela: 5+ 5.6 | Gustavo Varela: 6+ 11 | Gustavo Varela: 7+ 17.5 | Gustavo Varela: 8+ 22
+- **Nick Woltemade Total shots**: Nick Woltemade: 2+ 1.16 | Nick Woltemade: 3+ 1.78 | Nick Woltemade: 4+ 3.3 | Nick Woltemade: 5+ 6.8 | Nick Woltemade: 6+ 13 | Nick Woltemade: 7+ 19.5
+- **Jay Robinson Total shots**: Jay Robinson: 2+ 1.33 | Jay Robinson: 3+ 2.4 | Jay Robinson: 4+ 5.5 | Jay Robinson: 5+ 11.75 | Jay Robinson: 6+ 19.5
+- **Weston McKennie Total shots**: Weston McKennie: 2+ 1.47 | Weston McKennie: 3+ 2.9 | Weston McKennie: 4+ 7.5 | Weston McKennie: 5+ 15.5 | Weston McKennie: 6+ 22
+- **Francisco Conceição Total shots**: Francisco Conceição: 1+ 1.12 | Francisco Conceição: 2+ 1.62 | Francisco Conceição: 3+ 2.7 | Francisco Conceição: 4+ 5.6 | Francisco Conceição: 5+ 10.75 | Francisco Conceição: 6+ 17.5 | Francisco Conceição: 7+ 22
+- **Dany Mota Total shots**: Dany Mota: 1+ 1.29 | Dany Mota: 2+ 2.3 | Dany Mota: 3+ 5.1 | Dany Mota: 4+ 11 | Dany Mota: 5+ 18.5
+- **Teun Koopmeiners Total shots**: Teun Koopmeiners: 1+ 1.67 | Teun Koopmeiners: 2+ 4.1 | Teun Koopmeiners: 3+ 10.5 | Teun Koopmeiners: 4+ 19.5
+- **Idrissa Toure Total shots**: Idrissa Toure: 1+ 1.85 | Idrissa Toure: 2+ 5.1 | Idrissa Toure: 3+ 13 | Idrissa Toure: 4+ 22
+- **Zeki Çelik Total shots**: Zeki Çelik: 1+ 1.95 | Zeki Çelik: 2+ 5.5 | Zeki Çelik: 3+ 14.5 | Zeki Çelik: 4+ 22
+- **Ricardo Mangas Total shots**: Ricardo Mangas: 1+ 1.98 | Ricardo Mangas: 2+ 5.8 | Ricardo Mangas: 3+ 15 | Ricardo Mangas: 4+ 22
+- **Leonardo Colombo Total shots**: Leonardo Colombo: 1+ 2 | Leonardo Colombo: 2+ 5.9 | Leonardo Colombo: 3+ 15 | Leonardo Colombo: 4+ 23
+- **Pierre Kalulu Total shots**: Pierre Kalulu: 1+ 2.05 | Pierre Kalulu: 2+ 6.2 | Pierre Kalulu: 3+ 15.5 | Pierre Kalulu: 4+ 23
+- **Matteo Pessina Total shots**: Matteo Pessina: 1+ 2.25 | Matteo Pessina: 2+ 7.5 | Matteo Pessina: 3+ 18 | Matteo Pessina: 4+ 24
+- **Jhon Lucumí Total shots**: Jhon Lucumí: 1+ 2.55 | Jhon Lucumí: 2+ 9.25 | Jhon Lucumí: 3+ 20
+- **Andrea Carboni Total shots**: Andrea Carboni: 1+ 2.57 | Andrea Carboni: 2+ 9.5 | Andrea Carboni: 3+ 20
+- **Eddy Kouadio Total shots**: Eddy Kouadio: 1+ 2.85 | Eddy Kouadio: 2+ 11.25 | Eddy Kouadio: 3+ 22
+- **Jan Ziolkowski Total shots**: Jan Ziolkowski: 1+ 2.9 | Jan Ziolkowski: 2+ 11.5 | Jan Ziolkowski: 3+ 22
+- **Either Player to Score Anytime**: Francisco Conceição or Weston McKennie 3.05 | Kerim Alajbegovic or Dany Mota 3.05 | Kerim Alajbegovic or Jay Robinson 3.1 | Francisco Conceição or Teun Koopmeiners 3.15 | Weston McKennie or Teun Koopmeiners 3.65 | Jay Robinson or Dany Mota 5.1
+- **Either Player to Score or Assist**: Kerim Alajbegovic or Francisco Conceição 1.9 | Dany Mota or Zeki Çelik 2.62 | Jay Robinson or Zeki Çelik 2.77 | Dany Mota or Jay Robinson 3.5
+- **Either Player to Get a Card**: Leonardo Colombo or Teun Koopmeiners 2.22 | Andrea Carboni or Eddy Kouadio 2.75 | Jhon Lucumí or Andrea Carboni 2.75 | Jhon Lucumí or Eddy Kouadio 2.8 | Andrea Carboni or Zeki Çelik 3 | Jhon Lucumí or Zeki Çelik 3.05 | Eddy Kouadio or Zeki Çelik 3.1
+- **Either Player to Assist**: Kerim Alajbegovic or Francisco Conceição 2.95 | Kerim Alajbegovic or Zeki Çelik 3.1 | Francisco Conceição or Zeki Çelik 3.25 | Nick Woltemade or Pierre Kalulu 3.5 | Nick Woltemade or Teun Koopmeiners 3.95 | Pierre Kalulu or Teun Koopmeiners 4
+- **Weston McKennie Total Assists**: Weston McKennie: 2+ 4.75 | Weston McKennie: 3+ 19
+- **Kerim Alajbegovic Total Assists**: Kerim Alajbegovic: 1+ 4.4 | Kerim Alajbegovic: 2+ 18
+- **Andrea Cambiaso Total Assists**: Andrea Cambiaso: 1+ 4.5 | Andrea Cambiaso: 2+ 18
+- **Francisco Conceição Total Assists**: Francisco Conceição: 1+ 4.7 | Francisco Conceição: 2+ 19
+- **Zeki Çelik Total Assists**: Zeki Çelik: 1+ 5.2 | Zeki Çelik: 2+ 20
+- **Nick Woltemade Total Assists**: Nick Woltemade: 1+ 5.2 | Nick Woltemade: 2+ 20
+- **Pierre Kalulu Total Assists**: Pierre Kalulu: 1+ 5.3 | Pierre Kalulu: 2+ 20
+- **Teun Koopmeiners Total Assists**: Teun Koopmeiners: 1+ 6.3 | Teun Koopmeiners: 2+ 22
+- **Dany Mota Total Assists**: Dany Mota: 1+ 6.4 | Dany Mota: 2+ 22
+- **Ricardo Mangas Total Assists**: Ricardo Mangas: 1+ 6.8 | Ricardo Mangas: 2+ 23
+- **Gustavo Varela Total Assists**: Gustavo Varela: 1+ 6.9 | Gustavo Varela: 2+ 23
+- **Jay Robinson Total Assists**: Jay Robinson: 1+ 7.3 | Jay Robinson: 2+ 23
+- **Idrissa Toure Total Assists**: Idrissa Toure: 1+ 8 | Idrissa Toure: 2+ 24
+- **Matteo Pessina Total Assists**: Matteo Pessina: 1+ 8 | Matteo Pessina: 2+ 24
+- **Jhon Lucumí Total Assists**: Jhon Lucumí: 1+ 8.5 | Jhon Lucumí: 2+ 24
+- **Bremer Total Assists**: Bremer: 1+ 8.75 | Bremer: 2+ 24
+- **Leonardo Colombo Total Assists**: Leonardo Colombo: 1+ 8.75 | Leonardo Colombo: 2+ 24
+- **Andrea Carboni Total Assists**: Andrea Carboni: 1+ 9.5
+- **Jan Ziolkowski Total Assists**: Jan Ziolkowski: 1+ 9.5
+- **Eddy Kouadio Total Assists**: Eddy Kouadio: 1+ 9.5
+- **To Get a Red Card**: Leonardo Colombo: Leonardo Colombo (AC Monza) 15 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 15 | Andrea Carboni: Andrea Carboni (AC Monza) 21 | Eddy Kouadio: Eddy Kouadio (AC Monza) 22 | Matteo Pessina: Matteo Pessina (AC Monza) 23 | Idrissa Toure: Idrissa Toure (AC Monza) 27 | Ricardo Mangas: Ricardo Mangas (AC Monza) 28 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 28 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 29 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 30 | Weston McKennie: Weston McKennie (Juventus FC) 32 | Jay Robinson: Jay Robinson (AC Monza) 32 | Dany Mota: Dany Mota (AC Monza) 35 | Bremer: Bremer (Juventus FC) 35 | Zeki Çelik: Zeki Çelik (Juventus FC) 35 | Francisco Conceição: Francisco Conceição (Juventus FC) 37 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 40 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 40 | Nick Woltemade: Nick Woltemade (Juventus FC) 50 | Gustavo Varela: Gustavo Varela (AC Monza) 55 | Demba Thiam: Demba Thiam (AC Monza) 55 | Guglielmo Vicario: Guglielmo Vicario (Juventus FC) 120
+- **Jan Ziolkowski Fouls Committed**: Jan Ziolkowski: 3+ 1.65 | Jan Ziolkowski: 4+ 3.55 | Jan Ziolkowski: 5+ 10.25 | Jan Ziolkowski: 6+ 19
+- **Teun Koopmeiners Fouls Committed**: Teun Koopmeiners: 3+ 1.7 | Teun Koopmeiners: 4+ 4.25 | Teun Koopmeiners: 5+ 11 | Teun Koopmeiners: 6+ 20
+- **Kerim Alajbegovic Fouls Committed**: Kerim Alajbegovic: 2+ 1.82 | Kerim Alajbegovic: 3+ 4.05 | Kerim Alajbegovic: 4+ 13 | Kerim Alajbegovic: 5+ 21
+- **Matteo Pessina Fouls Committed**: Matteo Pessina: 2+ 1.9 | Matteo Pessina: 3+ 5.3 | Matteo Pessina: 4+ 14 | Matteo Pessina: 5+ 22
+- **Zeki Çelik Fouls Committed**: Zeki Çelik: 2+ 1.95 | Zeki Çelik: 3+ 5.5 | Zeki Çelik: 4+ 14.5 | Zeki Çelik: 5+ 22
+- **Jay Robinson Fouls Committed**: Jay Robinson: 2+ 2.12 | Jay Robinson: 3+ 6.6 | Jay Robinson: 4+ 16.5 | Jay Robinson: 5+ 23
+- **Leonardo Colombo Fouls Committed**: Leonardo Colombo: 1+ 1.6 | Leonardo Colombo: 2+ 3.4 | Leonardo Colombo: 3+ 9.5 | Leonardo Colombo: 4+ 18.5
+- **Francisco Conceição Fouls Committed**: Francisco Conceição: 1+ 1.72 | Francisco Conceição: 2+ 3.75 | Francisco Conceição: 3+ 11.25 | Francisco Conceição: 4+ 20
+- **Andrea Carboni Fouls Committed**: Andrea Carboni: 1+ 1.75 | Andrea Carboni: 2+ 3.85 | Andrea Carboni: 3+ 11.75 | Andrea Carboni: 4+ 20
+- **Ricardo Mangas Fouls Committed**: Ricardo Mangas: 1+ 1.78 | Ricardo Mangas: 2+ 3.95 | Ricardo Mangas: 3+ 12 | Ricardo Mangas: 4+ 21
+- **Idrissa Toure Fouls Committed**: Idrissa Toure: 1+ 1.87 | Idrissa Toure: 2+ 4.2 | Idrissa Toure: 3+ 13.5 | Idrissa Toure: 4+ 22
+- **Weston McKennie Fouls Committed**: Weston McKennie: 1+ 1.88 | Weston McKennie: 2+ 4.25 | Weston McKennie: 3+ 13.5 | Weston McKennie: 4+ 22
+- **Bremer Fouls Committed**: Bremer: 1+ 1.88 | Bremer: 2+ 4.25 | Bremer: 3+ 13.5 | Bremer: 4+ 22
+- **Eddy Kouadio Fouls Committed**: Eddy Kouadio: 1+ 1.9 | Eddy Kouadio: 2+ 4.3 | Eddy Kouadio: 3+ 14 | Eddy Kouadio: 4+ 22
+- **Nick Woltemade Fouls Committed**: Nick Woltemade: 1+ 1.91 | Nick Woltemade: 2+ 4.35 | Nick Woltemade: 3+ 14 | Nick Woltemade: 4+ 22
+- **Andrea Cambiaso Fouls Committed**: Andrea Cambiaso: 1+ 1.91 | Andrea Cambiaso: 2+ 4.3 | Andrea Cambiaso: 3+ 14 | Andrea Cambiaso: 4+ 22
+- **Dany Mota Fouls Committed**: Dany Mota: 1+ 1.95 | Dany Mota: 2+ 4.4 | Dany Mota: 3+ 14.5 | Dany Mota: 4+ 22
+- **Gustavo Varela Fouls Committed**: Gustavo Varela: 1+ 2.02 | Gustavo Varela: 2+ 6 | Gustavo Varela: 3+ 15 | Gustavo Varela: 4+ 23
+- **Pierre Kalulu Fouls Committed**: Pierre Kalulu: 1+ 2.15 | Pierre Kalulu: 2+ 6.8 | Pierre Kalulu: 3+ 16.5 | Pierre Kalulu: 4+ 23
+- **Jhon Lucumí Fouls Committed**: Jhon Lucumí: 1+ 2.2 | Jhon Lucumí: 2+ 7.1 | Jhon Lucumí: 3+ 17.5 | Jhon Lucumí: 4+ 24
+- **Francisco Conceição Fouls Won**: Francisco Conceição: 3+ 1.45 | Francisco Conceição: 4+ 3.05 | Francisco Conceição: 5+ 7.3 | Francisco Conceição: 6+ 15 | Francisco Conceição: 7+ 22
+- **Nick Woltemade Fouls Won**: Nick Woltemade: 3+ 1.67 | Nick Woltemade: 4+ 4.15 | Nick Woltemade: 5+ 10.75 | Nick Woltemade: 6+ 19.5
+- **Idrissa Toure Fouls Won**: Idrissa Toure: 3+ 2.52 | Idrissa Toure: 4+ 9.25 | Idrissa Toure: 5+ 20
+- **Ricardo Mangas Fouls Won**: Ricardo Mangas: 2+ 1.85 | Ricardo Mangas: 3+ 5 | Ricardo Mangas: 4+ 13 | Ricardo Mangas: 5+ 21
+- **Leonardo Colombo Fouls Won**: Leonardo Colombo: 2+ 1.87 | Leonardo Colombo: 3+ 5.2 | Leonardo Colombo: 4+ 13.5 | Leonardo Colombo: 5+ 22
+- **Kerim Alajbegovic Fouls Won**: Kerim Alajbegovic: 1+ 1.4 | Kerim Alajbegovic: 2+ 2.62 | Kerim Alajbegovic: 3+ 6.4 | Kerim Alajbegovic: 4+ 13.5 | Kerim Alajbegovic: 5+ 21
+- **Dany Mota Fouls Won**: Dany Mota: 1+ 1.45 | Dany Mota: 2+ 3 | Dany Mota: 3+ 7.3 | Dany Mota: 4+ 15 | Dany Mota: 5+ 22
+- **Gustavo Varela Fouls Won**: Gustavo Varela: 1+ 1.6 | Gustavo Varela: 2+ 3.7 | Gustavo Varela: 3+ 9.5 | Gustavo Varela: 4+ 18
+- **Jay Robinson Fouls Won**: Jay Robinson: 1+ 1.67 | Jay Robinson: 2+ 4.1 | Jay Robinson: 3+ 10.5 | Jay Robinson: 4+ 19.5
+- **Matteo Pessina Fouls Won**: Matteo Pessina: 1+ 1.83 | Matteo Pessina: 2+ 5 | Matteo Pessina: 3+ 13 | Matteo Pessina: 4+ 21
+- **Teun Koopmeiners Fouls Won**: Teun Koopmeiners: 1+ 2.02 | Teun Koopmeiners: 2+ 6 | Teun Koopmeiners: 3+ 15.5 | Teun Koopmeiners: 4+ 23
+- **Weston McKennie Fouls Won**: Weston McKennie: 1+ 2.25 | Weston McKennie: 2+ 7.5 | Weston McKennie: 3+ 18 | Weston McKennie: 4+ 24
+- **Andrea Cambiaso Fouls Won**: Andrea Cambiaso: 1+ 2.25 | Andrea Cambiaso: 2+ 7.5 | Andrea Cambiaso: 3+ 18 | Andrea Cambiaso: 4+ 24
+- **Zeki Çelik Fouls Won**: Zeki Çelik: 1+ 2.32 | Zeki Çelik: 2+ 7.9 | Zeki Çelik: 3+ 18.5
+- **Pierre Kalulu Fouls Won**: Pierre Kalulu: 1+ 2.35 | Pierre Kalulu: 2+ 8 | Pierre Kalulu: 3+ 18.5
+- **Jan Ziolkowski Fouls Won**: Jan Ziolkowski: 1+ 2.37 | Jan Ziolkowski: 2+ 8.25 | Jan Ziolkowski: 3+ 19
+- **Jhon Lucumí Fouls Won**: Jhon Lucumí: 1+ 2.6 | Jhon Lucumí: 2+ 9.5 | Jhon Lucumí: 3+ 20
+- **Bremer Fouls Won**: Bremer: 1+ 2.62 | Bremer: 2+ 9.75 | Bremer: 3+ 21
+- **Eddy Kouadio Fouls Won**: Eddy Kouadio: 1+ 2.77 | Eddy Kouadio: 2+ 10.75 | Eddy Kouadio: 3+ 21
+- **Andrea Carboni Fouls Won**: Andrea Carboni: 1+ 2.8 | Andrea Carboni: 2+ 10.75 | Andrea Carboni: 3+ 22
+- **First Team to Score 3 Goals**: Juventus FC 2.6 | Neither 1.42 | AC Monza 55
+- **Handicap Match Result**: Juventus FC -5 35 | Draw -5 15 | AC Monza +5 1.015
+- **Handicap Match Result**: Juventus FC -4 22 | Draw -4 9.75 | AC Monza +4 1.07
+- **Handicap Match Result**: Juventus FC -3 9.5 | Draw -3 5.2 | AC Monza +3 1.28
+- **Handicap Match Result**: Juventus FC -2 3.75 | Draw -2 3.1 | AC Monza +2 2.05
+- **Handicap Match Result**: Juventus FC -1 1.78 | Draw -1 2.9 | AC Monza +1 5.9
+- **Handicap Match Result**: Juventus FC +1 1.02 | Draw +1 13 | AC Monza -1 45
+- **Winning Margin**: Juventus FC to win by exactly 1 goal 2.9 | Juventus FC to win by exactly 2 goals 3.1 | Juventus FC to win by 3 or more goals 3.75 | Draw 6.5 | AC Monza to win by exactly 1 goal 13 | AC Monza to win by exactly 2 goals 19 | AC Monza to win by 3 or more goals 60
+- **Goals**: 0-1 4.35 | 2-3 1.6 | 4-6 3.75 | 7+ 18
+- **Goals (extra)**: 0-2 1.82 | 0-3 1.23 | 0-4 1.05 | 1-2 1.82 | 1-3 1.23 | 1-4 1.05 | 1-5 1.015 | 2-4 1.3 | 2-5 1.22 | 2-6 1.2 | 3-4 2.1 | 3-5 1.88 | 3-6 1.82 | 5-6 8
+- **Exact Total Goals**: 1 4.35 | 2 2.77 | 3 3.35 | 4 5.7 | 5 13 | 6 35 | 7+ 18
+- **Juventus FC Goals**: 1 2.92 | 2 2.5 | 3 4.05 | 4+ 6.7
+- **AC Monza Goals**: 0 1.5 | 1 2.92 | 2 10.5 | 3 55 | 4+ 45
+- **Result per Minute Range (45:00 - 59:59)**: Juventus FC 3.55 | Draw 1.47 | AC Monza 9.25
+- **Result per Minute Range (60:00 - 74:59)**: Juventus FC 3.35 | Draw 1.52 | AC Monza 8.75
+- **Result per Minute Range (75:00 - 90:00)**: Juventus FC 2.82 | Draw 1.72 | AC Monza 7.7
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.45 | Under 0.5 1.5
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.3 | Under 0.5 1.57
+- **Result By Minute 00:00 - 49:59**: Juventus FC 1.025 | Draw 11.25 | AC Monza 200
+- **Result By Minute 00:00 - 59:59**: Juventus FC 1.08 | Draw 7.7 | AC Monza 75
+- **Result By Minute 00:00 - 69:59**: Juventus FC 1.12 | Draw 6.6 | AC Monza 45
+- **Result By Minute 00:00 - 79:59**: Juventus FC 1.14 | Draw 6.4 | AC Monza 30
+- **Second-Half Result**: Juventus FC 1.75 | Draw 2.82 | AC Monza 5.7
+- **Second-Half Double Chance**: Juventus FC or Draw 1.14 | Juventus FC or AC Monza 1.39 | AC Monza or Draw 1.95
+- **Second-Half Draw No Bet**: Juventus FC 1.22 | AC Monza 4.05
+- **Both Teams to Score in Second Half**: Yes 3.45 | No 1.28
+- **Second Half Injury Time Goal Scored**: Yes 5.1 | No 1.14
+- **Total Goals Odd/Even**: Odd 1.83 | Even 1.95
+- **Next Set Piece after min (47:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
+- **Next Set Piece after min (48:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
+- **Next Set Piece after min (49:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
+- **What will happen at (47:00 - 47:59)**: Corner Kick 7.1 | Offside 13.5 | Booking 18 | Goal 14.5
+- **What will happen at (48:00 - 48:59)**: Corner Kick 6.9 | Offside 13.5 | Booking 18 | Goal 14.5
+- **What will happen at (49:00 - 49:59)**: Corner Kick 7 | Offside 13.5 | Booking 18 | Goal 14.5
+- **What will happen at (50:00 - 54:59)**: Corner Kick 2.18 | Offside 4.55 | Booking 4.75 | Goal 4.55
+- **What will happen at (55:00 - 59:59)**: Corner Kick 2.2 | Offside 4.8 | Booking 4.55 | Goal 4.5
+- **What will happen at (60:00 - 64:59)**: Corner Kick 2.25 | Offside 4.8 | Booking 4.4 | Goal 4.45
+- **What will happen first at (50:00 - 54:59)**: 5 Throw-Ins 7.7 | 1 Goal 4.55 | 5 Corners or Free Kicks 14.5 | None 1.21
+- **What will happen first at (55:00 - 59:59)**: 5 Throw-Ins 7.9 | 1 Goal 4.5 | 5 Corners or Free Kicks 15 | None 1.2
+- **What will happen first at (60:00 - 64:59)**: 5 Throw-Ins 8.25 | 1 Goal 4.35 | 5 Corners or Free Kicks 15.5 | None 1.2
+- **Both teams to: (47:00 - 47:59)**: Throw In 11.5 | Free Kick 28
+- **Both teams to: (48:00 - 48:59)**: Throw In 11.5 | Free Kick 28
+- **Both teams to: (49:00 - 49:59)**: Throw In 11.5 | Free Kick 28
+- **To Score With A Header**: Gustavo Varela: Gustavo Varela (AC Monza) 8.61 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 10.95 | Francisco Conceição: Francisco Conceição (Juventus FC) 13.05 | Dany Mota: Dany Mota (AC Monza) 13.95 | Jay Robinson: Jay Robinson (AC Monza) 13.95 | Weston McKennie: Weston McKennie (Juventus FC) 17.1 | Matteo Pessina: Matteo Pessina (AC Monza) 18.3 | Ricardo Mangas: Ricardo Mangas (AC Monza) 18.3 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 18.9 | Idrissa Toure: Idrissa Toure (AC Monza) 23.4 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 24 | Leonardo Colombo: Leonardo Colombo (AC Monza) 25.5 | Zeki Çelik: Zeki Çelik (Juventus FC) 27 | Bremer: Bremer (Juventus FC) 31.5 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 40.5 | Andrea Carboni: Andrea Carboni (AC Monza) 40.5 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 40.5 | Eddy Kouadio: Eddy Kouadio (AC Monza) 51 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 52.5
+- **To Score From outside the box**: Gustavo Varela: Gustavo Varela (AC Monza) 11.48 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 14.6 | Francisco Conceição: Francisco Conceição (Juventus FC) 17.4 | Dany Mota: Dany Mota (AC Monza) 18.6 | Jay Robinson: Jay Robinson (AC Monza) 18.6 | Weston McKennie: Weston McKennie (Juventus FC) 22.8 | Matteo Pessina: Matteo Pessina (AC Monza) 24.4 | Ricardo Mangas: Ricardo Mangas (AC Monza) 24.4 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 25.2 | Idrissa Toure: Idrissa Toure (AC Monza) 31.2 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 32 | Leonardo Colombo: Leonardo Colombo (AC Monza) 34 | Zeki Çelik: Zeki Çelik (Juventus FC) 36 | Bremer: Bremer (Juventus FC) 42 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 54 | Andrea Carboni: Andrea Carboni (AC Monza) 54 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 54 | Eddy Kouadio: Eddy Kouadio (AC Monza) 68 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 70
+- **To score 2+ Goals**: Nick Woltemade (Juventus FC) 3.75
+- **Score Anytime**: Jay Robinson (AC Monza) 10.75
+- **Juventus FC Over/Under Corners**: Over 7.5 10.25
+- **Score Anytime**: Francisco Conceição (Juventus FC) 5.4
+- **Score Anytime**: Gustavo Varela (AC Monza) 5.9
