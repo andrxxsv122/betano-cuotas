@@ -1,0 +1,194 @@
+# Cuotas Betano Chile — futbol — 14/12/2026 03:40 (hora Chile)
+Modo: completo · Eventos: 1
+
+## Liga de Primera
+### Universidad Catolica - Everton de Vina Del Mar · 14/12 20:00
+- **Match Result SuperOdds**: 1 1.95 | X 4.05 | 2 3.75
+- **Match Result**: 1 1.93 | X 3.95 | 2 3.6
+- **To Qualify**: Universidad Catolica 1.55 | Everton de Vina Del Mar 2.47
+- **Method Of Qualification**: Universidad Catolica in Regular Time 1.93 | Everton de Vina Del Mar in Regular Time 3.6 | Universidad Catolica on Penalties 6.9 | Everton de Vina Del Mar on Penalties 6.9
+- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 10.5 | Over 1.5 1.24 | Under 1.5 4.05 | Over 2.5 1.72 | Under 2.5 2.12 | Over 3.5 2.8 | Under 3.5 1.45 | Over 4.5 5 | Under 4.5 1.18 | Over 5.5 9 | Under 5.5 1.07 | Over 6.5 14 | Under 6.5 1.02
+- **Double Chance**: Universidad Catolica or Draw 1.31 | Universidad Catolica or Everton de Vina Del Mar 1.25 | Everton de Vina Del Mar or Draw 1.91
+- **Both Teams to Score**: Yes 1.67 | No 2.12
+- **Over/Under Corners**: Over 5.5 1.05 | Under 5.5 8.5 | Over 6.5 1.11 | Under 6.5 5.9 | Over 7.5 1.22 | Under 7.5 4 | Over 8.5 1.4 | Under 8.5 2.8 | Over 9.5 1.67 | Under 9.5 2.1 | Over 10.5 2.12 | Under 10.5 1.67 | Over 11.5 2.82 | Under 11.5 1.4 | Over 12.5 3.85 | Under 12.5 1.23 | Over 13.5 5.3 | Under 13.5 1.14 | Over 14.5 7.1 | Under 14.5 1.08 | Over 15.5 9.25 | Under 15.5 1.04 | Over 16.5 11.25 | Under 16.5 1.02
+- **Universidad Catolica Over/Under Corners**: Over 2.5 1.08 | Over 3.5 1.2 | Over 4.5 1.45 | Over 5.5 1.9 | Over 6.5 2.67 | Over 7.5 3.95 | Over 8.5 5.8
+- **Everton de Vina Del Mar Over/Under Corners**: Over 1.5 1.05 | Over 2.5 1.18 | Over 3.5 1.47 | Over 4.5 1.98 | Over 5.5 2.9 | Over 6.5 4.55 | Over 7.5 7.1
+- **Total Cards Over/Under**: Over 5.5 1.53 | Under 5.5 2.4 | Over 6.5 1.93 | Under 6.5 1.8 | Over 7.5 2.55 | Under 7.5 1.47
+- **Both teams to receive a card**: Yes 1.06 | No 7.8
+- **First-Half Result**: Universidad Catolica 2.47 | Draw 2.3 | Everton de Vina Del Mar 3.95
+- **Over/Under First Half Goals**: Over 0.5 1.36 | Under 0.5 3.1 | Over 1.5 2.57 | Under 1.5 1.5 | Over 2.5 5.8 | Under 2.5 1.13 | Over 3.5 11.5 | Under 3.5 1.03
+- **Over/Under 1st Half Corners**: Over 2.5 1.13 | Under 2.5 5.5 | Over 3.5 1.33 | Under 3.5 3.15 | Over 4.5 1.75 | Under 4.5 2 | Over 5.5 2.5 | Under 5.5 1.5 | Over 6.5 3.85 | Under 6.5 1.23 | Over 7.5 6 | Under 7.5 1.11 | Over 8.5 8.75 | Under 8.5 1.05
+- **Total Cards (Over/Under) First Half**: Over 2.5 2.15 | Under 2.5 1.65
+- **Universidad Catolica - Over/Under Total Goals**: Over 0.5 1.18 | Under 0.5 4.45 | Over 1.5 1.82 | Under 1.5 1.93 | Over 2.5 3.4 | Under 2.5 1.29 | Over 3.5 6.7 | Under 3.5 1.09 | Over 4.5 11 | Under 4.5 1.02
+- **Everton de Vina Del Mar - Over/Under Total Goals**: Over 0.5 1.39 | Under 0.5 2.85 | Over 1.5 2.72 | Under 1.5 1.42 | Over 2.5 6 | Under 2.5 1.11 | Over 3.5 11 | Under 3.5 1.02
+- **Both Teams to Score or Over 2.5**: Yes 1.44 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.67
+- **Draw No Bet**: Universidad Catolica 1.45 | Everton de Vina Del Mar 2.62
+- **Handicap Match Result**: Universidad Catolica -3 0 14.5 | Draw -3 0 8.75 | Everton de Vina Del Mar +3 0 1.11 | Universidad Catolica -2 0 6.8 | Draw -2 0 5.4 | Everton de Vina Del Mar +2 0 1.33 | Universidad Catolica -1 0 3.3 | Draw -1 0 3.9 | Everton de Vina Del Mar +1 0 1.91 | Universidad Catolica +1 0 1.31 | Draw +1 0 5.3 | Everton de Vina Del Mar -1 0 7.7 | Universidad Catolica +2 0 1.09 | Draw +2 0 9 | Everton de Vina Del Mar -2 0 18
+- **Halftime/Full Time**: Universidad Catolica / Universidad Catolica 2.95 | Universidad Catolica / Draw 15 | Universidad Catolica / Everton de Vina Del Mar 37 | Draw / Universidad Catolica 5 | Draw / Draw 6 | Draw / Everton de Vina Del Mar 8.25 | Everton de Vina Del Mar / Universidad Catolica 24 | Everton de Vina Del Mar / Draw 15 | Everton de Vina Del Mar / Everton de Vina Del Mar 5.9
+- **Correct Score**: 1 - 0 8.25 | 2 - 0 10.5 | 2 - 1 9 | 3 - 0 17.5 | 3 - 1 15 | 3 - 2 25 | 4 - 0 40 | 4 - 1 32 | 4 - 2 55 | 4 - 3 150 | 5 - 0 110 | 5 - 1 90 | 5 - 2 150 | 5 - 3 350 | 5 - 4 1250 | 6 - 0 350 | 6 - 1 300 | 6 - 2 500 | 6 - 3 1250 | 7 - 1 1250 | 0 - 0 10.5 | 1 - 1 7.8 | 2 - 2 15 | 3 - 3 60 | 4 - 4 450 | 0 - 1 11.75 | 0 - 2 22 | 1 - 2 13 | 0 - 3 50 | 1 - 3 32 | 2 - 3 35 | 0 - 4 175 | 1 - 4 100 | 2 - 4 110 | 3 - 4 200 | 0 - 5 600 | 1 - 5 400 | 2 - 5 450 | 3 - 5 800
+- **Next Team to Score (Goal 1)**: Universidad Catolica 1.67 | No Score 10.5 | Everton de Vina Del Mar 2.37
+- **Over/Under First Half Goals Universidad Catolica**: Over 0.5 1.8 | Under 0.5 1.95 | Over 1.5 4.6 | Under 1.5 1.17 | Over 2.5 10.25 | Under 2.5 1.03
+- **Over/Under First Half Goals Everton de Vina Del Mar**: Over 0.5 2.3 | Under 0.5 1.57 | Over 1.5 6.9 | Under 1.5 1.08
+- **Over/Under Second Half Goals**: Over 0.5 1.2 | Under 0.5 4.35 | Over 1.5 1.9 | Under 1.5 1.87 | Over 2.5 3.7 | Under 2.5 1.27
+- **Goals**: 0-2 2.12 | 0-3 1.45 | 0-4 1.18 | 1-2 2.15 | 1-3 1.47 | 1-4 1.23 | 1-5 1.12 | 2-4 1.47 | 2-5 1.32 | 2-6 1.25 | 3-4 2.15 | 3-5 1.82 | 3-6 1.67 | 5-6 5
+- **Goals (extra)**: 0-1 4.05 | 2-3 2 | 4-6 2.9 | 7+ 14
+- **Method of Goal Score (Goal 1)**: Shot 1.45 | Header 5.6 | Penalty 6.9 | Own Goal 29 | Free Kick 14.5 | No Score 10.5
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.88
+- **First Team to Score 2 Goals**: Universidad Catolica 2 2.1 | Neither 2 2.75 | Everton de Vina Del Mar 2 3.65 | Universidad Catolica 3 3.55 | Neither 3 1.44 | Everton de Vina Del Mar 3 7.6
+- **Universidad Catolica Goals**: 0 4.45 | 0 2.85 | 1 0 2.92 | 1 0 2.47 | 2 0 3.35 | 2 0 4 | 3 0 5.5 | 3 0 9.5 | 4+ 6.7 | 4+ 11
+- **Total Red Cards**: Over 0.5 2.57 | Under 0.5 1.47 | Over 1.5 8.5 | Under 1.5 1.05
+- **Both teams to receive 2+ cards**: Yes 1.34 | No 3.1
+- **Over/Under 2nd Half Corners**: Over 2.5 1.09 | Under 2.5 6.4 | Over 3.5 1.25 | Under 3.5 3.65 | Over 4.5 1.57 | Under 4.5 2.32 | Over 5.5 2.15 | Under 5.5 1.65 | Over 6.5 3.15 | Under 6.5 1.33 | Over 7.5 4.85 | Under 7.5 1.16 | Over 8.5 7.4 | Under 8.5 1.07
+- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.47 | Under 0.5 2.37 | Over 1.5 3.1 | Under 1.5 1.29
+- **Universidad Catolica Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2 | Under 0.5 1.67 | Over 1.5 5.4 | Under 1.5 1.09
+- **Everton de Vina Del Mar Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.5 | Under 0.5 1.42 | Over 1.5 6.8 | Under 1.5 1.05
+- **Corners 3-Way**: Over 5 1.05 | Exactly 5 11.5 | Under 5 15 | Over 6 1.11 | Exactly 6 9.75 | Under 6 8.5 | Over 7 1.22 | Exactly 7 8 | Under 7 5.9 | Over 8 1.4 | Exactly 8 6.9 | Under 8 4 | Over 9 1.67 | Exactly 9 6.5 | Under 9 2.8 | Over 10 2.12 | Exactly 10 6.2 | Under 10 2.1 | Over 11 2.82 | Exactly 11 6.6 | Under 11 1.67 | Over 12 3.85 | Exactly 12 7.6 | Under 12 1.4 | Over 13 5.3 | Exactly 13 9.25 | Under 13 1.23 | Over 14 7.1 | Exactly 14 11.25 | Under 14 1.14 | Over 15 9.25 | Exactly 15 13 | Under 15 1.08 | Over 16 11.25 | Exactly 16 14.5 | Under 16 1.04
+- **First Half Team With Most Corners**: Universidad Catolica 1.7 | Tie 4.15 | Everton de Vina Del Mar 2.67
+- **First Half Universidad Catolica Over/Under Corners**: Over 0.5 1.05 | Under 0.5 8.5 | Over 1.5 1.27 | Under 1.5 3.5 | Over 2.5 1.82 | Under 2.5 1.91 | Over 3.5 2.95 | Under 3.5 1.36 | Over 4.5 5.2 | Under 4.5 1.14 | Over 5.5 8.5 | Under 5.5 1.05 | Over 6.5 11.75 | Under 6.5 1.015
+- **First Half Everton de Vina Del Mar Over/Under Corners**: Over 0.5 1.11 | Under 0.5 5.9 | Over 1.5 1.53 | Under 1.5 2.4 | Over 2.5 2.55 | Under 2.5 1.47 | Over 3.5 4.7 | Under 3.5 1.17 | Over 4.5 8.5 | Under 4.5 1.05 | Over 5.5 11.75 | Under 5.5 1.015
+- **First Half Corners 3-Way**: Over 2 1.13 | Exactly 2 5.4 | Under 2 9.25 | Over 3 1.33 | Exactly 3 4.55 | Under 3 5.5 | Over 4 1.75 | Exactly 4 4 | Under 4 3.15 | Over 5 2.5 | Exactly 5 4.15 | Under 5 2 | Over 6 3.85 | Exactly 6 4.65 | Under 6 1.5 | Over 7 6 | Exactly 7 5.8 | Under 7 1.23 | Over 8 8.75 | Exactly 8 7.2 | Under 8 1.11
+- **Team With Most Corners**: Universidad Catolica 1.62 | Tie 6.7 | Everton de Vina Del Mar 2.75
+- **Race to X Corners**: Universidad Catolica to 3 1.47 | Everton de Vina Del Mar to 3 2.1 | Neither to 3 24 | Universidad Catolica to 5 1.67 | Everton de Vina Del Mar to 5 2.72 | Neither to 5 4.2 | Universidad Catolica to 7 2.62 | Everton de Vina Del Mar to 7 4.85 | Neither to 7 1.65 | Universidad Catolica to 9 4.7 | Everton de Vina Del Mar to 9 10.5 | Neither to 9 1.12 | Universidad Catolica to 11 6.7 | Everton de Vina Del Mar to 11 15.5 | Neither to 11 1.015
+- **Next Corner Team (Corner 1)**: Universidad Catolica 1.65 | Everton de Vina Del Mar 2.15
+- **Asian (Over/Under) Total Corners**: Over 10.0 1.88 | Under 10.0 1.85
+- **Asian (Over/Under) - First Half Total Corners**: Over 4.5 1.75 | Under 4.5 2
+- **Corners Handicap (2-Way)**: Universidad Catolica -1.5 2 | Everton de Vina Del Mar +1.5 1.7
+- **Corners Handicap 3-Way**: Universidad Catolica -1 2 | Tie -1 6.4 | Everton de Vina Del Mar +1 2.12
+- **Half With Most Corners**: First Half 2.35 | Tie 6.5 | Second Half 1.93
+- **Total Corners**: 0-5 8.5 | 6-8 3.45 | 9-11 2.45 | 12-14 3.85 | 15+ 7.1
+- **Corner Ranges**: 0 1250 | 1-3 32 | 4-6 5.1 | 7-9 2.32 | 10-12 2.18 | 13-15 3.85 | 16-18 10.25 | 19+ 37
+- **Corners Correct Score**: 5 - 4 24 | 6 - 4 25 | 5 - 5 27 | 5 - 3 27 | 6 - 5 27 | 4 - 4 27 | 4 - 3 28 | 6 - 3 29 | 4 - 5 30 | 7 - 3 32 | 5 - 6 32 | 7 - 4 32 | 7 - 5 35 | 6 - 6 35 | 6 - 2 37 | 4 - 6 37 | 3 - 4 37 | 5 - 2 40 | 3 - 5 40 | 8 - 4 40 | 4 - 2 45 | 8 - 3 45 | 7 - 6 45 | 3 - 3 45 | 7 - 2 50 | 3 - 6 50 | 5 - 7 50 | 8 - 5 55 | 6 - 7 55 | 4 - 7 55 | 2 - 4 60 | 8 - 2 65 | 3 - 7 65 | 9 - 5 65 | 3 - 2 65 | 9 - 4 70 | 8 - 6 70 | 2 - 3 70 | 9 - 3 75 | 2 - 6 75 | 2 - 5 75 | 7 - 7 75 | 5 - 1 75 | 6 - 1 80 | 5 - 8 80 | 9 - 2 80 | 9 - 6 90 | 4 - 8 90 | 7 - 1 90 | 4 - 1 90 | 6 - 8 100 | 3 - 8 100 | 10 - 3 110 | 2 - 7 110 | 10 - 5 120 | 2 - 2 120 | 8 - 7 120 | 10 - 4 120 | 7 - 8 120 | 8 - 1 120
+- **Universidad Catolica Total Cards Over/Under**: Over 2.5 1.62 | Under 2.5 2.2
+- **Everton de Vina Del Mar Total Cards Over/Under**: Over 3.5 1.93 | Under 3.5 1.8
+- **Handicap - Cards**: Universidad Catolica +0.5 1.9 | Everton de Vina Del Mar -0.5 1.85
+- **Team with Most Cards**: Universidad Catolica 3 | Draw 4.9 | Everton de Vina Del Mar 1.85
+- **Universidad Catolica Red Card**: Yes 4.5 | No 1.18
+- **Everton de Vina Del Mar Red Card**: Yes 3.8 | No 1.24
+- **First Card Before 23:00**: Card Before Minute 23 1.87 | No Card Before Minute 23 1.8
+- **Team to Receive Next Booking 1**: Universidad Catolica 1.95 | No Bookings 120 | Everton de Vina Del Mar 1.7
+- **Universidad Catolica First Half Total Cards Over/Under**: Over 0.5 1.44 | Under 0.5 2.67
+- **Everton de Vina Del Mar First Half Total Cards Over/Under**: Over 1.5 2.42 | Under 1.5 1.52
+- **Race to X Cards**: Universidad Catolica to 2 2.02 | Everton de Vina Del Mar to 2 1.65 | Neither to 2 13 | Universidad Catolica to 3 2.4 | Everton de Vina Del Mar to 3 1.85 | Neither to 3 4.5 | Universidad Catolica to 4 3.2 | Everton de Vina Del Mar to 4 2.32 | Neither to 4 2.27 | Universidad Catolica to 5 4.65 | Everton de Vina Del Mar to 5 3.3 | Neither to 5 1.52 | Universidad Catolica to 6 7 | Everton de Vina Del Mar to 6 4.85 | Neither to 6 1.2 | Universidad Catolica to 7 9.75 | Everton de Vina Del Mar to 7 6.9 | Neither to 7 1.07 | Universidad Catolica to 8 11.5 | Everton de Vina Del Mar to 8 8.5 | Neither to 8 1.025 | Universidad Catolica to 9 14.5 | Everton de Vina Del Mar to 9 11 | Neither to 9 1.008
+- **Card/Card on both First Half/Second Half**: Yes 2.25
+- **Universidad Catolica Second Half Total Cards Over/Under**: Over 1.5 1.65 | Under 1.5 2.15
+- **Everton de Vina Del Mar Second Half Total Cards Over/Under**: Over 2.5 2.3 | Under 2.5 1.57
+- **Red Card First Half**: Yes 7.6 | No 1.07
+- **Red Card and Penalty Awarded**: Yes 5.9 | No 1.11
+- **Red Card or Penalty Awarded**: Yes 1.67
+- **Straight Red Card**: Yes 3.7 | No 1.25
+- **Next Team to get Red Card**: Universidad Catolica 5.2 | No Red Cards 1.47 | Everton de Vina Del Mar 4.3
+- **Universidad Catolica Total Cards First Half**: 0-1 1.37 | 2+ 2.92
+- **Everton de Vina Del Mar Total Cards First Half**: 0-1 1.52 | 2+ 2.42
+- **Last Carded Team**: Universidad Catolica 1.95 | No Bookings 120 | Everton de Vina Del Mar 1.7
+- **Cards Ranges**: 0 120 | 1-2 9 | 3-4 3.6 | 5-6 2.7 | 7-8 3 | 9-10 4.4 | 11+ 6
+- **Half-Time/Full-Time Cards**: Universidad Catolica / Universidad Catolica 5 | Universidad Catolica / Draw 14.5 | Universidad Catolica / Everton de Vina Del Mar 14 | Draw / Universidad Catolica 8 | Draw / Draw 10 | Draw / Everton de Vina Del Mar 5.5 | Everton de Vina Del Mar / Universidad Catolica 19.5 | Everton de Vina Del Mar / Draw 14.5 | Everton de Vina Del Mar / Everton de Vina Del Mar 3
+- **Cards Correct Score**: 2 - 1 25 | 3 - 1 30 | 3 - 2 17.5 | 4 - 1 50 | 4 - 2 26 | 4 - 3 19.5 | 5 - 2 45 | 5 - 3 32 | 5 - 4 30 | 6 - 4 60 | 1 - 1 30 | 2 - 2 15.5 | 3 - 3 14.5 | 4 - 4 20 | 5 - 5 37 | 0 - 2 50 | 1 - 2 20 | 0 - 3 55 | 1 - 3 20 | 2 - 3 14 | 1 - 4 27 | 2 - 4 17 | 3 - 4 16 | 1 - 5 45 | 2 - 5 25 | 3 - 5 22 | 4 - 5 25 | 2 - 6 45 | 3 - 6 35 | 4 - 6 37 | 5 - 6 50
+- **Halftime Double Chance**: Universidad Catolica or Draw 1.25 | Universidad Catolica or Everton de Vina Del Mar 1.55 | Everton de Vina Del Mar or Draw 1.53
+- **Handicap First Half**: Universidad Catolica -2 0 22 | Draw -2 0 7.6 | Everton de Vina Del Mar +2 0 1.11 | Universidad Catolica -1 0 7.2 | Draw -1 0 3.45 | Everton de Vina Del Mar +1 0 1.53 | Universidad Catolica +1 0 1.25 | Draw +1 0 4.7 | Everton de Vina Del Mar -1 0 14.5
+- **Win Either Half**: Universidad Catolica 1.47 | Everton de Vina Del Mar 2.12
+- **Half- or Full-Time Result**: Universidad Catolica 1.62 | Draw 1.78 | Everton de Vina Del Mar 2.52
+- **Halftime/Full Time - Double Chance**: Universidad Catolica or Draw / Universidad Catolica or Draw 1.47 | Universidad Catolica or Draw / Universidad Catolica or Everton de Vina Del Mar 1.65 | Universidad Catolica or Draw / Everton de Vina Del Mar or Draw 3 | Universidad Catolica or Everton de Vina Del Mar / Universidad Catolica or Draw 2.18 | Universidad Catolica or Everton de Vina Del Mar / Universidad Catolica or Everton de Vina Del Mar 1.93 | Universidad Catolica or Everton de Vina Del Mar / Everton de Vina Del Mar or Draw 3.5 | Everton de Vina Del Mar or Draw / Universidad Catolica or Draw 2.42 | Everton de Vina Del Mar or Draw / Universidad Catolica or Everton de Vina Del Mar 2.15 | Everton de Vina Del Mar or Draw / Everton de Vina Del Mar or Draw 2.2
+- **Next Team to Score First Half (Goal 1)**: Universidad Catolica 2.2 | No Score 3.1 | Everton de Vina Del Mar 3.15
+- **Both Teams to Score in First Half**: Yes 3.95 | No 1.22
+- **Correct Score in the First Half**: 1 - 0 3.9 | 2 - 0 9.25 | 2 - 1 17 | 3 - 0 32 | 3 - 1 60 | 3 - 2 200 | 4 - 0 150 | 4 - 1 250 | 0 - 0 3.1 | 1 - 1 7.1 | 2 - 2 60 | 0 - 1 5.5 | 0 - 2 18.5 | 1 - 2 24 | 0 - 3 90 | 1 - 3 120 | 2 - 3 300
+- **Halftime Draw No Bet**: Universidad Catolica 1.52 | Everton de Vina Del Mar 2.37
+- **Goal Scored in both Halves**: Yes 1.65 | No 2.15
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 12 | Yes and No 5.8 | No and Yes 3.55 | No and No 1.72
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.95 | Tie 3.5
+- **Universidad Catolica to Win Both Halves**: Yes 4.4 | No 1.15
+- **Everton de Vina Del Mar to Win Both Halves**: Yes 7.3 | No 1.04
+- **Second-Half Result**: Universidad Catolica 2.2 | Draw 2.7 | Everton de Vina Del Mar 3.65
+- **Second-Half Double Chance**: Universidad Catolica or Draw 1.27 | Universidad Catolica or Everton de Vina Del Mar 1.42 | Everton de Vina Del Mar or Draw 1.62
+- **Both Teams to Score in Second Half**: Yes 2.87 | No 1.39
+- **First Half Universidad Catolica Exact Total Goals**: 0 1.95 | 1 2.45 | 2+ 4.6
+- **First Half Everton de Vina Del Mar Exact Total Goals**: 0 1.57 | 1 2.72 | 2+ 6.9
+- **Second Half - Over/Under Total Goals Universidad Catolica**: Over 0.5 1.52 | Under 0.5 2.42 | Over 1.5 3.3 | Under 1.5 1.31 | Over 2.5 7.6 | Under 2.5 1.07 | Over 3.5 12.5 | Under 3.5 1.01
+- **Second Half - Over/Under Total Goals Everton de Vina Del Mar**: Over 0.5 1.9 | Under 0.5 1.83 | Over 1.5 5.1 | Under 1.5 1.14 | Over 2.5 11 | Under 2.5 1.02
+- **First Half Total Goals**: 0 3.1 | 1 2.52 | 2 3.85 | 3 8.5 | 4+ 11.5
+- **Total Goals Range First Half**: 0-1 1.5 | 0-2 1.13 | 1-2 1.55 | 2-3 2.55
+- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 1.5 3.45 | Universidad Catolica / Universidad Catolica and Under 1.5 19.5 | Universidad Catolica / Draw and Over 1.5 16 | Draw / Universidad Catolica and Over 1.5 7.3 | Draw / Universidad Catolica and Under 1.5 15 | Draw / Draw and Over 1.5 10 | Draw / Draw and Under 1.5 10.5 | Draw / Everton de Vina Del Mar and Over 1.5 13 | Draw / Everton de Vina Del Mar and Under 1.5 21 | Everton de Vina Del Mar / Draw and Over 1.5 16 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 1.5 7.3 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 1.5 28
+- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 2.5 4.3 | Universidad Catolica / Universidad Catolica and Under 2.5 8.75 | Universidad Catolica / Draw and Over 2.5 35 | Universidad Catolica / Draw and Under 2.5 28 | Draw / Universidad Catolica and Over 2.5 9.5 | Draw / Universidad Catolica and Under 2.5 10.25 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 7.7 | Draw / Everton de Vina Del Mar and Over 2.5 16.5 | Draw / Everton de Vina Del Mar and Under 2.5 16.5 | Everton de Vina Del Mar / Draw and Over 2.5 35 | Everton de Vina Del Mar / Draw and Under 2.5 28 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 2.5 9.25 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 2.5 15.5
+- **Halftime/Full Time and Over/Under Goals**: Universidad Catolica / Universidad Catolica and Over 3.5 6.9 | Universidad Catolica / Universidad Catolica and Under 3.5 4.9 | Universidad Catolica / Draw and Over 3.5 35 | Universidad Catolica / Draw and Under 3.5 28 | Draw / Universidad Catolica and Over 3.5 19 | Draw / Universidad Catolica and Under 3.5 6.8 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 7.7 | Draw / Everton de Vina Del Mar and Over 3.5 37 | Draw / Everton de Vina Del Mar and Under 3.5 10.75 | Everton de Vina Del Mar / Draw and Over 3.5 35 | Everton de Vina Del Mar / Draw and Under 3.5 28 | Everton de Vina Del Mar / Everton de Vina Del Mar and Over 3.5 17 | Everton de Vina Del Mar / Everton de Vina Del Mar and Under 3.5 8.75
+- **Match Result with Over/Under (1.5)**: Universidad Catolica and Over 1.5 2.22 | Universidad Catolica and Under 1.5 8.25 | Everton de Vina Del Mar and Over 1.5 4.35 | Everton de Vina Del Mar and Under 1.5 11.75 | Draw and Over 1.5 4.6 | Draw and Under 1.5 10.5
+- **Match Result with Over/Under (2.5)**: Universidad Catolica and Over 2.5 2.75 | Universidad Catolica and Under 2.5 4.75 | Everton de Vina Del Mar and Over 2.5 5.3 | Everton de Vina Del Mar and Under 2.5 7.8 | Draw and Over 2.5 11 | Draw and Under 2.5 5
+- **Match Result with Over/Under (3.5)**: Universidad Catolica and Over 3.5 4.65 | Universidad Catolica and Under 3.5 2.77 | Everton de Vina Del Mar and Over 3.5 10.25 | Everton de Vina Del Mar and Under 3.5 4.6 | Draw and Over 3.5 11 | Draw and Under 3.5 5
+- **Match Result with Over/Under (4.5)**: Universidad Catolica and Over 4.5 7.3 | Universidad Catolica and Under 4.5 2.27 | Everton de Vina Del Mar and Over 4.5 15.5 | Everton de Vina Del Mar and Under 4.5 3.95 | Draw and Over 4.5 45 | Draw and Under 4.5 3.8
+- **Match Result with Over/Under (5.5)**: Universidad Catolica and Over 5.5 16 | Universidad Catolica and Under 5.5 1.98 | Everton de Vina Del Mar and Over 5.5 37 | Everton de Vina Del Mar and Under 5.5 3.45 | Draw and Over 5.5 40 | Draw and Under 5.5 3.8
+- **Double Chance with Over/Under (1.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 1.5 1.6 | Universidad Catolica or Everton de Vina Del Mar and Under 1.5 5.3 | Universidad Catolica or Draw and Over 1.5 1.62 | Universidad Catolica or Draw and Under 1.5 5.6 | Everton de Vina Del Mar or Draw and Over 1.5 2.42 | Everton de Vina Del Mar or Draw and Under 1.5 7
+- **Double Chance with Over/Under (2.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 2.5 1.95 | Universidad Catolica or Everton de Vina Del Mar and Under 2.5 3.25 | Universidad Catolica or Draw and Over 2.5 2.35 | Universidad Catolica or Draw and Under 2.5 2.67 | Everton de Vina Del Mar or Draw and Over 2.5 3.95 | Everton de Vina Del Mar or Draw and Under 2.5 3.35
+- **Double Chance with Over/Under (3.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 3.5 3.5 | Universidad Catolica or Everton de Vina Del Mar and Under 3.5 1.88 | Universidad Catolica or Draw and Over 3.5 3.55 | Universidad Catolica or Draw and Under 3.5 1.93 | Everton de Vina Del Mar or Draw and Over 3.5 5.8 | Everton de Vina Del Mar or Draw and Under 3.5 2.62
+- **Double Chance with Over/Under (4.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 4.5 5.5 | Universidad Catolica or Everton de Vina Del Mar and Under 4.5 1.57 | Universidad Catolica or Draw and Over 4.5 6.8 | Universidad Catolica or Draw and Under 4.5 1.55 | Everton de Vina Del Mar or Draw and Over 4.5 12 | Everton de Vina Del Mar or Draw and Under 4.5 2.12
+- **Double Chance with Over/Under (5.5)**: Universidad Catolica or Everton de Vina Del Mar and Over 5.5 12 | Universidad Catolica or Everton de Vina Del Mar and Under 5.5 1.36 | Universidad Catolica or Draw and Over 5.5 12.5 | Universidad Catolica or Draw and Under 5.5 1.4 | Everton de Vina Del Mar or Draw and Over 5.5 22 | Everton de Vina Del Mar or Draw and Under 5.5 1.95
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.02 | No and Over 2.5 8 | Yes and Under 2.5 7.8 | No and Under 2.5 2.67
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3 | No and Over 3.5 20 | Yes and Under 3.5 3.2 | No and Under 3.5 2.3
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 5.2 | No and Over 4.5 55 | Yes and Under 4.5 2.2 | No and Under 4.5 2.15
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 10 | No and Over 5.5 175 | Yes and Under 5.5 1.83 | No and Under 5.5 2.1
+- **Match Result / Both Teams to Score**: Universidad Catolica / Yes 3.5 | Universidad Catolica / No 3.45 | Draw / Yes 4.6 | Draw / No 10.5 | Everton de Vina Del Mar / Yes 6 | Everton de Vina Del Mar / No 6.6
+- **Double Chance / Both Teams to Score**: Universidad Catolica or Everton de Vina Del Mar and Yes 2.42 | Universidad Catolica or Everton de Vina Del Mar and No 2.47 | Universidad Catolica or Draw and Yes 2.18 | Universidad Catolica or Draw and No 2.95 | Everton de Vina Del Mar or Draw and Yes 2.9 | Everton de Vina Del Mar or Draw and No 5
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 2.62 | No 1.45
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.12 | Under 27:59 minutes 1.83 | No Score 10.5
+- **Universidad Catolica to Score in Both Halves**: Yes 2.7 | No 1.42
+- **Everton de Vina Del Mar to Score in Both Halves**: Yes 4.15 | No 1.21
+- **Own Goal**: Yes 9 | No 1.04
+- **Winning Margin**: Universidad Catolica to win by exactly 1 goal 3.9 | Universidad Catolica to win by exactly 2 goals 5.4 | Universidad Catolica to win by 3 or more goals 6.8 | Draw 3.95 | Everton de Vina Del Mar to win by exactly 1 goal 5.3 | Everton de Vina Del Mar to win by exactly 2 goals 9 | Everton de Vina Del Mar to win by 3 or more goals 18
+- **Penalty Awarded First Half**: Yes 4.7 | No 1.17
+- **Team to Score a Penalty**: Universidad Catolica 5.1 | Everton de Vina Del Mar 6.2
+- **Team to Miss a Penalty**: Universidad Catolica 14.5 | Everton de Vina Del Mar 17.5
+- **Universidad Catolica Penalty Awarded**: Yes 3.95
+- **Everton de Vina Del Mar Penalty Awarded**: Yes 4.6
+- **Two Penalties Awarded**: Yes 8
+- **Both teams to win a penalty**: Yes 17
+- **Run of Play**: Universidad Catolica to score first and win 2.15 | Universidad Catolica to score first and draw 8.75 | Universidad Catolica to score first and lose 18 | Everton de Vina Del Mar to score first and win 4 | Everton de Vina Del Mar to score first and draw 8.75 | Everton de Vina Del Mar to score first and lose 10.75 | No Score 10.5
+- **Universidad Catolica Wins From Behind**: Yes 7 | No 1.07
+- **Everton de Vina Del Mar Wins From Behind**: Yes 9 | No 1.03
+- **Match Result or Both Teams to Score**: Universidad Catolica or GG 1.16 | Universidad Catolica or NG 1.34 | Draw or GG 1.44 | Draw or NG 1.45 | Everton de Vina Del Mar or GG 1.33 | Everton de Vina Del Mar or NG 1.53
+- **Match Result or Over/Under Total Goals 2.5**: Universidad Catolica or Under 2.5 1.22 | Universidad Catolica or Over 2.5 1.27 | Draw or Over 2.5 1.28 | Everton de Vina Del Mar or Over 2.5 1.38 | Everton de Vina Del Mar or Under 2.5 1.47 | Draw or Under 2.5 1.65
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.9 | (0-1) (0-2) or (0-3) 7.1 | (4-0) (5-0) or (6-0) 25 | (0-4) (0-5) or (0-6) 110 | (2-1) (3-1) or (4-1) 4.9 | (1-2) (1-3) or (1-4) 8.25 | (3-2) (4-2) (4-3) or (5-1) 13 | (2-3) (2-4) (3-4) or (1-5) 22 | Universidad Catolica to win by any other score 50 | Everton de Vina Del Mar to win by any other score 175 | Score Draw 4.6 | No Score 10.5
+- **Anytime Correct Score**: 1 - 0 1.67 | 2 - 0 3.05 | 2 - 1 3.45 | 3 - 0 6.4 | 3 - 1 6.6 | 3 - 2 12 | 4 - 0 16 | 4 - 1 15.5 | 4 - 2 27 | 4 - 3 70 | 5 - 0 45 | 5 - 1 45 | 5 - 2 80 | 5 - 3 250 | 6 - 0 175 | 6 - 1 175 | 6 - 2 300 | 1 - 1 2.32 | 2 - 2 6.5 | 3 - 3 30 | 4 - 4 250 | 0 - 1 2.37 | 0 - 2 5.9 | 1 - 2 4.85 | 0 - 3 17.5 | 1 - 3 13 | 2 - 3 17 | 0 - 4 65 | 1 - 4 45 | 2 - 4 55 | 3 - 4 110 | 0 - 5 300 | 1 - 5 200 | 2 - 5 300
+- **Asian Handicap (Current Score 0 - 0)**: Universidad Catolica -1.0 2.65 | Everton de Vina Del Mar +1.0 1.52 | Universidad Catolica -0.5 1.91 | Everton de Vina Del Mar +0.5 1.93 | Universidad Catolica 0.0 1.47 | Everton de Vina Del Mar 0.0 2.75
+- **Asian (Over/Under) Goals**: Over 2.0 1.36 | Under 2.0 3.3 | Over 2.5 1.75 | Under 2.5 2.15 | Over 3.0 2.25 | Under 3.0 1.67 | Over 3.5 2.85 | Under 3.5 1.45
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Universidad Catolica -0.5 2.5 | Everton de Vina Del Mar +0.5 1.53 | Universidad Catolica 0.0 1.55 | Everton de Vina Del Mar 0.0 2.47
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.36 | Under 0.5 3.15 | Over 1.0 1.75 | Under 1.0 2.1 | Over 1.5 2.62 | Under 1.5 1.5
+- **First Goal Before 27:00**: Goal Before Minute 27 1.88 | No Goal Before Minute 27 1.87
+- **Goal Scored After Minute 75:00**: Goal After Minute 75 1.9 | No Goal After Minute 75 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.95 | No Goal Before Minute 10:00 1.23 | Goal Before Minute 20:00 2.32 | No Goal Before Minute 20:00 1.57 | Goal Before Minute 30:00 1.75 | No Goal Before Minute 30:00 2 | Goal Before Minute 40:00 1.47 | No Goal Before Minute 40:00 2.57 | Goal Before Minute 50:00 1.29 | No Goal Before Minute 50:00 3.4 | Goal Before Minute 60:00 1.18 | No Goal Before Minute 60:00 4.4 | Goal Before Minute 70:00 1.12 | No Goal Before Minute 70:00 5.6 | Goal Before Minute 80:00 1.08 | No Goal Before Minute 80:00 7
+- **Universidad Catolica Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.6 | No Goal Before Minute 10 10:00 1.12 | Goal Before Minute 20 20:00 3.35 | No Goal Before Minute 20 20:00 1.3 | Goal Before Minute 30 30:00 2.45 | No Goal Before Minute 30 30:00 1.52 | Goal Before Minute 40 40:00 1.98 | No Goal Before Minute 40 40:00 1.78 | Goal Before Minute 50 50:00 1.67 | No Goal Before Minute 50 50:00 2.12 | Goal Before Minute 60 60:00 1.5 | No Goal Before Minute 60 60:00 2.5 | Goal Before Minute 70 70:00 1.36 | No Goal Before Minute 70 70:00 3 | Goal Before Minute 80 80:00 1.27 | No Goal Before Minute 80 80:00 3.55
+- **Everton de Vina Del Mar Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.35 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.2 | No Goal Before Minute 30 30:00 1.32 | Goal Before Minute 40 40:00 2.57 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.12 | No Goal Before Minute 50 50:00 1.67 | Goal Before Minute 60 60:00 1.87 | No Goal Before Minute 60 60:00 1.87 | Goal Before Minute 70 70:00 1.67 | No Goal Before Minute 70 70:00 2.12 | Goal Before Minute 80 80:00 1.53 | No Goal Before Minute 80 80:00 2.4
+- **Result By Minute 00:00 - 09:59**: Universidad Catolica 6.9 | Draw 1.21 | Everton de Vina Del Mar 10
+- **Result By Minute 00:00 - 19:59**: Universidad Catolica 4.15 | Draw 1.5 | Everton de Vina Del Mar 6.2
+- **Result By Minute 00:00 - 29:59**: Universidad Catolica 3.2 | Draw 1.8 | Everton de Vina Del Mar 4.9
+- **Result By Minute 00:00 - 39:59**: Universidad Catolica 2.72 | Draw 2.12 | Everton de Vina Del Mar 4.3
+- **Result By Minute 00:00 - 49:59**: Universidad Catolica 2.42 | Draw 2.47 | Everton de Vina Del Mar 3.95
+- **Result By Minute 00:00 - 59:59**: Universidad Catolica 2.22 | Draw 2.82 | Everton de Vina Del Mar 3.75
+- **Result By Minute 00:00 - 69:59**: Universidad Catolica 2.1 | Draw 3.15 | Everton de Vina Del Mar 3.65
+- **Result By Minute 00:00 - 79:59**: Universidad Catolica 2 | Draw 3.45 | Everton de Vina Del Mar 3.6
+- **Result per Minute Range (00:00 - 14:59)**: Universidad Catolica 5.1 | Draw 1.36 | Everton de Vina Del Mar 7.4
+- **Result per Minute Range (15:00 - 29:59)**: Universidad Catolica 4.65 | Draw 1.4 | Everton de Vina Del Mar 6.9
+- **Result per Minute Range (30:00 - 45:00)**: Universidad Catolica 4.25 | Draw 1.47 | Everton de Vina Del Mar 6.3
+- **Result per Minute Range (45:00 - 59:59)**: Universidad Catolica 4.25 | Draw 1.47 | Everton de Vina Del Mar 6.4
+- **Result per Minute Range (60:00 - 74:59)**: Universidad Catolica 4.05 | Draw 1.52 | Everton de Vina Del Mar 6.1
+- **Result per Minute Range (75:00 - 90:00)**: Universidad Catolica 3.45 | Draw 1.7 | Everton de Vina Del Mar 5.3
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.87 | Under 0.5 1.38
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.65 | Under 0.5 1.44
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.4 | Under 0.5 1.53
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.4 | Under 0.5 1.53
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.3 | Under 0.5 1.57
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.95 | 10:00 - 19:59 4.85 | 20:00 - 29:59 6 | 30:00 - 39:59 7.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 12 | 60:00 - 69:59 16 | 70:00 - 79:59 21 | 80:00 - 90+ 22 | No Score 10.5
+- **Time of Next Goal Universidad Catolica (Goal 1)**: 00:00 - 09:59 5.6 | 10:00 - 19:59 6.9 | 20:00 - 29:59 7.7 | 30:00 - 39:59 8.5 | 40:00 - 49:59 9 | 50:00 - 59:59 10.75 | 60:00 - 69:59 12.5 | 70:00 - 79:59 15 | 80:00 - 90+ 13.5 | No Score 4.45
+- **Time of Next Goal Everton de Vina Del Mar (Goal 1)**: 00:00 - 09:59 7 | 10:00 - 19:59 9.25 | 20:00 - 29:59 9.75 | 30:00 - 39:59 10.5 | 40:00 - 49:59 10.25 | 50:00 - 59:59 11.75 | 60:00 - 69:59 13 | 70:00 - 79:59 14 | 80:00 - 90+ 12 | No Score 2.85
+- **Exact Total Goals**: 0 10.5 | 1 5.3 | 2 3.8 | 3 3.9 | 4 5.3 | 5 8.75 | 6 17 | 7+ 14
+- **Win Rest of Match [0 - 0]**: Universidad Catolica 1.93 | Draw 3.95 | Everton de Vina Del Mar 3.6
+- **Half-Time/Full-Time Corners**: Universidad Catolica / Universidad Catolica 2.15 | Universidad Catolica / Draw 16.5 | Universidad Catolica / Everton de Vina Del Mar 14.5 | Draw / Universidad Catolica 9.5 | Draw / Draw 23 | Draw / Everton de Vina Del Mar 12 | Everton de Vina Del Mar / Universidad Catolica 11.75 | Everton de Vina Del Mar / Draw 18.5 | Everton de Vina Del Mar / Everton de Vina Del Mar 4.25
+- **Second-Half Draw No Bet**: Universidad Catolica 1.5 | Everton de Vina Del Mar 2.47
+- **Over 1.5 Goals Scored in Both Halves**: Yes 4.5 | No 1.18
+- **Under 1.5 Goals Scored in Both Halves**: Yes 2.72 | No 1.42
+- **Next Set Piece after min (01:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
+- **Next Set Piece after min (02:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
+- **Next Set Piece after min (03:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.2
+- **What will happen at (00:00 - 00:59)**: Corner Kick 6.7 | Offside 12.5 | Booking 23 | Goal 26
+- **What will happen at (01:00 - 01:59)**: Corner Kick 6.7 | Offside 12.5 | Booking 23 | Goal 20
+- **What will happen at (02:00 - 02:59)**: Corner Kick 6.9 | Offside 12.5 | Booking 23 | Goal 17
+- **What will happen at (00:00 - 04:59)**: Corner Kick 2.2 | Offside 3.95 | Booking 7.8 | Goal 6.1
+- **What will happen at (05:00 - 09:59)**: Corner Kick 2.02 | Offside 4.1 | Booking 5.9 | Goal 5.4
+- **What will happen at (10:00 - 14:59)**: Corner Kick 2.05 | Offside 4.1 | Booking 4.45 | Goal 5.3
