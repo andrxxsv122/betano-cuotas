@@ -1,0 +1,188 @@
+{
+ "generado": "2026-12-15 16:51 Chile",
+ "props": {
+  "Portland Trail Blazers - Denver Nuggets|Christian Braun|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 50
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 54
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 60
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,75 implica 57,1% y las 7 casas, todas con los dos lados, dan 60,6% justo. Con el extremo bajo la ventaja es de 2,9 puntos. Es poca, pero real y consistente. Historial de Betano en este mercado: ROI -0,2% con 786 casos, sin sobreprecio. Apuesta chica a favor, sin entusiasmo.",
+    "rac": "Menos de 1,5 viene en 4 de los últimos 5 y 8 de 15. Los últimos tres partidos fueron 1, 0 y 1 triples. Pero en los últimos 10 solo 5 de 10, y antes hubo tres partidos con 3 triples. La forma reciente favorece el under, aunque es una racha corta.",
+    "reg": "El promedio de los últimos 10 es 1,8, sobre la línea de 1,5. La temporada (13 de 22, 59%) es más baja que la racha de 4 de 5. Si la racha se corrige, el under pierde terreno. Los últimos 10 están en 5 de 10, o sea cara o cruz. Yo me inclino al over.",
+    "min": "Promedia 31,6 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. Con rol estable, el volumen de tiros no cambia. Eso no empuja hacia ningún lado, así que el under depende solo del precio. Sin ventaja de oportunidad, paso.",
+    "riv": "Contra POR solo hay un dato: 1 triple. Es muy poco para inferir. Los rivales recientes son mezclados: 3 contra UTAH, DAL, CHI y HOU, y 0 o 1 contra PHI, TOR, SAC, GS y BOS. No veo que el rival de hoy incline la línea. Sin cruce claro, paso.",
+    "var": "Piso 0, promedio 1,8, y la línea 1,5 queda pegada al promedio. Los triples son muy dispersos: en 10 partidos hubo cuatro con 3. Un solo partido caliente rompe el under. Cinco de los diez fueron de 1 o menos, así que quedó cerca de la línea muchas veces. Riesgo alto para tan poca ventaja.",
+    "cal": "7 casas de referencia, las 7 con los dos lados, línea más/menos y sin alarmas. Muestra de 22 partidos, aceptable pero no grande. Los datos alcanzan para decidir, y la ventaja de 2,9 puntos cae en el rango de Buena. Base suficiente, sin cobertura débil. A favor, con stake mínimo.",
+    "dia": "El promedio de 1,8 está sobre la línea, y 3 triples en cuatro de los últimos 10 partidos muestra techo alto. Contra POR solo hay un dato, así que no sabemos nada del cruce. Con 2,9 puntos de ventaja, un margen mínimo, cualquier error en el modelo borra la ventaja. Con 13 de 22 en la temporada, no hay nada contundente.",
+    "con": "No hay alarmas, hay 7 casas con los dos lados, y es una apuesta simple. Pero la ventaja es de solo 2,9 puntos, lejos de los 6 a 8 de Valor, y los últimos 10 están 5 de 10. Con el promedio sobre la línea, ante la duda, paso. Solo sirve como Buena de stake mínimo.",
+    "agr": "El valor esperado es positivo: 60,0% por 1,75 da cerca de +5% de retorno. Los 2,9 puntos con el extremo bajo son poco, pero sin alarmas y con 7 casas de acuerdo, juego. El 4 de 5 reciente acompaña. Es EV chico, así que stake chico, no más de 0,5 u."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "texto": "Probabilidad estimada 58 a 61%. Con el extremo bajo la ventaja es de 2,9 puntos sobre el 57,1% de la cuota 1,75, o sea unos +5% de EV. Cae en Buena: 2 a 6 puntos, 7 casas con los dos lados y sin alarmas. A favor: 7 casas coinciden en 60,6% justo y el under viene 4 de 5 en los últimos 5. En contra: el promedio de 10 partidos es 1,8, sobre la línea, y hubo 3 triples en cuatro de esos 10. Además, contra POR solo hay un dato y los últimos 10 están 5 de 10. Solo simple, nunca en combinada. Stake con 1/4 de Kelly: unos 0,4 a 0,5 u, tope 0,5 u. Revisar la cuota antes del partido, que siga en 1,75 o más, y el reporte de lesiones de DEN y que Braun juegue sus minutos normales."
+   }
+  },
+  "Cleveland Cavaliers - San Antonio Spurs|Peyton Watson|triples|1.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 42
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 45
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 42
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 42
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 38
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 41
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 43
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa es 42,7% y Betano implica 41,7%. Con el extremo bajo la ventaja es -0,1 puntos, o sea cero. Además el historial de Betano en este mercado es caro: ROI -19,1% con 2.882 apuestas. No hay precio que perseguir. Paso.",
+    "rac": "La racha va a medias: 5 de 10 en L10 y 7 de 15 en L15, pero solo 1 de 5 en L5. Los últimos dos partidos (3 y 2) cumplen la línea. No hay una racha clara a favor ni en contra. Paso.",
+    "reg": "El promedio de L10 es 1,6 triples, apenas sobre la línea de 1,5. En la temporada cumple 8 de 21 (38%), por debajo del 41,7% implícito. La regresión apunta a que el 50% de L10 se enfría hacia ese 38%. En contra.",
+    "min": "Promedia 28 minutos en L5, descansó 3 días, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. La oportunidad está estable. Pero el piso de 0 en los últimos 10 muestra que los minutos no garantizan triples. Voto a favor con poca convicción.",
+    "riv": "No hay datos contra SA, así que no puedo hablar del cruce. Contra los rivales recientes los números son parejos: 0 vs GS, 0 vs MIA, 4 vs ORL, 3 vs IND, 2 vs CHI. Sin información del rival de hoy, el promedio no dice casi nada. Paso.",
+    "var": "La dispersión es alta: dos ceros y un 4 en 10 partidos, con piso 0. Llegar a 2 o más depende de que caigan los tiros. La línea de 1,5 queda muy cerca del promedio de 1,6, pero seis de los diez partidos quedaron en 0 o 1. Voto en contra.",
+    "cal": "Hay 7 casas de referencia, todas con los dos lados, y no hay alarmas. La base de precio es sólida. La muestra de temporada es corta, 21 partidos, y la ventaja con el extremo bajo es negativa. Con datos suficientes pero sin ventaja, paso.",
+    "dia": "Falla uno: solo 1 de 5 en L5 y 8 de 21 en la temporada, 38%, bajo el 41,7% implícito. Falla dos: Betano rinde 34,6% real contra 39,8% implícito en este mercado, con ROI -19,1%. Falla tres: ventaja de -0,1 con el extremo bajo y sin datos contra SA. Perdería por precio y por dispersión.",
+    "con": "No hay alarmas, pero tampoco hay ventaja clara: -0,1 puntos con el extremo bajo. El historial caro de Betano en este mercado, con ROI -19,1%, pesa más. Con la banca no se apuesta a precio justo con racha mixta. Paso.",
+    "agr": "Con la probabilidad justa de 42,7% y cuota 2,4, el valor esperado es de unos +2,5%. Es positivo pero mínimo, y desaparece con el extremo bajo. Aceptaría el riesgo solo en simple y con stake mínimo. Voto a favor con baja convicción."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "No apostar",
+    "texto": "Probabilidad estimada: 38% a 43%. La ventaja con el extremo bajo es -0,1 puntos, así que no califica ni a Valor ni a Buena, que exige 2 a 6 puntos, ni a Limpia, que parte en 0. Es un precio justo sin margen, y el historial de Betano en este mercado es caro: ROI -19,1% en 2.882 apuestas, 34,6% real contra 39,8% implícito. A favor: 7 casas con los dos lados y sin alarmas, y 28 minutos estables sin bajas ni lesión reportada. En contra: 8 de 21 en la temporada (38%) y 1 de 5 en L5, con piso 0 y dispersión alta, y sin datos contra SA. Stake: 0 u. Revisar antes de cualquier cambio: que la cuota suba a 2,5 o más, que algún bot de referencia mueva la línea, y el reporte oficial de lesiones y minutos antes del partido."
+   }
+  },
+  "Cleveland Cavaliers - San Antonio Spurs|James Harden|ast|6.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "con": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 55
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa de referencia es 56,0% y Betano implica 55,6%: solo 0,4 puntos de ventaja, y con el extremo bajo queda en -0,5. No hay precio que pagar por esto. Además el historial de Betano en este mercado tiene ROI de -6,5% en 861 apuestas. Sin ventaja, no apuesto.",
+    "rac": "La forma no ayuda al Menos. En los últimos 5 cumplió solo 2 de 5 y en los últimos 10 va 5 de 10. La temporada es más favorable (14 de 23), pero lo reciente se inclina hacia el Más. No hay racha clara a seguir en ninguna dirección, así que paso.",
+    "reg": "El promedio de los últimos 10 es 7,1, sobre la línea de 6,5. Con la temporada en 14 de 23 para el Menos (61%), la regresión podría empujar hacia abajo, pero lo reciente está por encima de la línea. Los 9 y 10 recientes sugieren que la línea está bien puesta o algo baja. Voto en contra, con poca convicción.",
+    "min": "Juega 32,8 minutos de promedio en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares en Cleveland. Con 3 días de descanso, la oportunidad está estable. Nada cambia el escenario de asistencias, así que mi dato no inclina la balanza. Paso.",
+    "riv": "No hay valores previos de Harden contra San Antonio con este equipo, así que no puedo medir el cruce de hoy. Los rivales recientes dan registros muy dispares: 9 contra GS, MIA y MEM, y 4 o 5 contra otros. Sin datos del rival no puedo opinar con base. Paso.",
+    "var": "El jugador es muy disperso: piso de 4, techo de 10 y promedio de 7,1 contra una línea de 6,5. Cinco de los últimos 10 partidos fueron de 9 o más, y cuatro quedaron en 5 o 6, cerca de la línea. Distribución bimodal, con la media por encima de la línea. El riesgo es alto para el Menos. Voto en contra.",
+    "cal": "La muestra de temporada es chica pero usable (23 partidos). Hay 8 casas de referencia y 7 con los dos lados, línea más/menos y sin alarmas. La base de datos es sólida, pero el problema es que no hay ventaja que justifique la apuesta. La calidad alcanza para decidir y la decisión es no apostar.",
+    "dia": "Por qué pierde: el promedio de los últimos 10 es 7,1, sobre la línea, y 5 de esos partidos fueron de 9 o más. Solo 2 de los últimos 5 cumplieron el Menos. La ventaja con el extremo bajo es -0,5 y el historial de Betano en este mercado es de ROI -6,5% con n=861. No hay colchón. Voto en contra.",
+    "con": "Sin alarmas, pero tampoco hay ventaja clara: +0,4 puntos con el precio promedio y -0,5 con el extremo bajo. Mi umbral exige ventaja evidente. Con ante la duda como regla y un historial de Betano con ROI negativo en este mercado, la banca se cuida pasando.",
+    "agr": "Acepto riesgo, pero necesito valor esperado positivo y aquí no lo hay con el extremo bajo: -0,5 puntos. Aun con el promedio de casas, +0,4 es un margen mínimo que se come con cualquier error de estimación. Ni siquiera la agresividad justifica esto. Paso."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "No apostar",
+    "texto": "Probabilidad estimada del Menos 6,5 asistencias: 52 a 56%. Contra la cuota de 1,80 (55,6% implícito), la ventaja con el extremo bajo es -0,5 puntos, o sea nula o negativa. A favor: la temporada va 14 de 23 (61%) en el Menos y no hay alarmas ni bajas nuevas, con 7 casas con los dos lados. En contra: el promedio de los últimos 10 es 7,1, sobre la línea; solo 2 de 5 y 5 de 10 recientes cumplen el Menos; y Betano tiene ROI de -6,5% en 861 apuestas de este mercado. Además no hay datos contra San Antonio y el jugador es disperso (piso 4, techo 10). No llega ni a la categoría Limpia (0 a 2 puntos). Stake: 0 u. Revisar: si la línea sube a 7,5 o la cuota mejora lo suficiente como para dar ventaja con el extremo bajo, y confirmar el reporte oficial de lesiones antes del partido."
+   }
+  }
+ }
+}

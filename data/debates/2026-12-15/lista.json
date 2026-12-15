@@ -1,0 +1,35 @@
+[
+ {
+  "n": 1,
+  "clave": "Portland Trail Blazers - Denver Nuggets|Christian Braun|triples|1.5|menos",
+  "jugador": "Christian Braun",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.75,
+  "puntos": 3.5,
+  "partido": "Portland Trail Blazers - Denver Nuggets"
+ },
+ {
+  "n": 2,
+  "clave": "Cleveland Cavaliers - San Antonio Spurs|Peyton Watson|triples|1.5|mas",
+  "jugador": "Peyton Watson",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "mas",
+  "cuota": 2.4,
+  "puntos": 1.0,
+  "partido": "Cleveland Cavaliers - San Antonio Spurs"
+ },
+ {
+  "n": 3,
+  "clave": "Cleveland Cavaliers - San Antonio Spurs|James Harden|ast|6.5|menos",
+  "jugador": "James Harden",
+  "stat": "ast",
+  "linea": 6.5,
+  "lado": "menos",
+  "cuota": 1.8,
+  "puntos": 0.4,
+  "partido": "Cleveland Cavaliers - San Antonio Spurs"
+ }
+]
