@@ -8,6 +8,8 @@ on:
   push:
     branches: [prop-lab]
     paths: [".github/ejecutar_cierre"]  # editar ese archivo dispara el cierre
+# Desde el 15/12/2026 lo dispara la tarea programada "Prop Lab NBA cierre" (20:4x y 22:4x Chile).
+# Cada corrida toma solo los partidos con Valor/Buena/Limpia que empiezan en las próximas 2,5 horas.
   workflow_dispatch:
 
 permissions:
@@ -40,10 +42,13 @@ jobs:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
           CIERRE: "1"
+          VENTANA_MIN: "150"
         run: python scripts/referencia_odds_api.py
       - name: 4) Motor
         run: python scripts/motor.py
       - name: 5) Guardar cuota y precio de cierre en el registro
+        env:
+          VENTANA_MIN: "150"
         run: python scripts/registro.py cierre
       - name: Guardar en el repositorio
         if: always()

@@ -213,12 +213,14 @@ def cierre():
     filas = leer()
     m = json.load(open(MOTOR, encoding="utf-8"))
     ahora = datetime.now(timezone.utc)
+    ventana = timedelta(minutes=int(os.environ.get("VENTANA_MIN") or 150))
     idx = {(norm(p["jugador"]), p["stat"], float(p["linea"]), p["lado"]): p for p in m["props"]}
     hechas = 0
     for r in filas:
         if r["resultado"] or not r.get("inicio"):
             continue
-        if datetime.fromisoformat(r["inicio"].replace("Z", "+00:00")) <= ahora:
+        ini = datetime.fromisoformat(r["inicio"].replace("Z", "+00:00"))
+        if ini <= ahora or ini > ahora + ventana:  # solo partidos por empezar dentro de la ventana del cierre
             continue
         p = idx.get((norm(r["jugador"]), r["stat"], float(r["linea"]), r["lado"]))
         if not p:

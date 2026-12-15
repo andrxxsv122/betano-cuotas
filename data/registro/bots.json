@@ -386,8 +386,20 @@
    "pasar": 3
   },
   {
-   "bot": "Conservador",
+   "bot": "Conservador (hasta 15/12)",
    "id": "con",
+   "origen": "todos",
+   "n": 0,
+   "pct": null,
+   "prob_media": null,
+   "unidades": 0,
+   "en_contra_n": 0,
+   "en_contra_acierta": 0,
+   "pasar": 29
+  },
+  {
+   "bot": "Modelo propio",
+   "id": "mod",
    "origen": "todos",
    "n": 0,
    "pct": null,
@@ -521,7 +533,7 @@
     "pasar": 4
    },
    {
-    "bot": "Conservador",
+    "bot": "Conservador (hasta 15/12)",
     "id": "con",
     "origen": "usuario",
     "n": 0,
@@ -643,7 +655,7 @@
     "pasar": 1
    },
    {
-    "bot": "Conservador",
+    "bot": "Conservador (hasta 15/12)",
     "id": "con",
     "origen": "Claude",
     "n": 0,
@@ -789,7 +801,7 @@
     "pasar": 2
    },
    {
-    "bot": "Conservador",
+    "bot": "Conservador (hasta 15/12)",
     "id": "con",
     "origen": "tarea diaria",
     "n": 0,

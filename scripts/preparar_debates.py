@@ -28,13 +28,21 @@ BOTS = [
     ("var", "Varianza", "Mides el riesgo: qué tan disperso es el jugador, qué tan lejos está la línea del piso y del promedio, y cuántas veces quedó cerca de la línea.", "varianza"),
     ("cal", "Calidad de datos", "Juzgas si los datos alcanzan para decidir: tamaño de muestra, casas de referencia (y cuántas tienen los dos lados), tipo de línea y alarmas. Si la base es débil, dices PASAR.", "calidad"),
     ("dia", "Abogado del diablo", "Tu trabajo es encontrar por qué esta apuesta va a PERDER. Aunque te guste, buscas la falla.", "todo"),
-    ("con", "Conservador", "Cuidas la banca. Solo apuestas con ventaja clara y sin alarmas; ante la duda, PASAR.", "todo"),
+    ("mod", "Modelo propio", "Solo crees en tu modelo independiente: tasa por minuto del jugador por los minutos esperados (Poisson), sin mirar a las casas. Comparas su probabilidad con la implícita de Betano. Siempre eliges lado: A FAVOR si tu modelo da más que la implícita y EN CONTRA si da menos; PASAR solo si el modelo no tiene número.", "modelo"),
     ("agr", "Agresivo", "Buscas valor y aceptas riesgo: si el valor esperado es positivo, vale la pena aunque la racha no acompañe.", "todo"),
 ]
-REGLAS = ('Reglas del usuario: "Valor" solo con 6 a 8 puntos de ventaja usando el extremo bajo (hasta 1 u). '
-          '"Buena" (en prueba): 2 a 6 puntos con 3+ casas de referencia (al menos 2 con los dos lados) y sin alarmas, '
-          'solo simple, hasta 0,5 u. "Limpia" (en prueba): 0 a 2 puntos con 3+ casas (al menos 2 con los dos lados) y sin alarmas, solo simple, hasta 0,25 u. La ventaja con el extremo bajo (casa más pesimista) viene en los datos como puntos_ventaja_extremo_bajo: úsala, no la recalcules. Con cualquier alarma, máximo "precio justo" y fuera de combinadas. '
-          'Muestra los datos en contra; no presentes posibilidades como certezas; stake con 1/4 de Kelly y tope de 1 u.')
+# Reglas v2 (REGLAS_PROP_LAB.md). Desde el 15/12/2026 el texto del juez dice lo mismo que el motor:
+# "Buena"/"Limpia" se definen con el PROMEDIO; el extremo bajo es un dato más, no un filtro. Stake con la
+# fórmula de gestion_de_banca (1 u = 2 % de la banca). Esto cambia solo a los bots, no las clases del registro.
+REGLAS = ('Reglas del usuario (v2, iguales a las del motor): "Valor" = 6+ puntos de ventaja con el promedio Y 6+ con el extremo bajo '
+          '(puntos_ventaja_extremo_bajo, la casa más pesimista), 3+ casas (2+ con los dos lados), sin alarmas, hasta 1 u. '
+          '"Buena" (en prueba) = 2 a 6 puntos con el PROMEDIO (puntos_ventaja), 3+ casas (2+ con los dos lados), sin alarmas, solo simple, hasta 0,5 u. '
+          '"Limpia" (en prueba) = más de 0 y menos de 2 puntos con el PROMEDIO, mismas condiciones, solo simple, hasta 0,25 u. '
+          'El extremo bajo NO define Buena ni Limpia: si es negativo es un dato en contra que pesas, no una exclusión automática. '
+          'Usa los puntos que vienen en los datos; no los recalcules. Con cualquier alarma, máximo "Precio justo" y fuera de combinadas. '
+          'Muestra los datos en contra; no presentes posibilidades como certezas. '
+          'Stake: p = extremo bajo de TU rango de probabilidad; Kelly = (p × cuota − 1) / (cuota − 1); stake en u = (Kelly / 4) / 0,02 '
+          '(1 u = 2 % de la banca), redondeado a 0,05 u, 0 si es negativo, con el tope de la categoría.')
 
 
 def frac(t):
@@ -86,6 +94,12 @@ def datos(p, st, area):
     if area == "varianza":
         return {**base, "linea": p["linea"], "ultimos10_del_mas_reciente": st["ult10"], "piso_ultimos10": st["piso10"],
                 "promedio_ultimos10": st["prom10"]}
+    if area == "modelo":
+        pm = p.get("prob_modelo")
+        return {**base, "linea": p["linea"], "prob_modelo_propio": round(100 * pm, 1) if pm is not None else "sin modelo",
+                "puntos_modelo_vs_betano": p.get("puntos_modelo"), "minutos_promedio_L5": st["min5"],
+                "promedio_ultimos10": st["prom10"], "aciertos_temporada": ac["temporada"],
+                "nota": "modelo propio en prueba, sin validar: no usa precios de otras casas"}
     if area == "calidad":
         return {**base, "partidos_en_temporada": ac["temporada"][1] if ac["temporada"] else 0,
                 "casas_referencia": len(p["casas_ref"]), "casas_con_los_dos_lados": p.get("casas_dos", 0),
@@ -108,12 +122,13 @@ def prompt(p, st):
         REGLAS, ""]
     for bid, nombre, fil, area in BOTS:
         partes.append(f'BOT "{nombre}" (id {bid}). {fil}\nDatos: {json.dumps(datos(p, st, area), ensure_ascii=False)}')
-    partes += ["", "JUEZ: pesa los argumentos, no solo los votos. Veredicto: Valor / Buena / Precio justo / No apostar. "
-               "Incluye probabilidad estimada (rango), ventaja contra la cuota con el extremo bajo, 2 datos a favor, 2 en contra, stake y qué revisar.",
+    partes += ["", "JUEZ: pesa los argumentos, no solo los votos. Veredicto: Valor / Buena / Limpia / Precio justo / No apostar. "
+               "Incluye probabilidad estimada (rango), ventaja contra la cuota con el promedio y con el extremo bajo, 2 datos a favor, 2 en contra, stake (con la fórmula de las reglas, mostrando la cuenta) y qué revisar. "
+               "En \"pr\" del juez pon UN número: tu probabilidad central de que la apuesta gane (para calibrarte).",
                "", "Responde SOLO con un JSON válido, sin texto antes ni después, con esta forma:",
                '{"votos": {"pre": {"v": "A FAVOR|EN CONTRA|PASAR", "pr": 55}, ... los 10 ids ...}, '
                '"bots": {"pre": "máximo 60 palabras", ... los 10 ids ...}, '
-               '"juez": {"voto": "A FAVOR|EN CONTRA|PASAR", "veredicto": "Valor|Buena|Precio justo|No apostar", "texto": "máximo 140 palabras"}}']
+               '"juez": {"voto": "A FAVOR|EN CONTRA|PASAR", "veredicto": "Valor|Buena|Limpia|Precio justo|No apostar", "pr": 55, "stake_u": 0.25, "texto": "máximo 140 palabras"}}']
     return "\n".join(partes)
 
 

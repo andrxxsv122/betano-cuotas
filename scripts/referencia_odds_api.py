@@ -77,6 +77,9 @@ if CIERRE:
         con_pick = {r["partido"].lower() for r in csv.DictReader(f)
                     if r["fecha_et"] == hoy_et and r["clase"] in ("valor", "buena", "limpia") and not r["resultado"]}
     proximos = [e for e in proximos if any(e["home_team"].lower() in pt and e["away_team"].lower() in pt for pt in con_pick)]
+    # desde el 15/12: solo los partidos que empiezan dentro de VENTANA_MIN minutos (el cierre corre 2 veces por noche)
+    ventana = timedelta(minutes=int(os.environ.get("VENTANA_MIN") or 150))
+    proximos = [e for e in proximos if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) <= ahora + ventana]
     print(f"Cierre: {len(proximos)} partidos con props Valor/Buena/Limpia")
 salida = {"descargado": datetime.now(CHILE).isoformat(), "mercados": MERCADOS,
           "regiones": REGIONES, "casas_pedidas": CASAS, "cierre": CIERRE, "partidos": []}
