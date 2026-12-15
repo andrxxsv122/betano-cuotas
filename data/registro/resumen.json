@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-15T16:48-03:00",
- "registradas": 17866,
- "pendientes": 0,
+ "generado": "2026-12-15T20:14-03:00",
+ "registradas": 18987,
+ "pendientes": 1121,
  "anuladas": 309,
  "todas": {
   "n": 17557,
@@ -212,7 +212,9 @@
  },
  "clv": {
   "todas": {
-   "n": 0
+   "n": 191,
+   "clv_medio": -3.68,
+   "pct_positivo": 13.1
   },
   "valor": {
    "n": 0
@@ -221,7 +223,9 @@
    "n": 0
   },
   "limpia": {
-   "n": 0
+   "n": 2,
+   "clv_medio": 1.4,
+   "pct_positivo": 100.0
   }
  },
  "por_puntos": [
