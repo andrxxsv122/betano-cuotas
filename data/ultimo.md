@@ -1,204 +1,68 @@
-# Cuotas Betano Chile — futbol — 16/12/2026 04:40 (hora Chile)
-Modo: completo · Eventos: 1
+# Cuotas Betano Chile — nba — 16/12/2026 20:13 (hora Chile)
+Modo: resumen · Eventos: 13
 
-## Copa del Rey
-### Girona FC - Deportivo Alaves · 16/12 15:00
-- **Match Result**: 1 2.77 | X 3.5 | 2 2.47
-- **To Qualify**: Girona FC 2 | Deportivo Alaves 1.82
-- **Method Of Qualification**: Girona FC in Regular Time 2.77 | Deportivo Alaves in Regular Time 2.47 | Girona FC in Extra Time 13 | Deportivo Alaves in Extra Time 11.5 | Girona FC on Penalties 12 | Deportivo Alaves on Penalties 12
-- **Over/Under Total Goals**: Over 0.5 1.06 | Under 0.5 9.75 | Over 1.5 1.27 | Under 1.5 3.8 | Over 2.5 1.8 | Under 2.5 2.02 | Over 3.5 2.95 | Under 3.5 1.4 | Over 4.5 5.3 | Under 4.5 1.16 | Over 5.5 9.5 | Under 5.5 1.06 | Over 6.5 14.5 | Under 6.5 1.02
-- **Double Chance**: Girona FC or Draw 1.57 | Girona FC or Deportivo Alaves 1.29 | Deportivo Alaves or Draw 1.47
-- **Both Teams to Score**: Yes 1.62 | No 2.2
-- **Over/Under Corners**: Over 4.5 1.03 | Under 4.5 10.25 | Over 5.5 1.07 | Under 5.5 7.3 | Over 6.5 1.16 | Under 6.5 4.9 | Over 7.5 1.3 | Under 7.5 3.3 | Over 8.5 1.55 | Under 8.5 2.35 | Over 9.5 1.93 | Under 9.5 1.82 | Over 10.5 2.55 | Under 10.5 1.47 | Over 11.5 3.45 | Under 11.5 1.28 | Over 12.5 4.75 | Under 12.5 1.16 | Over 13.5 6.5 | Under 13.5 1.09 | Over 14.5 8.5 | Under 14.5 1.05 | Over 15.5 10.75 | Under 15.5 1.025 | Over 16.5 12.5 | Under 16.5 1.01
-- **Girona FC Over/Under Corners**: Over 1.5 1.04 | Over 2.5 1.14 | Over 3.5 1.36 | Over 4.5 1.78 | Over 5.5 2.55 | Over 6.5 3.8 | Over 7.5 5.8 | Over 8.5 8.5 | Over 9.5 11.25
-- **Deportivo Alaves Over/Under Corners**: Over 1.5 1.04 | Over 2.5 1.16 | Over 3.5 1.4 | Over 4.5 1.85 | Over 5.5 2.65 | Over 6.5 4.1 | Over 7.5 6.3 | Over 8.5 9.25 | Over 9.5 11.5
-- **Total Cards Over/Under**: Over 1.5 1.06 | Under 1.5 7.8 | Over 2.5 1.19 | Under 2.5 4.4 | Over 3.5 1.42 | Under 3.5 2.7 | Over 4.5 1.85 | Under 4.5 1.9 | Over 5.5 2.55 | Under 5.5 1.47 | Over 6.5 3.6 | Under 6.5 1.26 | Over 7.5 5.3 | Under 7.5 1.14 | Over 8.5 7.5 | Under 8.5 1.07 | Over 9.5 9.75 | Under 9.5 1.03
-- **Both teams to receive a card**: Yes 1.17 | No 4.7
-- **Score Anytime**: Lucas Boye: Lucas Boye (Deportivo Alaves) 0 2.15 | Lucas Boye: Lucas Boye (Deportivo Alaves) 0 4.45 | Lucas Boye: Lucas Boye (Deportivo Alaves) 0 4.45 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 0 2.42 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 0 5.2 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 0 5.2 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 0 2.57 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 0 5.8 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 0 5.8 | Toni Martinez: Toni Martinez (Deportivo Alaves) 0 2.57 | Toni Martinez: Toni Martinez (Deportivo Alaves) 0 5.6 | Toni Martinez: Toni Martinez (Deportivo Alaves) 0 5.6 | Aitor Manas: Aitor Manas (Deportivo Alaves) 0 2.72 | Aitor Manas: Aitor Manas (Deportivo Alaves) 0 6 | Aitor Manas: Aitor Manas (Deportivo Alaves) 0 6 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 0 2.82 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 0 6.3 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 0 6.3 | Abel Ruiz: Abel Ruiz (Girona FC) 0 3.05 | Abel Ruiz: Abel Ruiz (Girona FC) 0 7.2 | Abel Ruiz: Abel Ruiz (Girona FC) 0 7.2 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 0 3.05 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 0 7.2 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 0 7.2 | Yáser Asprilla: Yáser Asprilla (Girona FC) 0 3.6 | Yáser Asprilla: Yáser Asprilla (Girona FC) 0 8.75 | Yáser Asprilla: Yáser Asprilla (Girona FC) 0 8.75 | Carles Pérez: Carles Pérez (Girona FC) 0 3.85 | Carles Pérez: Carles Pérez (Girona FC) 0 9.25 | Carles Pérez: Carles Pérez (Girona FC) 0 9.5 | Portu: Portu (Girona FC) 0 4.2 | Portu: Portu (Girona FC) 0 10.5 | Portu: Portu (Girona FC) 0 10.5 | Unai Hernández: Unai Hernández (Girona FC) 0 4.2 | Unai Hernández: Unai Hernández (Girona FC) 0 10.5 | Unai Hernández: Unai Hernández (Girona FC) 0 10.5 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 0 4.7 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 0 11.25 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 0 11.5 | Carles Aleña: Carles Aleña (Deportivo Alaves) 0 5.1 | Carles Aleña: Carles Aleña (Deportivo Alaves) 0 12.5 | Carles Aleña: Carles Aleña (Deportivo Alaves) 0 12.5 | Denis Suárez: Denis Suárez (Deportivo Alaves) 0 5.1 | Denis Suárez: Denis Suárez (Deportivo Alaves) 0 12.5 | Denis Suárez: Denis Suárez (Deportivo Alaves) 0 12.5 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 0 5.8 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 0 14.5 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 0 14.5 | Selu Diallo: Selu Diallo (Deportivo Alaves) 0 5.8 | Selu Diallo: Selu Diallo (Deportivo Alaves) 0 14.5 | Selu Diallo: Selu Diallo (Deportivo Alaves) 0 14.5 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 0 5.8 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 0 14.5 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 0 14.5 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 0 6.5 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 0 16 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 0 16.5 | Fran Beltran: Fran Beltran (Girona FC) 0 6.7 | Fran Beltran: Fran Beltran (Girona FC) 0 17.5 | Fran Beltran: Fran Beltran (Girona FC) 0 17.5 | Izan González: Izan González (Girona FC) 0 6.7 | Izan González: Izan González (Girona FC) 0 17.5 | Izan González: Izan González (Girona FC) 0 17.5 | Ivan Morante: Ivan Morante (Girona FC) 0 7 | Ivan Morante: Ivan Morante (Girona FC) 0 18 | Ivan Morante: Ivan Morante (Girona FC) 0 18.5 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 0 7.2 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 0 18 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 0 18.5 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 0 7.9 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 0 20 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 0 20 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 0 7.9 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 0 20 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 0 20 | Ander Guevara: Ander Guevara (Deportivo Alaves) 0 8.5 | Ander Guevara: Ander Guevara (Deportivo Alaves) 0 22 | Ander Guevara: Ander Guevara (Deportivo Alaves) 0 22 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 0 8.5 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 0 22 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 0 22 | Lass Kourouma: Lass Kourouma (Girona FC) 0 9 | Lass Kourouma: Lass Kourouma (Girona FC) 0 24 | Lass Kourouma: Lass Kourouma (Girona FC) 0 24 | David López: David López (Girona FC) 0 9 | David López: David López (Girona FC) 0 24 | David López: David López (Girona FC) 0 24 | Alejandro Frances: Alejandro Frances (Girona FC) 0 9 | Alejandro Frances: Alejandro Frances (Girona FC) 0 24 | Alejandro Frances: Alejandro Frances (Girona FC) 0 24 | Alex Moreno: Alex Moreno (Girona FC) 0 9 | Alex Moreno: Alex Moreno (Girona FC) 0 24 | Alex Moreno: Alex Moreno (Girona FC) 0 24 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 0 9.25 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 0 23 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 0 24 | Javier Bonar: Javier Bonar (Girona FC) 0 9.75 | Javier Bonar: Javier Bonar (Girona FC) 0 26 | Javier Bonar: Javier Bonar (Girona FC) 0 26 | Ville Koski: Ville Koski (Deportivo Alaves) 0 10 | Ville Koski: Ville Koski (Deportivo Alaves) 0 25 | Ville Koski: Ville Koski (Deportivo Alaves) 0 26 | Mateu Morey: Mateu Morey (Girona FC) 0 10.75 | Mateu Morey: Mateu Morey (Girona FC) 0 29 | Mateu Morey: Mateu Morey (Girona FC) 0 30 | Abdul Mumin: Abdul Mumin (Girona FC) 0 10.75 | Abdul Mumin: Abdul Mumin (Girona FC) 0 29 | Abdul Mumin: Abdul Mumin (Girona FC) 0 30 | Jonny Otto: Jonny Otto (Deportivo Alaves) 0 11.25 | Jonny Otto: Jonny Otto (Deportivo Alaves) 0 29 | Jonny Otto: Jonny Otto (Deportivo Alaves) 0 30 | Guillem Badia: Guillem Badia (Girona FC) 0 13 | Guillem Badia: Guillem Badia (Girona FC) 0 35 | Guillem Badia: Guillem Badia (Girona FC) 0 37 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 0 13.5 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 0 35 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 0 37 | No Score 0 9.75 | No Score 0 9.75
-- **First-Half Result**: Girona FC 3.3 | Draw 2.22 | Deportivo Alaves 3
-- **Over/Under First Half Goals**: Over 0.5 1.37 | Under 0.5 3.05 | Over 1.5 2.57 | Under 1.5 1.5 | Over 2.5 5.8 | Under 2.5 1.13 | Over 3.5 11.25 | Under 3.5 1.03
-- **Over/Under 1st Half Corners**: Over 1.5 1.04 | Under 1.5 9 | Over 2.5 1.17 | Under 2.5 4.65 | Over 3.5 1.42 | Under 3.5 2.7 | Over 4.5 1.95 | Under 4.5 1.8 | Over 5.5 2.92 | Under 5.5 1.38 | Over 6.5 4.65 | Under 6.5 1.17 | Over 7.5 7.2 | Under 7.5 1.07 | Over 8.5 10 | Under 8.5 1.03 | Over 9.5 12.5 | Under 9.5 1.01
-- **Total Cards (Over/Under) First Half**: Over 1.5 1.88 | Under 1.5 1.85
-- **Girona FC - Over/Under Total Goals**: Over 0.5 1.29 | Under 0.5 3.4 | Over 1.5 2.32 | Under 1.5 1.57 | Over 2.5 5 | Under 2.5 1.15 | Over 3.5 9.75 | Under 3.5 1.03
-- **Deportivo Alaves - Over/Under Total Goals**: Over 0.5 1.26 | Under 0.5 3.6 | Over 1.5 2.15 | Under 1.5 1.65 | Over 2.5 4.4 | Under 2.5 1.19 | Over 3.5 8.75 | Under 3.5 1.05 | Over 4.5 12.5 | Under 4.5 1.01
-- **Both Teams to Score or Over 2.5**: Yes 1.45 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.6
-- **Draw No Bet**: Girona FC 1.98 | Deportivo Alaves 1.78
-- **Handicap Match Result**: Girona FC -2 0 13 | Draw -2 0 7.4 | Deportivo Alaves +2 0 1.15 | Girona FC -1 0 5.7 | Draw -1 0 4.45 | Deportivo Alaves +1 0 1.47 | Girona FC +1 0 1.57 | Draw +1 0 4.25 | Deportivo Alaves -1 0 4.8 | Girona FC +2 0 1.19 | Draw +2 0 6.8 | Deportivo Alaves -2 0 10.75 | Girona FC +3 0 1.06 | Draw +3 0 11.5 | Deportivo Alaves -3 0 22
-- **Halftime/Full Time**: Girona FC / Girona FC 4.4 | Girona FC / Draw 14.5 | Girona FC / Deportivo Alaves 29 | Draw / Girona FC 6.6 | Draw / Draw 5.4 | Draw / Deportivo Alaves 6 | Deportivo Alaves / Girona FC 30 | Deportivo Alaves / Draw 13.5 | Deportivo Alaves / Deportivo Alaves 3.9
-- **Correct Score**: 1 - 0 9.5 | 2 - 0 15.5 | 2 - 1 10.5 | 3 - 0 35 | 3 - 1 23 | 3 - 2 30 | 4 - 0 100 | 4 - 1 70 | 4 - 2 90 | 4 - 3 175 | 5 - 0 350 | 5 - 1 250 | 5 - 2 300 | 5 - 3 600 | 6 - 1 1000 | 0 - 0 9.75 | 1 - 1 7 | 2 - 2 13.5 | 3 - 3 55 | 4 - 4 400 | 0 - 1 9.25 | 0 - 2 14 | 1 - 2 9.75 | 0 - 3 28 | 1 - 3 19.5 | 2 - 3 27 | 0 - 4 75 | 1 - 4 50 | 2 - 4 70 | 3 - 4 150 | 0 - 5 250 | 1 - 5 175 | 2 - 5 250 | 3 - 5 450 | 4 - 5 1250 | 0 - 6 900 | 1 - 6 600 | 2 - 6 900
-- **Match to be decided in Extra Time**: Yes 5.9 | No 1.14
-- **Match to go to Penalties**: Yes 5.9 | No 1.13
-- **Next Team to Score (Goal 1)**: Girona FC 2.1 | No Score 9.75 | Deportivo Alaves 1.88
-- **Over/Under First Half Goals Girona FC**: Over 0.5 2.05 | Under 0.5 1.72 | Over 1.5 5.9 | Under 1.5 1.11 | Over 2.5 12 | Under 2.5 1.015
-- **Over/Under First Half Goals Deportivo Alaves**: Over 0.5 1.95 | Under 0.5 1.8 | Over 1.5 5.3 | Under 1.5 1.13 | Over 2.5 11.25 | Under 2.5 1.02
-- **Over/Under Second Half Goals**: Over 0.5 1.23 | Under 0.5 4.05 | Over 1.5 2.02 | Under 1.5 1.78 | Over 2.5 4.05 | Under 2.5 1.23
-- **Goals**: 0-2 2.02 | 0-3 1.4 | 0-4 1.16 | 1-2 2.07 | 1-3 1.47 | 1-4 1.22 | 1-5 1.12 | 2-4 1.47 | 2-5 1.33 | 2-6 1.27 | 3-4 2.2 | 3-5 1.87 | 3-6 1.75 | 5-6 5.3
-- **Goals (extra)**: 0-1 3.8 | 2-3 2 | 4-6 3.05 | 7+ 14.5
-- **Method of Goal Score (Goal 1)**: Shot 1.47 | Header 5.7 | Penalty 7 | Own Goal 30 | Free Kick 14.5 | No Score 9.75
-- **Total Goals Odd/Even**: Odd 1.91 | Even 1.87
-- **First Team to Score 2 Goals**: Girona FC 2 3 | Neither 2 2.55 | Deportivo Alaves 2 2.62 | Girona FC 3 5.8 | Neither 3 1.37 | Deportivo Alaves 3 4.85
-- **Girona FC Goals**: 0 3.4 | 0 3.6 | 1 0 2.52 | 1 0 2.65 | 2 0 3.6 | 2 0 3.55 | 3 0 7.6 | 3 0 6.9 | 4+ 9.75 | 4+ 8.75
-- **Total Red Cards**: Over 0.5 4.05 | Under 0.5 1.21 | Over 1.5 12 | Under 1.5 1.01
-- **Both teams to receive 2+ cards**: Yes 1.82 | No 1.93
-- **To score 2+ Goals**: Lucas Boye: Lucas Boye (Deportivo Alaves) 7 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 9 | Toni Martinez: Toni Martinez (Deportivo Alaves) 10 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 10.25 | Aitor Manas: Aitor Manas (Deportivo Alaves) 11.5 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 12 | Abel Ruiz: Abel Ruiz (Girona FC) 14.5 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 14.5 | Yáser Asprilla: Yáser Asprilla (Girona FC) 19.5 | Carles Pérez: Carles Pérez (Girona FC) 22 | Portu: Portu (Girona FC) 25 | Unai Hernández: Unai Hernández (Girona FC) 25 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 29 | Carles Aleña: Carles Aleña (Deportivo Alaves) 32 | Denis Suárez: Denis Suárez (Deportivo Alaves) 32 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 40 | Selu Diallo: Selu Diallo (Deportivo Alaves) 40 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 40 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 45 | Fran Beltran: Fran Beltran (Girona FC) 50 | Ivan Morante: Ivan Morante (Girona FC) 50 | Izan González: Izan González (Girona FC) 50 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 50 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 55 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 55 | Ander Guevara: Ander Guevara (Deportivo Alaves) 60 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 60 | Lass Kourouma: Lass Kourouma (Girona FC) 65 | David López: David López (Girona FC) 65 | Alejandro Frances: Alejandro Frances (Girona FC) 65 | Alex Moreno: Alex Moreno (Girona FC) 65 | Javier Bonar: Javier Bonar (Girona FC) 65 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 65 | Ville Koski: Ville Koski (Deportivo Alaves) 70 | Mateu Morey: Mateu Morey (Girona FC) 75 | Abdul Mumin: Abdul Mumin (Girona FC) 75 | Jonny Otto: Jonny Otto (Deportivo Alaves) 75 | Guillem Badia: Guillem Badia (Girona FC) 80 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 80
-- **Player Hat-Trick**: Lucas Boye: Lucas Boye (Deportivo Alaves) 27 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 35 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 40 | Toni Martinez: Toni Martinez (Deportivo Alaves) 40 | Aitor Manas: Aitor Manas (Deportivo Alaves) 45 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 50 | Abel Ruiz: Abel Ruiz (Girona FC) 55 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 55 | Yáser Asprilla: Yáser Asprilla (Girona FC) 70 | Carles Pérez: Carles Pérez (Girona FC) 75 | Portu: Portu (Girona FC) 80 | Unai Hernández: Unai Hernández (Girona FC) 80 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 80 | Fran Beltran: Fran Beltran (Girona FC) 90 | Izan González: Izan González (Girona FC) 90 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 90 | Carles Aleña: Carles Aleña (Deportivo Alaves) 90 | Selu Diallo: Selu Diallo (Deportivo Alaves) 90 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 90 | Denis Suárez: Denis Suárez (Deportivo Alaves) 90 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 90 | Lass Kourouma: Lass Kourouma (Girona FC) 100 | Ivan Morante: Ivan Morante (Girona FC) 100 | David López: David López (Girona FC) 100 | Alejandro Frances: Alejandro Frances (Girona FC) 100 | Alex Moreno: Alex Moreno (Girona FC) 100 | Mateu Morey: Mateu Morey (Girona FC) 100 | Abdul Mumin: Abdul Mumin (Girona FC) 100 | Javier Bonar: Javier Bonar (Girona FC) 100 | Guillem Badia: Guillem Badia (Girona FC) 100 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 100 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 100 | Ander Guevara: Ander Guevara (Deportivo Alaves) 100 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 100 | Jonny Otto: Jonny Otto (Deportivo Alaves) 100 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 100 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 100 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 100 | Ville Koski: Ville Koski (Deportivo Alaves) 100
-- **To Score From outside the box**: Lucas Boye: Lucas Boye (Deportivo Alaves) 8.28 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 9.6 | Toni Martinez: Toni Martinez (Deportivo Alaves) 10.2 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 10.8 | Aitor Manas: Aitor Manas (Deportivo Alaves) 10.8 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 11.08 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 12.2 | Abel Ruiz: Abel Ruiz (Girona FC) 13.2 | Yáser Asprilla: Yáser Asprilla (Girona FC) 15.6 | Carles Pérez: Carles Pérez (Girona FC) 17 | Portu: Portu (Girona FC) 18.6 | Unai Hernández: Unai Hernández (Girona FC) 18.6 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 18.6 | Carles Aleña: Carles Aleña (Deportivo Alaves) 20 | Denis Suárez: Denis Suárez (Deportivo Alaves) 20 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 21.6 | Selu Diallo: Selu Diallo (Deportivo Alaves) 21.6 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 23.2 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 26 | Izan González: Izan González (Girona FC) 27.2 | Fran Beltran: Fran Beltran (Girona FC) 28.8 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 28.8 | Ivan Morante: Ivan Morante (Girona FC) 30 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 31.2 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 31.2 | Ander Guevara: Ander Guevara (Deportivo Alaves) 34 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 34 | Lass Kourouma: Lass Kourouma (Girona FC) 37 | Alejandro Frances: Alejandro Frances (Girona FC) 37 | David López: David López (Girona FC) 39 | Alex Moreno: Alex Moreno (Girona FC) 39 | Javier Bonar: Javier Bonar (Girona FC) 39 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 39 | Ville Koski: Ville Koski (Deportivo Alaves) 39 | Mateu Morey: Mateu Morey (Girona FC) 44 | Jonny Otto: Jonny Otto (Deportivo Alaves) 44 | Abdul Mumin: Abdul Mumin (Girona FC) 48 | Guillem Badia: Guillem Badia (Girona FC) 54 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 54
-- **Score Anytime - First Half**: Lucas Boye: Lucas Boye (Deportivo Alaves) 3.4 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 3.75 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 3.9 | Toni Martinez: Toni Martinez (Deportivo Alaves) 3.9 | Aitor Manas: Aitor Manas (Deportivo Alaves) 4.1 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 4.2 | Abel Ruiz: Abel Ruiz (Girona FC) 4.5 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 4.5 | Yáser Asprilla: Yáser Asprilla (Girona FC) 5.2 | Carles Pérez: Carles Pérez (Girona FC) 5.4 | Portu: Portu (Girona FC) 5.9 | Unai Hernández: Unai Hernández (Girona FC) 5.9 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 6.4 | Carles Aleña: Carles Aleña (Deportivo Alaves) 6.9 | Denis Suárez: Denis Suárez (Deportivo Alaves) 6.9 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 7.7 | Selu Diallo: Selu Diallo (Deportivo Alaves) 7.7 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 7.7 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 8.5 | Fran Beltran: Fran Beltran (Girona FC) 8.75 | Izan González: Izan González (Girona FC) 8.75 | Ivan Morante: Ivan Morante (Girona FC) 9 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 9.25 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 10 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 10 | Ander Guevara: Ander Guevara (Deportivo Alaves) 10.75 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 10.75 | Lass Kourouma: Lass Kourouma (Girona FC) 11.25 | David López: David López (Girona FC) 11.25 | Alejandro Frances: Alejandro Frances (Girona FC) 11.25 | Alex Moreno: Alex Moreno (Girona FC) 11.25 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 11.5 | Javier Bonar: Javier Bonar (Girona FC) 12 | Ville Koski: Ville Koski (Deportivo Alaves) 12 | Mateu Morey: Mateu Morey (Girona FC) 13 | Abdul Mumin: Abdul Mumin (Girona FC) 13 | Jonny Otto: Jonny Otto (Deportivo Alaves) 13.5 | Guillem Badia: Guillem Badia (Girona FC) 15.5 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 16
-- **Player to Score in Both Halves**: Lucas Boye: Lucas Boye (Deportivo Alaves) 12 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 15 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 17 | Toni Martinez: Toni Martinez (Deportivo Alaves) 17 | Aitor Manas: Aitor Manas (Deportivo Alaves) 19 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 21 | Abel Ruiz: Abel Ruiz (Girona FC) 26 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 26 | Yáser Asprilla: Yáser Asprilla (Girona FC) 35 | Portu: Portu (Girona FC) 50 | Carles Pérez: Carles Pérez (Girona FC) 50 | Unai Hernández: Unai Hernández (Girona FC) 50 | Carles Aleña: Carles Aleña (Deportivo Alaves) 80 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 80 | Denis Suárez: Denis Suárez (Deportivo Alaves) 100 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 120 | Selu Diallo: Selu Diallo (Deportivo Alaves) 120 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 120 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 150 | Fran Beltran: Fran Beltran (Girona FC) 250 | Izan González: Izan González (Girona FC) 250 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 250 | Ivan Morante: Ivan Morante (Girona FC) 300 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 300 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 300 | Ander Guevara: Ander Guevara (Deportivo Alaves) 500 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 500
-- **First Home Team Goalscorer**: No Score 3.4 | Vladyslav Vanat: Vladyslav Vanat (Girona FC) 3.6 | Abel Ruiz: Abel Ruiz (Girona FC) 4.5 | Oleksandr Pyshchur: Oleksandr Pyshchur (Girona FC) 4.5 | Yáser Asprilla: Yáser Asprilla (Girona FC) 5.4 | Carles Pérez: Carles Pérez (Girona FC) 5.8 | Portu: Portu (Girona FC) 6.5 | Unai Hernández: Unai Hernández (Girona FC) 6.5 | Fran Beltran: Fran Beltran (Girona FC) 10.75 | Izan González: Izan González (Girona FC) 10.75 | Ivan Morante: Ivan Morante (Girona FC) 11.5 | Lass Kourouma: Lass Kourouma (Girona FC) 15 | David López: David López (Girona FC) 15 | Alejandro Frances: Alejandro Frances (Girona FC) 15 | Alex Moreno: Alex Moreno (Girona FC) 15 | Javier Bonar: Javier Bonar (Girona FC) 16 | Mateu Morey: Mateu Morey (Girona FC) 18.5 | Abdul Mumin: Abdul Mumin (Girona FC) 18.5 | Guillem Badia: Guillem Badia (Girona FC) 23
-- **First Away Team Goalscorer**: Lucas Boye: Lucas Boye (Deportivo Alaves) 3 | Mariano Diaz: Mariano Diaz (Deportivo Alaves) 3.5 | No Score 3.6 | Toni Martinez: Toni Martinez (Deportivo Alaves) 3.75 | Aitor Manas: Aitor Manas (Deportivo Alaves) 4.05 | Miguel Rodriguez: Miguel Rodriguez (Deportivo Alaves) 4.2 | Angel Perez Hidalgo: Angel Perez Hidalgo (Deportivo Alaves) 7.6 | Carles Aleña: Carles Aleña (Deportivo Alaves) 8.25 | Denis Suárez: Denis Suárez (Deportivo Alaves) 8.25 | Abde Rebbach: Abde Rebbach (Deportivo Alaves) 9.75 | Selu Diallo: Selu Diallo (Deportivo Alaves) 9.75 | Pablo Ibáñez: Pablo Ibáñez (Deportivo Alaves) 9.75 | Facundo Tenaglia: Facundo Tenaglia (Deportivo Alaves) 11 | Antonio Blanco: Antonio Blanco (Deportivo Alaves) 12.5 | Hugo Novoa: Hugo Novoa (Deportivo Alaves) 13.5 | Youssef Enríquez: Youssef Enríquez (Deportivo Alaves) 13.5 | Ander Guevara: Ander Guevara (Deportivo Alaves) 15 | Carlos Protesoni: Carlos Protesoni (Deportivo Alaves) 15 | Nicolas Valentini: Nicolas Valentini (Deportivo Alaves) 16 | Ville Koski: Ville Koski (Deportivo Alaves) 17.5 | Jonny Otto: Jonny Otto (Deportivo Alaves) 19.5 | Xanet Olaiz: Xanet Olaiz (Deportivo Alaves) 24
-- **Over/Under 2nd Half Corners**: Over 1.5 1.03 | Under 1.5 10.25 | Over 2.5 1.12 | Under 2.5 5.7 | Over 3.5 1.31 | Under 3.5 3.3 | Over 4.5 1.67 | Under 4.5 2.12 | Over 5.5 2.35 | Under 5.5 1.55 | Over 6.5 3.6 | Under 6.5 1.26 | Over 7.5 5.6 | Under 7.5 1.12 | Over 8.5 8.25 | Under 8.5 1.05 | Over 9.5 11.25 | Under 9.5 1.02
-- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.53 | Under 0.5 2.22 | Over 1.5 3.4 | Under 1.5 1.24
-- **Girona FC Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.32 | Under 0.5 1.5 | Over 1.5 6.5 | Under 1.5 1.06
-- **Deportivo Alaves Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.37 | Under 0.5 1.47 | Over 1.5 6.5 | Under 1.5 1.06
-- **Corners 3-Way**: Over 4 1.03 | Exactly 4 12.5 | Under 4 13 | Over 5 1.07 | Exactly 5 10.75 | Under 5 10.25 | Over 6 1.16 | Exactly 6 8.75 | Under 6 7.3 | Over 7 1.3 | Exactly 7 7.2 | Under 7 4.9 | Over 8 1.55 | Exactly 8 6.2 | Under 8 3.3 | Over 9 1.93 | Exactly 9 6.2 | Under 9 2.35 | Over 10 2.55 | Exactly 10 6.1 | Under 10 1.82 | Over 11 3.45 | Exactly 11 7.1 | Under 11 1.47 | Over 12 4.75 | Exactly 12 8.5 | Under 12 1.28 | Over 13 6.5 | Exactly 13 10.5 | Under 13 1.16 | Over 14 8.5 | Exactly 14 12.5 | Under 14 1.09 | Over 15 10.75 | Exactly 15 14 | Under 15 1.05 | Over 16 12.5 | Exactly 16 15.5 | Under 16 1.025 | Over 17 14 | Exactly 17 17 | Under 17 1.01
-- **First Half Team With Most Corners**: Girona FC 2.1 | Tie 3.9 | Deportivo Alaves 2.15
-- **First Half Girona FC Over/Under Corners**: Over 0.5 1.09 | Under 0.5 6.6 | Over 1.5 1.44 | Under 1.5 2.67 | Over 2.5 2.3 | Under 2.5 1.57 | Over 3.5 4.1 | Under 3.5 1.21 | Over 4.5 7.4 | Under 4.5 1.07 | Over 5.5 11 | Under 5.5 1.02
-- **First Half Deportivo Alaves Over/Under Corners**: Over 0.5 1.09 | Under 0.5 6.4 | Over 1.5 1.47 | Under 1.5 2.57 | Over 2.5 2.32 | Under 2.5 1.57 | Over 3.5 4.25 | Under 3.5 1.2 | Over 4.5 7.6 | Under 4.5 1.07 | Over 5.5 11.25 | Under 5.5 1.02
-- **First Half Corners 3-Way**: Over 1 1.04 | Exactly 1 6.1 | Under 1 14.5 | Over 2 1.17 | Exactly 2 4.9 | Under 2 9 | Over 3 1.42 | Exactly 3 4.25 | Under 3 4.65 | Over 4 1.95 | Exactly 4 3.9 | Under 4 2.7 | Over 5 2.92 | Exactly 5 4.2 | Under 5 1.8 | Over 6 4.65 | Exactly 6 4.9 | Under 6 1.38 | Over 7 7.2 | Exactly 7 6.3 | Under 7 1.17 | Over 8 10 | Exactly 8 7.8 | Under 8 1.07 | Over 9 12.5 | Exactly 9 8.25 | Under 9 1.03
-- **Team With Most Corners**: Girona FC 1.98 | Tie 6.2 | Deportivo Alaves 2.15
-- **Race to X Corners**: Girona FC to 3 1.72 | Deportivo Alaves to 3 1.78 | Neither to 3 19 | Girona FC to 5 2.15 | Deportivo Alaves to 5 2.25 | Neither to 5 3.45 | Girona FC to 7 3.7 | Deportivo Alaves to 7 4.05 | Neither to 7 1.47 | Girona FC to 9 7 | Deportivo Alaves to 9 7.9 | Neither to 9 1.08
-- **Next Corner Team (Corner 1)**: Girona FC 1.85 | Deportivo Alaves 1.88
-- **Asian (Over/Under) Total Corners**: Over 9.5 1.93 | Under 9.5 1.82
-- **Asian (Over/Under) - First Half Total Corners**: Over 4.5 1.95 | Under 4.5 1.8
-- **Corners Handicap (2-Way)**: Girona FC -0.5 1.98 | Deportivo Alaves +0.5 1.7
-- **Corners Handicap 3-Way**: Girona FC -1 2.62 | Tie -1 6.5 | Deportivo Alaves +1 1.7
-- **Half With Most Corners**: First Half 2.42 | Tie 6.2 | Second Half 1.91
-- **Total Corners**: 0-5 7.3 | 6-8 2.95 | 9-11 2.45 | 12-14 4.6 | 15+ 8.5
-- **Corner Ranges**: 0 1250 | 1-3 23 | 4-6 4.2 | 7-9 2.12 | 10-12 2.3 | 13-15 4.55 | 16-18 13.5 | 19+ 55
-- **Corners Correct Score**: 4 - 4 23 | 5 - 4 24 | 5 - 5 24 | 5 - 3 25 | 4 - 5 25 | 4 - 3 27 | 3 - 4 28 | 6 - 4 28 | 4 - 6 29 | 3 - 5 30 | 5 - 6 32 | 3 - 3 32 | 6 - 5 32 | 6 - 3 35 | 3 - 6 35 | 7 - 4 37 | 2 - 4 40 | 4 - 2 40 | 5 - 2 40 | 7 - 3 45 | 6 - 6 45 | 5 - 7 45 | 2 - 5 45 | 6 - 2 45 | 4 - 7 45 | 3 - 2 50 | 3 - 7 50 | 2 - 6 50 | 7 - 5 50 | 2 - 3 55 | 7 - 6 60 | 8 - 4 65 | 6 - 7 65 | 8 - 5 65 | 2 - 7 65 | 4 - 8 65 | 7 - 2 70 | 5 - 8 75 | 8 - 6 75 | 8 - 3 75 | 7 - 7 80 | 3 - 8 80 | 2 - 2 80 | 4 - 1 80 | 8 - 2 90 | 1 - 4 100 | 3 - 1 100 | 1 - 6 100 | 6 - 8 100 | 6 - 1 100 | 1 - 5 100 | 2 - 8 100 | 9 - 3 110 | 9 - 4 110 | 7 - 1 110 | 5 - 1 110 | 1 - 3 120 | 3 - 9 120
-- **Girona FC Total Cards Over/Under**: Over 0.5 1.08 | Under 0.5 6.8 | Over 1.5 1.42 | Under 1.5 2.77 | Over 2.5 2.2 | Under 2.5 1.62 | Over 3.5 3.9 | Under 3.5 1.23 | Over 4.5 7 | Under 4.5 1.08
-- **Deportivo Alaves Total Cards Over/Under**: Over 0.5 1.08 | Under 0.5 7.1 | Over 1.5 1.37 | Under 1.5 2.95 | Over 2.5 2.07 | Under 2.5 1.7 | Over 3.5 3.6 | Under 3.5 1.26 | Over 4.5 6.5 | Under 4.5 1.09
-- **Handicap - Cards**: Girona FC +0.5 1.6 | Deportivo Alaves -0.5 2.25
-- **Team with Most Cards**: Girona FC 2.57 | Draw 4 | Deportivo Alaves 2.25
-- **Girona FC Red Card**: Yes 6.4 | No 1.09
-- **Deportivo Alaves Red Card**: Yes 6.2 | No 1.1
-- **First Card Before 29:00**: Card Before Minute 29 1.83 | No Card Before Minute 29 1.83
-- **Team to Receive Next Booking 1**: Girona FC 1.88 | No Bookings 12.5 | Deportivo Alaves 1.82
-- **Girona FC First Half Total Cards Over/Under**: Over 0.5 1.65 | Under 0.5 2.15
-- **Deportivo Alaves First Half Total Cards Over/Under**: Over 0.5 1.6 | Under 0.5 2.25
-- **Race to X Cards**: Girona FC to 2 2.07 | Deportivo Alaves to 2 1.95 | Neither to 2 5.4 | Girona FC to 3 2.77 | Deportivo Alaves to 3 2.6 | Neither to 3 2.3 | Girona FC to 4 4.25 | Deportivo Alaves to 4 3.95 | Neither to 4 1.45 | Girona FC to 5 6.7 | Deportivo Alaves to 5 6.2 | Neither to 5 1.15 | Girona FC to 6 9 | Deportivo Alaves to 6 8.75 | Neither to 6 1.05 | Girona FC to 7 11 | Deportivo Alaves to 7 10.5 | Neither to 7 1.01
-- **Card/Card on both First Half/Second Half**: Yes 3.4
-- **Girona FC Second Half Total Cards Over/Under**: Over 1.5 2.07 | Under 1.5 1.7
-- **Deportivo Alaves Second Half Total Cards Over/Under**: Over 1.5 2 | Under 1.5 1.75
-- **Red Card First Half**: Yes 10.25 | No 1.025
-- **Red Card and Penalty Awarded**: Yes 9 | No 1.04
-- **Red Card or Penalty Awarded**: Yes 2.15
-- **Straight Red Card**: Yes 5.7 | No 1.12
-- **Next Team to get Red Card**: Girona FC 7.3 | No Red Cards 1.21 | Deportivo Alaves 6.9
-- **Girona FC Total Cards First Half**: 0-1 1.23 | 2+ 3.9
-- **Deportivo Alaves Total Cards First Half**: 0-1 1.25 | 2+ 3.7
-- **Last Carded Team**: Girona FC 1.88 | No Bookings 12.5 | Deportivo Alaves 1.82
-- **Cards Ranges**: 0 12.5 | 1-2 3.95 | 3-4 2.42 | 5-6 2.65 | 7-8 4.2 | 9-10 8.75 | 11+ 18
-- **Half-Time/Full-Time Cards**: Girona FC / Girona FC 4.4 | Girona FC / Draw 14.5 | Girona FC / Deportivo Alaves 21 | Draw / Girona FC 6 | Draw / Draw 6.8 | Draw / Deportivo Alaves 5.5 | Deportivo Alaves / Girona FC 24 | Deportivo Alaves / Draw 14.5 | Deportivo Alaves / Deportivo Alaves 3.95
-- **Cards Correct Score**: 1 - 0 27 | 2 - 0 32 | 2 - 1 13.5 | 3 - 0 55 | 3 - 1 20 | 3 - 2 14.5 | 4 - 1 40 | 4 - 2 26 | 4 - 3 25 | 5 - 2 55 | 5 - 3 50 | 5 - 4 60 | 0 - 0 12.5 | 1 - 1 13 | 2 - 2 11 | 3 - 3 16 | 4 - 4 35 | 0 - 1 25 | 0 - 2 29 | 1 - 2 12.5 | 0 - 3 45 | 1 - 3 18 | 2 - 3 13.5 | 1 - 4 35 | 2 - 4 23 | 3 - 4 24 | 2 - 5 50 | 3 - 5 45 | 4 - 5 60
-- **Woodwork Hit**: Over 0.5 1.9 | Under 0.5 1.85 | Over 1.5 4 | Under 1.5 1.15
-- **Halftime Double Chance**: Girona FC or Draw 1.39 | Girona FC or Deportivo Alaves 1.6 | Deportivo Alaves or Draw 1.33
-- **Handicap First Half**: Girona FC -1 0 11.25 | Draw -1 0 4.15 | Deportivo Alaves +1 0 1.33 | Girona FC +1 0 1.39 | Draw +1 0 3.9 | Deportivo Alaves -1 0 9.5 | Girona FC +2 0 1.07 | Draw +2 0 9 | Deportivo Alaves -2 0 28
-- **Win Either Half**: Girona FC 1.8 | Deportivo Alaves 1.67
-- **Half- or Full-Time Result**: Girona FC 2.1 | Draw 1.72 | Deportivo Alaves 1.91
-- **Halftime/Full Time - Double Chance**: Girona FC or Draw / Girona FC or Draw 1.8 | Girona FC or Draw / Girona FC or Deportivo Alaves 1.95 | Girona FC or Draw / Deportivo Alaves or Draw 2.5 | Girona FC or Deportivo Alaves / Girona FC or Draw 2.8 | Girona FC or Deportivo Alaves / Girona FC or Deportivo Alaves 2.02 | Girona FC or Deportivo Alaves / Deportivo Alaves or Draw 2.62 | Deportivo Alaves or Draw / Girona FC or Draw 2.57 | Deportivo Alaves or Draw / Girona FC or Deportivo Alaves 1.87 | Deportivo Alaves or Draw / Deportivo Alaves or Draw 1.67
-- **Next Team to Score First Half (Goal 1)**: Girona FC 2.75 | No Score 3.05 | Deportivo Alaves 2.47
-- **Both Teams to Score in First Half**: Yes 3.75 | No 1.25
-- **Correct Score in the First Half**: 1 - 0 4.75 | 2 - 0 14.5 | 2 - 1 20 | 3 - 0 60 | 3 - 1 90 | 3 - 2 250 | 4 - 0 350 | 0 - 0 3.05 | 1 - 1 6.7 | 2 - 2 50 | 0 - 1 4.5 | 0 - 2 12.5 | 1 - 2 18 | 0 - 3 50 | 1 - 3 70 | 2 - 3 200 | 0 - 4 250 | 1 - 4 350
-- **Halftime Draw No Bet**: Girona FC 1.95 | Deportivo Alaves 1.75
-- **Goal Scored in both Halves**: Yes 1.7 | No 2.07
-- **Both Teams to Score in First Half/Second Half**: Yes and Yes 11.5 | Yes and No 5.4 | No and Yes 3.7 | No and No 1.72
-- **Half With Most Goals**: First Half 2.92 | Second Half 2.02 | Tie 3.4
-- **Girona FC to Win Both Halves**: Yes 6.3 | No 1.06
-- **Deportivo Alaves to Win Both Halves**: Yes 5.7 | No 1.08
-- **Second-Half Result**: Girona FC 2.95 | Draw 2.52 | Deportivo Alaves 2.75
-- **Second-Half Double Chance**: Girona FC or Draw 1.42 | Girona FC or Deportivo Alaves 1.47 | Deportivo Alaves or Draw 1.37
-- **Both Teams to Score in Second Half**: Yes 2.9 | No 1.38
-- **First Half Girona FC Exact Total Goals**: 0 1.72 | 1 2.55 | 2+ 5.9
-- **First Half Deportivo Alaves Exact Total Goals**: 0 1.8 | 1 2.52 | 2+ 5.3
-- **Second Half - Over/Under Total Goals Girona FC**: Over 0.5 1.75 | Under 0.5 2 | Over 1.5 4.5 | Under 1.5 1.18 | Over 2.5 10 | Under 2.5 1.03
-- **Second Half - Over/Under Total Goals Deportivo Alaves**: Over 0.5 1.7 | Under 0.5 2.07 | Over 1.5 4.15 | Under 1.5 1.21 | Over 2.5 9.5 | Under 2.5 1.04
-- **First Half Total Goals**: 0 3.05 | 1 2.55 | 2 3.85 | 3 8.5 | 4+ 11.25
-- **Total Goals Range First Half**: 0-1 1.5 | 0-2 1.13 | 1-2 1.57 | 2-3 2.55
-- **Halftime/Full Time and Over/Under Goals**: Girona FC / Girona FC and Over 1.5 5.5 | Girona FC / Girona FC and Under 1.5 21 | Girona FC / Draw and Over 1.5 15 | Draw / Girona FC and Over 1.5 10.5 | Draw / Girona FC and Under 1.5 17.5 | Draw / Draw and Over 1.5 9 | Draw / Draw and Under 1.5 9.75 | Draw / Deportivo Alaves and Over 1.5 9.25 | Draw / Deportivo Alaves and Under 1.5 16.5 | Deportivo Alaves / Draw and Over 1.5 14 | Deportivo Alaves / Deportivo Alaves and Over 1.5 4.7 | Deportivo Alaves / Deportivo Alaves and Under 1.5 22
-- **Halftime/Full Time and Over/Under Goals**: Girona FC / Girona FC and Over 2.5 7.1 | Girona FC / Girona FC and Under 2.5 11.25 | Girona FC / Draw and Over 2.5 35 | Girona FC / Draw and Under 2.5 26 | Draw / Girona FC and Over 2.5 13 | Draw / Girona FC and Under 2.5 13 | Draw / Draw and Over 2.5 27 | Draw / Draw and Under 2.5 6.8 | Draw / Deportivo Alaves and Over 2.5 11.5 | Draw / Deportivo Alaves and Under 2.5 12 | Deportivo Alaves / Draw and Over 2.5 29 | Deportivo Alaves / Draw and Under 2.5 25 | Deportivo Alaves / Deportivo Alaves and Over 2.5 5.9 | Deportivo Alaves / Deportivo Alaves and Under 2.5 11
-- **Halftime/Full Time and Over/Under Goals**: Girona FC / Girona FC and Over 3.5 12.5 | Girona FC / Girona FC and Under 3.5 6.6 | Girona FC / Draw and Over 3.5 32 | Girona FC / Draw and Under 3.5 26 | Draw / Girona FC and Over 3.5 29 | Draw / Girona FC and Under 3.5 8.5 | Draw / Draw and Over 3.5 27 | Draw / Draw and Under 3.5 6.8 | Draw / Deportivo Alaves and Over 3.5 25 | Draw / Deportivo Alaves and Under 3.5 7.9 | Deportivo Alaves / Draw and Over 3.5 29 | Deportivo Alaves / Draw and Under 3.5 25 | Deportivo Alaves / Deportivo Alaves and Over 3.5 10 | Deportivo Alaves / Deportivo Alaves and Under 3.5 6.3
-- **Match Result with Over/Under (1.5)**: Girona FC and Over 1.5 3.35 | Girona FC and Under 1.5 9.5 | Deportivo Alaves and Over 1.5 2.92 | Deportivo Alaves and Under 1.5 9.25 | Draw and Over 1.5 4.15 | Draw and Under 1.5 9.75
-- **Match Result with Over/Under (2.5)**: Girona FC and Over 2.5 4.15 | Girona FC and Under 2.5 6 | Deportivo Alaves and Over 2.5 3.6 | Deportivo Alaves and Under 2.5 5.8 | Draw and Over 2.5 10 | Draw and Under 2.5 4.5
-- **Match Result with Over/Under (3.5)**: Girona FC and Over 3.5 7.8 | Girona FC and Under 3.5 3.6 | Deportivo Alaves and Over 3.5 6.4 | Deportivo Alaves and Under 3.5 3.4 | Draw and Over 3.5 10 | Draw and Under 3.5 4.5
-- **Match Result with Over/Under (4.5)**: Girona FC and Over 4.5 12 | Girona FC and Under 4.5 3.1 | Deportivo Alaves and Over 4.5 9.75 | Deportivo Alaves and Under 4.5 2.82 | Draw and Over 4.5 40 | Draw and Under 4.5 3.4
-- **Match Result with Over/Under (5.5)**: Girona FC and Over 5.5 29 | Girona FC and Under 5.5 2.7 | Deportivo Alaves and Over 5.5 23 | Deportivo Alaves and Under 5.5 2.45 | Draw and Over 5.5 37 | Draw and Under 5.5 3.4
-- **Double Chance with Over/Under (1.5)**: Girona FC or Deportivo Alaves and Over 1.5 1.7 | Girona FC or Deportivo Alaves and Under 1.5 5.1 | Girona FC or Draw and Over 1.5 2.02 | Girona FC or Draw and Under 1.5 5.8 | Deportivo Alaves or Draw and Over 1.5 1.85 | Deportivo Alaves or Draw and Under 1.5 5.7
-- **Double Chance with Over/Under (2.5)**: Girona FC or Deportivo Alaves and Over 2.5 2.07 | Girona FC or Deportivo Alaves and Under 2.5 3.25 | Girona FC or Draw and Over 2.5 3.2 | Girona FC or Draw and Under 2.5 2.82 | Deportivo Alaves or Draw and Over 2.5 2.85 | Deportivo Alaves or Draw and Under 2.5 2.77
-- **Double Chance with Over/Under (3.5)**: Girona FC or Deportivo Alaves and Over 3.5 3.85 | Girona FC or Deportivo Alaves and Under 3.5 1.9 | Girona FC or Draw and Over 3.5 4.75 | Girona FC or Draw and Under 3.5 2.18 | Deportivo Alaves or Draw and Over 3.5 4.25 | Deportivo Alaves or Draw and Under 3.5 2.1
-- **Double Chance with Over/Under (4.5)**: Girona FC or Deportivo Alaves and Over 4.5 6 | Girona FC or Deportivo Alaves and Under 4.5 1.6 | Girona FC or Draw and Over 4.5 10.5 | Girona FC or Draw and Under 4.5 1.75 | Deportivo Alaves or Draw and Over 4.5 8.5 | Deportivo Alaves or Draw and Under 4.5 1.67
-- **Double Chance with Over/Under (5.5)**: Girona FC or Deportivo Alaves and Over 5.5 14 | Girona FC or Deportivo Alaves and Under 5.5 1.4 | Girona FC or Draw and Over 5.5 18 | Girona FC or Draw and Under 5.5 1.62 | Deportivo Alaves or Draw and Over 5.5 15.5 | Deportivo Alaves or Draw and Under 5.5 1.55
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.02 | No and Over 2.5 10.25 | Yes and Under 2.5 7 | No and Under 2.5 2.6
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.05 | No and Over 3.5 28 | Yes and Under 3.5 3 | No and Under 3.5 2.3
-- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 5.4 | No and Over 4.5 90 | Yes and Under 4.5 2.1 | No and Under 4.5 2.18
-- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 10.75 | No and Over 5.5 300 | Yes and Under 5.5 1.78 | No and Under 5.5 2.12
-- **Match Result / Both Teams to Score**: Girona FC / Yes 4.85 | Girona FC / No 5 | Draw / Yes 4.15 | Draw / No 9.75 | Deportivo Alaves / Yes 4.25 | Deportivo Alaves / No 4.6
-- **Double Chance / Both Teams to Score**: Girona FC or Deportivo Alaves and Yes 2.47 | Girona FC or Deportivo Alaves and No 2.6 | Girona FC or Draw and Yes 2.47 | Girona FC or Draw and No 3.85 | Deportivo Alaves or Draw and Yes 2.3 | Deportivo Alaves or Draw and No 3.65
-- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
-- **Penalty Awarded**: Yes 3.1 | No 1.34
-- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.15 | Under 27:59 minutes 1.85 | No Score 9.75
-- **Girona FC to Score in Both Halves**: Yes 3.55 | No 1.27
-- **Deportivo Alaves to Score in Both Halves**: Yes 3.25 | No 1.31
-- **Own Goal**: Yes 10 | No 1.03
-- **Winning Margin**: Girona FC to win by exactly 1 goal 4.45 | Girona FC to win by exactly 2 goals 7.4 | Girona FC to win by 3 or more goals 13 | Draw 3.5 | Deportivo Alaves to win by exactly 1 goal 4.25 | Deportivo Alaves to win by exactly 2 goals 6.8 | Deportivo Alaves to win by 3 or more goals 10.75
-- **Penalty Awarded First Half**: Yes 5.3 | No 1.13
-- **Team to Score a Penalty**: Girona FC 7 | Deportivo Alaves 6.6
-- **Team to Miss a Penalty**: Girona FC 20 | Deportivo Alaves 19
-- **Girona FC Penalty Awarded**: Yes 5.1
-- **Deportivo Alaves Penalty Awarded**: Yes 4.85
-- **Two Penalties Awarded**: Yes 9.75
-- **Both teams to win a penalty**: Yes 21
-- **Run of Play**: Girona FC to score first and win 3.1 | Girona FC to score first and draw 8.25 | Girona FC to score first and lose 13.5 | Deportivo Alaves to score first and win 2.77 | Deportivo Alaves to score first and draw 7.6 | Deportivo Alaves to score first and lose 13.5 | No Score 9.75
-- **Girona FC Wins From Behind**: Yes 8 | No 1.05
-- **Deportivo Alaves Wins From Behind**: Yes 7.6 | No 1.05
-- **Match Result or Both Teams to Score**: Girona FC or GG 1.24 | Girona FC or NG 1.5 | Draw or GG 1.4 | Draw or NG 1.44 | Deportivo Alaves or GG 1.22 | Deportivo Alaves or NG 1.44
-- **Match Result or Over/Under Total Goals 2.5**: Draw or Over 2.5 1.28 | Deportivo Alaves or Under 2.5 1.29 | Girona FC or Under 2.5 1.35 | Deportivo Alaves or Over 2.5 1.35 | Girona FC or Over 2.5 1.36 | Draw or Under 2.5 1.57
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 5.3 | (0-1) (0-2) or (0-3) 5 | (4-0) (5-0) or (6-0) 70 | (0-4) (0-5) or (0-6) 50 | (2-1) (3-1) or (4-1) 6.6 | (1-2) (1-3) or (1-4) 5.9 | (3-2) (4-2) (4-3) or (5-1) 18 | (2-3) (2-4) (3-4) or (1-5) 15.5 | Girona FC to win by any other score 120 | Deportivo Alaves to win by any other score 80 | Score Draw 4.15 | No Score 9.75
-- **Anytime Correct Score**: 1 - 0 2.1 | 2 - 0 4.55 | 2 - 1 4.15 | 3 - 0 12.5 | 3 - 1 10.25 | 3 - 2 14.5 | 4 - 0 40 | 4 - 1 32 | 4 - 2 45 | 4 - 3 80 | 5 - 0 175 | 5 - 1 120 | 5 - 2 175 | 5 - 3 350 | 1 - 1 2.22 | 2 - 2 6.2 | 3 - 3 28 | 4 - 4 250 | 0 - 1 1.88 | 0 - 2 4.05 | 1 - 2 3.85 | 0 - 3 10 | 1 - 3 8.5 | 2 - 3 13 | 0 - 4 30 | 1 - 4 24 | 2 - 4 35 | 3 - 4 75 | 0 - 5 110 | 1 - 5 80 | 2 - 5 120 | 3 - 5 300 | 1 - 6 400
-- **Asian Handicap (Current Score 0 - 0)**: Girona FC -0.5 2.7 | Deportivo Alaves +0.5 1.5 | Girona FC 0.0 2.05 | Deportivo Alaves 0.0 1.82 | Girona FC +0.5 1.6 | Deportivo Alaves -0.5 2.42
-- **Asian (Over/Under) Goals**: Over 2.0 1.4 | Under 2.0 3.05 | Over 2.5 1.82 | Under 2.5 2.05 | Over 3.0 2.37 | Under 3.0 1.62 | Over 3.5 3 | Under 3.5 1.42
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Girona FC -0.5 3.3 | Deportivo Alaves +0.5 1.34 | Girona FC 0.0 2 | Deportivo Alaves 0.0 1.82 | Girona FC +0.5 1.4 | Deportivo Alaves -0.5 3
-- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.37 | Under 0.5 3.1 | Over 1.0 1.75 | Under 1.0 2.1 | Over 1.5 2.6 | Under 1.5 1.5
-- **First Goal Before 28:00**: Goal Before Minute 28 1.85 | No Goal Before Minute 28 1.88
-- **Goal Scored After Minute 73:00**: Goal After Minute 73 1.87 | No Goal After Minute 73 1.87
-- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4 | No Goal Before Minute 10:00 1.22 | Goal Before Minute 20:00 2.35 | No Goal Before Minute 20:00 1.55 | Goal Before Minute 30:00 1.78 | No Goal Before Minute 30:00 1.98 | Goal Before Minute 40:00 1.47 | No Goal Before Minute 40:00 2.55 | Goal Before Minute 50:00 1.3 | No Goal Before Minute 50:00 3.35 | Goal Before Minute 60:00 1.2 | No Goal Before Minute 60:00 4.25 | Goal Before Minute 70:00 1.13 | No Goal Before Minute 70:00 5.3 | Goal Before Minute 80:00 1.09 | No Goal Before Minute 80:00 6.5
-- **Girona FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.4 | No Goal Before Minute 10 10:00 1.09 | Goal Before Minute 20 20:00 3.9 | No Goal Before Minute 20 20:00 1.23 | Goal Before Minute 30 30:00 2.87 | No Goal Before Minute 30 30:00 1.39 | Goal Before Minute 40 40:00 2.3 | No Goal Before Minute 40 40:00 1.57 | Goal Before Minute 50 50:00 1.91 | No Goal Before Minute 50 50:00 1.83 | Goal Before Minute 60 60:00 1.67 | No Goal Before Minute 60 60:00 2.1 | Goal Before Minute 70 70:00 1.52 | No Goal Before Minute 70 70:00 2.42 | Goal Before Minute 80 80:00 1.4 | No Goal Before Minute 80 80:00 2.8
-- **Deportivo Alaves Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6 | No Goal Before Minute 10 10:00 1.11 | Goal Before Minute 20 20:00 3.65 | No Goal Before Minute 20 20:00 1.25 | Goal Before Minute 30 30:00 2.67 | No Goal Before Minute 30 30:00 1.44 | Goal Before Minute 40 40:00 2.15 | No Goal Before Minute 40 40:00 1.65 | Goal Before Minute 50 50:00 1.83 | No Goal Before Minute 50 50:00 1.91 | Goal Before Minute 60 60:00 1.62 | No Goal Before Minute 60 60:00 2.2 | Goal Before Minute 70 70:00 1.47 | No Goal Before Minute 70 70:00 2.55 | Goal Before Minute 80 80:00 1.37 | No Goal Before Minute 80 80:00 2.95
-- **Result By Minute 00:00 - 09:59**: Girona FC 8.75 | Draw 1.21 | Deportivo Alaves 7.9
-- **Result By Minute 00:00 - 19:59**: Girona FC 5.4 | Draw 1.47 | Deportivo Alaves 4.85
-- **Result By Minute 00:00 - 29:59**: Girona FC 4.2 | Draw 1.75 | Deportivo Alaves 3.8
-- **Result By Minute 00:00 - 39:59**: Girona FC 3.6 | Draw 2.05 | Deportivo Alaves 3.25
-- **Result By Minute 00:00 - 49:59**: Girona FC 3.25 | Draw 2.37 | Deportivo Alaves 2.92
-- **Result By Minute 00:00 - 59:59**: Girona FC 3.05 | Draw 2.65 | Deportivo Alaves 2.75
-- **Result By Minute 00:00 - 69:59**: Girona FC 2.92 | Draw 2.9 | Deportivo Alaves 2.62
-- **Result By Minute 00:00 - 79:59**: Girona FC 2.82 | Draw 3.15 | Deportivo Alaves 2.52
-- **Result per Minute Range (00:00 - 14:59)**: Girona FC 6.4 | Draw 1.35 | Deportivo Alaves 5.8
-- **Result per Minute Range (15:00 - 29:59)**: Girona FC 6 | Draw 1.39 | Deportivo Alaves 5.4
-- **Result per Minute Range (30:00 - 45:00)**: Girona FC 5.5 | Draw 1.47 | Deportivo Alaves 4.9
-- **Result per Minute Range (45:00 - 59:59)**: Girona FC 5.8 | Draw 1.42 | Deportivo Alaves 5.1
-- **Result per Minute Range (60:00 - 74:59)**: Girona FC 5.4 | Draw 1.47 | Deportivo Alaves 4.9
-- **Result per Minute Range (75:00 - 90:00)**: Girona FC 4.65 | Draw 1.62 | Deportivo Alaves 4.2
-- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.92 | Under 0.5 1.37
-- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.67 | Under 0.5 1.44
-- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.42 | Under 0.5 1.52
-- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.55 | Under 0.5 1.47
-- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.4 | Under 0.5 1.53
-- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4 | 10:00 - 19:59 4.9 | 20:00 - 29:59 6 | 30:00 - 39:59 7.5 | 40:00 - 49:59 9 | 50:00 - 59:59 12.5 | 60:00 - 69:59 16 | 70:00 - 79:59 21 | 80:00 - 90+ 22 | No Score 9.75
-- **Time of Next Goal Girona FC (Goal 1)**: 00:00 - 09:59 6.4 | 10:00 - 19:59 7.9 | 20:00 - 29:59 8.5 | 30:00 - 39:59 9.25 | 40:00 - 49:59 9.5 | 50:00 - 59:59 11.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15 | 80:00 - 90+ 12.5 | No Score 3.4
-- **Time of Next Goal Deportivo Alaves (Goal 1)**: 00:00 - 09:59 6 | 10:00 - 19:59 7.6 | 20:00 - 29:59 8.25 | 30:00 - 39:59 9.25 | 40:00 - 49:59 9.5 | 50:00 - 59:59 11.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15 | 80:00 - 90+ 13 | No Score 3.6
-- **Exact Total Goals**: 0 9.75 | 1 5.1 | 2 3.7 | 3 4 | 4 5.4 | 5 9.25 | 6 18.5 | 7+ 14.5
-- **Win Rest of Match [0 - 0]**: Girona FC 2.77 | Draw 3.5 | Deportivo Alaves 2.47
-- **Half-Time/Full-Time Corners**: Girona FC / Girona FC 2.85 | Girona FC / Draw 17 | Girona FC / Deportivo Alaves 14 | Draw / Girona FC 10 | Draw / Draw 19.5 | Draw / Deportivo Alaves 10 | Deportivo Alaves / Girona FC 12 | Deportivo Alaves / Draw 16.5 | Deportivo Alaves / Deportivo Alaves 3.1
-- **Second-Half Draw No Bet**: Girona FC 1.93 | Deportivo Alaves 1.8
-- **Over 1.5 Goals Scored in Both Halves**: Yes 4.7 | No 1.17
-- **Under 1.5 Goals Scored in Both Halves**: Yes 2.57 | No 1.47
-- **Next Set Piece after min (01:00)**: Throw In 1.87 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.4
-- **Next Set Piece after min (02:00)**: Throw In 1.87 | Free Kick 2.85 | Goal Kick 4.35 | Corner Kick 6.4
-- **Next Set Piece after min (03:00)**: Throw In 1.88 | Free Kick 2.85 | Goal Kick 4.3 | Corner Kick 6.4
-- **What will happen at (00:00 - 00:59)**: Corner Kick 7.1 | Offside 12.5 | Booking 28 | Goal 26
-- **What will happen at (01:00 - 01:59)**: Corner Kick 7.2 | Offside 12.5 | Booking 28 | Goal 20
-- **What will happen at (02:00 - 02:59)**: Corner Kick 7.3 | Offside 12.5 | Booking 28 | Goal 17
-- **What will happen at (00:00 - 04:59)**: Corner Kick 2.32 | Offside 3.95 | Booking 9.5 | Goal 6.1
-- **What will happen at (05:00 - 09:59)**: Corner Kick 2.12 | Offside 4.1 | Booking 7.3 | Goal 5.4
-- **What will happen at (10:00 - 14:59)**: Corner Kick 2.15 | Offside 4.1 | Booking 5.5 | Goal 5.3
+## NBA
+### Indiana Pacers - Golden State Warriors · 16/12 21:00
+- **Winner**: Indiana Pacers 1.4 | Golden State Warriors 3.15
+- **Handicap**: Indiana Pacers -6.5 1.87 | Golden State Warriors +6.5 1.95
+- **Total Points**: Over 227.5 1.91 | Under 227.5 1.9
+
+### Boston Celtics - Washington Wizards · 16/12 21:00
+- **Winner**: Boston Celtics 1.19 | Washington Wizards 5.3
+- **Handicap**: Boston Celtics -11.5 1.88 | Washington Wizards +11.5 1.93
+- **Total Points**: Over 219.5 1.93 | Under 219.5 1.87
+
+### Charlotte Hornets - Los Angeles Clippers · 16/12 21:00
+- **Winner**: Charlotte Hornets 1.62 | Los Angeles Clippers 2.4
+- **Handicap**: Charlotte Hornets -3.5 1.87 | Los Angeles Clippers +3.5 1.95
+- **Total Points**: Over 211.5 1.88 | Under 211.5 1.93
+
+### Orlando Magic - Cleveland Cavaliers · 16/12 21:00
+- **Winner**: Orlando Magic 1.78 | Cleveland Cavaliers 2.15
+- **Handicap**: Orlando Magic -2.5 1.87 | Cleveland Cavaliers +2.5 1.95
+- **Total Points**: Over 220.5 1.93 | Under 220.5 1.88
+
+### Detroit Pistons - Phoenix Suns · 16/12 21:00
+- **Winner**: Detroit Pistons 1.45 | Phoenix Suns 2.95
+- **Handicap**: Detroit Pistons -5.5 1.93 | Phoenix Suns +5.5 1.88
+- **Total Points**: Over 214.5 1.88 | Under 214.5 1.93
+
+### Toronto Raptors - San Antonio Spurs · 16/12 21:30
+- **Winner**: Toronto Raptors 2.1 | San Antonio Spurs 1.82
+- **Handicap**: Toronto Raptors +1.5 1.83 | San Antonio Spurs -1.5 1.85
+- **Total Points**: Over 218.5 1.88 | Under 218.5 1.93
+
+### Brooklyn Nets - Dallas Mavericks · 16/12 21:30
+- **Winner**: Brooklyn Nets 2.77 | Dallas Mavericks 1.5
+- **Handicap**: Brooklyn Nets +4.5 1.95 | Dallas Mavericks -4.5 1.87
+- **Total Points**: Over 224.5 1.87 | Under 224.5 1.95
+
+### Oklahoma City Thunder - Sacramento Kings · 16/12 22:00
+- **Winner**: Oklahoma City Thunder 1.16 | Sacramento Kings 6
+- **Handicap**: Oklahoma City Thunder -14.5 1.88 | Sacramento Kings +14.5 1.93
+- **Total Points**: Over 225.5 1.93 | Under 225.5 1.87
+
+### Memphis Grizzlies - Miami Heat · 16/12 22:00
+- **Winner**: Memphis Grizzlies 2.27 | Miami Heat 1.7
+- **Handicap**: Memphis Grizzlies +2.5 1.88 | Miami Heat -2.5 1.93
+- **Total Points**: Over 227.5 1.93 | Under 227.5 1.88
+
+### New Orleans Pelicans - New York Knicks · 16/12 22:00
+- **Winner**: New Orleans Pelicans 3.5 | New York Knicks 1.34
+- **Handicap**: New Orleans Pelicans +6.5 1.91 | New York Knicks -6.5 1.9
+- **Total Points**: Over 225.5 1.93 | Under 225.5 1.87
+
+### Chicago Bulls - Utah Jazz · 16/12 22:00
+- **Winner**: Chicago Bulls 1.95 | Utah Jazz 1.93
+- **Handicap**: Chicago Bulls -1.5 1.98 | Utah Jazz +1.5 1.83
+- **Total Points**: Over 236.5 1.93 | Under 236.5 1.88
+
+### Houston Rockets - Milwaukee Bucks · 16/12 22:30
+- **Winner**: Houston Rockets 1.1 | Milwaukee Bucks 8.25
+- **Handicap**: Houston Rockets -15.5 1.91 | Milwaukee Bucks +15.5 1.9
+- **Total Points**: Over 230.5 1.93 | Under 230.5 1.88
+
+### Minnesota Timberwolves - Los Angeles Lakers · 16/12 23:30
+- **Winner**: Minnesota Timberwolves 1.7 | Los Angeles Lakers 2.27
+- **Handicap**: Minnesota Timberwolves -3.5 1.95 | Los Angeles Lakers +3.5 1.85
+- **Total Points**: Over 224.5 1.91 | Under 224.5 1.9
