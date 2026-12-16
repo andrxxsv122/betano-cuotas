@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Boston Celtics - Washington Wizards|Anthony Davis|ast|2.5|menos",
+  "jugador": "Anthony Davis",
+  "stat": "ast",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.91,
+  "puntos": 3.7,
+  "partido": "Boston Celtics - Washington Wizards"
+ },
+ {
+  "n": 2,
+  "clave": "Indiana Pacers - Golden State Warriors|Charles Bassey|pts|9.5|mas",
+  "jugador": "Charles Bassey",
+  "stat": "pts",
+  "linea": 9.5,
+  "lado": "mas",
+  "cuota": 2.15,
+  "puntos": 1.5,
+  "partido": "Indiana Pacers - Golden State Warriors"
+ },
+ {
+  "n": 3,
+  "clave": "Orlando Magic - Cleveland Cavaliers|James Harden|ast|6.5|menos",
+  "jugador": "James Harden",
+  "stat": "ast",
+  "linea": 6.5,
+  "lado": "menos",
+  "cuota": 2.07,
+  "puntos": 1.1,
+  "partido": "Orlando Magic - Cleveland Cavaliers"
+ },
+ {
+  "n": 4,
+  "clave": "Charlotte Hornets - Los Angeles Clippers|Darius Garland|triples|2.5|menos",
+  "jugador": "Darius Garland",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.67,
+  "puntos": 1.1,
+  "partido": "Charlotte Hornets - Los Angeles Clippers"
+ }
+]
