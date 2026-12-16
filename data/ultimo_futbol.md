@@ -1,883 +1,1051 @@
-# Cuotas Betano Chile — futbol — 14/12/2026 17:49 (hora Chile)
-Modo: completo · Eventos: 3
+# Cuotas Betano Chile — futbol — 16/12/2026 04:13 (hora Chile)
+Modo: completo · Eventos: 2
 
-## LaLiga
-### RCD Espanyol - RC Celta de Vigo · 14/12 17:00 · EN VIVO
-- **Match Result**: 1 1.52 | X 3.65 | 2 7.2
-- **Over/Under Total Goals**: Over 1.5 1.2 | Under 1.5 4.2
-- **Over/Under Total Goals**: Over 2.5 1.98 | Under 2.5 1.78
-- **Over/Under Total Goals**: Over 3.5 3.9 | Under 3.5 1.23
-- **Over/Under Total Goals**: Over 4.5 8.25 | Under 4.5 1.05
-- **Over/Under Total Goals**: Over 5.5 11.75 | Under 5.5 1.015
-- **Next Team to Score (Goal 2)**: RCD Espanyol 2.55 | No Score 4.2 | RC Celta de Vigo 2.15
-- **Double Chance**: RCD Espanyol or Draw 1.11 | RCD Espanyol or RC Celta de Vigo 1.28 | RC Celta de Vigo or Draw 2.55
-- **Both Teams to Score**: Yes 1.62 | No 2.22
-- **Draw No Bet**: RCD Espanyol 1.14 | RC Celta de Vigo 5.2
-- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol -0.5 3.2 | RC Celta de Vigo +0.5 1.35
-- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol 0.0 2.18 | RC Celta de Vigo 0.0 1.7
-- **Asian Handicap (Current Score 1 - 0)**: RCD Espanyol +0.5 1.53 | RC Celta de Vigo -0.5 2.55
-- **Asian (Over/Under) Goals**: Over 2.0 1.38 | Under 2.0 3.1
-- **Asian (Over/Under) Goals**: Over 2.5 2.02 | Under 2.5 1.8
-- **Asian (Over/Under) Goals**: Over 3.0 3.15 | Under 3.0 1.37
-- **RCD Espanyol - Over/Under Total Goals**: Over 1.5 1.78 | Under 1.5 1.95
-- **RCD Espanyol - Over/Under Total Goals**: Over 2.5 5 | Under 2.5 1.15
-- **RCD Espanyol - Over/Under Total Goals**: Over 3.5 10.75 | Under 3.5 1.025
-- **RC Celta de Vigo - Over/Under Total Goals**: Over 0.5 1.62 | Under 0.5 2.22
-- **RC Celta de Vigo - Over/Under Total Goals**: Over 1.5 4 | Under 1.5 1.22
-- **RC Celta de Vigo - Over/Under Total Goals**: Over 2.5 9.5 | Under 2.5 1.04
-- **RC Celta de Vigo - Over/Under Total Goals**: Over 3.5 13 | Under 3.5 1.006
-- **Correct Score**: 1 - 0 4.05 | 2 - 0 5.7 | 2 - 1 6.4 | 3 - 0 14.5 | 3 - 1 16 | 3 - 2 32 | 4 - 0 50 | 4 - 1 60 | 4 - 2 120 | 4 - 3 350 | 5 - 0 250 | 5 - 1 300 | 5 - 2 600 | 1 - 1 4.75 | 2 - 2 12.5 | 3 - 3 90 | 1 - 2 11 | 1 - 3 35 | 2 - 3 40 | 1 - 4 150 | 2 - 4 175 | 3 - 4 350 | 1 - 5 800 | 2 - 5 800
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 2.25 | (4-0) (5-0) or (6-0) 40 | (2-1) (3-1) or (4-1) 4.4 | (1-2) (1-3) or (1-4) 8 | (3-2) (4-2) (4-3) or (5-1) 22 | (2-3) (2-4) (3-4) or (1-5) 28 | RCD Espanyol to win by any other score 300 | RC Celta de Vigo to win by any other score 400 | Score Draw 3.65
-- **Anytime Correct Score**: 2 - 0 2.55 | 2 - 1 3.6 | 3 - 0 8 | 3 - 1 10 | 3 - 2 21 | 4 - 0 32 | 4 - 1 40 | 4 - 2 90 | 4 - 3 250 | 5 - 0 175 | 5 - 1 200 | 1 - 1 2.15 | 2 - 2 7.7 | 3 - 3 60 | 1 - 2 5.4 | 1 - 3 19 | 2 - 3 24 | 1 - 4 90 | 2 - 4 110 | 3 - 4 250
-- **Match Result with Over/Under (2.5)**: RCD Espanyol and Over 2.5 3.05 | RCD Espanyol and Under 2.5 2.55 | RC Celta de Vigo and Over 2.5 6.7 | Draw and Over 2.5 10.75 | Draw and Under 2.5 4.6
-- **Match Result with Over/Under (3.5)**: RCD Espanyol and Over 3.5 7.4 | RCD Espanyol and Under 3.5 1.75 | RC Celta de Vigo and Over 3.5 15 | RC Celta de Vigo and Under 3.5 10.5 | Draw and Over 3.5 10.5 | Draw and Under 3.5 4.6
-- **Match Result with Over/Under (4.5)**: RCD Espanyol and Over 4.5 14.5 | RCD Espanyol and Under 4.5 1.57 | RC Celta de Vigo and Over 4.5 22 | RC Celta de Vigo and Under 4.5 8 | Draw and Over 4.5 70 | Draw and Under 4.5 3.4
-- **Match Result with Over/Under (5.5)**: RCD Espanyol and Over 5.5 45 | RCD Espanyol and Under 5.5 1.5 | RC Celta de Vigo and Over 5.5 65 | RC Celta de Vigo and Under 5.5 6.4 | Draw and Over 5.5 60 | Draw and Under 5.5 3.4
-- **Match Result or Over/Under Total Goals 2.5**: RCD Espanyol or Over 2.5 1.16 | RCD Espanyol or Under 2.5 1.17 | Draw or Over 2.5 1.39 | Draw or Under 2.5 1.47 | RC Celta de Vigo or Over 2.5 1.78 | RC Celta de Vigo or Under 2.5 1.4
-- **Match Result / Both Teams to Score**: RCD Espanyol / Yes 3.8 | RCD Espanyol / No 2.15 | Draw / Yes 3.65 | RC Celta de Vigo / Yes 7.2
-- **Match Result or Both Teams to Score**: RCD Espanyol or NG 1.42 | Draw or GG 1.5 | Draw or NG 1.36 | RC Celta de Vigo or GG 1.5 | RC Celta de Vigo or NG 1.62
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.27 | No and Over 2.5 11.25 | Yes and Under 2.5 4.75 | No and Under 2.5 2.6
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 4.1 | No and Over 3.5 45 | Yes and Under 3.5 2.37 | No and Under 3.5 2.25
-- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 9.25 | No and Over 4.5 175 | Yes and Under 4.5 1.82 | No and Under 4.5 2.15
-- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 23 | Yes and Under 5.5 1.65 | No and Under 5.5 2.1
-- **Both Teams to Score or Over 2.5**: Yes 1.47 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.57
-- **Double Chance with Over/Under (2.5)**: RCD Espanyol or RC Celta de Vigo and Over 2.5 2.3 | RCD Espanyol or RC Celta de Vigo and Under 2.5 2.65 | RCD Espanyol or Draw and Over 2.5 2.6 | RCD Espanyol or Draw and Under 2.5 1.8 | RC Celta de Vigo or Draw and Over 2.5 4.7 | RC Celta de Vigo or Draw and Under 2.5 4.9
-- **Double Chance with Over/Under (3.5)**: RCD Espanyol or RC Celta de Vigo and Over 3.5 5.5 | RCD Espanyol or RC Celta de Vigo and Under 3.5 1.6 | RCD Espanyol or Draw and Over 3.5 4.9 | RCD Espanyol or Draw and Under 3.5 1.37 | RC Celta de Vigo or Draw and Over 3.5 7 | RC Celta de Vigo or Draw and Under 3.5 3.55
-- **Double Chance with Over/Under (4.5)**: RCD Espanyol or RC Celta de Vigo and Over 4.5 10 | RCD Espanyol or RC Celta de Vigo and Under 4.5 1.4 | RCD Espanyol or Draw and Over 4.5 13.5 | RCD Espanyol or Draw and Under 4.5 1.18 | RC Celta de Vigo or Draw and Over 4.5 18.5 | RC Celta de Vigo or Draw and Under 4.5 2.65
-- **Double Chance with Over/Under (5.5)**: RCD Espanyol or RC Celta de Vigo and Over 5.5 30 | RCD Espanyol or RC Celta de Vigo and Under 5.5 1.3 | RCD Espanyol or Draw and Over 5.5 29 | RCD Espanyol or Draw and Under 5.5 1.13 | RC Celta de Vigo or Draw and Over 5.5 35 | RC Celta de Vigo or Draw and Under 5.5 2.4
-- **Double Chance / Both Teams to Score**: RCD Espanyol or RC Celta de Vigo and Yes 2.7 | RCD Espanyol or RC Celta de Vigo and No 2.22 | RCD Espanyol or Draw and Yes 2 | RCD Espanyol or Draw and No 2.22 | RC Celta de Vigo or Draw and Yes 2.5
-- **Win Rest of Match [1 - 0]**: RCD Espanyol 3.25 | Draw 2.62 | RC Celta de Vigo 2.55
-- **Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50:00 5.3 | No Goal Before Minute 50:00 1.1
-- **Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60:00 2.37 | No Goal Before Minute 60:00 1.47
-- **Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70:00 1.67 | No Goal Before Minute 70:00 1.98
-- **Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80:00 1.38 | No Goal Before Minute 80:00 2.67
-- **RCD Espanyol Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50 7.7 | No Goal Before Minute 50 1.03
-- **RCD Espanyol Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60 4.2 | No Goal Before Minute 60 1.16
-- **RCD Espanyol Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70 2.85 | No Goal Before Minute 70 1.34
-- **RCD Espanyol Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80 2.2 | No Goal Before Minute 80 1.55
-- **RC Celta de Vigo Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 7.3 | No Goal Before Minute 50 1.04
-- **RC Celta de Vigo Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 3.65 | No Goal Before Minute 60 1.21
-- **RC Celta de Vigo Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 2.5 | No Goal Before Minute 70 1.42
-- **RC Celta de Vigo Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 1.95 | No Goal Before Minute 80 1.7
-- **Time of Next Goal (Goal 2)**: 40:00 - 49:59 6.3 | 50:00 - 59:59 3.7 | 60:00 - 69:59 4.85 | 70:00 - 79:59 6.3 | 80:00 - 90+ 6.5 | No Score 4.2
-- **Time of Next Goal RCD Espanyol (Goal 2)**: 40:00 - 49:59 11.75 | 50:00 - 59:59 6.3 | 60:00 - 69:59 6.9 | 70:00 - 79:59 7.7 | 80:00 - 90+ 6.6 | No Score 1.95
-- **Time of Next Goal RC Celta de Vigo (Goal 1)**: 40:00 - 49:59 10.25 | 50:00 - 59:59 5.5 | 60:00 - 69:59 6.3 | 70:00 - 79:59 7.2 | 80:00 - 90+ 6.3 | No Score 2.22
-- **Method of Goal Score (Goal 2)**: Shot 1.7 | Header 6.7 | Penalty 8.25 | Own Goal 32 | Free Kick 18 | No Score 4.2
-- **Next Corner Team (Corner 12)**: RCD Espanyol 2.37 | RC Celta de Vigo 1.52
-- **Over/Under Corners**: Over 14.5 1.3 | Under 14.5 3.25
-- **Over/Under Corners**: Over 15.5 1.67 | Under 15.5 2.07
-- **Over/Under Corners**: Over 16.5 2.37 | Under 16.5 1.52
-- **Over/Under Corners**: Over 17.5 3.5 | Under 17.5 1.26
-- **Over/Under Corners**: Over 18.5 5.5 | Under 18.5 1.11
-- **Corners 3-Way**: Over 14 1.3 | Exactly 14 5.5 | Under 14 5.6
-- **Corners 3-Way**: Over 15 1.67 | Exactly 15 4.6 | Under 15 3.25
-- **Corners 3-Way**: Over 16 2.37 | Exactly 16 4.65 | Under 16 2.07
-- **Corners 3-Way**: Over 17 3.5 | Exactly 17 5.5 | Under 17 1.52
-- **Corners 3-Way**: Over 18 5.5 | Exactly 18 6.8 | Under 18 1.26
-- **RCD Espanyol Over/Under Corners**: Over 6.5 1.13 | Under 6.5 4.8
-- **RCD Espanyol Over/Under Corners**: Over 7.5 1.62 | Under 7.5 2.1
-- **RCD Espanyol Over/Under Corners**: Over 8.5 2.8 | Under 8.5 1.36
-- **RC Celta de Vigo Over/Under Corners**: Over 7.5 1.57 | Under 7.5 2.2
-- **RC Celta de Vigo Over/Under Corners**: Over 8.5 2.37 | Under 8.5 1.5
-- **RC Celta de Vigo Over/Under Corners**: Over 9.5 3.95 | Under 9.5 1.2
-- **Second Half RCD Espanyol Over/Under Corners**: Over 1.5 1.65 | Under 1.5 2.15
-- **Second Half RC Celta de Vigo Over/Under Corners**: Over 2.5 1.6 | Under 2.5 2.25
-- **Team With Most Corners**: RCD Espanyol 2.22 | Tie 4.55 | RC Celta de Vigo 2.07
-- **Race to X Corners**: RCD Espanyol to 9 3.5 | RC Celta de Vigo to 9 2.87 | Neither to 9 2.15
-- **Race to X Corners**: RCD Espanyol to 11 13 | RC Celta de Vigo to 11 7.9 | Neither to 11 1.12
-- **Corners Odd/Even**: Odd 1.83 | Even 1.83
-- **Corners Correct Score**: 7 - 8 12.5 | 8 - 7 13 | 7 - 7 13.5 | 8 - 8 14 | 7 - 9 14.5 | 8 - 9 17 | 8 - 6 19.5 | 9 - 8 19.5 | 7 - 6 20 | 9 - 7 20 | 6 - 8 23 | 6 - 7 24 | 7 - 10 25 | 8 - 10 25 | 9 - 9 26 | 9 - 6 28 | 6 - 9 29 | 10 - 8 37 | 6 - 6 40 | 6 - 10 40 | 9 - 10 40 | 10 - 7 40 | 7 - 11 45 | 8 - 11 50 | 10 - 9 50 | 8 - 5 55 | 10 - 6 55 | 7 - 5 60 | 9 - 5 80 | 6 - 11 90 | 9 - 11 90 | 10 - 10 90 | 11 - 7 90 | 7 - 12 100 | 11 - 8 100 | 6 - 5 110 | 8 - 12 110 | 11 - 9 110
-- **Corner Ranges**: 10-12 9.5 | 13-15 1.82 | 16-18 1.72 | 19+ 5.5
-- **Timed Corners Over/Under (40:00 - 49:59)**: Over 4.5 2.32 | Under 4.5 1.5
-- **Total Cards Over/Under**: Over 3.5 1.5 | Under 3.5 2.47
-- **Total Cards Over/Under**: Over 4.5 2.07 | Under 4.5 1.7
-- **Total Cards Over/Under**: Over 5.5 3.1 | Under 5.5 1.34
-- **Asian (Over/Under) Total Cards**: Over 4.0 1.72 | Under 4.0 2.07
-- **Total Red Cards**: Over 0.5 4.55 | Under 0.5 1.18
-- **Total Red Cards**: Over 1.5 12.5 | Under 1.5 1.01
-- **To Get a Card**: Yoel Lago: Yoel Lago (RC Celta de Vigo) 3.15 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 3.15 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 3.3 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 3.55 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 3.8 | Angel Fortuno: Angel Fortuno (RCD Espanyol) 4 | Javi Galan: Javi Galan (RC Celta de Vigo) 4.2 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 4.55 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 4.65 | Edu Exposito: Edu Exposito (RCD Espanyol) 4.7 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 4.75 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 5 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 5.3 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 5.5 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 5.6 | Ionut Radu: Ionut Radu (RC Celta de Vigo) 5.8 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 5.8 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 6.2 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 6.3 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 6.5 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 6.9
-- **Team to Receive Next Booking 2**: RCD Espanyol 1.95 | No Bookings 9 | RC Celta de Vigo 1.85
-- **Straight Red Card**: Yes 6
-- **RCD Espanyol Red Card**: Yes 7.4 | No 1.06
-- **RC Celta de Vigo Red Card**: Yes 5.4 | No 1.12
-- **RCD Espanyol Total Cards Over/Under**: Over 1.5 1.88 | Under 1.5 1.87
-- **RC Celta de Vigo Total Cards Over/Under**: Over 2.5 1.78 | Under 2.5 1.98
-- **Handicap - Cards**: RCD Espanyol +1.5 1.5 | RC Celta de Vigo -1.5 2.25
-- **Handicap - Cards**: RCD Espanyol +0.5 2.47 | RC Celta de Vigo -0.5 1.42
-- **Handicap - Cards**: RCD Espanyol +2.5 1.16 | RC Celta de Vigo -2.5 4.05
-- **Race to X Cards (Card 3)**: RCD Espanyol 4.35 | RC Celta de Vigo 2.05 | Neither 2.15
-- **Race to X Cards (Card 4)**: RCD Espanyol 6.5 | RC Celta de Vigo 3.55 | Neither 1.34
-- **Race to X Cards (Card 5)**: RCD Espanyol 9.75 | RC Celta de Vigo 6 | Neither 1.1
-- **Race to X Cards (Card 6)**: RCD Espanyol 12 | RC Celta de Vigo 8.25 | Neither 1.025
-- **Cards Correct Score**: 1 - 2 7.6 | 1 - 3 9.25 | 2 - 2 10 | 2 - 3 10.25 | 0 - 2 11.25 | 1 - 1 12 | 0 - 1 14 | 2 - 4 16 | 3 - 3 17 | 1 - 4 17 | 0 - 3 17 | 2 - 1 19.5 | 3 - 2 20 | 3 - 4 23 | 2 - 5 35 | 0 - 4 37 | 4 - 3 40 | 1 - 5 40 | 4 - 4 45 | 3 - 5 45 | 3 - 1 50 | 4 - 2 50
-- **Cards Ranges**: 1-2 4.35 | 3-4 2.05 | 5-6 2.52 | 7-8 4.75 | 9-10 12 | 11+ 32
-- **Both teams to receive a card**: Yes 1.2 | No 4.25
-- **Both teams to receive 2+ cards**: Yes 2.07 | No 1.7
-- **Card shown in both halves**: Yes 1.03 | No 9.75
-- **Penalty Awarded**: Yes 5.2 | No 1.14
-- **RCD Espanyol Penalty Awarded**: Yes 8 | No 1.06
-- **RC Celta de Vigo Penalty Awarded**: Yes 8.25 | No 1.05
-- **Two Penalties Awarded**: Yes 13 | No 1.008
-- **Team to Score a Penalty**: RCD Espanyol 11.75 | RC Celta de Vigo 12.5
-- **Team to Miss a Penalty**: RCD Espanyol 35 | RC Celta de Vigo 35
-- **Red Card and Penalty Awarded**: Yes 11.5 | No 1.02
-- **Team with Most Cards**: RCD Espanyol 4.55 | Draw 4.3 | RC Celta de Vigo 1.42
-- **Next Player to Score (Goal 2)**: Roberto Fernández: Roberto Fernández (RCD Espanyol) 7 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 7.2 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 7.4 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 9.25 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 11.25 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 12.5 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 13.5 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 13.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 15 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 18 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 19 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 19 | Javi Galan: Javi Galan (RC Celta de Vigo) 24 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 25 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 26 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 27 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 32 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 35 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 37 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 50
-- **Score Anytime**: Roberto Fernández: Roberto Fernández (RCD Espanyol) 4.05 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 4.25 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 4.4 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 5.3 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 6.5 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 7 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 7.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 8.25 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 10.25 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 10.5 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 10.75 | Javi Galan: Javi Galan (RC Celta de Vigo) 13.5 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 14.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 14.5 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 15 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 18.5 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 19.5 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 21 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 30
-- **To score 2+ Goals**: Javi Hernandez: Javi Hernandez (RCD Espanyol) 6.9 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 22 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 24 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 25 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 32 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 45 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 45 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 50 | Edu Exposito: Edu Exposito (RCD Espanyol) 55 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 65 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 70 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 70 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 80 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 80 | Javi Galan: Javi Galan (RC Celta de Vigo) 80 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 80 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 90 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 90 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 90 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 100
-- **Player Hat-Trick**: Javi Hernandez: Javi Hernandez (RCD Espanyol) 50 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 75 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 75 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 80 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 90 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 90 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 90 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 100 | Edu Exposito: Edu Exposito (RCD Espanyol) 100 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 100 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 100 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 100 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 100 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 100 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 100 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 100 | Javi Galan: Javi Galan (RC Celta de Vigo) 100 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 100 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 100 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 100
-- **Player to Score or Give an Assist**: Marcos Fernández: Marcos Fernández (RCD Espanyol) 3.85 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 4.1 | Edu Exposito: Edu Exposito (RCD Espanyol) 4.8 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 11 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 8 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 7.2 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 10.75 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 4.75 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 2.95 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 3 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 6.3 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 6 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 9.25 | Javi Galan: Javi Galan (RC Celta de Vigo) 6.4 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 10.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 9.75 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 5.1 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 4.3
-- **Ferran Jutgla Shots On Target**: Ferran Jutgla: 2+ 1.6 | Ferran Jutgla: 3+ 3.8 | Ferran Jutgla: 4+ 10 | Ferran Jutgla: 5+ 19
-- **Roberto Fernández Shots On Target**: Roberto Fernández: 2+ 2 | Roberto Fernández: 3+ 6 | Roberto Fernández: 4+ 15.5 | Roberto Fernández: 5+ 23
-- **Javi Hernandez Shots On Target**: Javi Hernandez: 2+ 2.72 | Javi Hernandez: 3+ 10.25 | Javi Hernandez: 4+ 21
-- **Pablo Duran Shots On Target**: Pablo Duran: 2+ 3.3 | Pablo Duran: 3+ 7.2 | Pablo Duran: 4+ 17.5 | Pablo Duran: 5+ 23
-- **Roger Hinojo Shots On Target**: Roger Hinojo: 2+ 5.1 | Roger Hinojo: 3+ 20
-- **Clemens Riedel Shots On Target**: Clemens Riedel: 2+ 6.1 | Clemens Riedel: 3+ 22
-- **Hugo Alvarez Antunez Shots On Target**: Hugo Alvarez Antunez: 1+ 2.1 | Hugo Alvarez Antunez: 2+ 6.6 | Hugo Alvarez Antunez: 3+ 16.5 | Hugo Alvarez Antunez: 4+ 23
-- **Marcos Fernández Shots On Target**: Marcos Fernández: 1+ 2.4 | Marcos Fernández: 2+ 8.25 | Marcos Fernández: 3+ 19.5 | Marcos Fernández: 4+ 24
-- **Bryan Zaragoza Shots On Target**: Bryan Zaragoza: 1+ 2.55 | Bryan Zaragoza: 2+ 7.6 | Bryan Zaragoza: 3+ 20
-- **Alejandro Santiago Shots On Target**: Alejandro Santiago: 1+ 2.72 | Alejandro Santiago: 2+ 10.25 | Alejandro Santiago: 3+ 21
-- **Edu Exposito Shots On Target**: Edu Exposito: 1+ 3.35 | Edu Exposito: 2+ 13.5 | Edu Exposito: 3+ 23
-- **Aleix Febas Shots On Target**: Aleix Febas: 1+ 3.5 | Aleix Febas: 2+ 14.5 | Aleix Febas: 3+ 24
-- **Javi Galan Shots On Target**: Javi Galan: 1+ 3.75 | Javi Galan: 2+ 15.5 | Javi Galan: 3+ 24
-- **Javi Rueda Shots On Target**: Javi Rueda: 1+ 3.85 | Javi Rueda: 2+ 16 | Javi Rueda: 3+ 24
-- **Hugo Burcio Shots On Target**: Hugo Burcio: 1+ 3.9 | Hugo Burcio: 2+ 16 | Hugo Burcio: 3+ 24
-- **Marcos Alonso Shots On Target**: Marcos Alonso: 1+ 4.7 | Marcos Alonso: 2+ 19 | Marcos Alonso: 3+ 25
-- **Javi Rodriguez Shots On Target**: Javi Rodriguez: 1+ 4.9 | Javi Rodriguez: 2+ 19.5 | Javi Rodriguez: 3+ 25
-- **Yoel Lago Shots On Target**: Yoel Lago: 1+ 6.1 | Yoel Lago: 2+ 22
-- **Vanja Drkušić Shots On Target**: Vanja Drkušić: 1+ 6.8 | Vanja Drkušić: 2+ 23
-- **Quilindschy Hartman Shots On Target**: Quilindschy Hartman: 1+ 7.8 | Quilindschy Hartman: 2+ 24
-- **Pablo Duran Total shots**: Pablo Duran: 4+ 1.12 | Pablo Duran: 5+ 1.57 | Pablo Duran: 6+ 2.57 | Pablo Duran: 7+ 5.2 | Pablo Duran: 8+ 10 | Pablo Duran: 9+ 16.5 | Pablo Duran: 10+ 22
-- **Roberto Fernández Total shots**: Roberto Fernández: 3+ 1.29 | Roberto Fernández: 4+ 2.27 | Roberto Fernández: 5+ 4.15 | Roberto Fernández: 6+ 11 | Roberto Fernández: 7+ 18.5
-- **Bryan Zaragoza Total shots**: Bryan Zaragoza: 3+ 1.52 | Bryan Zaragoza: 4+ 3.05 | Bryan Zaragoza: 5+ 8.25 | Bryan Zaragoza: 6+ 16.5 | Bryan Zaragoza: 7+ 23
-- **Roger Hinojo Total shots**: Roger Hinojo: 3+ 2.65 | Roger Hinojo: 4+ 10 | Roger Hinojo: 5+ 21
-- **Clemens Riedel Total shots**: Clemens Riedel: 3+ 3.2 | Clemens Riedel: 4+ 13.5 | Clemens Riedel: 5+ 23
-- **Ferran Jutgla Total shots**: Ferran Jutgla: 2+ 1.13 | Ferran Jutgla: 3+ 1.62 | Ferran Jutgla: 4+ 2.82 | Ferran Jutgla: 5+ 5.6 | Ferran Jutgla: 6+ 10.75 | Ferran Jutgla: 7+ 17.5 | Ferran Jutgla: 8+ 22
-- **Marcos Fernández Total shots**: Marcos Fernández: 2+ 1.4 | Marcos Fernández: 3+ 2.77 | Marcos Fernández: 4+ 6.5 | Marcos Fernández: 5+ 14 | Marcos Fernández: 6+ 21
-- **Javi Hernandez Total shots**: Javi Hernandez: 2+ 1.42 | Javi Hernandez: 3+ 2.67 | Javi Hernandez: 4+ 6.6 | Javi Hernandez: 5+ 14 | Javi Hernandez: 6+ 21
-- **Hugo Burcio Total shots**: Hugo Burcio: 2+ 1.9 | Hugo Burcio: 3+ 5.4 | Hugo Burcio: 4+ 14 | Hugo Burcio: 5+ 22
-- **Marcos Alonso Total shots**: Marcos Alonso: 2+ 2 | Marcos Alonso: 3+ 6 | Marcos Alonso: 4+ 15 | Marcos Alonso: 5+ 23
-- **Hugo Alvarez Antunez Total shots**: Hugo Alvarez Antunez: 1+ 1.25 | Hugo Alvarez Antunez: 2+ 2.12 | Hugo Alvarez Antunez: 3+ 4.5 | Hugo Alvarez Antunez: 4+ 9.75 | Hugo Alvarez Antunez: 5+ 17 | Hugo Alvarez Antunez: 6+ 22
-- **Alejandro Santiago Total shots**: Alejandro Santiago: 1+ 1.45 | Alejandro Santiago: 2+ 2.82 | Alejandro Santiago: 3+ 7.2 | Alejandro Santiago: 4+ 15 | Alejandro Santiago: 5+ 22
-- **Edu Exposito Total shots**: Edu Exposito: 1+ 1.7 | Edu Exposito: 2+ 3.7 | Edu Exposito: 3+ 11 | Edu Exposito: 4+ 20
-- **Aleix Febas Total shots**: Aleix Febas: 1+ 1.85 | Aleix Febas: 2+ 5.1 | Aleix Febas: 3+ 13 | Aleix Febas: 4+ 22
-- **Javi Rueda Total shots**: Javi Rueda: 1+ 1.85 | Javi Rueda: 2+ 5.1 | Javi Rueda: 3+ 13 | Javi Rueda: 4+ 21
-- **Javi Galan Total shots**: Javi Galan: 1+ 1.95 | Javi Galan: 2+ 5.7 | Javi Galan: 3+ 14.5 | Javi Galan: 4+ 22
-- **Javi Rodriguez Total shots**: Javi Rodriguez: 1+ 2.35 | Javi Rodriguez: 2+ 8 | Javi Rodriguez: 3+ 18.5
-- **Yoel Lago Total shots**: Yoel Lago: 1+ 2.85 | Yoel Lago: 2+ 11.25 | Yoel Lago: 3+ 22
-- **Vanja Drkušić Total shots**: Vanja Drkušić: 1+ 3.4 | Vanja Drkušić: 2+ 14.5 | Vanja Drkušić: 3+ 23
-- **Quilindschy Hartman Total shots**: Quilindschy Hartman: 1+ 3.65 | Quilindschy Hartman: 2+ 16 | Quilindschy Hartman: 3+ 24
-- **Roberto Fernández Total Assists**: Roberto Fernández: 2+ 6.9 | Roberto Fernández: 3+ 23
-- **Ferran Jutgla Total Assists**: Ferran Jutgla: 1+ 5.7 | Ferran Jutgla: 2+ 21
-- **Pablo Duran Total Assists**: Pablo Duran: 1+ 5.7 | Pablo Duran: 2+ 21
-- **Bryan Zaragoza Total Assists**: Bryan Zaragoza: 1+ 6.2 | Bryan Zaragoza: 2+ 22
-- **Javi Rueda Total Assists**: Javi Rueda: 1+ 6.4 | Javi Rueda: 2+ 22
-- **Edu Exposito Total Assists**: Edu Exposito: 1+ 6.9 | Edu Exposito: 2+ 23
-- **Quilindschy Hartman Total Assists**: Quilindschy Hartman: 1+ 7 | Quilindschy Hartman: 2+ 23
-- **Javi Hernandez Total Assists**: Javi Hernandez: 1+ 7 | Javi Hernandez: 2+ 23
-- **Hugo Alvarez Antunez Total Assists**: Hugo Alvarez Antunez: 1+ 7.2 | Hugo Alvarez Antunez: 2+ 23
-- **Javi Galan Total Assists**: Javi Galan: 1+ 7.3 | Javi Galan: 2+ 23
-- **Alejandro Santiago Total Assists**: Alejandro Santiago: 1+ 7.3 | Alejandro Santiago: 2+ 23
-- **Marcos Fernández Total Assists**: Marcos Fernández: 1+ 7.4 | Marcos Fernández: 2+ 23
-- **Roger Hinojo Total Assists**: Roger Hinojo: 1+ 7.7 | Roger Hinojo: 2+ 24
-- **Aleix Febas Total Assists**: Aleix Febas: 1+ 7.8 | Aleix Febas: 2+ 24
-- **Hugo Burcio Total Assists**: Hugo Burcio: 1+ 8 | Hugo Burcio: 2+ 24
-- **Vanja Drkušić Total Assists**: Vanja Drkušić: 1+ 9.25
-- **Yoel Lago Total Assists**: Yoel Lago: 1+ 9.25
-- **Marcos Alonso Total Assists**: Marcos Alonso: 1+ 9.75
-- **Clemens Riedel Total Assists**: Clemens Riedel: 1+ 9.75
-- **Javi Rodriguez Total Assists**: Javi Rodriguez: 1+ 10
-- **Ionut Radu Goalkeeper Saves**: Ionut Radu: 4+ 1.23 | Ionut Radu: 5+ 2.02 | Ionut Radu: 6+ 4.05 | Ionut Radu: 7+ 8.75 | Ionut Radu: 8+ 16
-- **Angel Fortuno Goalkeeper Saves**: Angel Fortuno: 3+ 1.35 | Angel Fortuno: 4+ 2.02 | Angel Fortuno: 5+ 3.5 | Angel Fortuno: 6+ 6.5 | Angel Fortuno: 7+ 11.75
-- **Hugo Burcio Total Tackles**: Hugo Burcio: 4+ 1.39 | Hugo Burcio: 5+ 2.6 | Hugo Burcio: 6+ 6.3 | Hugo Burcio: 7+ 13.5
-- **Clemens Riedel Total Tackles**: Clemens Riedel: 4+ 1.53 | Clemens Riedel: 5+ 3.4 | Clemens Riedel: 6+ 8.5 | Clemens Riedel: 7+ 17
-- **Quilindschy Hartman Total Tackles**: Quilindschy Hartman: 3+ 1.39 | Quilindschy Hartman: 4+ 2.62 | Quilindschy Hartman: 5+ 6.4 | Quilindschy Hartman: 6+ 13.5
-- **Marcos Alonso Total Tackles**: Marcos Alonso: 3+ 1.72 | Marcos Alonso: 4+ 4.4 | Marcos Alonso: 5+ 11.5 | Marcos Alonso: 6+ 20
-- **Roger Hinojo Total Tackles**: Roger Hinojo: 2+ 1.32 | Roger Hinojo: 3+ 2.35 | Roger Hinojo: 4+ 5.3 | Roger Hinojo: 5+ 11.5 | Roger Hinojo: 6+ 19
-- **Javi Galan Total Tackles**: Javi Galan: 2+ 1.35 | Javi Galan: 3+ 2.47 | Javi Galan: 4+ 5.8 | Javi Galan: 5+ 12.5
-- **Aleix Febas Total Tackles**: Aleix Febas: 2+ 1.4 | Aleix Febas: 3+ 2.65 | Aleix Febas: 4+ 6.4 | Aleix Febas: 5+ 13.5
-- **Edu Exposito Total Tackles**: Edu Exposito: 2+ 1.5 | Edu Exposito: 3+ 3 | Edu Exposito: 4+ 8 | Edu Exposito: 5+ 16.5
-- **Yoel Lago Total Tackles**: Yoel Lago: 2+ 1.6 | Yoel Lago: 3+ 3.75 | Yoel Lago: 4+ 9.5 | Yoel Lago: 5+ 18.5
-- **Javi Hernandez Total Tackles**: Javi Hernandez: 2+ 1.67 | Javi Hernandez: 3+ 3.6 | Javi Hernandez: 4+ 5.9 | Javi Hernandez: 5+ 11.25
-- **Bryan Zaragoza Total Tackles**: Bryan Zaragoza: 2+ 1.72 | Bryan Zaragoza: 3+ 4.35 | Bryan Zaragoza: 4+ 11.25 | Bryan Zaragoza: 5+ 20
-- **Alejandro Santiago Total Tackles**: Alejandro Santiago: 2+ 1.75 | Alejandro Santiago: 3+ 4.6 | Alejandro Santiago: 4+ 12 | Alejandro Santiago: 5+ 21
-- **Ferran Jutgla Total Tackles**: Ferran Jutgla: 2+ 2.07 | Ferran Jutgla: 3+ 6.5 | Ferran Jutgla: 4+ 16 | Ferran Jutgla: 5+ 23
-- **Marcos Fernández Total Tackles**: Marcos Fernández: 2+ 2.32 | Marcos Fernández: 3+ 7.9 | Marcos Fernández: 4+ 18.5
-- **Javi Rueda Total Tackles**: Javi Rueda: 1+ 1.6 | Javi Rueda: 2+ 3.4 | Javi Rueda: 3+ 9.5 | Javi Rueda: 4+ 18.5
-- **Vanja Drkušić Total Tackles**: Vanja Drkušić: 1+ 1.67 | Vanja Drkušić: 2+ 3.6 | Vanja Drkušić: 3+ 10.5 | Vanja Drkušić: 4+ 19.5
-- **Hugo Alvarez Antunez Total Tackles**: Hugo Alvarez Antunez: 1+ 1.75 | Hugo Alvarez Antunez: 2+ 3.9 | Hugo Alvarez Antunez: 3+ 12 | Hugo Alvarez Antunez: 4+ 21
-- **Javi Rodriguez Total Tackles**: Javi Rodriguez: 1+ 1.78 | Javi Rodriguez: 2+ 3.95 | Javi Rodriguez: 3+ 12 | Javi Rodriguez: 4+ 21
-- **Roberto Fernández Total Tackles**: Roberto Fernández: 1+ 2.4 | Roberto Fernández: 2+ 8.25 | Roberto Fernández: 3+ 19
-- **Pablo Duran Total Tackles**: Pablo Duran: 1+ 2.55 | Pablo Duran: 2+ 9.25 | Pablo Duran: 3+ 20
-- **To Get a Red Card**: Yoel Lago: Yoel Lago (RC Celta de Vigo) 14.5 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 14.5 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 15.5 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 17 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 17.5 | Javi Galan: Javi Galan (RC Celta de Vigo) 19 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 21 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 22 | Pablo Duran: Pablo Duran (RC Celta de Vigo) 24 | Ionut Radu: Ionut Radu (RC Celta de Vigo) 25 | Angel Fortuno: Angel Fortuno (RCD Espanyol) 25 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 26 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 27 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 27 | Edu Exposito: Edu Exposito (RCD Espanyol) 28 | Quilindschy Hartman: Quilindschy Hartman (RCD Espanyol) 28 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 30 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 32 | Javi Hernandez: Javi Hernandez (RCD Espanyol) 32 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 32 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 35 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 37
-- **Clemens Riedel Fouls Committed**: Clemens Riedel: 5+ 1.7 | Clemens Riedel: 6+ 4.2 | Clemens Riedel: 7+ 11 | Clemens Riedel: 8+ 19.5
-- **Edu Exposito Fouls Committed**: Edu Exposito: 3+ 1.55 | Edu Exposito: 4+ 3.5 | Edu Exposito: 5+ 8.75 | Edu Exposito: 6+ 17.5 | Edu Exposito: 7+ 23
-- **Javi Hernandez Fouls Committed**: Javi Hernandez: 3+ 1.62 | Javi Hernandez: 4+ 3.85 | Javi Hernandez: 5+ 10 | Javi Hernandez: 6+ 18.5
-- **Javi Rodriguez Fouls Committed**: Javi Rodriguez: 3+ 1.67 | Javi Rodriguez: 4+ 4.15 | Javi Rodriguez: 5+ 10.75 | Javi Rodriguez: 6+ 19.5
-- **Marcos Alonso Fouls Committed**: Marcos Alonso: 3+ 1.95 | Marcos Alonso: 4+ 5.5 | Marcos Alonso: 5+ 14 | Marcos Alonso: 6+ 22
-- **Hugo Burcio Fouls Committed**: Hugo Burcio: 2+ 1.45 | Hugo Burcio: 3+ 2.85 | Hugo Burcio: 4+ 7.3 | Hugo Burcio: 5+ 15 | Hugo Burcio: 6+ 22
-- **Quilindschy Hartman Fouls Committed**: Quilindschy Hartman: 2+ 1.95 | Quilindschy Hartman: 3+ 5.6 | Quilindschy Hartman: 4+ 14.5 | Quilindschy Hartman: 5+ 22
-- **Marcos Fernández Fouls Committed**: Marcos Fernández: 1+ 1.36 | Marcos Fernández: 2+ 2.5 | Marcos Fernández: 3+ 4.55 | Marcos Fernández: 4+ 12.5 | Marcos Fernández: 5+ 20
-- **Yoel Lago Fouls Committed**: Yoel Lago: 1+ 1.44 | Yoel Lago: 2+ 2.8 | Yoel Lago: 3+ 7 | Yoel Lago: 4+ 15 | Yoel Lago: 5+ 22
-- **Javi Galan Fouls Committed**: Javi Galan: 1+ 1.47 | Javi Galan: 2+ 2.95 | Javi Galan: 3+ 7.7 | Javi Galan: 4+ 16 | Javi Galan: 5+ 22
-- **Roberto Fernández Fouls Committed**: Roberto Fernández: 1+ 1.5 | Roberto Fernández: 2+ 3 | Roberto Fernández: 3+ 8 | Roberto Fernández: 4+ 16.5 | Roberto Fernández: 5+ 22
-- **Pablo Duran Fouls Committed**: Pablo Duran: 1+ 1.6 | Pablo Duran: 2+ 3.3 | Pablo Duran: 3+ 9.25 | Pablo Duran: 4+ 18
-- **Roger Hinojo Fouls Committed**: Roger Hinojo: 1+ 1.62 | Roger Hinojo: 2+ 3.45 | Roger Hinojo: 3+ 10 | Roger Hinojo: 4+ 19
-- **Javi Rueda Fouls Committed**: Javi Rueda: 1+ 1.67 | Javi Rueda: 2+ 3.65 | Javi Rueda: 3+ 10.75 | Javi Rueda: 4+ 19.5
-- **Aleix Febas Fouls Committed**: Aleix Febas: 1+ 1.72 | Aleix Febas: 2+ 3.75 | Aleix Febas: 3+ 11.25 | Aleix Febas: 4+ 20
-- **Alejandro Santiago Fouls Committed**: Alejandro Santiago: 1+ 1.72 | Alejandro Santiago: 2+ 3.75 | Alejandro Santiago: 3+ 11.25 | Alejandro Santiago: 4+ 20
-- **Bryan Zaragoza Fouls Committed**: Bryan Zaragoza: 1+ 1.78 | Bryan Zaragoza: 2+ 3.95 | Bryan Zaragoza: 3+ 12 | Bryan Zaragoza: 4+ 21
-- **Ferran Jutgla Fouls Committed**: Ferran Jutgla: 1+ 1.78 | Ferran Jutgla: 2+ 3.95 | Ferran Jutgla: 3+ 12 | Ferran Jutgla: 4+ 21
-- **Hugo Alvarez Antunez Fouls Committed**: Hugo Alvarez Antunez: 1+ 1.87 | Hugo Alvarez Antunez: 2+ 4.2 | Hugo Alvarez Antunez: 3+ 13.5 | Hugo Alvarez Antunez: 4+ 22
-- **Vanja Drkušić Fouls Committed**: Vanja Drkušić: 1+ 1.91 | Vanja Drkušić: 2+ 4.3 | Vanja Drkušić: 3+ 14 | Vanja Drkušić: 4+ 22
-- **Hugo Alvarez Antunez Fouls Won**: Hugo Alvarez Antunez: 4+ 1.52 | Hugo Alvarez Antunez: 5+ 3.35 | Hugo Alvarez Antunez: 6+ 8.25 | Hugo Alvarez Antunez: 7+ 17 | Hugo Alvarez Antunez: 8+ 23
-- **Aleix Febas Fouls Won**: Aleix Febas: 3+ 1.2 | Aleix Febas: 4+ 1.91 | Aleix Febas: 5+ 3.75 | Aleix Febas: 6+ 7.9 | Aleix Febas: 7+ 15 | Aleix Febas: 8+ 21
-- **Roberto Fernández Fouls Won**: Roberto Fernández: 3+ 1.44 | Roberto Fernández: 4+ 2.92 | Roberto Fernández: 5+ 7 | Roberto Fernández: 6+ 14.5 | Roberto Fernández: 7+ 22
-- **Ferran Jutgla Fouls Won**: Ferran Jutgla: 3+ 1.5 | Ferran Jutgla: 4+ 3.2 | Ferran Jutgla: 5+ 7.9 | Ferran Jutgla: 6+ 16 | Ferran Jutgla: 7+ 22
-- **Marcos Fernández Fouls Won**: Marcos Fernández: 3+ 1.6 | Marcos Fernández: 4+ 3.7 | Marcos Fernández: 5+ 9.5 | Marcos Fernández: 6+ 18
-- **Javi Galan Fouls Won**: Javi Galan: 2+ 1.3 | Javi Galan: 3+ 2.32 | Javi Galan: 4+ 5.2 | Javi Galan: 5+ 11.25 | Javi Galan: 6+ 19
-- **Edu Exposito Fouls Won**: Edu Exposito: 2+ 1.5 | Edu Exposito: 3+ 3.25 | Edu Exposito: 4+ 8 | Edu Exposito: 5+ 16.5 | Edu Exposito: 6+ 23
-- **Javi Rodriguez Fouls Won**: Javi Rodriguez: 2+ 1.91 | Javi Rodriguez: 3+ 5.5 | Javi Rodriguez: 4+ 14 | Javi Rodriguez: 5+ 22
-- **Bryan Zaragoza Fouls Won**: Bryan Zaragoza: 1+ 1.33 | Bryan Zaragoza: 2+ 2.42 | Bryan Zaragoza: 3+ 5.6 | Bryan Zaragoza: 4+ 12 | Bryan Zaragoza: 5+ 19.5
-- **Javi Rueda Fouls Won**: Javi Rueda: 1+ 1.6 | Javi Rueda: 2+ 3.8 | Javi Rueda: 3+ 9.75 | Javi Rueda: 4+ 18.5
-- **Javi Hernandez Fouls Won**: Javi Hernandez: 1+ 1.6 | Javi Hernandez: 2+ 3.75 | Javi Hernandez: 3+ 9.5 | Javi Hernandez: 4+ 18.5
-- **Hugo Burcio Fouls Won**: Hugo Burcio: 1+ 1.62 | Hugo Burcio: 2+ 3.85 | Hugo Burcio: 3+ 9.75 | Hugo Burcio: 4+ 18.5
-- **Alejandro Santiago Fouls Won**: Alejandro Santiago: 1+ 1.65 | Alejandro Santiago: 2+ 4 | Alejandro Santiago: 3+ 10.25 | Alejandro Santiago: 4+ 19
-- **Pablo Duran Fouls Won**: Pablo Duran: 1+ 1.7 | Pablo Duran: 2+ 4.25 | Pablo Duran: 3+ 11 | Pablo Duran: 4+ 20
-- **Yoel Lago Fouls Won**: Yoel Lago: 1+ 1.72 | Yoel Lago: 2+ 4.4 | Yoel Lago: 3+ 11.5 | Yoel Lago: 4+ 20
-- **Clemens Riedel Fouls Won**: Clemens Riedel: 1+ 2.2 | Clemens Riedel: 2+ 7.1 | Clemens Riedel: 3+ 17.5 | Clemens Riedel: 4+ 24
-- **Roger Hinojo Fouls Won**: Roger Hinojo: 1+ 2.2 | Roger Hinojo: 2+ 7.2 | Roger Hinojo: 3+ 17.5 | Roger Hinojo: 4+ 24
-- **Vanja Drkušić Fouls Won**: Vanja Drkušić: 1+ 2.42 | Vanja Drkušić: 2+ 8.5 | Vanja Drkušić: 3+ 19.5
-- **Marcos Alonso Fouls Won**: Marcos Alonso: 1+ 2.45 | Marcos Alonso: 2+ 8.75 | Marcos Alonso: 3+ 19.5
-- **Quilindschy Hartman Fouls Won**: Quilindschy Hartman: 1+ 2.5 | Quilindschy Hartman: 2+ 9 | Quilindschy Hartman: 3+ 20
-- **First Team to Score 3 Goals**: RCD Espanyol 4.7 | Neither 1.22 | RC Celta de Vigo 12.5
-- **Handicap Match Result**: RCD Espanyol -4 40 | Draw -4 15 | RC Celta de Vigo +4 1.01
-- **Handicap Match Result**: RCD Espanyol -3 26 | Draw -3 9.25 | RC Celta de Vigo +3 1.07
-- **Handicap Match Result**: RCD Espanyol -2 9.5 | Draw -2 4.3 | RC Celta de Vigo +2 1.35
-- **Handicap Match Result**: RCD Espanyol -1 3.25 | Draw -1 2.62 | RC Celta de Vigo +1 2.55
-- **Handicap Match Result**: RCD Espanyol +1 1.11 | Draw +1 7.7 | RC Celta de Vigo -1 20
-- **Handicap Match Result**: RCD Espanyol +2 1.02 | Draw +2 13.5 | RC Celta de Vigo -2 37
-- **Winning Margin**: RCD Espanyol to win by exactly 1 goal 2.62 | RCD Espanyol to win by exactly 2 goals 4.3 | RCD Espanyol to win by 3 or more goals 9.5 | Draw 3.65 | RC Celta de Vigo to win by exactly 1 goal 7.7 | RC Celta de Vigo to win by exactly 2 goals 13.5 | RC Celta de Vigo to win by 3 or more goals 37
-- **Goals**: 0-1 4.2 | 2-3 1.62 | 4-6 3.85 | 7+ 17.5
-- **Goals (extra)**: 0-2 1.78 | 0-3 1.23 | 0-4 1.05 | 1-2 1.78 | 1-3 1.23 | 1-4 1.05 | 1-5 1.015 | 2-4 1.31 | 2-5 1.23 | 2-6 1.21 | 3-4 2.15 | 3-5 1.91 | 3-6 1.85 | 5-6 8.25
-- **Exact Total Goals**: 1 4.2 | 2 2.72 | 3 3.45 | 4 5.8 | 5 13.5 | 6 35 | 7+ 17.5
-- **RCD Espanyol Goals**: 1 1.95 | 2 2.5 | 3 6.2 | 4+ 10.75
-- **RC Celta de Vigo Goals**: 0 2.22 | 1 2.47 | 2 5.2 | 3 16 | 4+ 13
-- **Result per Minute Range (45:00 - 59:59)**: RCD Espanyol 5.8 | Draw 1.45 | RC Celta de Vigo 4.75
-- **Result per Minute Range (60:00 - 74:59)**: RCD Espanyol 5.6 | Draw 1.5 | RC Celta de Vigo 4.55
-- **Result per Minute Range (75:00 - 90:00)**: RCD Espanyol 4.75 | Draw 1.67 | RC Celta de Vigo 3.85
-- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.47 | Under 0.5 1.5
-- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.35 | Under 0.5 1.55
-- **Result By Minute 00:00 - 49:59**: RCD Espanyol 1.06 | Draw 8.5 | RC Celta de Vigo 120
-- **Result By Minute 00:00 - 59:59**: RCD Espanyol 1.2 | Draw 4.9 | RC Celta de Vigo 30
-- **Result By Minute 00:00 - 69:59**: RCD Espanyol 1.32 | Draw 4.05 | RC Celta de Vigo 15.5
-- **Result By Minute 00:00 - 79:59**: RCD Espanyol 1.42 | Draw 3.75 | RC Celta de Vigo 10.5
-- **Over/Under Second Half Goals**: Over 1.5 1.98 | Under 1.5 1.8
-- **Over/Under Second Half Goals**: Over 0.5 1.22 | Under 0.5 4.15
-- **Over/Under Second Half Goals**: Over 2.5 3.85 | Under 2.5 1.25
-- **Over/Under Second Half Goals**: Over 3.5 7.9 | Under 3.5 1.07
-- **Over/Under Second Half Goals**: Over 4.5 13 | Under 4.5 1.02
-- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 0.5 1.78 | Under 0.5 1.95
-- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 1.5 4.65 | Under 1.5 1.17
-- **Second Half - Over/Under Total Goals RCD Espanyol**: Over 2.5 10.5 | Under 2.5 1.025
-- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 0.5 1.62 | Under 0.5 2.2
-- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 1.5 3.8 | Under 1.5 1.24
-- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 2.5 8.75 | Under 2.5 1.05
-- **Second Half - Over/Under Total Goals RC Celta de Vigo**: Over 3.5 13.5 | Under 3.5 1.007
-- **Second-Half Result**: RCD Espanyol 3.2 | Draw 2.57 | RC Celta de Vigo 2.5
-- **Second-Half Double Chance**: RCD Espanyol or Draw 1.5 | RCD Espanyol or RC Celta de Vigo 1.45 | RC Celta de Vigo or Draw 1.33
-- **Second-Half Draw No Bet**: RCD Espanyol 2.12 | RC Celta de Vigo 1.67
-- **Both Teams to Score in Second Half**: Yes 2.9 | No 1.38
-- **Total Shots**: Over 30.5 1.98 | Under 30.5 1.75
-- **RCD Espanyol Total Shots**: Over 15.5 1.65 | Under 15.5 2.1
-- **RC Celta de Vigo Total Shots**: Over 14.5 2.07 | Under 14.5 1.67
-- **Shots On Target**: Over 10.5 1.87 | Under 10.5 1.85
-- **Shots on target Ranges**: 4-6 13.5 | 7-9 2.22 | 10-12 1.72 | 13-15 3.25 | 16+ 11.25
-- **RCD Espanyol Shots On Target**: Over 6.5 2.25 | Under 6.5 1.57
-- **RC Celta de Vigo Shots On Target**: Over 4.5 2.1 | Under 4.5 1.65
-- **Total Offsides**: Over 1.5 1.6 | Under 1.5 2.22
-- **First Offside**: RCD Espanyol 2.57 | RC Celta de Vigo 1.45
-- **Second Half Injury Time Goal Scored**: Yes 5.2 | No 1.14
-- **Total Goals Odd/Even**: Odd 1.83 | Even 1.93
-- **To Score With A Header**: Pablo Duran: Pablo Duran (RC Celta de Vigo) 7.11 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 8.61 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 9.15 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 11.7 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 13.5 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 15.6 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 16.5 | Edu Exposito: Edu Exposito (RCD Espanyol) 18.3 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 23.4 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 27.75 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 27.75 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 27.75 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 29.25 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 33.75 | Javi Galan: Javi Galan (RC Celta de Vigo) 36 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 42 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 48 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 51
-- **To Score From outside the box**: Pablo Duran: Pablo Duran (RC Celta de Vigo) 9.48 | Ferran Jutgla: Ferran Jutgla (RC Celta de Vigo) 11.48 | Roberto Fernández: Roberto Fernández (RCD Espanyol) 12.2 | Marcos Fernández: Marcos Fernández (RCD Espanyol) 15.6 | Hugo Alvarez Antunez: Hugo Alvarez Antunez (RC Celta de Vigo) 18 | Bryan Zaragoza: Bryan Zaragoza (RCD Espanyol) 20.8 | Alejandro Santiago: Alejandro Santiago (RCD Espanyol) 22 | Edu Exposito: Edu Exposito (RCD Espanyol) 24.4 | Hugo Burcio: Hugo Burcio (RC Celta de Vigo) 31.2 | Marcos Alonso: Marcos Alonso (RC Celta de Vigo) 37 | Javi Rodriguez: Javi Rodriguez (RC Celta de Vigo) 37 | Javi Rueda: Javi Rueda (RC Celta de Vigo) 37 | Aleix Febas: Aleix Febas (RC Celta de Vigo) 39 | Roger Hinojo: Roger Hinojo (RCD Espanyol) 45 | Javi Galan: Javi Galan (RC Celta de Vigo) 48 | Clemens Riedel: Clemens Riedel (RCD Espanyol) 56 | Vanja Drkušić: Vanja Drkušić (RCD Espanyol) 64 | Yoel Lago: Yoel Lago (RC Celta de Vigo) 68
-- **Total Red Cards**: Over 0.5 5
-- **Score Anytime**: Marcos Fernández (RCD Espanyol) 5.8
-- **Score Anytime**: Pablo Duran (RC Celta de Vigo) 4.7
-- **Score Anytime**: Ferran Jutgla (RC Celta de Vigo) 4.85
+## EFL Cup
+### Crystal Palace FC - Sunderland · 16/12 16:30
+- **Match Result**: 1 2.07 | X 3.45 | 2 3.65
+- **To Qualify**: Crystal Palace FC 1.6 | Sunderland 2.37
+- **Method Of Qualification**: Crystal Palace FC in Regular Time 2.07 | Sunderland in Regular Time 3.65 | Crystal Palace FC on Penalties 6.1 | Sunderland on Penalties 6.1
+- **Over/Under Total Goals**: Over 0.5 1.07 | Under 0.5 8.5 | Over 1.5 1.34 | Under 1.5 3.3 | Over 2.5 2 | Under 2.5 1.82 | Over 3.5 3.45 | Under 3.5 1.32 | Over 4.5 6.4 | Under 4.5 1.12 | Over 5.5 11.25 | Under 5.5 1.04 | Over 6.5 16.5 | Under 6.5 1.01
+- **Double Chance**: Crystal Palace FC or Draw 1.31 | Crystal Palace FC or Sunderland 1.3 | Sunderland or Draw 1.78
+- **Both Teams to Score**: Yes 1.78 | No 1.95
+- **Over/Under Corners**: Over 3.5 1.009 | Under 3.5 12.5 | Over 4.5 1.03 | Under 4.5 10 | Over 5.5 1.08 | Under 5.5 6.9 | Over 6.5 1.17 | Under 6.5 4.6 | Over 7.5 1.34 | Under 7.5 3.1 | Over 8.5 1.6 | Under 8.5 2.25 | Over 9.5 2 | Under 9.5 1.75 | Over 10.5 2.67 | Under 10.5 1.44 | Over 11.5 3.7 | Under 11.5 1.25 | Over 12.5 5.1 | Under 12.5 1.14 | Over 13.5 6.9 | Under 13.5 1.08 | Over 14.5 9 | Under 14.5 1.04 | Over 15.5 11 | Under 15.5 1.02 | Over 16.5 12.5 | Under 16.5 1.009 | Over 17.5 15 | Under 17.5 1.005
+- **Crystal Palace FC Over/Under Corners**: Over 1.5 1.025 | Under 1.5 10.75 | Over 2.5 1.1 | Under 2.5 6.2 | Over 3.5 1.26 | Under 3.5 3.6 | Over 4.5 1.6 | Under 4.5 2.27 | Over 5.5 2.15 | Under 5.5 1.65 | Over 6.5 3.15 | Under 6.5 1.33 | Over 7.5 4.75 | Under 7.5 1.16 | Over 8.5 7 | Under 8.5 1.08 | Over 9.5 9.75 | Under 9.5 1.03
+- **Sunderland Over/Under Corners**: Over 0.5 1.01 | Under 0.5 12.5 | Over 1.5 1.07 | Under 1.5 7.2 | Over 2.5 1.25 | Under 2.5 3.7 | Over 3.5 1.62 | Under 3.5 2.22 | Over 4.5 2.3 | Under 4.5 1.57 | Over 5.5 3.55 | Under 5.5 1.27 | Over 6.5 5.6 | Under 6.5 1.12 | Over 7.5 8.5 | Under 7.5 1.05 | Over 8.5 11.5 | Under 8.5 1.02
+- **Total Cards Over/Under**: Over 0.5 1.04 | Under 0.5 9.5 | Over 1.5 1.17 | Under 1.5 4.65 | Over 2.5 1.47 | Under 2.5 2.57 | Over 3.5 2 | Under 3.5 1.75 | Over 4.5 2.95 | Under 4.5 1.36 | Over 5.5 4.55 | Under 5.5 1.18 | Over 6.5 6.9 | Under 6.5 1.08 | Over 7.5 9.75 | Under 7.5 1.03 | Over 8.5 12 | Under 8.5 1.015
+- **Both teams to receive a card**: Yes 1.37 | No 2.95
+- **Shots On Target**: Jean-Philippe Mateta: 1+ 1.16 | Jean-Philippe Mateta: 2+ 1.8 | Jean-Philippe Mateta: 3+ 3.45 | Jean-Philippe Mateta: 4+ 7.3 | Jean-Philippe Mateta: 5+ 14 | Eddie Nketiah: 1+ 1.44 | Eddie Nketiah: 2+ 3 | Eddie Nketiah: 3+ 7.4 | Eddie Nketiah: 4+ 15.5 | Eddie Nketiah: 5+ 22 | Yeremy Pino: 1+ 1.45 | Yeremy Pino: 2+ 3 | Yeremy Pino: 3+ 7.4 | Yeremy Pino: 4+ 15.5 | Yeremy Pino: 5+ 22 | Jorgen Strand Larsen: 1+ 1.47 | Jorgen Strand Larsen: 2+ 3.15 | Jorgen Strand Larsen: 3+ 7.9 | Jorgen Strand Larsen: 4+ 16.5 | Jorgen Strand Larsen: 5+ 23 | Malick Fofana: 1+ 1.57 | Malick Fofana: 2+ 3.7 | Malick Fofana: 3+ 9.5 | Malick Fofana: 4+ 18.5 | Malick Fofana: 5+ 24 | Wilson Isidor: 1+ 1.57 | Wilson Isidor: 2+ 3.7 | Wilson Isidor: 3+ 9.5 | Wilson Isidor: 4+ 18.5 | Wilson Isidor: 5+ 24 | Evann Guessand: 1+ 1.7 | Evann Guessand: 2+ 4.25 | Evann Guessand: 3+ 11.25 | Evann Guessand: 4+ 20 | Darío Osorio: 1+ 1.72 | Darío Osorio: 2+ 4.45 | Darío Osorio: 3+ 11.75 | Darío Osorio: 4+ 21 | Ismaila Sarr: 1+ 1.78 | Ismaila Sarr: 2+ 4.8 | Ismaila Sarr: 3+ 12.5 | Ismaila Sarr: 4+ 21 | Nilson Angulo: 1+ 1.8 | Nilson Angulo: 2+ 4.9 | Nilson Angulo: 3+ 13 | Nilson Angulo: 4+ 22 | Dwight McNeil: 1+ 1.82 | Dwight McNeil: 2+ 5 | Dwight McNeil: 3+ 13 | Dwight McNeil: 4+ 22 | Jocelin Ta Bi: 1+ 1.87 | Jocelin Ta Bi: 2+ 5.2 | Jocelin Ta Bi: 3+ 14 | Jocelin Ta Bi: 4+ 22 | Finn Geragusyan: 1+ 1.91 | Finn Geragusyan: 2+ 5.5 | Finn Geragusyan: 3+ 14.5 | Finn Geragusyan: 4+ 22 | Juan Riquelme Angulo Caicedo: 1+ 1.91 | Juan Riquelme Angulo Caicedo: 2+ 5.5 | Juan Riquelme Angulo Caicedo: 3+ 14.5 | Juan Riquelme Angulo Caicedo: 4+ 22 | Trey Samuel-Ogunsuyi: 1+ 1.91 | Trey Samuel-Ogunsuyi: 2+ 5.5 | Trey Samuel-Ogunsuyi: 3+ 14.5 | Trey Samuel-Ogunsuyi: 4+ 22 | Daichi Kamada: 1+ 1.93 | Daichi Kamada: 2+ 5.7 | Daichi Kamada: 3+ 15 | Daichi Kamada: 4+ 23 | Seb Williams: 1+ 1.93 | Seb Williams: 2+ 5.7 | Seb Williams: 3+ 15 | Seb Williams: 4+ 23 | Anan Khalaili: 1+ 1.98 | Anan Khalaili: 2+ 5.9 | Anan Khalaili: 3+ 15 | Anan Khalaili: 4+ 23 | Zavier Gozo: 1+ 1.98 | Zavier Gozo: 2+ 5.9 | Zavier Gozo: 3+ 15 | Zavier Gozo: 4+ 23 | Enzo Le Fee: 1+ 2 | Enzo Le Fee: 2+ 6.1 | Enzo Le Fee: 3+ 15.5 | Enzo Le Fee: 4+ 23 | Chemsdine Talbi: 1+ 2.05 | Chemsdine Talbi: 2+ 6.2 | Chemsdine Talbi: 3+ 16 | Chemsdine Talbi: 4+ 23 | Timur Tuterov: 1+ 2.05 | Timur Tuterov: 2+ 6.3 | Timur Tuterov: 3+ 16 | Timur Tuterov: 4+ 23 | Felix Scott: 1+ 2.18 | Felix Scott: 2+ 7 | Felix Scott: 3+ 17.5 | Felix Scott: 4+ 24 | Charlie Dinsdale: 1+ 2.22 | Charlie Dinsdale: 2+ 7.3 | Charlie Dinsdale: 3+ 18 | Charlie Dinsdale: 4+ 24 | Chris Rigg: 1+ 2.22 | Chris Rigg: 2+ 7.3 | Chris Rigg: 3+ 18 | Chris Rigg: 4+ 24 | Jack Whittaker: 1+ 2.22 | Jack Whittaker: 2+ 7.3 | Jack Whittaker: 3+ 18 | Jack Whittaker: 4+ 24 | Tom Proctor: 1+ 2.22 | Tom Proctor: 2+ 7.3 | Tom Proctor: 3+ 18 | Tom Proctor: 4+ 24 | Trai Hume: 1+ 2.25 | Trai Hume: 2+ 7.5 | Trai Hume: 3+ 18 | Trai Hume: 4+ 24 | Jefferson Lerma: 1+ 2.5 | Jefferson Lerma: 2+ 9 | Jefferson Lerma: 3+ 20 | Jefferson Lerma: 4+ 24 | Jules Ahoka: 1+ 2.65 | Jules Ahoka: 2+ 9.75 | Jules Ahoka: 3+ 21 | Nordi Mukiele: 1+ 2.67 | Nordi Mukiele: 2+ 10 | Nordi Mukiele: 3+ 21 | Adam Wharton: 1+ 2.85 | Adam Wharton: 2+ 11 | Adam Wharton: 3+ 22 | Quinten Timber: 1+ 2.87 | Quinten Timber: 2+ 11 | Quinten Timber: 3+ 22 | Will Hughes: 1+ 2.87 | Will Hughes: 2+ 11 | Will Hughes: 3+ 22 | Ben Chilwell: 1+ 3.05 | Ben Chilwell: 2+ 12 | Ben Chilwell: 3+ 22 | Abdoullah Ba: 1+ 3.3 | Abdoullah Ba: 2+ 13.5 | Abdoullah Ba: 3+ 23 | Alan Browne: 1+ 3.3 | Alan Browne: 2+ 13.5 | Alan Browne: 3+ 23 | Jaydon Jones: 1+ 3.3 | Jaydon Jones: 2+ 13.5 | Jaydon Jones: 3+ 23 | Noah Sadiki: 1+ 3.3 | Noah Sadiki: 2+ 13.5 | Noah Sadiki: 3+ 23 | Thomas Meunier: 1+ 3.55 | Thomas Meunier: 2+ 14.5 | Thomas Meunier: 3+ 24 | Cheick Doucoure: 1+ 3.85 | Cheick Doucoure: 2+ 16 | Cheick Doucoure: 3+ 24 | Dayann Methalie: 1+ 4.35 | Dayann Methalie: 2+ 17.5 | Dayann Methalie: 3+ 24 | Axel Disasi: 1+ 4.4 | Axel Disasi: 2+ 18 | Axel Disasi: 3+ 24 | Caleb Kporha: 1+ 4.4 | Caleb Kporha: 2+ 18 | Caleb Kporha: 3+ 24 | Nathanael Kalembo: 1+ 4.4 | Nathanael Kalembo: 2+ 18 | Nathanael Kalembo: 3+ 24 | Omar Alderete: 1+ 4.4 | Omar Alderete: 2+ 18 | Omar Alderete: 3+ 24 | Oscar Mingueza: 1+ 4.4 | Oscar Mingueza: 2+ 18 | Oscar Mingueza: 3+ 24 | Takehiro Tomiyasu: 1+ 4.4 | Takehiro Tomiyasu: 2+ 18 | Takehiro Tomiyasu: 3+ 24 | Dean Benamar: 1+ 4.65 | Dean Benamar: 2+ 19 | Dean Benamar: 3+ 25 | Tyrick Mitchell: 1+ 4.65 | Tyrick Mitchell: 2+ 19 | Tyrick Mitchell: 3+ 25 | Charlie Walker-Smith: 1+ 4.7 | Charlie Walker-Smith: 2+ 19 | Charlie Walker-Smith: 3+ 25 | Chris Richards: 1+ 4.7 | Chris Richards: 2+ 19 | Chris Richards: 3+ 25 | George King: 1+ 4.7 | George King: 2+ 19 | George King: 3+ 25 | Honest Ahanor: 1+ 4.7 | Honest Ahanor: 2+ 19 | Honest Ahanor: 3+ 25 | Jaydee Canvot: 1+ 4.7 | Jaydee Canvot: 2+ 19 | Jaydee Canvot: 3+ 25 | Jenson Jones: 1+ 5 | Jenson Jones: 2+ 20 | Jenson Jones: 3+ 25 | Kevin Danso: 1+ 5.1 | Kevin Danso: 2+ 20 | Kevin Danso: 3+ 25 | Aji Alese: 1+ 5.3 | Aji Alese: 2+ 21 | Archie Lightfoot: 1+ 5.3 | Archie Lightfoot: 2+ 20 | Ben Kindon: 1+ 5.3 | Ben Kindon: 2+ 21 | Luke O'Nien: 1+ 5.3 | Luke O'Nien: 2+ 21 | Reinildo Mandava: 1+ 5.3 | Reinildo Mandava: 2+ 20
+- **Score Anytime**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 2 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 3.95 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 3.95 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 2.45 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 5.2 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 5.2 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 2.6 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 5.5 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 5.5 | Wilson Isidor: Wilson Isidor (Sunderland) 0 2.9 | Wilson Isidor: Wilson Isidor (Sunderland) 0 6.1 | Wilson Isidor: Wilson Isidor (Sunderland) 0 6.1 | Timur Tuterov: Timur Tuterov (Sunderland) 0 3.35 | Timur Tuterov: Timur Tuterov (Sunderland) 0 7.2 | Timur Tuterov: Timur Tuterov (Sunderland) 0 7.2 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 3.5 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 7.9 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 7.9 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 3.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 7.6 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 7.6 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 3.9 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 9 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 9 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 3.9 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 9 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 9 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 3.9 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 9 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 9 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 0 3.9 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 0 8.5 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 0 8.75 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 3.9 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 8.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 8.75 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 4.15 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 9.5 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 9.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 4.25 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 9.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 9.5 | Seb Williams: Seb Williams (Crystal Palace FC) 0 4.65 | Seb Williams: Seb Williams (Crystal Palace FC) 0 10.75 | Seb Williams: Seb Williams (Crystal Palace FC) 0 11 | Nilson Angulo: Nilson Angulo (Sunderland) 0 4.65 | Nilson Angulo: Nilson Angulo (Sunderland) 0 10.5 | Nilson Angulo: Nilson Angulo (Sunderland) 0 10.5 | Tom Proctor: Tom Proctor (Sunderland) 0 4.65 | Tom Proctor: Tom Proctor (Sunderland) 0 10.5 | Tom Proctor: Tom Proctor (Sunderland) 0 10.5 | Felix Scott: Felix Scott (Sunderland) 0 4.65 | Felix Scott: Felix Scott (Sunderland) 0 10.5 | Felix Scott: Felix Scott (Sunderland) 0 10.5 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 5 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 11.75 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 12 | Malick Fofana: Malick Fofana (Sunderland) 0 5 | Malick Fofana: Malick Fofana (Sunderland) 0 11.5 | Malick Fofana: Malick Fofana (Sunderland) 0 11.5 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 5.4 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 12.5 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 12.5 | Chris Rigg: Chris Rigg (Sunderland) 0 5.4 | Chris Rigg: Chris Rigg (Sunderland) 0 12.5 | Chris Rigg: Chris Rigg (Sunderland) 0 12.5 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 5.7 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 13.5 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 14 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 5.9 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 13.5 | Finn Geragusyan: Finn Geragusyan (Sunderland) 0 14 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 6.1 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 14.5 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 15 | Jack Whittaker: Jack Whittaker (Sunderland) 0 6.1 | Jack Whittaker: Jack Whittaker (Sunderland) 0 14 | Jack Whittaker: Jack Whittaker (Sunderland) 0 14.5 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 6.5 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 15.5 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 16 | Trai Hume: Trai Hume (Sunderland) 0 6.8 | Trai Hume: Trai Hume (Sunderland) 0 16 | Trai Hume: Trai Hume (Sunderland) 0 16 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 6.8 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 16 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 0 16 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 7.1 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 17.5 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 17.5 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 7.1 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 17.5 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 17.5 | Thomas Meunier: Thomas Meunier (Sunderland) 0 7.1 | Thomas Meunier: Thomas Meunier (Sunderland) 0 17 | Thomas Meunier: Thomas Meunier (Sunderland) 0 17 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 7.5 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 18 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 18.5 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 7.5 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 18 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 18.5 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 7.5 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 18 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 18.5 | Will Hughes: Will Hughes (Crystal Palace FC) 0 7.8 | Will Hughes: Will Hughes (Crystal Palace FC) 0 19 | Will Hughes: Will Hughes (Crystal Palace FC) 0 19.5 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 7.8 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 19 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 19.5 | Dean Benamar: Dean Benamar (Crystal Palace FC) 0 7.8 | Dean Benamar: Dean Benamar (Crystal Palace FC) 0 19 | Dean Benamar: Dean Benamar (Crystal Palace FC) 0 19.5 | Jules Ahoka: Jules Ahoka (Sunderland) 0 7.8 | Jules Ahoka: Jules Ahoka (Sunderland) 0 18.5 | Jules Ahoka: Jules Ahoka (Sunderland) 0 19 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 8.5 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 20 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 21 | Noah Sadiki: Noah Sadiki (Sunderland) 0 8.5 | Noah Sadiki: Noah Sadiki (Sunderland) 0 20 | Noah Sadiki: Noah Sadiki (Sunderland) 0 21 | Alan Browne: Alan Browne (Sunderland) 0 9.25 | Alan Browne: Alan Browne (Sunderland) 0 22 | Alan Browne: Alan Browne (Sunderland) 0 22 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 9.75 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 24 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 25 | Jaydon Jones: Jaydon Jones (Sunderland) 0 10.75 | Jaydon Jones: Jaydon Jones (Sunderland) 0 26 | Jaydon Jones: Jaydon Jones (Sunderland) 0 27 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 10.75 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 26 | Abdoullah Ba: Abdoullah Ba (Sunderland) 0 27 | Chris Richards: Chris Richards (Crystal Palace FC) 0 11 | Chris Richards: Chris Richards (Crystal Palace FC) 0 28 | Chris Richards: Chris Richards (Crystal Palace FC) 0 29 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 11 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 28 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 29 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 11 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 28 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 29 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 11 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 28 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 29 | Omar Alderete: Omar Alderete (Sunderland) 0 11 | Omar Alderete: Omar Alderete (Sunderland) 0 27 | Omar Alderete: Omar Alderete (Sunderland) 0 28 | Luke O'Nien: Luke O'Nien (Sunderland) 0 12 | Luke O'Nien: Luke O'Nien (Sunderland) 0 30 | Luke O'Nien: Luke O'Nien (Sunderland) 0 32 | Kevin Danso: Kevin Danso (Sunderland) 0 12 | Kevin Danso: Kevin Danso (Sunderland) 0 30 | Kevin Danso: Kevin Danso (Sunderland) 0 32 | Dayann Methalie: Dayann Methalie (Sunderland) 0 13.5 | Dayann Methalie: Dayann Methalie (Sunderland) 0 32 | Dayann Methalie: Dayann Methalie (Sunderland) 0 35 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 0 14 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 0 35 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 0 37 | George King: George King (Crystal Palace FC) 0 14 | George King: George King (Crystal Palace FC) 0 35 | George King: George King (Crystal Palace FC) 0 37 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 0 14.5 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 0 37 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 0 40 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 0 14.5 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 0 37 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 0 40 | Jenson Jones: Jenson Jones (Sunderland) 0 14.5 | Jenson Jones: Jenson Jones (Sunderland) 0 35 | Jenson Jones: Jenson Jones (Sunderland) 0 37 | Aji Alese: Aji Alese (Sunderland) 0 18 | Aji Alese: Aji Alese (Sunderland) 0 45 | Aji Alese: Aji Alese (Sunderland) 0 50 | Ben Kindon: Ben Kindon (Sunderland) 0 18 | Ben Kindon: Ben Kindon (Sunderland) 0 45 | Ben Kindon: Ben Kindon (Sunderland) 0 50 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 20 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 50 | Archie Lightfoot: Archie Lightfoot (Sunderland) 0 55 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 21 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 55 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 60 | No Score 0 8.5 | No Score 0 8.5
+- **Total shots**: Jean-Philippe Mateta: 3+ 1.35 | Jean-Philippe Mateta: 4+ 1.88 | Jean-Philippe Mateta: 5+ 2.95 | Jean-Philippe Mateta: 6+ 5 | Jean-Philippe Mateta: 7+ 8.75 | Jean-Philippe Mateta: 8+ 14 | Jean-Philippe Mateta: 9+ 19 | Jean-Philippe Mateta: 10+ 23 | Jorgen Strand Larsen: 3+ 1.36 | Jorgen Strand Larsen: 4+ 1.91 | Jorgen Strand Larsen: 5+ 3 | Jorgen Strand Larsen: 6+ 5.2 | Jorgen Strand Larsen: 7+ 9 | Jorgen Strand Larsen: 8+ 14.5 | Jorgen Strand Larsen: 9+ 19.5 | Jorgen Strand Larsen: 10+ 23 | Yeremy Pino: 2+ 1.2 | Yeremy Pino: 3+ 1.67 | Yeremy Pino: 4+ 2.65 | Yeremy Pino: 5+ 4.65 | Yeremy Pino: 6+ 8.5 | Yeremy Pino: 7+ 14 | Yeremy Pino: 8+ 20 | Yeremy Pino: 9+ 23 | Eddie Nketiah: 2+ 1.22 | Eddie Nketiah: 3+ 1.72 | Eddie Nketiah: 4+ 2.77 | Eddie Nketiah: 5+ 5 | Eddie Nketiah: 6+ 9 | Eddie Nketiah: 7+ 15 | Eddie Nketiah: 8+ 20 | Dwight McNeil: 2+ 1.23 | Dwight McNeil: 3+ 1.72 | Dwight McNeil: 4+ 2.8 | Dwight McNeil: 5+ 5 | Dwight McNeil: 6+ 9.25 | Dwight McNeil: 7+ 15 | Dwight McNeil: 8+ 20 | Wilson Isidor: 2+ 1.27 | Wilson Isidor: 3+ 1.85 | Wilson Isidor: 4+ 3.15 | Wilson Isidor: 5+ 5.8 | Wilson Isidor: 6+ 10.75 | Wilson Isidor: 7+ 17 | Wilson Isidor: 8+ 22 | Darío Osorio: 2+ 1.33 | Darío Osorio: 3+ 2 | Darío Osorio: 4+ 3.55 | Darío Osorio: 5+ 6.7 | Darío Osorio: 6+ 12 | Darío Osorio: 7+ 18.5 | Darío Osorio: 8+ 23 | Evann Guessand: 1+ 1.08 | Evann Guessand: 2+ 1.5 | Evann Guessand: 3+ 2.5 | Evann Guessand: 4+ 4.8 | Evann Guessand: 5+ 9.5 | Evann Guessand: 6+ 16 | Evann Guessand: 7+ 22 | Ismaila Sarr: 1+ 1.1 | Ismaila Sarr: 2+ 1.55 | Ismaila Sarr: 3+ 2.67 | Ismaila Sarr: 4+ 5.2 | Ismaila Sarr: 5+ 10.25 | Ismaila Sarr: 6+ 17 | Ismaila Sarr: 7+ 22 | Daichi Kamada: 1+ 1.12 | Daichi Kamada: 2+ 1.65 | Daichi Kamada: 3+ 2.92 | Daichi Kamada: 4+ 5.9 | Daichi Kamada: 5+ 11.5 | Daichi Kamada: 6+ 18.5 | Daichi Kamada: 7+ 23 | Seb Williams: 1+ 1.12 | Seb Williams: 2+ 1.65 | Seb Williams: 3+ 2.92 | Seb Williams: 4+ 5.9 | Seb Williams: 5+ 11.5 | Seb Williams: 6+ 18.5 | Seb Williams: 7+ 23 | Chemsdine Talbi: 1+ 1.13 | Chemsdine Talbi: 2+ 1.7 | Chemsdine Talbi: 3+ 3.1 | Chemsdine Talbi: 4+ 6.4 | Chemsdine Talbi: 5+ 12.5 | Chemsdine Talbi: 6+ 19.5 | Chemsdine Talbi: 7+ 23 | Anan Khalaili: 1+ 1.14 | Anan Khalaili: 2+ 1.72 | Anan Khalaili: 3+ 3.15 | Anan Khalaili: 4+ 6.6 | Anan Khalaili: 5+ 13 | Anan Khalaili: 6+ 19.5 | Anan Khalaili: 7+ 23 | Zavier Gozo: 1+ 1.14 | Zavier Gozo: 2+ 1.72 | Zavier Gozo: 3+ 3.15 | Zavier Gozo: 4+ 6.6 | Zavier Gozo: 5+ 13 | Zavier Gozo: 6+ 19.5 | Zavier Gozo: 7+ 23 | Finn Geragusyan: 1+ 1.17 | Finn Geragusyan: 2+ 1.87 | Finn Geragusyan: 3+ 3.65 | Finn Geragusyan: 4+ 7.8 | Finn Geragusyan: 5+ 15 | Finn Geragusyan: 6+ 21 | Jocelin Ta Bi: 1+ 1.17 | Jocelin Ta Bi: 2+ 1.87 | Jocelin Ta Bi: 3+ 3.65 | Jocelin Ta Bi: 4+ 7.8 | Jocelin Ta Bi: 5+ 15 | Jocelin Ta Bi: 6+ 21 | Juan Riquelme Angulo Caicedo: 1+ 1.17 | Juan Riquelme Angulo Caicedo: 2+ 1.87 | Juan Riquelme Angulo Caicedo: 3+ 3.65 | Juan Riquelme Angulo Caicedo: 4+ 7.8 | Juan Riquelme Angulo Caicedo: 5+ 15 | Juan Riquelme Angulo Caicedo: 6+ 21 | Malick Fofana: 1+ 1.17 | Malick Fofana: 2+ 1.85 | Malick Fofana: 3+ 3.6 | Malick Fofana: 4+ 7.7 | Malick Fofana: 5+ 14.5 | Malick Fofana: 6+ 21 | Trey Samuel-Ogunsuyi: 1+ 1.17 | Trey Samuel-Ogunsuyi: 2+ 1.87 | Trey Samuel-Ogunsuyi: 3+ 3.65 | Trey Samuel-Ogunsuyi: 4+ 7.8 | Trey Samuel-Ogunsuyi: 5+ 15 | Trey Samuel-Ogunsuyi: 6+ 21 | Timur Tuterov: 1+ 1.18 | Timur Tuterov: 2+ 1.9 | Timur Tuterov: 3+ 3.75 | Timur Tuterov: 4+ 8 | Timur Tuterov: 5+ 15 | Timur Tuterov: 6+ 21 | Charlie Dinsdale: 1+ 1.22 | Charlie Dinsdale: 2+ 2.07 | Charlie Dinsdale: 3+ 4.3 | Charlie Dinsdale: 4+ 9.5 | Charlie Dinsdale: 5+ 17 | Charlie Dinsdale: 6+ 22 | Chris Rigg: 1+ 1.22 | Chris Rigg: 2+ 2.07 | Chris Rigg: 3+ 4.3 | Chris Rigg: 4+ 9.5 | Chris Rigg: 5+ 17 | Chris Rigg: 6+ 22 | Enzo Le Fee: 1+ 1.22 | Enzo Le Fee: 2+ 2.02 | Enzo Le Fee: 3+ 4.2 | Enzo Le Fee: 4+ 9.25 | Enzo Le Fee: 5+ 16.5 | Enzo Le Fee: 6+ 22 | Felix Scott: 1+ 1.22 | Felix Scott: 2+ 2.05 | Felix Scott: 3+ 4.25 | Felix Scott: 4+ 9.25 | Felix Scott: 5+ 17 | Felix Scott: 6+ 22 | Jack Whittaker: 1+ 1.22 | Jack Whittaker: 2+ 2.07 | Jack Whittaker: 3+ 4.3 | Jack Whittaker: 4+ 9.5 | Jack Whittaker: 5+ 17 | Jack Whittaker: 6+ 22 | Jefferson Lerma: 1+ 1.22 | Jefferson Lerma: 2+ 2.05 | Jefferson Lerma: 3+ 4.3 | Jefferson Lerma: 4+ 9.25 | Jefferson Lerma: 5+ 17 | Jefferson Lerma: 6+ 22 | Nilson Angulo: 1+ 1.22 | Nilson Angulo: 2+ 2.05 | Nilson Angulo: 3+ 4.25 | Nilson Angulo: 4+ 9.25 | Nilson Angulo: 5+ 17 | Nilson Angulo: 6+ 22 | Tom Proctor: 1+ 1.22 | Tom Proctor: 2+ 2.07 | Tom Proctor: 3+ 4.3 | Tom Proctor: 4+ 9.5 | Tom Proctor: 5+ 17 | Tom Proctor: 6+ 22 | Trai Hume: 1+ 1.25 | Trai Hume: 2+ 2.18 | Trai Hume: 3+ 4.7 | Trai Hume: 4+ 10.25 | Trai Hume: 5+ 18 | Trai Hume: 6+ 23 | Jules Ahoka: 1+ 1.32 | Jules Ahoka: 2+ 2.42 | Jules Ahoka: 3+ 5.7 | Jules Ahoka: 4+ 12.5 | Jules Ahoka: 5+ 20 | Quinten Timber: 1+ 1.33 | Quinten Timber: 2+ 2.5 | Quinten Timber: 3+ 5.9 | Quinten Timber: 4+ 13 | Quinten Timber: 5+ 20 | Will Hughes: 1+ 1.35 | Will Hughes: 2+ 2.57 | Will Hughes: 3+ 6.1 | Will Hughes: 4+ 13.5 | Will Hughes: 5+ 21 | Nordi Mukiele: 1+ 1.38 | Nordi Mukiele: 2+ 2.7 | Nordi Mukiele: 3+ 6.6 | Nordi Mukiele: 4+ 14.5 | Nordi Mukiele: 5+ 21 | Adam Wharton: 1+ 1.4 | Adam Wharton: 2+ 2.82 | Adam Wharton: 3+ 6.8 | Adam Wharton: 4+ 14.5 | Adam Wharton: 5+ 22 | Ben Chilwell: 1+ 1.44 | Ben Chilwell: 2+ 3 | Ben Chilwell: 3+ 7.3 | Ben Chilwell: 4+ 15.5 | Ben Chilwell: 5+ 22 | Abdoullah Ba: 1+ 1.55 | Abdoullah Ba: 2+ 3.5 | Abdoullah Ba: 3+ 9 | Abdoullah Ba: 4+ 18 | Abdoullah Ba: 5+ 23 | Alan Browne: 1+ 1.55 | Alan Browne: 2+ 3.5 | Alan Browne: 3+ 9 | Alan Browne: 4+ 18 | Alan Browne: 5+ 23 | Cheick Doucoure: 1+ 1.55 | Cheick Doucoure: 2+ 3.6 | Cheick Doucoure: 3+ 9.25 | Cheick Doucoure: 4+ 18 | Cheick Doucoure: 5+ 23 | Jaydon Jones: 1+ 1.55 | Jaydon Jones: 2+ 3.5 | Jaydon Jones: 3+ 9 | Jaydon Jones: 4+ 18 | Jaydon Jones: 5+ 23 | Noah Sadiki: 1+ 1.55 | Noah Sadiki: 2+ 3.5 | Noah Sadiki: 3+ 9 | Noah Sadiki: 4+ 18 | Noah Sadiki: 5+ 23 | Omar Alderete: 1+ 1.67 | Omar Alderete: 2+ 4.2 | Omar Alderete: 3+ 11 | Omar Alderete: 4+ 20 | Thomas Meunier: 1+ 1.7 | Thomas Meunier: 2+ 4.3 | Thomas Meunier: 3+ 11.25 | Thomas Meunier: 4+ 20 | Axel Disasi: 1+ 1.82 | Axel Disasi: 2+ 5 | Axel Disasi: 3+ 13.5 | Axel Disasi: 4+ 22 | Caleb Kporha: 1+ 1.82 | Caleb Kporha: 2+ 5 | Caleb Kporha: 3+ 13.5 | Caleb Kporha: 4+ 22 | Nathanael Kalembo: 1+ 1.82 | Nathanael Kalembo: 2+ 5 | Nathanael Kalembo: 3+ 13.5 | Nathanael Kalembo: 4+ 22 | Oscar Mingueza: 1+ 1.82 | Oscar Mingueza: 2+ 5 | Oscar Mingueza: 3+ 13.5 | Oscar Mingueza: 4+ 22 | Takehiro Tomiyasu: 1+ 1.82 | Takehiro Tomiyasu: 2+ 5 | Takehiro Tomiyasu: 3+ 13.5 | Takehiro Tomiyasu: 4+ 22 | Kevin Danso: 1+ 1.85 | Kevin Danso: 2+ 5.2 | Kevin Danso: 3+ 13.5 | Kevin Danso: 4+ 22 | Dean Benamar: 1+ 1.88 | Dean Benamar: 2+ 5.4 | Dean Benamar: 3+ 14 | Dean Benamar: 4+ 22 | Tyrick Mitchell: 1+ 1.88 | Tyrick Mitchell: 2+ 5.4 | Tyrick Mitchell: 3+ 14 | Tyrick Mitchell: 4+ 22 | Charlie Walker-Smith: 1+ 1.98 | Charlie Walker-Smith: 2+ 5.8 | Charlie Walker-Smith: 3+ 15 | Charlie Walker-Smith: 4+ 23 | Chris Richards: 1+ 1.98 | Chris Richards: 2+ 5.8 | Chris Richards: 3+ 15 | Chris Richards: 4+ 23 | George King: 1+ 1.98 | George King: 2+ 5.8 | George King: 3+ 15 | George King: 4+ 23 | Honest Ahanor: 1+ 1.98 | Honest Ahanor: 2+ 5.8 | Honest Ahanor: 3+ 15 | Honest Ahanor: 4+ 23 | Jaydee Canvot: 1+ 1.98 | Jaydee Canvot: 2+ 5.8 | Jaydee Canvot: 3+ 15 | Jaydee Canvot: 4+ 23 | Dayann Methalie: 1+ 2.12 | Dayann Methalie: 2+ 6.7 | Dayann Methalie: 3+ 17 | Dayann Methalie: 4+ 23 | Jenson Jones: 1+ 2.12 | Jenson Jones: 2+ 6.8 | Jenson Jones: 3+ 17 | Jenson Jones: 4+ 24 | Luke O'Nien: 1+ 2.15 | Luke O'Nien: 2+ 6.9 | Luke O'Nien: 3+ 17 | Luke O'Nien: 4+ 24 | Archie Lightfoot: 1+ 2.2 | Archie Lightfoot: 2+ 7.2 | Archie Lightfoot: 3+ 17.5 | Archie Lightfoot: 4+ 24 | Reinildo Mandava: 1+ 2.2 | Reinildo Mandava: 2+ 7.2 | Reinildo Mandava: 3+ 17.5 | Reinildo Mandava: 4+ 24 | Aji Alese: 1+ 2.32 | Aji Alese: 2+ 7.9 | Aji Alese: 3+ 18.5 | Aji Alese: 4+ 24 | Ben Kindon: 1+ 2.32 | Ben Kindon: 2+ 7.9 | Ben Kindon: 3+ 18.5 | Ben Kindon: 4+ 24
+- **Goalkeeper Saves**: Melker Ellborg: 2+ 1.18 | Melker Ellborg: 3+ 1.6 | Melker Ellborg: 4+ 2.47 | Melker Ellborg: 5+ 4.3 | Melker Ellborg: 6+ 7.7 | Dean Henderson: 2+ 1.28 | Dean Henderson: 3+ 1.88 | Dean Henderson: 4+ 3.2 | Dean Henderson: 5+ 5.9 | Dean Henderson: 6+ 10.75
+- **First-Half Result**: Crystal Palace FC 2.72 | Draw 2.1 | Sunderland 4.1
+- **Over/Under First Half Goals**: Over 0.5 1.45 | Under 0.5 2.7 | Over 1.5 2.95 | Under 1.5 1.39 | Over 2.5 6.9 | Under 2.5 1.09 | Over 3.5 13 | Under 3.5 1.02
+- **Over/Under 1st Half Corners**: Over 1.5 1.05 | Under 1.5 8.75 | Over 2.5 1.18 | Under 2.5 4.55 | Over 3.5 1.45 | Under 3.5 2.6 | Over 4.5 2 | Under 4.5 1.75 | Over 5.5 3 | Under 5.5 1.36 | Over 6.5 4.8 | Under 6.5 1.16 | Over 7.5 7.4 | Under 7.5 1.07 | Over 8.5 10.25 | Under 8.5 1.03 | Over 9.5 12.5 | Under 9.5 1.01
+- **Total Cards (Over/Under) First Half**: Over 0.5 1.42 | Under 0.5 2.7 | Over 1.5 2.47 | Under 1.5 1.5
+- **Crystal Palace FC - Over/Under Total Goals**: Over 0.5 1.23 | Under 0.5 3.9 | Over 1.5 2.07 | Under 1.5 1.7 | Over 2.5 4.25 | Under 2.5 1.2 | Over 3.5 8.5 | Under 3.5 1.05 | Over 4.5 12.5 | Under 4.5 1.01
+- **Sunderland - Over/Under Total Goals**: Over 0.5 1.45 | Under 0.5 2.62 | Over 1.5 3 | Under 1.5 1.36 | Over 2.5 6.8 | Under 2.5 1.08 | Over 3.5 11.75 | Under 3.5 1.015
+- **Both Teams to Score or Over 2.5**: Yes 1.57 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.3
+- **Draw No Bet**: Crystal Palace FC 1.47 | Sunderland 2.55
+- **Handicap Match Result**: Crystal Palace FC -3 0 19 | Draw -3 0 10 | Sunderland +3 0 1.08 | Crystal Palace FC -2 0 8.75 | Draw -2 0 5.8 | Sunderland +2 0 1.26 | Crystal Palace FC -1 0 3.95 | Draw -1 0 3.75 | Sunderland +1 0 1.78 | Crystal Palace FC +1 0 1.31 | Draw +1 0 5.1 | Sunderland -1 0 8.25 | Crystal Palace FC +2 0 1.09 | Draw +2 0 9.25 | Sunderland -2 0 19.5
+- **Halftime/Full Time**: Crystal Palace FC / Crystal Palace FC 3.3 | Crystal Palace FC / Draw 15 | Crystal Palace FC / Sunderland 40 | Draw / Crystal Palace FC 4.9 | Draw / Draw 5 | Draw / Sunderland 7.6 | Sunderland / Crystal Palace FC 26 | Sunderland / Draw 14 | Sunderland / Sunderland 6.1
+- **Correct Score**: 1 - 0 6.9 | 2 - 0 10 | 2 - 1 9.25 | 3 - 0 20 | 3 - 1 18 | 3 - 2 32 | 4 - 0 50 | 4 - 1 45 | 4 - 2 80 | 4 - 3 200 | 5 - 0 175 | 5 - 1 150 | 5 - 2 250 | 5 - 3 700 | 6 - 0 600 | 6 - 1 600 | 6 - 2 1000 | 0 - 0 8.5 | 1 - 1 6.7 | 2 - 2 15.5 | 3 - 3 75 | 4 - 4 600 | 0 - 1 10.25 | 0 - 2 21 | 1 - 2 12.5 | 0 - 3 55 | 1 - 3 35 | 2 - 3 40 | 0 - 4 200 | 1 - 4 120 | 2 - 4 150 | 3 - 4 250 | 0 - 5 800 | 1 - 5 500 | 2 - 5 600 | 3 - 5 1000
+- **Next Team to Score (Goal 1)**: Crystal Palace FC 1.78 | No Score 8.5 | Sunderland 2.35
+- **Over/Under First Half Goals Crystal Palace FC**: Over 0.5 1.95 | Under 0.5 1.8 | Over 1.5 5.5 | Under 1.5 1.13 | Over 2.5 11.5 | Under 2.5 1.02
+- **Over/Under First Half Goals Sunderland**: Over 0.5 2.45 | Under 0.5 1.52 | Over 1.5 7.5 | Under 1.5 1.07 | Over 2.5 13.5 | Under 2.5 1.007
+- **Over/Under Second Half Goals**: Over 0.5 1.26 | Under 0.5 3.75 | Over 1.5 2.12 | Under 1.5 1.7 | Over 2.5 4.4 | Under 2.5 1.2
+- **Goals**: 0-2 1.82 | 0-3 1.32 | 0-4 1.12 | 1-2 1.93 | 1-3 1.4 | 1-4 1.2 | 1-5 1.12 | 2-4 1.5 | 2-5 1.37 | 2-6 1.32 | 3-4 2.32 | 3-5 2 | 3-6 1.88 | 5-6 6.3
+- **Goals (extra)**: 0-1 3.3 | 2-3 1.95 | 4-6 3.5 | 7+ 16.5
+- **Method of Goal Score (Goal 1)**: Shot 1.47 | Header 5.8 | Penalty 7.1 | Own Goal 32 | Free Kick 15.5 | No Score 8.5
+- **Total Goals Odd/Even**: Odd 1.91 | Even 1.85
+- **First Team to Score 2 Goals**: Crystal Palace FC 2 2.42 | Neither 2 2.27 | Sunderland 2 3.85 | Crystal Palace FC 3 4.5 | Neither 3 1.3 | Sunderland 3 8.5
+- **Crystal Palace FC Goals**: 0 3.9 | 0 2.62 | 1 0 2.65 | 1 0 2.45 | 2 0 3.4 | 2 0 4.3 | 3 0 6.6 | 3 0 10.75 | 4+ 8.5 | 4+ 11.75
+- **Total Red Cards**: Over 0.5 5.1 | Under 0.5 1.15
+- **Both teams to receive 2+ cards**: Yes 2.77 | No 1.42
+- **Shots On Target**: Over 4.5 1.07 | Under 4.5 7.5 | Over 5.5 1.16 | Under 5.5 4.85 | Over 6.5 1.31 | Under 6.5 3.25 | Over 7.5 1.57 | Under 7.5 2.3 | Over 8.5 2 | Under 8.5 1.75 | Over 9.5 2.65 | Under 9.5 1.44 | Over 10.5 3.7 | Under 10.5 1.25 | Over 11.5 5.2 | Under 11.5 1.14 | Over 12.5 7.2 | Under 12.5 1.07
+- **Crystal Palace FC Shots On Target**: Over 1.5 1.04 | Under 1.5 9 | Over 2.5 1.16 | Under 2.5 4.85 | Over 3.5 1.4 | Under 3.5 2.8 | Over 4.5 1.88 | Under 4.5 1.85 | Over 5.5 2.75 | Under 5.5 1.42 | Over 6.5 4.25 | Under 6.5 1.2 | Over 7.5 6.6 | Under 7.5 1.09
+- **Sunderland Shots On Target**: Over 1.5 1.1 | Under 1.5 6.2 | Over 2.5 1.33 | Under 2.5 3.15 | Over 3.5 1.8 | Under 3.5 1.95 | Over 4.5 2.72 | Under 4.5 1.42 | Over 5.5 4.4 | Under 5.5 1.19 | Over 6.5 7.1 | Under 6.5 1.08 | Over 7.5 10.25 | Under 7.5 1.03
+- **Total Shots**: Over 21.5 1.21 | Under 21.5 4.15 | Over 22.5 1.3 | Under 22.5 3.35 | Over 23.5 1.42 | Under 23.5 2.72 | Over 24.5 1.57 | Under 24.5 2.3 | Over 25.5 1.8 | Under 25.5 1.95 | Over 26.5 2.07 | Under 26.5 1.7 | Over 27.5 2.45 | Under 27.5 1.52 | Over 28.5 2.92 | Under 28.5 1.37 | Over 29.5 3.55 | Under 29.5 1.27
+- **To score 2+ Goals**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 6.2 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 9.5 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 10.5 | Wilson Isidor: Wilson Isidor (Sunderland) 13 | Timur Tuterov: Timur Tuterov (Sunderland) 16.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 18 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 18.5 | Evann Guessand: Evann Guessand (Crystal Palace FC) 22 | Darío Osorio: Darío Osorio (Crystal Palace FC) 22 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 22 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 22 | Enzo Le Fee: Enzo Le Fee (Sunderland) 22 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 24 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 25 | Seb Williams: Seb Williams (Crystal Palace FC) 29 | Nilson Angulo: Nilson Angulo (Sunderland) 29 | Tom Proctor: Tom Proctor (Sunderland) 29 | Felix Scott: Felix Scott (Sunderland) 29 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 32 | Malick Fofana: Malick Fofana (Sunderland) 32 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 35 | Chris Rigg: Chris Rigg (Sunderland) 35 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 40 | Finn Geragusyan: Finn Geragusyan (Sunderland) 40 | Jack Whittaker: Jack Whittaker (Sunderland) 40 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 45 | Quinten Timber: Quinten Timber (Crystal Palace FC) 45 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 50 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 50 | Trai Hume: Trai Hume (Sunderland) 50 | Thomas Meunier: Thomas Meunier (Sunderland) 50 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 50 | Will Hughes: Will Hughes (Crystal Palace FC) 55 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 55 | Adam Wharton: Adam Wharton (Crystal Palace FC) 55 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 55 | Dean Benamar: Dean Benamar (Crystal Palace FC) 55 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 55 | Jules Ahoka: Jules Ahoka (Sunderland) 55 | Nordi Mukiele: Nordi Mukiele (Sunderland) 60 | Noah Sadiki: Noah Sadiki (Sunderland) 60 | Alan Browne: Alan Browne (Sunderland) 65 | Axel Disasi: Axel Disasi (Crystal Palace FC) 70 | Jaydon Jones: Jaydon Jones (Sunderland) 70 | Abdoullah Ba: Abdoullah Ba (Sunderland) 70 | Chris Richards: Chris Richards (Crystal Palace FC) 75 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 75 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 75 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 75 | Luke O'Nien: Luke O'Nien (Sunderland) 75 | Omar Alderete: Omar Alderete (Sunderland) 75 | Kevin Danso: Kevin Danso (Sunderland) 75 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 80 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 80 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 80 | George King: George King (Crystal Palace FC) 80 | Jenson Jones: Jenson Jones (Sunderland) 80 | Dayann Methalie: Dayann Methalie (Sunderland) 80 | Aji Alese: Aji Alese (Sunderland) 90 | Reinildo Mandava: Reinildo Mandava (Sunderland) 90 | Ben Kindon: Ben Kindon (Sunderland) 90 | Archie Lightfoot: Archie Lightfoot (Sunderland) 90
+- **Player Hat-Trick**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 23 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 40 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 45 | Wilson Isidor: Wilson Isidor (Sunderland) 50 | Timur Tuterov: Timur Tuterov (Sunderland) 60 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 65 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 65 | Evann Guessand: Evann Guessand (Crystal Palace FC) 75 | Darío Osorio: Darío Osorio (Crystal Palace FC) 75 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 75 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 75 | Enzo Le Fee: Enzo Le Fee (Sunderland) 75 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 80 | Seb Williams: Seb Williams (Crystal Palace FC) 80 | Nilson Angulo: Nilson Angulo (Sunderland) 80 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 80 | Tom Proctor: Tom Proctor (Sunderland) 80 | Felix Scott: Felix Scott (Sunderland) 80 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 90 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 90 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 90 | Quinten Timber: Quinten Timber (Crystal Palace FC) 90 | Malick Fofana: Malick Fofana (Sunderland) 90 | Finn Geragusyan: Finn Geragusyan (Sunderland) 90 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 90 | Chris Rigg: Chris Rigg (Sunderland) 90 | Jack Whittaker: Jack Whittaker (Sunderland) 90 | Trai Hume: Trai Hume (Sunderland) 90 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 90 | Will Hughes: Will Hughes (Crystal Palace FC) 100 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 100 | Adam Wharton: Adam Wharton (Crystal Palace FC) 100 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 100 | Axel Disasi: Axel Disasi (Crystal Palace FC) 100 | Chris Richards: Chris Richards (Crystal Palace FC) 100 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 100 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 100 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 100 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 100 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 100 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 100 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 100 | Dean Benamar: Dean Benamar (Crystal Palace FC) 100 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 100 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 100 | George King: George King (Crystal Palace FC) 100 | Alan Browne: Alan Browne (Sunderland) 100 | Jaydon Jones: Jaydon Jones (Sunderland) 100 | Luke O'Nien: Luke O'Nien (Sunderland) 100 | Omar Alderete: Omar Alderete (Sunderland) 100 | Aji Alese: Aji Alese (Sunderland) 100 | Abdoullah Ba: Abdoullah Ba (Sunderland) 100 | Kevin Danso: Kevin Danso (Sunderland) 100 | Jenson Jones: Jenson Jones (Sunderland) 100 | Reinildo Mandava: Reinildo Mandava (Sunderland) 100 | Thomas Meunier: Thomas Meunier (Sunderland) 100 | Nordi Mukiele: Nordi Mukiele (Sunderland) 100 | Noah Sadiki: Noah Sadiki (Sunderland) 100 | Jules Ahoka: Jules Ahoka (Sunderland) 100 | Ben Kindon: Ben Kindon (Sunderland) 100 | Archie Lightfoot: Archie Lightfoot (Sunderland) 100 | Dayann Methalie: Dayann Methalie (Sunderland) 100
+- **Player to Score or Give an Assist**: Evann Guessand: Evann Guessand (Crystal Palace FC) 3.05 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 3.45 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 1.88 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 1.82 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 3.5 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 2.25 | Darío Osorio: Darío Osorio (Crystal Palace FC) 2.57 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 2.2 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 2.92 | Will Hughes: Will Hughes (Crystal Palace FC) 4.65 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 3.25 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 5.2 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 2.82 | Quinten Timber: Quinten Timber (Crystal Palace FC) 2.95 | Adam Wharton: Adam Wharton (Crystal Palace FC) 5 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 4.4 | Axel Disasi: Axel Disasi (Crystal Palace FC) 5.5 | Chris Richards: Chris Richards (Crystal Palace FC) 8.5 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 6.9 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 6.9 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 3.3 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 4.7 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 5.9 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 10 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 8.5 | Dean Benamar: Dean Benamar (Crystal Palace FC) 4.9 | Malick Fofana: Malick Fofana (Sunderland) 3.55 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 8.5 | Finn Geragusyan: Finn Geragusyan (Sunderland) 4.35 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 5.2 | Wilson Isidor: Wilson Isidor (Sunderland) 2.55 | Seb Williams: Seb Williams (Crystal Palace FC) 3.15 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 3.2 | George King: George King (Crystal Palace FC) 10 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 3.15 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 2.8 | Timur Tuterov: Timur Tuterov (Sunderland) 2.7 | Nilson Angulo: Nilson Angulo (Sunderland) 2.32 | Alan Browne: Alan Browne (Sunderland) 5.6 | Jaydon Jones: Jaydon Jones (Sunderland) 6.2 | Enzo Le Fee: Enzo Le Fee (Sunderland) 2.37 | Luke O'Nien: Luke O'Nien (Sunderland) 10 | Chris Rigg: Chris Rigg (Sunderland) 3.75 | Jack Whittaker: Jack Whittaker (Sunderland) 4.05 | Omar Alderete: Omar Alderete (Sunderland) 9 | Aji Alese: Aji Alese (Sunderland) 13.5 | Abdoullah Ba: Abdoullah Ba (Sunderland) 6.2 | Kevin Danso: Kevin Danso (Sunderland) 10 | Trai Hume: Trai Hume (Sunderland) 3.2 | Jenson Jones: Jenson Jones (Sunderland) 8 | Reinildo Mandava: Reinildo Mandava (Sunderland) 9.25 | Thomas Meunier: Thomas Meunier (Sunderland) 2.8 | Nordi Mukiele: Nordi Mukiele (Sunderland) 3.65 | Noah Sadiki: Noah Sadiki (Sunderland) 5.5 | Jules Ahoka: Jules Ahoka (Sunderland) 5.8 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 3.45 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 4.3 | Ben Kindon: Ben Kindon (Sunderland) 13.5 | Archie Lightfoot: Archie Lightfoot (Sunderland) 9 | Dayann Methalie: Dayann Methalie (Sunderland) 7.5 | Tom Proctor: Tom Proctor (Sunderland) 3.4 | Felix Scott: Felix Scott (Sunderland) 3.4
+- **Evann Guessand Total Assists**: Evann Guessand: 1+ 6.6 | Evann Guessand: 2+ 23
+- **Anan Khalaili Total Assists**: Anan Khalaili: 1+ 5.1 | Anan Khalaili: 2+ 20
+- **Jorgen Strand Larsen Total Assists**: Jorgen Strand Larsen: 1+ 3.95 | Jorgen Strand Larsen: 2+ 16.5 | Jorgen Strand Larsen: 3+ 24
+- **Jean-Philippe Mateta Total Assists**: Jean-Philippe Mateta: 1+ 6.6 | Jean-Philippe Mateta: 2+ 23
+- **Dwight McNeil Total Assists**: Dwight McNeil: 1+ 5.5 | Dwight McNeil: 2+ 21
+- **Eddie Nketiah Total Assists**: Eddie Nketiah: 1+ 6.6 | Eddie Nketiah: 2+ 23
+- **Darío Osorio Total Assists**: Darío Osorio: 1+ 4.5 | Darío Osorio: 2+ 18.5
+- **Yeremy Pino Total Assists**: Yeremy Pino: 1+ 3.65 | Yeremy Pino: 2+ 15 | Yeremy Pino: 3+ 24
+- **Ismaila Sarr Total Assists**: Ismaila Sarr: 1+ 5.5 | Ismaila Sarr: 2+ 21
+- **Will Hughes Total Assists**: Will Hughes: 1+ 6.6 | Will Hughes: 2+ 23
+- **Daichi Kamada Total Assists**: Daichi Kamada: 1+ 5.5 | Daichi Kamada: 2+ 21
+- **Jefferson Lerma Total Assists**: Jefferson Lerma: 1+ 7.9 | Jefferson Lerma: 2+ 24
+- **Zavier Gozo Total Assists**: Zavier Gozo: 1+ 5.5 | Zavier Gozo: 2+ 21
+- **Quinten Timber Total Assists**: Quinten Timber: 1+ 3.9 | Quinten Timber: 2+ 16 | Quinten Timber: 3+ 24
+- **Adam Wharton Total Assists**: Adam Wharton: 1+ 7.5 | Adam Wharton: 2+ 24
+- **Ben Chilwell Total Assists**: Ben Chilwell: 1+ 6.5 | Ben Chilwell: 2+ 23
+- **Axel Disasi Total Assists**: Axel Disasi: 1+ 7.1 | Axel Disasi: 2+ 23
+- **Chris Richards Total Assists**: Chris Richards: 1+ 10.25
+- **Nathanael Kalembo Total Assists**: Nathanael Kalembo: 1+ 7.3 | Nathanael Kalembo: 2+ 23
+- **Caleb Kporha Total Assists**: Caleb Kporha: 1+ 7.3 | Caleb Kporha: 2+ 23
+- **Oscar Mingueza Total Assists**: Oscar Mingueza: 1+ 4.2 | Oscar Mingueza: 2+ 17.5 | Oscar Mingueza: 3+ 24
+- **Tyrick Mitchell Total Assists**: Tyrick Mitchell: 1+ 7.1 | Tyrick Mitchell: 2+ 23
+- **Takehiro Tomiyasu Total Assists**: Takehiro Tomiyasu: 1+ 7.1 | Takehiro Tomiyasu: 2+ 23
+- **Charlie Walker-Smith Total Assists**: Charlie Walker-Smith: 1+ 10.25
+- **Honest Ahanor Total Assists**: Honest Ahanor: 1+ 10.25
+- **Dean Benamar Total Assists**: Dean Benamar: 1+ 7.1 | Dean Benamar: 2+ 23
+- **Jaydee Canvot Total Assists**: Jaydee Canvot: 1+ 10.25
+- **Cheick Doucoure Total Assists**: Cheick Doucoure: 1+ 7.9 | Cheick Doucoure: 2+ 24
+- **Seb Williams Total Assists**: Seb Williams: 1+ 5.5 | Seb Williams: 2+ 21
+- **George King Total Assists**: George King: 1+ 10.25
+- **Malick Fofana Total Assists**: Malick Fofana: 1+ 6.5 | Malick Fofana: 2+ 23
+- **Finn Geragusyan Total Assists**: Finn Geragusyan: 1+ 7.7 | Finn Geragusyan: 2+ 24
+- **Wilson Isidor Total Assists**: Wilson Isidor: 1+ 7.7 | Wilson Isidor: 2+ 24
+- **Trey Samuel-Ogunsuyi Total Assists**: Trey Samuel-Ogunsuyi: 1+ 7.7 | Trey Samuel-Ogunsuyi: 2+ 24
+- **Jocelin Ta Bi Total Assists**: Jocelin Ta Bi: 1+ 4.85 | Jocelin Ta Bi: 2+ 19.5
+- **Chemsdine Talbi Total Assists**: Chemsdine Talbi: 1+ 6.5 | Chemsdine Talbi: 2+ 23
+- **Timur Tuterov Total Assists**: Timur Tuterov: 1+ 6.5 | Timur Tuterov: 2+ 23
+- **Nilson Angulo Total Assists**: Nilson Angulo: 1+ 3.2 | Nilson Angulo: 2+ 13 | Nilson Angulo: 3+ 23
+- **Alan Browne Total Assists**: Alan Browne: 1+ 7.5 | Alan Browne: 2+ 24
+- **Jaydon Jones Total Assists**: Jaydon Jones: 1+ 7.6 | Jaydon Jones: 2+ 24
+- **Enzo Le Fee Total Assists**: Enzo Le Fee: 1+ 3.85 | Enzo Le Fee: 2+ 16 | Enzo Le Fee: 3+ 24
+- **Luke O'Nien Total Assists**: Luke O'Nien: 1+ 10.75
+- **Chris Rigg Total Assists**: Chris Rigg: 1+ 6.5 | Chris Rigg: 2+ 23
+- **Jack Whittaker Total Assists**: Jack Whittaker: 1+ 6.5 | Jack Whittaker: 2+ 23
+- **Omar Alderete Total Assists**: Omar Alderete: 1+ 10.75
+- **Aji Alese Total Assists**: Aji Alese: 1+ 10.75
+- **Abdoullah Ba Total Assists**: Abdoullah Ba: 1+ 7.6 | Abdoullah Ba: 2+ 24
+- **Kevin Danso Total Assists**: Kevin Danso: 1+ 10.75
+- **Trai Hume Total Assists**: Trai Hume: 1+ 4.3 | Trai Hume: 2+ 17.5 | Trai Hume: 3+ 24
+- **Jenson Jones Total Assists**: Jenson Jones: 1+ 8.25 | Jenson Jones: 2+ 24
+- **Reinildo Mandava Total Assists**: Reinildo Mandava: 1+ 8 | Reinildo Mandava: 2+ 24
+- **Thomas Meunier Total Assists**: Thomas Meunier: 1+ 3.5 | Thomas Meunier: 2+ 14.5 | Thomas Meunier: 3+ 23
+- **Nordi Mukiele Total Assists**: Nordi Mukiele: 1+ 4.6 | Nordi Mukiele: 2+ 18.5
+- **Noah Sadiki Total Assists**: Noah Sadiki: 1+ 7.6 | Noah Sadiki: 2+ 24
+- **Jules Ahoka Total Assists**: Jules Ahoka: 1+ 9 | Jules Ahoka: 2+ 24
+- **Juan Riquelme Angulo Caicedo Total Assists**: Juan Riquelme Angulo Caicedo: 1+ 7.7 | Juan Riquelme Angulo Caicedo: 2+ 24
+- **Charlie Dinsdale Total Assists**: Charlie Dinsdale: 1+ 6.5 | Charlie Dinsdale: 2+ 23
+- **Ben Kindon Total Assists**: Ben Kindon: 1+ 10.75
+- **Archie Lightfoot Total Assists**: Archie Lightfoot: 1+ 8 | Archie Lightfoot: 2+ 24
+- **Dayann Methalie Total Assists**: Dayann Methalie: 1+ 8 | Dayann Methalie: 2+ 24
+- **Tom Proctor Total Assists**: Tom Proctor: 1+ 6.5 | Tom Proctor: 2+ 23
+- **Felix Scott Total Assists**: Felix Scott: 1+ 6.5 | Felix Scott: 2+ 23
+- **To Get a Card**: Omar Alderete: Omar Alderete (Sunderland) 2.7 | Reinildo Mandava: Reinildo Mandava (Sunderland) 2.95 | Tom Proctor: Tom Proctor (Sunderland) 2.95 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 3.2 | Jules Ahoka: Jules Ahoka (Sunderland) 3.2 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 3.35 | Luke O'Nien: Luke O'Nien (Sunderland) 3.35 | Dayann Methalie: Dayann Methalie (Sunderland) 3.35 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 3.5 | Nilson Angulo: Nilson Angulo (Sunderland) 3.5 | Kevin Danso: Kevin Danso (Sunderland) 3.5 | Trai Hume: Trai Hume (Sunderland) 3.5 | Noah Sadiki: Noah Sadiki (Sunderland) 3.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 3.5 | Jenson Jones: Jenson Jones (Sunderland) 3.65 | Darío Osorio: Darío Osorio (Crystal Palace FC) 3.9 | Will Hughes: Will Hughes (Crystal Palace FC) 3.9 | Wilson Isidor: Wilson Isidor (Sunderland) 3.9 | Chris Rigg: Chris Rigg (Sunderland) 3.9 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 4.25 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 4.25 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 4.25 | Seb Williams: Seb Williams (Crystal Palace FC) 4.25 | Thomas Meunier: Thomas Meunier (Sunderland) 4.25 | Nordi Mukiele: Nordi Mukiele (Sunderland) 4.25 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 4.65 | Alan Browne: Alan Browne (Sunderland) 4.65 | Jaydon Jones: Jaydon Jones (Sunderland) 4.8 | Abdoullah Ba: Abdoullah Ba (Sunderland) 4.8 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 5 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 5 | Dean Benamar: Dean Benamar (Crystal Palace FC) 5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5 | Aji Alese: Aji Alese (Sunderland) 5.3 | Ben Kindon: Ben Kindon (Sunderland) 5.3 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 5.4 | Quinten Timber: Quinten Timber (Crystal Palace FC) 5.4 | Adam Wharton: Adam Wharton (Crystal Palace FC) 5.4 | Chris Richards: Chris Richards (Crystal Palace FC) 5.4 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 5.4 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 5.4 | Archie Lightfoot: Archie Lightfoot (Sunderland) 5.6 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 5.8 | Axel Disasi: Axel Disasi (Crystal Palace FC) 5.8 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 5.8 | Jack Whittaker: Jack Whittaker (Sunderland) 5.8 | Melker Ellborg: Melker Ellborg (Sunderland) 5.8 | Simon Moore: Simon Moore (Sunderland) 5.8 | Robin Roefs: Robin Roefs (Sunderland) 5.8 | Felix Scott: Felix Scott (Sunderland) 5.8 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 6 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 6 | Finn Geragusyan: Finn Geragusyan (Sunderland) 6 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 6 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 6.2 | George King: George King (Crystal Palace FC) 6.2 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 6.5 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 6.5 | Timur Tuterov: Timur Tuterov (Sunderland) 6.5 | Evann Guessand: Evann Guessand (Crystal Palace FC) 6.9 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 6.9 | Malick Fofana: Malick Fofana (Sunderland) 6.9 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 7 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 7.3 | Walter Benitez: Walter Benitez (Crystal Palace FC) 7.3 | Dean Henderson: Dean Henderson (Crystal Palace FC) 7.3 | Remi Matthews: Remi Matthews (Crystal Palace FC) 7.3 | Lucca Benetton: Lucca Benetton (Crystal Palace FC) 10
+- **To Get a Red Card**: Omar Alderete: Omar Alderete (Sunderland) 17 | Reinildo Mandava: Reinildo Mandava (Sunderland) 18.5 | Tom Proctor: Tom Proctor (Sunderland) 18.5 | Jules Ahoka: Jules Ahoka (Sunderland) 19.5 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 21 | Luke O'Nien: Luke O'Nien (Sunderland) 21 | Dayann Methalie: Dayann Methalie (Sunderland) 21 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 22 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 22 | Nilson Angulo: Nilson Angulo (Sunderland) 22 | Kevin Danso: Kevin Danso (Sunderland) 22 | Trai Hume: Trai Hume (Sunderland) 22 | Jenson Jones: Jenson Jones (Sunderland) 22 | Noah Sadiki: Noah Sadiki (Sunderland) 22 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 22 | Wilson Isidor: Wilson Isidor (Sunderland) 24 | Chris Rigg: Chris Rigg (Sunderland) 24 | Darío Osorio: Darío Osorio (Crystal Palace FC) 25 | Will Hughes: Will Hughes (Crystal Palace FC) 25 | Thomas Meunier: Thomas Meunier (Sunderland) 26 | Nordi Mukiele: Nordi Mukiele (Sunderland) 26 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 27 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 27 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 27 | Seb Williams: Seb Williams (Crystal Palace FC) 27 | Alan Browne: Alan Browne (Sunderland) 28 | Jaydon Jones: Jaydon Jones (Sunderland) 28 | Abdoullah Ba: Abdoullah Ba (Sunderland) 28 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 29 | Enzo Le Fee: Enzo Le Fee (Sunderland) 30 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 32 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 32 | Quinten Timber: Quinten Timber (Crystal Palace FC) 32 | Adam Wharton: Adam Wharton (Crystal Palace FC) 32 | Chris Richards: Chris Richards (Crystal Palace FC) 32 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 32 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 32 | Dean Benamar: Dean Benamar (Crystal Palace FC) 32 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 32 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 32 | Jack Whittaker: Jack Whittaker (Sunderland) 32 | Aji Alese: Aji Alese (Sunderland) 32 | Melker Ellborg: Melker Ellborg (Sunderland) 32 | Simon Moore: Simon Moore (Sunderland) 32 | Robin Roefs: Robin Roefs (Sunderland) 32 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 32 | Ben Kindon: Ben Kindon (Sunderland) 32 | Archie Lightfoot: Archie Lightfoot (Sunderland) 32 | Felix Scott: Felix Scott (Sunderland) 32 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 35 | Axel Disasi: Axel Disasi (Crystal Palace FC) 35 | Finn Geragusyan: Finn Geragusyan (Sunderland) 35 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 35 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 37 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 37 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 37 | George King: George King (Crystal Palace FC) 37 | Malick Fofana: Malick Fofana (Sunderland) 37 | Timur Tuterov: Timur Tuterov (Sunderland) 37 | Evann Guessand: Evann Guessand (Crystal Palace FC) 40 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 40 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 40 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 40 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 40 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 45 | Walter Benitez: Walter Benitez (Crystal Palace FC) 45 | Dean Henderson: Dean Henderson (Crystal Palace FC) 45 | Remi Matthews: Remi Matthews (Crystal Palace FC) 45 | Lucca Benetton: Lucca Benetton (Crystal Palace FC) 55
+- **Player to Receive First Booking**: Omar Alderete: Omar Alderete (Sunderland) 9.5 | Reinildo Mandava: Reinildo Mandava (Sunderland) 10.25 | Tom Proctor: Tom Proctor (Sunderland) 10.25 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 11 | Jules Ahoka: Jules Ahoka (Sunderland) 11 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 11.75 | Luke O'Nien: Luke O'Nien (Sunderland) 11.75 | Dayann Methalie: Dayann Methalie (Sunderland) 11.75 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 12 | Nilson Angulo: Nilson Angulo (Sunderland) 12 | Kevin Danso: Kevin Danso (Sunderland) 12 | Trai Hume: Trai Hume (Sunderland) 12 | Noah Sadiki: Noah Sadiki (Sunderland) 12 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 12 | Jenson Jones: Jenson Jones (Sunderland) 13 | Darío Osorio: Darío Osorio (Crystal Palace FC) 13.5 | Will Hughes: Will Hughes (Crystal Palace FC) 13.5 | Wilson Isidor: Wilson Isidor (Sunderland) 13.5 | Chris Rigg: Chris Rigg (Sunderland) 13.5 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 15 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 15 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 15 | Seb Williams: Seb Williams (Crystal Palace FC) 15 | Thomas Meunier: Thomas Meunier (Sunderland) 15 | Nordi Mukiele: Nordi Mukiele (Sunderland) 15 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 16.5 | Alan Browne: Alan Browne (Sunderland) 16.5 | Jaydon Jones: Jaydon Jones (Sunderland) 17 | Abdoullah Ba: Abdoullah Ba (Sunderland) 17 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 17.5 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 17.5 | Dean Benamar: Dean Benamar (Crystal Palace FC) 17.5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 17.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 17.5 | Aji Alese: Aji Alese (Sunderland) 18.5 | Ben Kindon: Ben Kindon (Sunderland) 18.5 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 19 | Quinten Timber: Quinten Timber (Crystal Palace FC) 19 | Adam Wharton: Adam Wharton (Crystal Palace FC) 19 | Chris Richards: Chris Richards (Crystal Palace FC) 19 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 19 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 19 | Archie Lightfoot: Archie Lightfoot (Sunderland) 19.5 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 20 | Axel Disasi: Axel Disasi (Crystal Palace FC) 20 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 20 | Jack Whittaker: Jack Whittaker (Sunderland) 20 | Melker Ellborg: Melker Ellborg (Sunderland) 20 | Simon Moore: Simon Moore (Sunderland) 20 | Robin Roefs: Robin Roefs (Sunderland) 20 | Felix Scott: Felix Scott (Sunderland) 20 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 21 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 21 | Finn Geragusyan: Finn Geragusyan (Sunderland) 21 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 21 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 22 | George King: George King (Crystal Palace FC) 22 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 23 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 23 | Timur Tuterov: Timur Tuterov (Sunderland) 23 | Evann Guessand: Evann Guessand (Crystal Palace FC) 24 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 24 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 24 | Malick Fofana: Malick Fofana (Sunderland) 24 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 25 | Walter Benitez: Walter Benitez (Crystal Palace FC) 25 | Dean Henderson: Dean Henderson (Crystal Palace FC) 25 | Remi Matthews: Remi Matthews (Crystal Palace FC) 25 | Lucca Benetton: Lucca Benetton (Crystal Palace FC) 35
+- **Evann Guessand Total Passes**: Evann Guessand: 23+ 1.65 | Evann Guessand: 25+ 1.82 | Evann Guessand: 27+ 2 | Evann Guessand: 29+ 2.25 | Evann Guessand: 31+ 2.52 | Evann Guessand: 33+ 2.85 | Evann Guessand: 35+ 3.2
+- **Anan Khalaili Total Passes**: Anan Khalaili: 39+ 1.65 | Anan Khalaili: 42+ 1.83 | Anan Khalaili: 45+ 2.05 | Anan Khalaili: 48+ 2.3 | Anan Khalaili: 51+ 2.6 | Anan Khalaili: 54+ 2.95 | Anan Khalaili: 57+ 3.35
+- **Jorgen Strand Larsen Total Passes**: Jorgen Strand Larsen: 20+ 1.62 | Jorgen Strand Larsen: 22+ 1.8 | Jorgen Strand Larsen: 24+ 2.02 | Jorgen Strand Larsen: 26+ 2.3 | Jorgen Strand Larsen: 28+ 2.62 | Jorgen Strand Larsen: 30+ 3 | Jorgen Strand Larsen: 32+ 3.5
+- **Jean-Philippe Mateta Total Passes**: Jean-Philippe Mateta: 20+ 1.65 | Jean-Philippe Mateta: 22+ 1.85 | Jean-Philippe Mateta: 24+ 2.1 | Jean-Philippe Mateta: 26+ 2.37 | Jean-Philippe Mateta: 28+ 2.72 | Jean-Philippe Mateta: 30+ 3.15 | Jean-Philippe Mateta: 32+ 3.65
+- **Dwight McNeil Total Passes**: Dwight McNeil: 30+ 1.65 | Dwight McNeil: 33+ 1.88 | Dwight McNeil: 36+ 2.15 | Dwight McNeil: 39+ 2.52 | Dwight McNeil: 42+ 2.95 | Dwight McNeil: 45+ 3.5 | Dwight McNeil: 48+ 4.2
+- **Eddie Nketiah Total Passes**: Eddie Nketiah: 22+ 1.67 | Eddie Nketiah: 24+ 1.87 | Eddie Nketiah: 26+ 2.1 | Eddie Nketiah: 28+ 2.35 | Eddie Nketiah: 30+ 2.67 | Eddie Nketiah: 32+ 3.05 | Eddie Nketiah: 34+ 3.5
+- **Darío Osorio Total Passes**: Darío Osorio: 32+ 1.67 | Darío Osorio: 35+ 1.88 | Darío Osorio: 38+ 2.15 | Darío Osorio: 41+ 2.47 | Darío Osorio: 44+ 2.9 | Darío Osorio: 47+ 3.4 | Darío Osorio: 50+ 4
+- **Yeremy Pino Total Passes**: Yeremy Pino: 47+ 1.67 | Yeremy Pino: 51+ 1.87 | Yeremy Pino: 55+ 2.1 | Yeremy Pino: 59+ 2.4 | Yeremy Pino: 63+ 2.77 | Yeremy Pino: 67+ 3.2 | Yeremy Pino: 71+ 3.75
+- **Ismaila Sarr Total Passes**: Ismaila Sarr: 29+ 1.62 | Ismaila Sarr: 32+ 1.83 | Ismaila Sarr: 35+ 2.12 | Ismaila Sarr: 38+ 2.47 | Ismaila Sarr: 41+ 2.9 | Ismaila Sarr: 44+ 3.45 | Ismaila Sarr: 47+ 4.15
+- **Will Hughes Total Passes**: Will Hughes: 46+ 1.67 | Will Hughes: 49+ 1.83 | Will Hughes: 52+ 2 | Will Hughes: 55+ 2.22 | Will Hughes: 58+ 2.45 | Will Hughes: 61+ 2.72 | Will Hughes: 64+ 3.05
+- **Daichi Kamada Total Passes**: Daichi Kamada: 45+ 1.7 | Daichi Kamada: 48+ 1.87 | Daichi Kamada: 51+ 2.05 | Daichi Kamada: 54+ 2.27 | Daichi Kamada: 57+ 2.55 | Daichi Kamada: 60+ 2.85 | Daichi Kamada: 63+ 3.2
+- **Jefferson Lerma Total Passes**: Jefferson Lerma: 54+ 1.7 | Jefferson Lerma: 58+ 1.87 | Jefferson Lerma: 62+ 2.1 | Jefferson Lerma: 66+ 2.35 | Jefferson Lerma: 70+ 2.65 | Jefferson Lerma: 74+ 3 | Jefferson Lerma: 78+ 3.45
+- **Zavier Gozo Total Passes**: Zavier Gozo: 29+ 1.62 | Zavier Gozo: 32+ 1.83 | Zavier Gozo: 35+ 2.12 | Zavier Gozo: 38+ 2.47 | Zavier Gozo: 41+ 2.9 | Zavier Gozo: 44+ 3.45 | Zavier Gozo: 47+ 4.15
+- **Quinten Timber Total Passes**: Quinten Timber: 44+ 1.7 | Quinten Timber: 47+ 1.85 | Quinten Timber: 50+ 2.02 | Quinten Timber: 53+ 2.25 | Quinten Timber: 56+ 2.52 | Quinten Timber: 59+ 2.82 | Quinten Timber: 62+ 3.15
+- **Adam Wharton Total Passes**: Adam Wharton: 52+ 1.67 | Adam Wharton: 56+ 1.87 | Adam Wharton: 60+ 2.1 | Adam Wharton: 64+ 2.35 | Adam Wharton: 68+ 2.67 | Adam Wharton: 72+ 3.05 | Adam Wharton: 76+ 3.5
+- **Ben Chilwell Total Passes**: Ben Chilwell: 40+ 1.67 | Ben Chilwell: 43+ 1.85 | Ben Chilwell: 46+ 2.05 | Ben Chilwell: 49+ 2.3 | Ben Chilwell: 52+ 2.6 | Ben Chilwell: 55+ 2.95 | Ben Chilwell: 58+ 3.35
+- **Axel Disasi Total Passes**: Axel Disasi: 51+ 1.67 | Axel Disasi: 55+ 1.85 | Axel Disasi: 59+ 2.05 | Axel Disasi: 63+ 2.32 | Axel Disasi: 67+ 2.62 | Axel Disasi: 71+ 3 | Axel Disasi: 75+ 3.45
+- **Chris Richards Total Passes**: Chris Richards: 54+ 1.67 | Chris Richards: 58+ 1.85 | Chris Richards: 62+ 2.05 | Chris Richards: 66+ 2.3 | Chris Richards: 70+ 2.57 | Chris Richards: 74+ 2.92 | Chris Richards: 78+ 3.35
+- **Nathanael Kalembo Total Passes**: Nathanael Kalembo: 41+ 1.67 | Nathanael Kalembo: 44+ 1.83 | Nathanael Kalembo: 47+ 2.05 | Nathanael Kalembo: 50+ 2.27 | Nathanael Kalembo: 53+ 2.55 | Nathanael Kalembo: 56+ 2.9 | Nathanael Kalembo: 59+ 3.3
+- **Caleb Kporha Total Passes**: Caleb Kporha: 41+ 1.67 | Caleb Kporha: 44+ 1.83 | Caleb Kporha: 47+ 2.05 | Caleb Kporha: 50+ 2.27 | Caleb Kporha: 53+ 2.55 | Caleb Kporha: 56+ 2.9 | Caleb Kporha: 59+ 3.3
+- **Oscar Mingueza Total Passes**: Oscar Mingueza: 42+ 1.67 | Oscar Mingueza: 45+ 1.85 | Oscar Mingueza: 48+ 2.05 | Oscar Mingueza: 51+ 2.27 | Oscar Mingueza: 54+ 2.55 | Oscar Mingueza: 57+ 2.85 | Oscar Mingueza: 60+ 3.25
+- **Tyrick Mitchell Total Passes**: Tyrick Mitchell: 40+ 1.67 | Tyrick Mitchell: 43+ 1.85 | Tyrick Mitchell: 46+ 2.05 | Tyrick Mitchell: 49+ 2.3 | Tyrick Mitchell: 52+ 2.6 | Tyrick Mitchell: 55+ 2.95 | Tyrick Mitchell: 58+ 3.35
+- **Takehiro Tomiyasu Total Passes**: Takehiro Tomiyasu: 45+ 1.7 | Takehiro Tomiyasu: 48+ 1.85 | Takehiro Tomiyasu: 51+ 2.05 | Takehiro Tomiyasu: 54+ 2.27 | Takehiro Tomiyasu: 57+ 2.52 | Takehiro Tomiyasu: 60+ 2.82 | Takehiro Tomiyasu: 63+ 3.15
+- **Charlie Walker-Smith Total Passes**: Charlie Walker-Smith: 49+ 1.65 | Charlie Walker-Smith: 53+ 1.83 | Charlie Walker-Smith: 57+ 2.05 | Charlie Walker-Smith: 61+ 2.32 | Charlie Walker-Smith: 65+ 2.65 | Charlie Walker-Smith: 69+ 3.05 | Charlie Walker-Smith: 73+ 3.5
+- **Honest Ahanor Total Passes**: Honest Ahanor: 53+ 1.67 | Honest Ahanor: 57+ 1.83 | Honest Ahanor: 61+ 2.05 | Honest Ahanor: 65+ 2.3 | Honest Ahanor: 69+ 2.57 | Honest Ahanor: 73+ 2.92 | Honest Ahanor: 77+ 3.35
+- **Dean Benamar Total Passes**: Dean Benamar: 40+ 1.67 | Dean Benamar: 43+ 1.85 | Dean Benamar: 46+ 2.05 | Dean Benamar: 49+ 2.3 | Dean Benamar: 52+ 2.6 | Dean Benamar: 55+ 2.95 | Dean Benamar: 58+ 3.35
+- **Jaydee Canvot Total Passes**: Jaydee Canvot: 56+ 1.67 | Jaydee Canvot: 61+ 1.87 | Jaydee Canvot: 66+ 2.12 | Jaydee Canvot: 71+ 2.45 | Jaydee Canvot: 76+ 2.82 | Jaydee Canvot: 81+ 3.3 | Jaydee Canvot: 86+ 3.9
+- **Cheick Doucoure Total Passes**: Cheick Doucoure: 47+ 1.7 | Cheick Doucoure: 50+ 1.85 | Cheick Doucoure: 53+ 2.02 | Cheick Doucoure: 56+ 2.25 | Cheick Doucoure: 59+ 2.47 | Cheick Doucoure: 62+ 2.77 | Cheick Doucoure: 65+ 3.1
+- **Seb Williams Total Passes**: Seb Williams: 37+ 1.67 | Seb Williams: 40+ 1.87 | Seb Williams: 43+ 2.1 | Seb Williams: 46+ 2.37 | Seb Williams: 49+ 2.72 | Seb Williams: 52+ 3.1 | Seb Williams: 55+ 3.6
+- **George King Total Passes**: George King: 49+ 1.65 | George King: 53+ 1.83 | George King: 57+ 2.05 | George King: 61+ 2.32 | George King: 65+ 2.65 | George King: 69+ 3.05 | George King: 73+ 3.5
+- **Malick Fofana Total Passes**: Malick Fofana: 28+ 1.67 | Malick Fofana: 30+ 1.82 | Malick Fofana: 32+ 2.02 | Malick Fofana: 34+ 2.22 | Malick Fofana: 36+ 2.5 | Malick Fofana: 38+ 2.8 | Malick Fofana: 40+ 3.15
+- **Finn Geragusyan Total Passes**: Finn Geragusyan: 18+ 1.62 | Finn Geragusyan: 20+ 1.82 | Finn Geragusyan: 22+ 2.07 | Finn Geragusyan: 24+ 2.4 | Finn Geragusyan: 26+ 2.77 | Finn Geragusyan: 28+ 3.25 | Finn Geragusyan: 30+ 3.8
+- **Wilson Isidor Total Passes**: Wilson Isidor: 18+ 1.62 | Wilson Isidor: 20+ 1.82 | Wilson Isidor: 22+ 2.07 | Wilson Isidor: 24+ 2.4 | Wilson Isidor: 26+ 2.77 | Wilson Isidor: 28+ 3.25 | Wilson Isidor: 30+ 3.8
+- **Trey Samuel-Ogunsuyi Total Passes**: Trey Samuel-Ogunsuyi: 18+ 1.62 | Trey Samuel-Ogunsuyi: 20+ 1.82 | Trey Samuel-Ogunsuyi: 22+ 2.07 | Trey Samuel-Ogunsuyi: 24+ 2.4 | Trey Samuel-Ogunsuyi: 26+ 2.77 | Trey Samuel-Ogunsuyi: 28+ 3.25 | Trey Samuel-Ogunsuyi: 30+ 3.8
+- **Jocelin Ta Bi Total Passes**: Jocelin Ta Bi: 28+ 1.72 | Jocelin Ta Bi: 30+ 1.9 | Jocelin Ta Bi: 32+ 2.1 | Jocelin Ta Bi: 34+ 2.32 | Jocelin Ta Bi: 36+ 2.62 | Jocelin Ta Bi: 38+ 2.95 | Jocelin Ta Bi: 40+ 3.35
+- **Chemsdine Talbi Total Passes**: Chemsdine Talbi: 28+ 1.72 | Chemsdine Talbi: 30+ 1.9 | Chemsdine Talbi: 32+ 2.1 | Chemsdine Talbi: 34+ 2.32 | Chemsdine Talbi: 36+ 2.62 | Chemsdine Talbi: 38+ 2.95 | Chemsdine Talbi: 40+ 3.35
+- **Timur Tuterov Total Passes**: Timur Tuterov: 28+ 1.67 | Timur Tuterov: 30+ 1.85 | Timur Tuterov: 32+ 2.05 | Timur Tuterov: 34+ 2.27 | Timur Tuterov: 36+ 2.52 | Timur Tuterov: 38+ 2.85 | Timur Tuterov: 40+ 3.2
+- **Nilson Angulo Total Passes**: Nilson Angulo: 28+ 1.67 | Nilson Angulo: 30+ 1.85 | Nilson Angulo: 32+ 2.02 | Nilson Angulo: 34+ 2.25 | Nilson Angulo: 36+ 2.52 | Nilson Angulo: 38+ 2.82 | Nilson Angulo: 40+ 3.2
+- **Alan Browne Total Passes**: Alan Browne: 40+ 1.67 | Alan Browne: 43+ 1.83 | Alan Browne: 46+ 2.05 | Alan Browne: 49+ 2.27 | Alan Browne: 52+ 2.57 | Alan Browne: 55+ 2.9 | Alan Browne: 58+ 3.3
+- **Jaydon Jones Total Passes**: Jaydon Jones: 40+ 1.67 | Jaydon Jones: 43+ 1.83 | Jaydon Jones: 46+ 2.05 | Jaydon Jones: 49+ 2.27 | Jaydon Jones: 52+ 2.57 | Jaydon Jones: 55+ 2.9 | Jaydon Jones: 58+ 3.3
+- **Enzo Le Fee Total Passes**: Enzo Le Fee: 40+ 1.67 | Enzo Le Fee: 43+ 1.83 | Enzo Le Fee: 46+ 2.05 | Enzo Le Fee: 49+ 2.27 | Enzo Le Fee: 52+ 2.57 | Enzo Le Fee: 55+ 2.9 | Enzo Le Fee: 58+ 3.3
+- **Luke O'Nien Total Passes**: Luke O'Nien: 51+ 1.67 | Luke O'Nien: 55+ 1.87 | Luke O'Nien: 59+ 2.1 | Luke O'Nien: 63+ 2.37 | Luke O'Nien: 67+ 2.7 | Luke O'Nien: 71+ 3.1 | Luke O'Nien: 75+ 3.55
+- **Chris Rigg Total Passes**: Chris Rigg: 34+ 1.67 | Chris Rigg: 37+ 1.88 | Chris Rigg: 40+ 2.15 | Chris Rigg: 43+ 2.45 | Chris Rigg: 46+ 2.85 | Chris Rigg: 49+ 3.3 | Chris Rigg: 52+ 3.85
+- **Jack Whittaker Total Passes**: Jack Whittaker: 34+ 1.67 | Jack Whittaker: 37+ 1.88 | Jack Whittaker: 40+ 2.15 | Jack Whittaker: 43+ 2.45 | Jack Whittaker: 46+ 2.85 | Jack Whittaker: 49+ 3.3 | Jack Whittaker: 52+ 3.85
+- **Omar Alderete Total Passes**: Omar Alderete: 50+ 1.67 | Omar Alderete: 54+ 1.85 | Omar Alderete: 58+ 2.07 | Omar Alderete: 62+ 2.35 | Omar Alderete: 66+ 2.67 | Omar Alderete: 70+ 3.05 | Omar Alderete: 74+ 3.5
+- **Aji Alese Total Passes**: Aji Alese: 46+ 1.7 | Aji Alese: 49+ 1.85 | Aji Alese: 52+ 2.02 | Aji Alese: 55+ 2.25 | Aji Alese: 58+ 2.5 | Aji Alese: 61+ 2.77 | Aji Alese: 64+ 3.1
+- **Abdoullah Ba Total Passes**: Abdoullah Ba: 40+ 1.67 | Abdoullah Ba: 43+ 1.83 | Abdoullah Ba: 46+ 2.05 | Abdoullah Ba: 49+ 2.27 | Abdoullah Ba: 52+ 2.57 | Abdoullah Ba: 55+ 2.9 | Abdoullah Ba: 58+ 3.3
+- **Kevin Danso Total Passes**: Kevin Danso: 52+ 1.7 | Kevin Danso: 56+ 1.87 | Kevin Danso: 60+ 2.1 | Kevin Danso: 64+ 2.37 | Kevin Danso: 68+ 2.67 | Kevin Danso: 72+ 3.05 | Kevin Danso: 76+ 3.5
+- **Trai Hume Total Passes**: Trai Hume: 37+ 1.65 | Trai Hume: 40+ 1.85 | Trai Hume: 43+ 2.07 | Trai Hume: 46+ 2.32 | Trai Hume: 49+ 2.65 | Trai Hume: 52+ 3.05 | Trai Hume: 55+ 3.5
+- **Jenson Jones Total Passes**: Jenson Jones: 38+ 1.7 | Jenson Jones: 41+ 1.88 | Jenson Jones: 44+ 2.1 | Jenson Jones: 47+ 2.37 | Jenson Jones: 50+ 2.7 | Jenson Jones: 53+ 3.1 | Jenson Jones: 56+ 3.55
+- **Reinildo Mandava Total Passes**: Reinildo Mandava: 39+ 1.67 | Reinildo Mandava: 42+ 1.85 | Reinildo Mandava: 45+ 2.05 | Reinildo Mandava: 48+ 2.3 | Reinildo Mandava: 51+ 2.6 | Reinildo Mandava: 54+ 2.95 | Reinildo Mandava: 57+ 3.4
+- **Thomas Meunier Total Passes**: Thomas Meunier: 43+ 1.67 | Thomas Meunier: 46+ 1.83 | Thomas Meunier: 49+ 2.02 | Thomas Meunier: 52+ 2.25 | Thomas Meunier: 55+ 2.5 | Thomas Meunier: 58+ 2.8 | Thomas Meunier: 61+ 3.15
+- **Nordi Mukiele Total Passes**: Nordi Mukiele: 43+ 1.67 | Nordi Mukiele: 46+ 1.85 | Nordi Mukiele: 49+ 2.05 | Nordi Mukiele: 52+ 2.27 | Nordi Mukiele: 55+ 2.52 | Nordi Mukiele: 58+ 2.85 | Nordi Mukiele: 61+ 3.2
+- **Noah Sadiki Total Passes**: Noah Sadiki: 42+ 1.67 | Noah Sadiki: 45+ 1.83 | Noah Sadiki: 48+ 2.02 | Noah Sadiki: 51+ 2.27 | Noah Sadiki: 54+ 2.52 | Noah Sadiki: 57+ 2.85 | Noah Sadiki: 60+ 3.25
+- **Jules Ahoka Total Passes**: Jules Ahoka: 42+ 1.67 | Jules Ahoka: 45+ 1.83 | Jules Ahoka: 48+ 2.02 | Jules Ahoka: 51+ 2.25 | Jules Ahoka: 54+ 2.52 | Jules Ahoka: 57+ 2.82 | Jules Ahoka: 60+ 3.2
+- **Juan Riquelme Angulo Caicedo Total Passes**: Juan Riquelme Angulo Caicedo: 18+ 1.62 | Juan Riquelme Angulo Caicedo: 20+ 1.82 | Juan Riquelme Angulo Caicedo: 22+ 2.07 | Juan Riquelme Angulo Caicedo: 24+ 2.4 | Juan Riquelme Angulo Caicedo: 26+ 2.77 | Juan Riquelme Angulo Caicedo: 28+ 3.25 | Juan Riquelme Angulo Caicedo: 30+ 3.8
+- **Charlie Dinsdale Total Passes**: Charlie Dinsdale: 34+ 1.67 | Charlie Dinsdale: 37+ 1.88 | Charlie Dinsdale: 40+ 2.15 | Charlie Dinsdale: 43+ 2.45 | Charlie Dinsdale: 46+ 2.85 | Charlie Dinsdale: 49+ 3.3 | Charlie Dinsdale: 52+ 3.85
+- **Ben Kindon Total Passes**: Ben Kindon: 46+ 1.7 | Ben Kindon: 49+ 1.85 | Ben Kindon: 52+ 2.02 | Ben Kindon: 55+ 2.25 | Ben Kindon: 58+ 2.5 | Ben Kindon: 61+ 2.77 | Ben Kindon: 64+ 3.1
+- **Archie Lightfoot Total Passes**: Archie Lightfoot: 37+ 1.7 | Archie Lightfoot: 40+ 1.88 | Archie Lightfoot: 43+ 2.12 | Archie Lightfoot: 46+ 2.4 | Archie Lightfoot: 49+ 2.75 | Archie Lightfoot: 52+ 3.15 | Archie Lightfoot: 55+ 3.65
+- **Dayann Methalie Total Passes**: Dayann Methalie: 37+ 1.7 | Dayann Methalie: 40+ 1.88 | Dayann Methalie: 43+ 2.12 | Dayann Methalie: 46+ 2.4 | Dayann Methalie: 49+ 2.75 | Dayann Methalie: 52+ 3.15 | Dayann Methalie: 55+ 3.65
+- **Tom Proctor Total Passes**: Tom Proctor: 34+ 1.67 | Tom Proctor: 37+ 1.88 | Tom Proctor: 40+ 2.15 | Tom Proctor: 43+ 2.45 | Tom Proctor: 46+ 2.85 | Tom Proctor: 49+ 3.3 | Tom Proctor: 52+ 3.85
+- **Felix Scott Total Passes**: Felix Scott: 28+ 1.67 | Felix Scott: 30+ 1.85 | Felix Scott: 32+ 2.05 | Felix Scott: 34+ 2.27 | Felix Scott: 36+ 2.52 | Felix Scott: 38+ 2.85 | Felix Scott: 40+ 3.2
+- **Evann Guessand Total Tackles**: Evann Guessand: 1+ 1.33 | Evann Guessand: 2+ 2.45 | Evann Guessand: 3+ 5.7 | Evann Guessand: 4+ 12 | Evann Guessand: 5+ 19.5
+- **Anan Khalaili Total Tackles**: Anan Khalaili: 2+ 1.24 | Anan Khalaili: 3+ 1.75 | Anan Khalaili: 4+ 2.82 | Anan Khalaili: 5+ 5 | Anan Khalaili: 6+ 9
+- **Jorgen Strand Larsen Total Tackles**: Jorgen Strand Larsen: 1+ 1.65 | Jorgen Strand Larsen: 2+ 3.95 | Jorgen Strand Larsen: 3+ 10.25 | Jorgen Strand Larsen: 4+ 19
+- **Jean-Philippe Mateta Total Tackles**: Jean-Philippe Mateta: 1+ 1.65 | Jean-Philippe Mateta: 2+ 3.95 | Jean-Philippe Mateta: 3+ 10.25 | Jean-Philippe Mateta: 4+ 19
+- **Dwight McNeil Total Tackles**: Dwight McNeil: 1+ 1.12 | Dwight McNeil: 2+ 1.65 | Dwight McNeil: 3+ 2.9 | Dwight McNeil: 4+ 5.7 | Dwight McNeil: 5+ 11
+- **Eddie Nketiah Total Tackles**: Eddie Nketiah: 1+ 1.55 | Eddie Nketiah: 2+ 3.45 | Eddie Nketiah: 3+ 8.75 | Eddie Nketiah: 4+ 17.5 | Eddie Nketiah: 5+ 23
+- **Darío Osorio Total Tackles**: Darío Osorio: 1+ 1.2 | Darío Osorio: 2+ 1.91 | Darío Osorio: 3+ 3.8 | Darío Osorio: 4+ 8 | Darío Osorio: 5+ 15
+- **Yeremy Pino Total Tackles**: Yeremy Pino: 1+ 1.22 | Yeremy Pino: 2+ 2.02 | Yeremy Pino: 3+ 4.15 | Yeremy Pino: 4+ 8.75 | Yeremy Pino: 5+ 16
+- **Ismaila Sarr Total Tackles**: Ismaila Sarr: 1+ 1.25 | Ismaila Sarr: 2+ 2.15 | Ismaila Sarr: 3+ 4.55 | Ismaila Sarr: 4+ 9.75 | Ismaila Sarr: 5+ 17.5
+- **Will Hughes Total Tackles**: Will Hughes: 1+ 1.12 | Will Hughes: 2+ 1.62 | Will Hughes: 3+ 2.82 | Will Hughes: 4+ 5.6 | Will Hughes: 5+ 10.75
+- **Daichi Kamada Total Tackles**: Daichi Kamada: 1+ 1.17 | Daichi Kamada: 2+ 1.8 | Daichi Kamada: 3+ 3.4 | Daichi Kamada: 4+ 7.1 | Daichi Kamada: 5+ 13.5
+- **Jefferson Lerma Total Tackles**: Jefferson Lerma: 1+ 1.14 | Jefferson Lerma: 2+ 1.7 | Jefferson Lerma: 3+ 3.05 | Jefferson Lerma: 4+ 6.1 | Jefferson Lerma: 5+ 11.75
+- **Zavier Gozo Total Tackles**: Zavier Gozo: 1+ 1.25 | Zavier Gozo: 2+ 2.15 | Zavier Gozo: 3+ 4.55 | Zavier Gozo: 4+ 9.75 | Zavier Gozo: 5+ 17.5
+- **Quinten Timber Total Tackles**: Quinten Timber: 1+ 1.08 | Quinten Timber: 2+ 1.47 | Quinten Timber: 3+ 2.37 | Quinten Timber: 4+ 4.4 | Quinten Timber: 5+ 8.5
+- **Adam Wharton Total Tackles**: Adam Wharton: 1+ 1.12 | Adam Wharton: 2+ 1.62 | Adam Wharton: 3+ 2.82 | Adam Wharton: 4+ 5.6 | Adam Wharton: 5+ 10.75
+- **Ben Chilwell Total Tackles**: Ben Chilwell: 1+ 1.12 | Ben Chilwell: 2+ 1.62 | Ben Chilwell: 3+ 2.85 | Ben Chilwell: 4+ 5.6 | Ben Chilwell: 5+ 10.75
+- **Axel Disasi Total Tackles**: Axel Disasi: 1+ 1.16 | Axel Disasi: 2+ 1.78 | Axel Disasi: 3+ 3.35 | Axel Disasi: 4+ 6.9 | Axel Disasi: 5+ 13
+- **Chris Richards Total Tackles**: Chris Richards: 1+ 1.12 | Chris Richards: 2+ 1.6 | Chris Richards: 3+ 2.77 | Chris Richards: 4+ 5.4 | Chris Richards: 5+ 10.5
+- **Nathanael Kalembo Total Tackles**: Nathanael Kalembo: 1+ 1.16 | Nathanael Kalembo: 2+ 1.78 | Nathanael Kalembo: 3+ 3.35 | Nathanael Kalembo: 4+ 6.9 | Nathanael Kalembo: 5+ 13
+- **Caleb Kporha Total Tackles**: Caleb Kporha: 1+ 1.16 | Caleb Kporha: 2+ 1.78 | Caleb Kporha: 3+ 3.35 | Caleb Kporha: 4+ 6.9 | Caleb Kporha: 5+ 13
+- **Oscar Mingueza Total Tackles**: Oscar Mingueza: 2+ 1.23 | Oscar Mingueza: 3+ 1.72 | Oscar Mingueza: 4+ 2.75 | Oscar Mingueza: 5+ 4.8 | Oscar Mingueza: 6+ 8.5
+- **Tyrick Mitchell Total Tackles**: Tyrick Mitchell: 1+ 1.11 | Tyrick Mitchell: 2+ 1.57 | Tyrick Mitchell: 3+ 2.67 | Tyrick Mitchell: 4+ 5.2 | Tyrick Mitchell: 5+ 10
+- **Takehiro Tomiyasu Total Tackles**: Takehiro Tomiyasu: 1+ 1.16 | Takehiro Tomiyasu: 2+ 1.78 | Takehiro Tomiyasu: 3+ 3.35 | Takehiro Tomiyasu: 4+ 6.9 | Takehiro Tomiyasu: 5+ 13
+- **Charlie Walker-Smith Total Tackles**: Charlie Walker-Smith: 1+ 1.31 | Charlie Walker-Smith: 2+ 2.37 | Charlie Walker-Smith: 3+ 5.4 | Charlie Walker-Smith: 4+ 11.5 | Charlie Walker-Smith: 5+ 19
+- **Honest Ahanor Total Tackles**: Honest Ahanor: 1+ 1.24 | Honest Ahanor: 2+ 2.12 | Honest Ahanor: 3+ 4.4 | Honest Ahanor: 4+ 9.5 | Honest Ahanor: 5+ 17
+- **Dean Benamar Total Tackles**: Dean Benamar: 1+ 1.17 | Dean Benamar: 2+ 1.82 | Dean Benamar: 3+ 3.45 | Dean Benamar: 4+ 7.2 | Dean Benamar: 5+ 13.5
+- **Jaydee Canvot Total Tackles**: Jaydee Canvot: 1+ 1.11 | Jaydee Canvot: 2+ 1.57 | Jaydee Canvot: 3+ 2.67 | Jaydee Canvot: 4+ 5.2 | Jaydee Canvot: 5+ 10
+- **Cheick Doucoure Total Tackles**: Cheick Doucoure: 1+ 1.12 | Cheick Doucoure: 2+ 1.62 | Cheick Doucoure: 3+ 2.8 | Cheick Doucoure: 4+ 5.5 | Cheick Doucoure: 5+ 10.5
+- **Seb Williams Total Tackles**: Seb Williams: 1+ 1.25 | Seb Williams: 2+ 2.12 | Seb Williams: 3+ 4.45 | Seb Williams: 4+ 9.5 | Seb Williams: 5+ 17
+- **George King Total Tackles**: George King: 1+ 1.31 | George King: 2+ 2.37 | George King: 3+ 5.4 | George King: 4+ 11.5 | George King: 5+ 19
+- **Malick Fofana Total Tackles**: Malick Fofana: 1+ 1.32 | Malick Fofana: 2+ 2.4 | Malick Fofana: 3+ 5.5 | Malick Fofana: 4+ 12 | Malick Fofana: 5+ 19.5
+- **Finn Geragusyan Total Tackles**: Finn Geragusyan: 1+ 1.67 | Finn Geragusyan: 2+ 4.15 | Finn Geragusyan: 3+ 10.75 | Finn Geragusyan: 4+ 19.5
+- **Wilson Isidor Total Tackles**: Wilson Isidor: 1+ 1.67 | Wilson Isidor: 2+ 4.15 | Wilson Isidor: 3+ 10.75 | Wilson Isidor: 4+ 19.5
+- **Trey Samuel-Ogunsuyi Total Tackles**: Trey Samuel-Ogunsuyi: 1+ 1.67 | Trey Samuel-Ogunsuyi: 2+ 4.15 | Trey Samuel-Ogunsuyi: 3+ 10.75 | Trey Samuel-Ogunsuyi: 4+ 19.5
+- **Jocelin Ta Bi Total Tackles**: Jocelin Ta Bi: 1+ 1.23 | Jocelin Ta Bi: 2+ 2.07 | Jocelin Ta Bi: 3+ 4.3 | Jocelin Ta Bi: 4+ 9.25 | Jocelin Ta Bi: 5+ 16.5
+- **Chemsdine Talbi Total Tackles**: Chemsdine Talbi: 1+ 1.28 | Chemsdine Talbi: 2+ 2.22 | Chemsdine Talbi: 3+ 4.85 | Chemsdine Talbi: 4+ 10.5 | Chemsdine Talbi: 5+ 18
+- **Timur Tuterov Total Tackles**: Timur Tuterov: 1+ 1.32 | Timur Tuterov: 2+ 2.4 | Timur Tuterov: 3+ 5.5 | Timur Tuterov: 4+ 12 | Timur Tuterov: 5+ 19.5
+- **Nilson Angulo Total Tackles**: Nilson Angulo: 1+ 1.12 | Nilson Angulo: 2+ 1.62 | Nilson Angulo: 3+ 2.87 | Nilson Angulo: 4+ 5.7 | Nilson Angulo: 5+ 11
+- **Alan Browne Total Tackles**: Alan Browne: 1+ 1.18 | Alan Browne: 2+ 1.87 | Alan Browne: 3+ 3.6 | Alan Browne: 4+ 7.5 | Alan Browne: 5+ 14
+- **Jaydon Jones Total Tackles**: Jaydon Jones: 1+ 1.18 | Jaydon Jones: 2+ 1.87 | Jaydon Jones: 3+ 3.6 | Jaydon Jones: 4+ 7.5 | Jaydon Jones: 5+ 14
+- **Enzo Le Fee Total Tackles**: Enzo Le Fee: 1+ 1.08 | Enzo Le Fee: 2+ 1.47 | Enzo Le Fee: 3+ 2.35 | Enzo Le Fee: 4+ 4.35 | Enzo Le Fee: 5+ 8.25
+- **Luke O'Nien Total Tackles**: Luke O'Nien: 1+ 1.26 | Luke O'Nien: 2+ 2.15 | Luke O'Nien: 3+ 4.6 | Luke O'Nien: 4+ 10 | Luke O'Nien: 5+ 17.5
+- **Chris Rigg Total Tackles**: Chris Rigg: 1+ 1.18 | Chris Rigg: 2+ 1.85 | Chris Rigg: 3+ 3.55 | Chris Rigg: 4+ 7.4 | Chris Rigg: 5+ 14
+- **Jack Whittaker Total Tackles**: Jack Whittaker: 1+ 1.27 | Jack Whittaker: 2+ 2.18 | Jack Whittaker: 3+ 4.75 | Jack Whittaker: 4+ 10.25 | Jack Whittaker: 5+ 17.5
+- **Omar Alderete Total Tackles**: Omar Alderete: 1+ 1.35 | Omar Alderete: 2+ 2.52 | Omar Alderete: 3+ 5.7 | Omar Alderete: 4+ 12.5 | Omar Alderete: 5+ 20
+- **Aji Alese Total Tackles**: Aji Alese: 1+ 1.35 | Aji Alese: 2+ 2.52 | Aji Alese: 3+ 5.7 | Aji Alese: 4+ 12.5 | Aji Alese: 5+ 20
+- **Abdoullah Ba Total Tackles**: Abdoullah Ba: 1+ 1.18 | Abdoullah Ba: 2+ 1.87 | Abdoullah Ba: 3+ 3.6 | Abdoullah Ba: 4+ 7.5 | Abdoullah Ba: 5+ 14
+- **Kevin Danso Total Tackles**: Kevin Danso: 1+ 1.35 | Kevin Danso: 2+ 2.52 | Kevin Danso: 3+ 5.7 | Kevin Danso: 4+ 12.5 | Kevin Danso: 5+ 20
+- **Trai Hume Total Tackles**: Trai Hume: 2+ 1.31 | Trai Hume: 3+ 1.91 | Trai Hume: 4+ 3.3 | Trai Hume: 5+ 6 | Trai Hume: 6+ 10.75
+- **Jenson Jones Total Tackles**: Jenson Jones: 1+ 1.18 | Jenson Jones: 2+ 1.85 | Jenson Jones: 3+ 3.55 | Jenson Jones: 4+ 7.4 | Jenson Jones: 5+ 14
+- **Reinildo Mandava Total Tackles**: Reinildo Mandava: 1+ 1.13 | Reinildo Mandava: 2+ 1.65 | Reinildo Mandava: 3+ 2.92 | Reinildo Mandava: 4+ 5.8 | Reinildo Mandava: 5+ 11.25
+- **Thomas Meunier Total Tackles**: Thomas Meunier: 1+ 1.14 | Thomas Meunier: 2+ 1.72 | Thomas Meunier: 3+ 3.1 | Thomas Meunier: 4+ 6.3 | Thomas Meunier: 5+ 12
+- **Nordi Mukiele Total Tackles**: Nordi Mukiele: 2+ 1.29 | Nordi Mukiele: 3+ 1.87 | Nordi Mukiele: 4+ 3.15 | Nordi Mukiele: 5+ 5.7 | Nordi Mukiele: 6+ 10.25
+- **Noah Sadiki Total Tackles**: Noah Sadiki: 1+ 1.17 | Noah Sadiki: 2+ 1.83 | Noah Sadiki: 3+ 3.5 | Noah Sadiki: 4+ 7.3 | Noah Sadiki: 5+ 14
+- **Jules Ahoka Total Tackles**: Jules Ahoka: 1+ 1.11 | Jules Ahoka: 2+ 1.6 | Jules Ahoka: 3+ 2.77 | Jules Ahoka: 4+ 5.4 | Jules Ahoka: 5+ 10.5
+- **Juan Riquelme Angulo Caicedo Total Tackles**: Juan Riquelme Angulo Caicedo: 1+ 1.67 | Juan Riquelme Angulo Caicedo: 2+ 4.15 | Juan Riquelme Angulo Caicedo: 3+ 10.75 | Juan Riquelme Angulo Caicedo: 4+ 19.5
+- **Charlie Dinsdale Total Tackles**: Charlie Dinsdale: 1+ 1.27 | Charlie Dinsdale: 2+ 2.18 | Charlie Dinsdale: 3+ 4.75 | Charlie Dinsdale: 4+ 10.25 | Charlie Dinsdale: 5+ 17.5
+- **Ben Kindon Total Tackles**: Ben Kindon: 1+ 1.35 | Ben Kindon: 2+ 2.52 | Ben Kindon: 3+ 5.7 | Ben Kindon: 4+ 12.5 | Ben Kindon: 5+ 20
+- **Archie Lightfoot Total Tackles**: Archie Lightfoot: 1+ 1.19 | Archie Lightfoot: 2+ 1.88 | Archie Lightfoot: 3+ 3.7 | Archie Lightfoot: 4+ 7.7 | Archie Lightfoot: 5+ 14.5
+- **Dayann Methalie Total Tackles**: Dayann Methalie: 1+ 1.1 | Dayann Methalie: 2+ 1.53 | Dayann Methalie: 3+ 2.57 | Dayann Methalie: 4+ 4.9 | Dayann Methalie: 5+ 9.5
+- **Tom Proctor Total Tackles**: Tom Proctor: 1+ 1.27 | Tom Proctor: 2+ 2.18 | Tom Proctor: 3+ 4.75 | Tom Proctor: 4+ 10.25 | Tom Proctor: 5+ 17.5
+- **Felix Scott Total Tackles**: Felix Scott: 1+ 1.32 | Felix Scott: 2+ 2.4 | Felix Scott: 3+ 5.5 | Felix Scott: 4+ 12 | Felix Scott: 5+ 19.5
+- **Evann Guessand First Half Shots on target**: Evann Guessand: 1+ 2.77 | Evann Guessand: 2+ 10.5 | Evann Guessand: 3+ 21
+- **Anan Khalaili First Half Shots on target**: Anan Khalaili: 1+ 3.3 | Anan Khalaili: 2+ 13.5 | Anan Khalaili: 3+ 23
+- **Jorgen Strand Larsen First Half Shots on target**: Jorgen Strand Larsen: 1+ 2.35 | Jorgen Strand Larsen: 2+ 8 | Jorgen Strand Larsen: 3+ 19 | Jorgen Strand Larsen: 4+ 24
+- **Jean-Philippe Mateta First Half Shots on target**: Jean-Philippe Mateta: 1+ 1.7 | Jean-Philippe Mateta: 2+ 4.35 | Jean-Philippe Mateta: 3+ 11.5 | Jean-Philippe Mateta: 4+ 20
+- **Dwight McNeil First Half Shots on target**: Dwight McNeil: 1+ 3 | Dwight McNeil: 2+ 12 | Dwight McNeil: 3+ 22
+- **Eddie Nketiah First Half Shots on target**: Eddie Nketiah: 1+ 2.3 | Eddie Nketiah: 2+ 7.7 | Eddie Nketiah: 3+ 18.5 | Eddie Nketiah: 4+ 24
+- **Darío Osorio First Half Shots on target**: Darío Osorio: 1+ 2.85 | Darío Osorio: 2+ 11 | Darío Osorio: 3+ 22
+- **Yeremy Pino First Half Shots on target**: Yeremy Pino: 1+ 2.3 | Yeremy Pino: 2+ 7.8 | Yeremy Pino: 3+ 18.5 | Yeremy Pino: 4+ 24
+- **Ismaila Sarr First Half Shots on target**: Ismaila Sarr: 1+ 2.95 | Ismaila Sarr: 2+ 11.5 | Ismaila Sarr: 3+ 22
+- **Will Hughes First Half Shots on target**: Will Hughes: 1+ 4.8 | Will Hughes: 2+ 19 | Will Hughes: 3+ 25
+- **Daichi Kamada First Half Shots on target**: Daichi Kamada: 1+ 3.25 | Daichi Kamada: 2+ 13 | Daichi Kamada: 3+ 23
+- **Jefferson Lerma First Half Shots on target**: Jefferson Lerma: 1+ 4.2 | Jefferson Lerma: 2+ 17 | Jefferson Lerma: 3+ 24
+- **Zavier Gozo First Half Shots on target**: Zavier Gozo: 1+ 3.3 | Zavier Gozo: 2+ 13.5 | Zavier Gozo: 3+ 23
+- **Quinten Timber First Half Shots on target**: Quinten Timber: 1+ 4.8 | Quinten Timber: 2+ 19 | Quinten Timber: 3+ 25
+- **Adam Wharton First Half Shots on target**: Adam Wharton: 1+ 4.8 | Adam Wharton: 2+ 19 | Adam Wharton: 3+ 25
+- **Ben Chilwell First Half Shots on target**: Ben Chilwell: 1+ 5.1 | Ben Chilwell: 2+ 20 | Ben Chilwell: 3+ 25
+- **Axel Disasi First Half Shots on target**: Axel Disasi: 1+ 6.9 | Axel Disasi: 2+ 23
+- **Chris Richards First Half Shots on target**: Chris Richards: 1+ 7.2 | Chris Richards: 2+ 23
+- **Nathanael Kalembo First Half Shots on target**: Nathanael Kalembo: 1+ 6.9 | Nathanael Kalembo: 2+ 23
+- **Caleb Kporha First Half Shots on target**: Caleb Kporha: 1+ 6.9 | Caleb Kporha: 2+ 23
+- **Oscar Mingueza First Half Shots on target**: Oscar Mingueza: 1+ 6.9 | Oscar Mingueza: 2+ 23
+- **Tyrick Mitchell First Half Shots on target**: Tyrick Mitchell: 1+ 7.2 | Tyrick Mitchell: 2+ 23
+- **Takehiro Tomiyasu First Half Shots on target**: Takehiro Tomiyasu: 1+ 6.9 | Takehiro Tomiyasu: 2+ 23
+- **Charlie Walker-Smith First Half Shots on target**: Charlie Walker-Smith: 1+ 7.2 | Charlie Walker-Smith: 2+ 23
+- **Honest Ahanor First Half Shots on target**: Honest Ahanor: 1+ 7.2 | Honest Ahanor: 2+ 23
+- **Dean Benamar First Half Shots on target**: Dean Benamar: 1+ 7.2 | Dean Benamar: 2+ 23
+- **Jaydee Canvot First Half Shots on target**: Jaydee Canvot: 1+ 7.2 | Jaydee Canvot: 2+ 23
+- **Cheick Doucoure First Half Shots on target**: Cheick Doucoure: 1+ 6.2 | Cheick Doucoure: 2+ 22
+- **Seb Williams First Half Shots on target**: Seb Williams: 1+ 3.25 | Seb Williams: 2+ 13 | Seb Williams: 3+ 23
+- **George King First Half Shots on target**: George King: 1+ 7.2 | George King: 2+ 23
+- **Malick Fofana First Half Shots on target**: Malick Fofana: 1+ 2.57 | Malick Fofana: 2+ 9.25 | Malick Fofana: 3+ 20
+- **Finn Geragusyan First Half Shots on target**: Finn Geragusyan: 1+ 3.2 | Finn Geragusyan: 2+ 13 | Finn Geragusyan: 3+ 23
+- **Wilson Isidor First Half Shots on target**: Wilson Isidor: 1+ 2.57 | Wilson Isidor: 2+ 9.25 | Wilson Isidor: 3+ 20
+- **Trey Samuel-Ogunsuyi First Half Shots on target**: Trey Samuel-Ogunsuyi: 1+ 3.2 | Trey Samuel-Ogunsuyi: 2+ 13 | Trey Samuel-Ogunsuyi: 3+ 23
+- **Jocelin Ta Bi First Half Shots on target**: Jocelin Ta Bi: 1+ 3.1 | Jocelin Ta Bi: 2+ 12.5 | Jocelin Ta Bi: 3+ 23
+- **Chemsdine Talbi First Half Shots on target**: Chemsdine Talbi: 1+ 3.45 | Chemsdine Talbi: 2+ 14 | Chemsdine Talbi: 3+ 23
+- **Timur Tuterov First Half Shots on target**: Timur Tuterov: 1+ 3.45 | Timur Tuterov: 2+ 14 | Timur Tuterov: 3+ 23
+- **Nilson Angulo First Half Shots on target**: Nilson Angulo: 1+ 3 | Nilson Angulo: 2+ 11.75 | Nilson Angulo: 3+ 22
+- **Alan Browne First Half Shots on target**: Alan Browne: 1+ 5.4 | Alan Browne: 2+ 21
+- **Jaydon Jones First Half Shots on target**: Jaydon Jones: 1+ 5.4 | Jaydon Jones: 2+ 21
+- **Enzo Le Fee First Half Shots on target**: Enzo Le Fee: 1+ 3.4 | Enzo Le Fee: 2+ 13.5 | Enzo Le Fee: 3+ 23
+- **Luke O'Nien First Half Shots on target**: Luke O'Nien: 1+ 7.9 | Luke O'Nien: 2+ 24
+- **Chris Rigg First Half Shots on target**: Chris Rigg: 1+ 3.75 | Chris Rigg: 2+ 15.5 | Chris Rigg: 3+ 24
+- **Jack Whittaker First Half Shots on target**: Jack Whittaker: 1+ 3.75 | Jack Whittaker: 2+ 15.5 | Jack Whittaker: 3+ 24
+- **Omar Alderete First Half Shots on target**: Omar Alderete: 1+ 6.9 | Omar Alderete: 2+ 23
+- **Aji Alese First Half Shots on target**: Aji Alese: 1+ 7.9 | Aji Alese: 2+ 24
+- **Abdoullah Ba First Half Shots on target**: Abdoullah Ba: 1+ 5.4 | Abdoullah Ba: 2+ 21
+- **Kevin Danso First Half Shots on target**: Kevin Danso: 1+ 7.6 | Kevin Danso: 2+ 24
+- **Trai Hume First Half Shots on target**: Trai Hume: 1+ 3.8 | Trai Hume: 2+ 15.5 | Trai Hume: 3+ 24
+- **Jenson Jones First Half Shots on target**: Jenson Jones: 1+ 7.6 | Jenson Jones: 2+ 24
+- **Reinildo Mandava First Half Shots on target**: Reinildo Mandava: 1+ 7.9 | Reinildo Mandava: 2+ 24
+- **Thomas Meunier First Half Shots on target**: Thomas Meunier: 1+ 5.8 | Thomas Meunier: 2+ 21
+- **Nordi Mukiele First Half Shots on target**: Nordi Mukiele: 1+ 4.5 | Nordi Mukiele: 2+ 18.5 | Nordi Mukiele: 3+ 24
+- **Noah Sadiki First Half Shots on target**: Noah Sadiki: 1+ 5.4 | Noah Sadiki: 2+ 21
+- **Jules Ahoka First Half Shots on target**: Jules Ahoka: 1+ 4.4 | Jules Ahoka: 2+ 18 | Jules Ahoka: 3+ 24
+- **Juan Riquelme Angulo Caicedo First Half Shots on target**: Juan Riquelme Angulo Caicedo: 1+ 3.2 | Juan Riquelme Angulo Caicedo: 2+ 13 | Juan Riquelme Angulo Caicedo: 3+ 23
+- **Charlie Dinsdale First Half Shots on target**: Charlie Dinsdale: 1+ 3.75 | Charlie Dinsdale: 2+ 15.5 | Charlie Dinsdale: 3+ 24
+- **Ben Kindon First Half Shots on target**: Ben Kindon: 1+ 7.9 | Ben Kindon: 2+ 24
+- **Archie Lightfoot First Half Shots on target**: Archie Lightfoot: 1+ 7.9 | Archie Lightfoot: 2+ 24
+- **Dayann Methalie First Half Shots on target**: Dayann Methalie: 1+ 6.8 | Dayann Methalie: 2+ 23
+- **Tom Proctor First Half Shots on target**: Tom Proctor: 1+ 3.75 | Tom Proctor: 2+ 15.5 | Tom Proctor: 3+ 24
+- **Felix Scott First Half Shots on target**: Felix Scott: 1+ 3.65 | Felix Scott: 2+ 15 | Felix Scott: 3+ 24
+- **Evann Guessand First Half Total shots**: Evann Guessand: 1+ 1.52 | Evann Guessand: 2+ 3.35 | Evann Guessand: 3+ 8.5 | Evann Guessand: 4+ 17 | Evann Guessand: 5+ 23
+- **Anan Khalaili First Half Total shots**: Anan Khalaili: 1+ 1.65 | Anan Khalaili: 2+ 4.05 | Anan Khalaili: 3+ 10.75 | Anan Khalaili: 4+ 19.5 | Anan Khalaili: 5+ 24
+- **Jorgen Strand Larsen First Half Total shots**: Jorgen Strand Larsen: 1+ 1.18 | Jorgen Strand Larsen: 2+ 1.88 | Jorgen Strand Larsen: 3+ 3.7 | Jorgen Strand Larsen: 4+ 7.9 | Jorgen Strand Larsen: 5+ 15 | Jorgen Strand Larsen: 6+ 21
+- **Jean-Philippe Mateta First Half Total shots**: Jean-Philippe Mateta: 1+ 1.17 | Jean-Philippe Mateta: 2+ 1.85 | Jean-Philippe Mateta: 3+ 3.6 | Jean-Philippe Mateta: 4+ 7.7 | Jean-Philippe Mateta: 5+ 14.5 | Jean-Philippe Mateta: 6+ 21
+- **Dwight McNeil First Half Total shots**: Dwight McNeil: 1+ 1.3 | Dwight McNeil: 2+ 2.37 | Dwight McNeil: 3+ 5.4 | Dwight McNeil: 4+ 11.75 | Dwight McNeil: 5+ 19.5 | Dwight McNeil: 6+ 24
+- **Eddie Nketiah First Half Total shots**: Eddie Nketiah: 1+ 1.29 | Eddie Nketiah: 2+ 2.35 | Eddie Nketiah: 3+ 5.3 | Eddie Nketiah: 4+ 11.75 | Eddie Nketiah: 5+ 19.5 | Eddie Nketiah: 6+ 24
+- **Darío Osorio First Half Total shots**: Darío Osorio: 1+ 1.38 | Darío Osorio: 2+ 2.7 | Darío Osorio: 3+ 6.6 | Darío Osorio: 4+ 14.5 | Darío Osorio: 5+ 21
+- **Yeremy Pino First Half Total shots**: Yeremy Pino: 1+ 1.28 | Yeremy Pino: 2+ 2.3 | Yeremy Pino: 3+ 5.1 | Yeremy Pino: 4+ 11.25 | Yeremy Pino: 5+ 19 | Yeremy Pino: 6+ 23
+- **Ismaila Sarr First Half Total shots**: Ismaila Sarr: 1+ 1.55 | Ismaila Sarr: 2+ 3.55 | Ismaila Sarr: 3+ 9 | Ismaila Sarr: 4+ 18 | Ismaila Sarr: 5+ 23
+- **Will Hughes First Half Total shots**: Will Hughes: 1+ 2.12 | Will Hughes: 2+ 6.7 | Will Hughes: 3+ 17 | Will Hughes: 4+ 23
+- **Daichi Kamada First Half Total shots**: Daichi Kamada: 1+ 1.6 | Daichi Kamada: 2+ 3.8 | Daichi Kamada: 3+ 10 | Daichi Kamada: 4+ 19 | Daichi Kamada: 5+ 24
+- **Jefferson Lerma First Half Total shots**: Jefferson Lerma: 1+ 1.85 | Jefferson Lerma: 2+ 5.1 | Jefferson Lerma: 3+ 13.5 | Jefferson Lerma: 4+ 22
+- **Zavier Gozo First Half Total shots**: Zavier Gozo: 1+ 1.65 | Zavier Gozo: 2+ 4.05 | Zavier Gozo: 3+ 10.75 | Zavier Gozo: 4+ 19.5 | Zavier Gozo: 5+ 24
+- **Quinten Timber First Half Total shots**: Quinten Timber: 1+ 2.07 | Quinten Timber: 2+ 6.5 | Quinten Timber: 3+ 16.5 | Quinten Timber: 4+ 23
+- **Adam Wharton First Half Total shots**: Adam Wharton: 1+ 2.22 | Adam Wharton: 2+ 7.3 | Adam Wharton: 3+ 18 | Adam Wharton: 4+ 24
+- **Ben Chilwell First Half Total shots**: Ben Chilwell: 1+ 2.3 | Ben Chilwell: 2+ 7.7 | Ben Chilwell: 3+ 18.5 | Ben Chilwell: 4+ 24
+- **Axel Disasi First Half Total shots**: Axel Disasi: 1+ 3.05 | Axel Disasi: 2+ 12 | Axel Disasi: 3+ 22
+- **Chris Richards First Half Total shots**: Chris Richards: 1+ 3.3 | Chris Richards: 2+ 13.5 | Chris Richards: 3+ 23
+- **Nathanael Kalembo First Half Total shots**: Nathanael Kalembo: 1+ 3.05 | Nathanael Kalembo: 2+ 12 | Nathanael Kalembo: 3+ 22
+- **Caleb Kporha First Half Total shots**: Caleb Kporha: 1+ 3.05 | Caleb Kporha: 2+ 12 | Caleb Kporha: 3+ 22
+- **Oscar Mingueza First Half Total shots**: Oscar Mingueza: 1+ 3.05 | Oscar Mingueza: 2+ 12 | Oscar Mingueza: 3+ 22
+- **Tyrick Mitchell First Half Total shots**: Tyrick Mitchell: 1+ 3.15 | Tyrick Mitchell: 2+ 12.5 | Tyrick Mitchell: 3+ 23
+- **Takehiro Tomiyasu First Half Total shots**: Takehiro Tomiyasu: 1+ 3.05 | Takehiro Tomiyasu: 2+ 12 | Takehiro Tomiyasu: 3+ 22
+- **Charlie Walker-Smith First Half Total shots**: Charlie Walker-Smith: 1+ 3.3 | Charlie Walker-Smith: 2+ 13.5 | Charlie Walker-Smith: 3+ 23
+- **Honest Ahanor First Half Total shots**: Honest Ahanor: 1+ 3.3 | Honest Ahanor: 2+ 13.5 | Honest Ahanor: 3+ 23
+- **Dean Benamar First Half Total shots**: Dean Benamar: 1+ 3.15 | Dean Benamar: 2+ 12.5 | Dean Benamar: 3+ 23
+- **Jaydee Canvot First Half Total shots**: Jaydee Canvot: 1+ 3.3 | Jaydee Canvot: 2+ 13.5 | Jaydee Canvot: 3+ 23
+- **Cheick Doucoure First Half Total shots**: Cheick Doucoure: 1+ 2.52 | Cheick Doucoure: 2+ 9 | Cheick Doucoure: 3+ 20
+- **Seb Williams First Half Total shots**: Seb Williams: 1+ 1.6 | Seb Williams: 2+ 3.8 | Seb Williams: 3+ 10 | Seb Williams: 4+ 19 | Seb Williams: 5+ 24
+- **George King First Half Total shots**: George King: 1+ 3.3 | George King: 2+ 13.5 | George King: 3+ 23
+- **Malick Fofana First Half Total shots**: Malick Fofana: 1+ 1.72 | Malick Fofana: 2+ 4.5 | Malick Fofana: 3+ 12 | Malick Fofana: 4+ 21
+- **Finn Geragusyan First Half Total shots**: Finn Geragusyan: 1+ 1.75 | Finn Geragusyan: 2+ 4.55 | Finn Geragusyan: 3+ 12 | Finn Geragusyan: 4+ 21
+- **Wilson Isidor First Half Total shots**: Wilson Isidor: 1+ 1.34 | Wilson Isidor: 2+ 2.55 | Wilson Isidor: 3+ 6 | Wilson Isidor: 4+ 13 | Wilson Isidor: 5+ 21
+- **Trey Samuel-Ogunsuyi First Half Total shots**: Trey Samuel-Ogunsuyi: 1+ 1.75 | Trey Samuel-Ogunsuyi: 2+ 4.55 | Trey Samuel-Ogunsuyi: 3+ 12 | Trey Samuel-Ogunsuyi: 4+ 21
+- **Jocelin Ta Bi First Half Total shots**: Jocelin Ta Bi: 1+ 1.75 | Jocelin Ta Bi: 2+ 4.55 | Jocelin Ta Bi: 3+ 12 | Jocelin Ta Bi: 4+ 21
+- **Chemsdine Talbi First Half Total shots**: Chemsdine Talbi: 1+ 1.62 | Chemsdine Talbi: 2+ 4 | Chemsdine Talbi: 3+ 10.5 | Chemsdine Talbi: 4+ 19.5 | Chemsdine Talbi: 5+ 24
+- **Timur Tuterov First Half Total shots**: Timur Tuterov: 1+ 1.75 | Timur Tuterov: 2+ 4.6 | Timur Tuterov: 3+ 12.5 | Timur Tuterov: 4+ 21
+- **Nilson Angulo First Half Total shots**: Nilson Angulo: 1+ 1.85 | Nilson Angulo: 2+ 5.1 | Nilson Angulo: 3+ 13.5 | Nilson Angulo: 4+ 22
+- **Alan Browne First Half Total shots**: Alan Browne: 1+ 2.5 | Alan Browne: 2+ 9 | Alan Browne: 3+ 20 | Alan Browne: 4+ 24
+- **Jaydon Jones First Half Total shots**: Jaydon Jones: 1+ 2.5 | Jaydon Jones: 2+ 9 | Jaydon Jones: 3+ 20 | Jaydon Jones: 4+ 24
+- **Enzo Le Fee First Half Total shots**: Enzo Le Fee: 1+ 1.83 | Enzo Le Fee: 2+ 5.1 | Enzo Le Fee: 3+ 13.5 | Enzo Le Fee: 4+ 22
+- **Luke O'Nien First Half Total shots**: Luke O'Nien: 1+ 3.65 | Luke O'Nien: 2+ 15 | Luke O'Nien: 3+ 24
+- **Chris Rigg First Half Total shots**: Chris Rigg: 1+ 1.85 | Chris Rigg: 2+ 5.2 | Chris Rigg: 3+ 13.5 | Chris Rigg: 4+ 22
+- **Jack Whittaker First Half Total shots**: Jack Whittaker: 1+ 1.85 | Jack Whittaker: 2+ 5.2 | Jack Whittaker: 3+ 13.5 | Jack Whittaker: 4+ 22
+- **Omar Alderete First Half Total shots**: Omar Alderete: 1+ 2.75 | Omar Alderete: 2+ 10.5 | Omar Alderete: 3+ 21
+- **Aji Alese First Half Total shots**: Aji Alese: 1+ 3.9 | Aji Alese: 2+ 16 | Aji Alese: 3+ 24
+- **Abdoullah Ba First Half Total shots**: Abdoullah Ba: 1+ 2.5 | Abdoullah Ba: 2+ 9 | Abdoullah Ba: 3+ 20 | Abdoullah Ba: 4+ 24
+- **Kevin Danso First Half Total shots**: Kevin Danso: 1+ 3.1 | Kevin Danso: 2+ 12 | Kevin Danso: 3+ 23
+- **Trai Hume First Half Total shots**: Trai Hume: 1+ 1.91 | Trai Hume: 2+ 5.5 | Trai Hume: 3+ 14.5 | Trai Hume: 4+ 22
+- **Jenson Jones First Half Total shots**: Jenson Jones: 1+ 3.6 | Jenson Jones: 2+ 15 | Jenson Jones: 3+ 24
+- **Reinildo Mandava First Half Total shots**: Reinildo Mandava: 1+ 3.7 | Reinildo Mandava: 2+ 15.5 | Reinildo Mandava: 3+ 24
+- **Thomas Meunier First Half Total shots**: Thomas Meunier: 1+ 2.8 | Thomas Meunier: 2+ 10.5 | Thomas Meunier: 3+ 21
+- **Nordi Mukiele First Half Total shots**: Nordi Mukiele: 1+ 2.18 | Nordi Mukiele: 2+ 7.1 | Nordi Mukiele: 3+ 17.5 | Nordi Mukiele: 4+ 24
+- **Noah Sadiki First Half Total shots**: Noah Sadiki: 1+ 2.5 | Noah Sadiki: 2+ 9 | Noah Sadiki: 3+ 20 | Noah Sadiki: 4+ 24
+- **Jules Ahoka First Half Total shots**: Jules Ahoka: 1+ 2.07 | Jules Ahoka: 2+ 6.4 | Jules Ahoka: 3+ 16 | Jules Ahoka: 4+ 23
+- **Juan Riquelme Angulo Caicedo First Half Total shots**: Juan Riquelme Angulo Caicedo: 1+ 1.75 | Juan Riquelme Angulo Caicedo: 2+ 4.55 | Juan Riquelme Angulo Caicedo: 3+ 12 | Juan Riquelme Angulo Caicedo: 4+ 21
+- **Charlie Dinsdale First Half Total shots**: Charlie Dinsdale: 1+ 1.85 | Charlie Dinsdale: 2+ 5.2 | Charlie Dinsdale: 3+ 13.5 | Charlie Dinsdale: 4+ 22
+- **Ben Kindon First Half Total shots**: Ben Kindon: 1+ 3.9 | Ben Kindon: 2+ 16 | Ben Kindon: 3+ 24
+- **Archie Lightfoot First Half Total shots**: Archie Lightfoot: 1+ 3.7 | Archie Lightfoot: 2+ 15.5 | Archie Lightfoot: 3+ 24
+- **Dayann Methalie First Half Total shots**: Dayann Methalie: 1+ 3.55 | Dayann Methalie: 2+ 14.5 | Dayann Methalie: 3+ 24
+- **Tom Proctor First Half Total shots**: Tom Proctor: 1+ 1.85 | Tom Proctor: 2+ 5.2 | Tom Proctor: 3+ 13.5 | Tom Proctor: 4+ 22
+- **Felix Scott First Half Total shots**: Felix Scott: 1+ 1.85 | Felix Scott: 2+ 5.1 | Felix Scott: 3+ 13.5 | Felix Scott: 4+ 22
+- **Evann Guessand Offsides**: Evann Guessand: 1+ 3.25 | Evann Guessand: 2+ 13 | Evann Guessand: 3+ 23
+- **Anan Khalaili Offsides**: Anan Khalaili: 1+ 4.2 | Anan Khalaili: 2+ 17.5 | Anan Khalaili: 3+ 24
+- **Jorgen Strand Larsen Offsides**: Jorgen Strand Larsen: 1+ 3.2 | Jorgen Strand Larsen: 2+ 13 | Jorgen Strand Larsen: 3+ 23
+- **Jean-Philippe Mateta Offsides**: Jean-Philippe Mateta: 1+ 2.35 | Jean-Philippe Mateta: 2+ 8 | Jean-Philippe Mateta: 3+ 19
+- **Dwight McNeil Offsides**: Dwight McNeil: 1+ 4.25 | Dwight McNeil: 2+ 17.5 | Dwight McNeil: 3+ 24
+- **Eddie Nketiah Offsides**: Eddie Nketiah: 1+ 2.72 | Eddie Nketiah: 2+ 10.25 | Eddie Nketiah: 3+ 21
+- **Darío Osorio Offsides**: Darío Osorio: 1+ 3.45 | Darío Osorio: 2+ 14 | Darío Osorio: 3+ 23
+- **Yeremy Pino Offsides**: Yeremy Pino: 1+ 4.25 | Yeremy Pino: 2+ 17.5 | Yeremy Pino: 3+ 24
+- **Ismaila Sarr Offsides**: Ismaila Sarr: 1+ 3.75 | Ismaila Sarr: 2+ 15.5 | Ismaila Sarr: 3+ 24
+- **Daichi Kamada Offsides**: Daichi Kamada: 1+ 3.55 | Daichi Kamada: 2+ 14.5 | Daichi Kamada: 3+ 24
+- **Zavier Gozo Offsides**: Zavier Gozo: 1+ 4.2 | Zavier Gozo: 2+ 17.5 | Zavier Gozo: 3+ 24
+- **Seb Williams Offsides**: Seb Williams: 1+ 5.6 | Seb Williams: 2+ 21
+- **Malick Fofana Offsides**: Malick Fofana: 1+ 3.8 | Malick Fofana: 2+ 15.5 | Malick Fofana: 3+ 24
+- **Finn Geragusyan Offsides**: Finn Geragusyan: 1+ 2.87 | Finn Geragusyan: 2+ 11 | Finn Geragusyan: 3+ 22
+- **Wilson Isidor Offsides**: Wilson Isidor: 1+ 1.72 | Wilson Isidor: 2+ 4.4 | Wilson Isidor: 3+ 11.75
+- **Trey Samuel-Ogunsuyi Offsides**: Trey Samuel-Ogunsuyi: 1+ 2.87 | Trey Samuel-Ogunsuyi: 2+ 11 | Trey Samuel-Ogunsuyi: 3+ 22
+- **Jocelin Ta Bi Offsides**: Jocelin Ta Bi: 1+ 3.4 | Jocelin Ta Bi: 2+ 14 | Jocelin Ta Bi: 3+ 23
+- **Chemsdine Talbi Offsides**: Chemsdine Talbi: 1+ 3.75 | Chemsdine Talbi: 2+ 15.5 | Chemsdine Talbi: 3+ 24
+- **Timur Tuterov Offsides**: Timur Tuterov: 1+ 3.15 | Timur Tuterov: 2+ 12.5 | Timur Tuterov: 3+ 23
+- **Nilson Angulo Offsides**: Nilson Angulo: 1+ 2.85 | Nilson Angulo: 2+ 11 | Nilson Angulo: 3+ 22
+- **Chris Rigg Offsides**: Chris Rigg: 1+ 5 | Chris Rigg: 2+ 19.5 | Chris Rigg: 3+ 25
+- **Jack Whittaker Offsides**: Jack Whittaker: 1+ 5 | Jack Whittaker: 2+ 19.5 | Jack Whittaker: 3+ 25
+- **Omar Alderete Offsides**: Omar Alderete: 1+ 5 | Omar Alderete: 2+ 19.5 | Omar Alderete: 3+ 25
+- **Kevin Danso Offsides**: Kevin Danso: 1+ 5.3 | Kevin Danso: 2+ 20
+- **Trai Hume Offsides**: Trai Hume: 1+ 3.4 | Trai Hume: 2+ 14 | Trai Hume: 3+ 23
+- **Nordi Mukiele Offsides**: Nordi Mukiele: 1+ 5.1 | Nordi Mukiele: 2+ 20 | Nordi Mukiele: 3+ 25
+- **Juan Riquelme Angulo Caicedo Offsides**: Juan Riquelme Angulo Caicedo: 1+ 2.87 | Juan Riquelme Angulo Caicedo: 2+ 11 | Juan Riquelme Angulo Caicedo: 3+ 22
+- **Charlie Dinsdale Offsides**: Charlie Dinsdale: 1+ 5 | Charlie Dinsdale: 2+ 19.5 | Charlie Dinsdale: 3+ 25
+- **Tom Proctor Offsides**: Tom Proctor: 1+ 5 | Tom Proctor: 2+ 19.5 | Tom Proctor: 3+ 25
+- **Felix Scott Offsides**: Felix Scott: 1+ 3.8 | Felix Scott: 2+ 15.5 | Felix Scott: 3+ 24
+- **To Score From outside the box**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 7.12 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 10.2 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 11.8 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 12.4 | Enzo Le Fee: Enzo Le Fee (Sunderland) 12.4 | Wilson Isidor: Wilson Isidor (Sunderland) 13 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 13.4 | Timur Tuterov: Timur Tuterov (Sunderland) 14 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 16.6 | Evann Guessand: Evann Guessand (Crystal Palace FC) 18 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 20.4 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 20.8 | Seb Williams: Seb Williams (Crystal Palace FC) 20.8 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 21.2 | Darío Osorio: Darío Osorio (Crystal Palace FC) 21.2 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 21.2 | Quinten Timber: Quinten Timber (Crystal Palace FC) 21.6 | Finn Geragusyan: Finn Geragusyan (Sunderland) 22.8 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 22.8 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 22.8 | Malick Fofana: Malick Fofana (Sunderland) 24 | Trai Hume: Trai Hume (Sunderland) 24 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 24.4 | Nilson Angulo: Nilson Angulo (Sunderland) 25.6 | Felix Scott: Felix Scott (Sunderland) 25.6 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 26 | Chris Rigg: Chris Rigg (Sunderland) 26 | Jack Whittaker: Jack Whittaker (Sunderland) 26 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 26 | Tom Proctor: Tom Proctor (Sunderland) 26 | Luke O'Nien: Luke O'Nien (Sunderland) 27.2 | Will Hughes: Will Hughes (Crystal Palace FC) 32 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 35 | Alan Browne: Alan Browne (Sunderland) 35 | Adam Wharton: Adam Wharton (Crystal Palace FC) 38 | Dayann Methalie: Dayann Methalie (Sunderland) 40 | Jaydon Jones: Jaydon Jones (Sunderland) 41 | Abdoullah Ba: Abdoullah Ba (Sunderland) 41 | Noah Sadiki: Noah Sadiki (Sunderland) 41 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 48 | Jules Ahoka: Jules Ahoka (Sunderland) 52 | Chris Richards: Chris Richards (Crystal Palace FC) 56 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 56 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 56 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 56 | George King: George King (Crystal Palace FC) 56 | Axel Disasi: Axel Disasi (Crystal Palace FC) 58 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 58 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 58 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 58 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 58 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 62 | Dean Benamar: Dean Benamar (Crystal Palace FC) 62 | Omar Alderete: Omar Alderete (Sunderland) 70 | Aji Alese: Aji Alese (Sunderland) 70 | Kevin Danso: Kevin Danso (Sunderland) 70 | Ben Kindon: Ben Kindon (Sunderland) 70 | Jenson Jones: Jenson Jones (Sunderland) 72 | Thomas Meunier: Thomas Meunier (Sunderland) 72 | Nordi Mukiele: Nordi Mukiele (Sunderland) 72 | Reinildo Mandava: Reinildo Mandava (Sunderland) 78 | Archie Lightfoot: Archie Lightfoot (Sunderland) 78
+- **Score Anytime - First Half**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 3.2 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 3.75 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 3.95 | Wilson Isidor: Wilson Isidor (Sunderland) 4.35 | Timur Tuterov: Timur Tuterov (Sunderland) 4.85 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 5 | Evann Guessand: Evann Guessand (Crystal Palace FC) 5.5 | Darío Osorio: Darío Osorio (Crystal Palace FC) 5.5 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 5.5 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 5.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5.5 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 5.8 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 5.9 | Seb Williams: Seb Williams (Crystal Palace FC) 6.4 | Nilson Angulo: Nilson Angulo (Sunderland) 6.4 | Tom Proctor: Tom Proctor (Sunderland) 6.4 | Felix Scott: Felix Scott (Sunderland) 6.4 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 6.8 | Malick Fofana: Malick Fofana (Sunderland) 6.8 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 7.2 | Chris Rigg: Chris Rigg (Sunderland) 7.2 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 7.6 | Finn Geragusyan: Finn Geragusyan (Sunderland) 7.8 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 8 | Jack Whittaker: Jack Whittaker (Sunderland) 8 | Quinten Timber: Quinten Timber (Crystal Palace FC) 8.5 | Trai Hume: Trai Hume (Sunderland) 8.75 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 8.75 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 9.25 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 9.25 | Thomas Meunier: Thomas Meunier (Sunderland) 9.25 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 9.5 | Adam Wharton: Adam Wharton (Crystal Palace FC) 9.5 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 9.5 | Will Hughes: Will Hughes (Crystal Palace FC) 10 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 10 | Dean Benamar: Dean Benamar (Crystal Palace FC) 10 | Jules Ahoka: Jules Ahoka (Sunderland) 10 | Nordi Mukiele: Nordi Mukiele (Sunderland) 10.75 | Noah Sadiki: Noah Sadiki (Sunderland) 10.75 | Alan Browne: Alan Browne (Sunderland) 11.25 | Axel Disasi: Axel Disasi (Crystal Palace FC) 12 | Jaydon Jones: Jaydon Jones (Sunderland) 13 | Abdoullah Ba: Abdoullah Ba (Sunderland) 13 | Chris Richards: Chris Richards (Crystal Palace FC) 13.5 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 13.5 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 13.5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 13.5 | Omar Alderete: Omar Alderete (Sunderland) 13.5 | Luke O'Nien: Luke O'Nien (Sunderland) 14.5 | Kevin Danso: Kevin Danso (Sunderland) 14.5 | Dayann Methalie: Dayann Methalie (Sunderland) 16 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 16.5 | George King: George King (Crystal Palace FC) 16.5 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 17 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 17 | Jenson Jones: Jenson Jones (Sunderland) 17 | Aji Alese: Aji Alese (Sunderland) 21 | Ben Kindon: Ben Kindon (Sunderland) 21 | Archie Lightfoot: Archie Lightfoot (Sunderland) 23 | Reinildo Mandava: Reinildo Mandava (Sunderland) 24
+- **Evann Guessand Fouls Committed**: Evann Guessand: 1+ 1.18 | Evann Guessand: 2+ 1.87 | Evann Guessand: 3+ 3.65 | Evann Guessand: 4+ 7.8 | Evann Guessand: 5+ 15 | Evann Guessand: 6+ 21
+- **Anan Khalaili Fouls Committed**: Anan Khalaili: 1+ 1.26 | Anan Khalaili: 2+ 2.2 | Anan Khalaili: 3+ 4.8 | Anan Khalaili: 4+ 10.5 | Anan Khalaili: 5+ 18.5 | Anan Khalaili: 6+ 23
+- **Jorgen Strand Larsen Fouls Committed**: Jorgen Strand Larsen: 1+ 1.1 | Jorgen Strand Larsen: 2+ 1.57 | Jorgen Strand Larsen: 3+ 2.67 | Jorgen Strand Larsen: 4+ 5.3 | Jorgen Strand Larsen: 5+ 10.5 | Jorgen Strand Larsen: 6+ 17.5 | Jorgen Strand Larsen: 7+ 22
+- **Jean-Philippe Mateta Fouls Committed**: Jean-Philippe Mateta: 1+ 1.29 | Jean-Philippe Mateta: 2+ 2.35 | Jean-Philippe Mateta: 3+ 5.3 | Jean-Philippe Mateta: 4+ 11.75 | Jean-Philippe Mateta: 5+ 19.5 | Jean-Philippe Mateta: 6+ 24
+- **Dwight McNeil Fouls Committed**: Dwight McNeil: 1+ 1.37 | Dwight McNeil: 2+ 2.67 | Dwight McNeil: 3+ 6.5 | Dwight McNeil: 4+ 14 | Dwight McNeil: 5+ 21
+- **Eddie Nketiah Fouls Committed**: Eddie Nketiah: 2+ 1.47 | Eddie Nketiah: 3+ 2.42 | Eddie Nketiah: 4+ 4.7 | Eddie Nketiah: 5+ 9.25 | Eddie Nketiah: 6+ 16 | Eddie Nketiah: 7+ 21
+- **Darío Osorio Fouls Committed**: Darío Osorio: 1+ 1.23 | Darío Osorio: 2+ 2.07 | Darío Osorio: 3+ 4.4 | Darío Osorio: 4+ 9.5 | Darío Osorio: 5+ 17.5 | Darío Osorio: 6+ 23
+- **Yeremy Pino Fouls Committed**: Yeremy Pino: 1+ 1.14 | Yeremy Pino: 2+ 1.72 | Yeremy Pino: 3+ 3.2 | Yeremy Pino: 4+ 6.7 | Yeremy Pino: 5+ 13 | Yeremy Pino: 6+ 20 | Yeremy Pino: 7+ 23
+- **Ismaila Sarr Fouls Committed**: Ismaila Sarr: 1+ 1.44 | Ismaila Sarr: 2+ 3 | Ismaila Sarr: 3+ 7.4 | Ismaila Sarr: 4+ 15.5 | Ismaila Sarr: 5+ 22
+- **Will Hughes Fouls Committed**: Will Hughes: 1+ 1.15 | Will Hughes: 2+ 1.75 | Will Hughes: 3+ 3.25 | Will Hughes: 4+ 6.8 | Will Hughes: 5+ 13 | Will Hughes: 6+ 20 | Will Hughes: 7+ 24
+- **Daichi Kamada Fouls Committed**: Daichi Kamada: 1+ 1.38 | Daichi Kamada: 2+ 2.72 | Daichi Kamada: 3+ 6.7 | Daichi Kamada: 4+ 14.5 | Daichi Kamada: 5+ 22
+- **Jefferson Lerma Fouls Committed**: Jefferson Lerma: 1+ 1.15 | Jefferson Lerma: 2+ 1.78 | Jefferson Lerma: 3+ 3.3 | Jefferson Lerma: 4+ 7 | Jefferson Lerma: 5+ 13.5 | Jefferson Lerma: 6+ 20
+- **Zavier Gozo Fouls Committed**: Zavier Gozo: 1+ 1.44 | Zavier Gozo: 2+ 3 | Zavier Gozo: 3+ 7.4 | Zavier Gozo: 4+ 15.5 | Zavier Gozo: 5+ 22
+- **Quinten Timber Fouls Committed**: Quinten Timber: 1+ 1.32 | Quinten Timber: 2+ 2.5 | Quinten Timber: 3+ 5.7 | Quinten Timber: 4+ 12.5 | Quinten Timber: 5+ 20
+- **Adam Wharton Fouls Committed**: Adam Wharton: 1+ 1.23 | Adam Wharton: 2+ 2.1 | Adam Wharton: 3+ 4.45 | Adam Wharton: 4+ 9.75 | Adam Wharton: 5+ 17.5 | Adam Wharton: 6+ 23
+- **Ben Chilwell Fouls Committed**: Ben Chilwell: 1+ 1.35 | Ben Chilwell: 2+ 2.6 | Ben Chilwell: 3+ 6.2 | Ben Chilwell: 4+ 13.5 | Ben Chilwell: 5+ 21
+- **Axel Disasi Fouls Committed**: Axel Disasi: 1+ 1.35 | Axel Disasi: 2+ 2.6 | Axel Disasi: 3+ 6.2 | Axel Disasi: 4+ 13.5 | Axel Disasi: 5+ 21
+- **Chris Richards Fouls Committed**: Chris Richards: 1+ 1.57 | Chris Richards: 2+ 3.7 | Chris Richards: 3+ 9.75 | Chris Richards: 4+ 18.5 | Chris Richards: 5+ 24
+- **Nathanael Kalembo Fouls Committed**: Nathanael Kalembo: 1+ 1.45 | Nathanael Kalembo: 2+ 3.1 | Nathanael Kalembo: 3+ 7.7 | Nathanael Kalembo: 4+ 16 | Nathanael Kalembo: 5+ 22
+- **Caleb Kporha Fouls Committed**: Caleb Kporha: 1+ 1.45 | Caleb Kporha: 2+ 3.1 | Caleb Kporha: 3+ 7.7 | Caleb Kporha: 4+ 16 | Caleb Kporha: 5+ 22
+- **Oscar Mingueza Fouls Committed**: Oscar Mingueza: 1+ 1.13 | Oscar Mingueza: 2+ 1.67 | Oscar Mingueza: 3+ 3.05 | Oscar Mingueza: 4+ 6.2 | Oscar Mingueza: 5+ 12 | Oscar Mingueza: 6+ 19 | Oscar Mingueza: 7+ 23
+- **Tyrick Mitchell Fouls Committed**: Tyrick Mitchell: 1+ 1.52 | Tyrick Mitchell: 2+ 3.35 | Tyrick Mitchell: 3+ 8.5 | Tyrick Mitchell: 4+ 17 | Tyrick Mitchell: 5+ 23
+- **Takehiro Tomiyasu Fouls Committed**: Takehiro Tomiyasu: 1+ 1.42 | Takehiro Tomiyasu: 2+ 2.8 | Takehiro Tomiyasu: 3+ 6.9 | Takehiro Tomiyasu: 4+ 14.5 | Takehiro Tomiyasu: 5+ 22
+- **Charlie Walker-Smith Fouls Committed**: Charlie Walker-Smith: 1+ 1.57 | Charlie Walker-Smith: 2+ 3.7 | Charlie Walker-Smith: 3+ 9.75 | Charlie Walker-Smith: 4+ 18.5 | Charlie Walker-Smith: 5+ 24
+- **Honest Ahanor Fouls Committed**: Honest Ahanor: 1+ 1.45 | Honest Ahanor: 2+ 3.05 | Honest Ahanor: 3+ 7.6 | Honest Ahanor: 4+ 16 | Honest Ahanor: 5+ 22
+- **Dean Benamar Fouls Committed**: Dean Benamar: 1+ 1.52 | Dean Benamar: 2+ 3.35 | Dean Benamar: 3+ 8.5 | Dean Benamar: 4+ 17 | Dean Benamar: 5+ 23
+- **Jaydee Canvot Fouls Committed**: Jaydee Canvot: 1+ 1.33 | Jaydee Canvot: 2+ 2.5 | Jaydee Canvot: 3+ 5.8 | Jaydee Canvot: 4+ 13 | Jaydee Canvot: 5+ 20
+- **Cheick Doucoure Fouls Committed**: Cheick Doucoure: 1+ 1.31 | Cheick Doucoure: 2+ 2.4 | Cheick Doucoure: 3+ 5.5 | Cheick Doucoure: 4+ 12 | Cheick Doucoure: 5+ 20 | Cheick Doucoure: 6+ 24
+- **Seb Williams Fouls Committed**: Seb Williams: 1+ 1.38 | Seb Williams: 2+ 2.72 | Seb Williams: 3+ 6.7 | Seb Williams: 4+ 14.5 | Seb Williams: 5+ 22
+- **George King Fouls Committed**: George King: 1+ 1.57 | George King: 2+ 3.7 | George King: 3+ 9.75 | George King: 4+ 18.5 | George King: 5+ 24
+- **Malick Fofana Fouls Committed**: Malick Fofana: 1+ 1.44 | Malick Fofana: 2+ 3 | Malick Fofana: 3+ 7.4 | Malick Fofana: 4+ 15.5 | Malick Fofana: 5+ 22
+- **Finn Geragusyan Fouls Committed**: Finn Geragusyan: 1+ 1.35 | Finn Geragusyan: 2+ 2.57 | Finn Geragusyan: 3+ 6.1 | Finn Geragusyan: 4+ 13.5 | Finn Geragusyan: 5+ 21
+- **Wilson Isidor Fouls Committed**: Wilson Isidor: 1+ 1.19 | Wilson Isidor: 2+ 1.93 | Wilson Isidor: 3+ 3.9 | Wilson Isidor: 4+ 8.25 | Wilson Isidor: 5+ 15.5 | Wilson Isidor: 6+ 22
+- **Trey Samuel-Ogunsuyi Fouls Committed**: Trey Samuel-Ogunsuyi: 1+ 1.35 | Trey Samuel-Ogunsuyi: 2+ 2.57 | Trey Samuel-Ogunsuyi: 3+ 6.1 | Trey Samuel-Ogunsuyi: 4+ 13.5 | Trey Samuel-Ogunsuyi: 5+ 21
+- **Jocelin Ta Bi Fouls Committed**: Jocelin Ta Bi: 1+ 1.29 | Jocelin Ta Bi: 2+ 2.32 | Jocelin Ta Bi: 3+ 5.2 | Jocelin Ta Bi: 4+ 11.5 | Jocelin Ta Bi: 5+ 19.5 | Jocelin Ta Bi: 6+ 24
+- **Chemsdine Talbi Fouls Committed**: Chemsdine Talbi: 1+ 1.5 | Chemsdine Talbi: 2+ 3.3 | Chemsdine Talbi: 3+ 8.5 | Chemsdine Talbi: 4+ 17 | Chemsdine Talbi: 5+ 23
+- **Timur Tuterov Fouls Committed**: Timur Tuterov: 1+ 1.34 | Timur Tuterov: 2+ 2.52 | Timur Tuterov: 3+ 6 | Timur Tuterov: 4+ 13 | Timur Tuterov: 5+ 21
+- **Nilson Angulo Fouls Committed**: Nilson Angulo: 1+ 1.15 | Nilson Angulo: 2+ 1.75 | Nilson Angulo: 3+ 3.3 | Nilson Angulo: 4+ 6.9 | Nilson Angulo: 5+ 13.5 | Nilson Angulo: 6+ 20
+- **Alan Browne Fouls Committed**: Alan Browne: 1+ 1.34 | Alan Browne: 2+ 2.55 | Alan Browne: 3+ 6 | Alan Browne: 4+ 13 | Alan Browne: 5+ 21
+- **Jaydon Jones Fouls Committed**: Jaydon Jones: 1+ 1.38 | Jaydon Jones: 2+ 2.7 | Jaydon Jones: 3+ 6.6 | Jaydon Jones: 4+ 14.5 | Jaydon Jones: 5+ 21
+- **Enzo Le Fee Fouls Committed**: Enzo Le Fee: 1+ 1.38 | Enzo Le Fee: 2+ 2.7 | Enzo Le Fee: 3+ 6.6 | Enzo Le Fee: 4+ 14.5 | Enzo Le Fee: 5+ 21
+- **Luke O'Nien Fouls Committed**: Luke O'Nien: 1+ 1.67 | Luke O'Nien: 2+ 4.1 | Luke O'Nien: 3+ 10.75 | Luke O'Nien: 4+ 20 | Luke O'Nien: 5+ 24
+- **Chris Rigg Fouls Committed**: Chris Rigg: 1+ 1.28 | Chris Rigg: 2+ 2.3 | Chris Rigg: 3+ 5.2 | Chris Rigg: 4+ 11.5 | Chris Rigg: 5+ 19 | Chris Rigg: 6+ 23
+- **Jack Whittaker Fouls Committed**: Jack Whittaker: 1+ 1.47 | Jack Whittaker: 2+ 3.1 | Jack Whittaker: 3+ 7.7 | Jack Whittaker: 4+ 16 | Jack Whittaker: 5+ 22
+- **Omar Alderete Fouls Committed**: Omar Alderete: 1+ 1.26 | Omar Alderete: 2+ 2.22 | Omar Alderete: 3+ 4.85 | Omar Alderete: 4+ 10.75 | Omar Alderete: 5+ 18.5 | Omar Alderete: 6+ 23
+- **Aji Alese Fouls Committed**: Aji Alese: 1+ 1.67 | Aji Alese: 2+ 4.1 | Aji Alese: 3+ 10.75 | Aji Alese: 4+ 20 | Aji Alese: 5+ 24
+- **Abdoullah Ba Fouls Committed**: Abdoullah Ba: 1+ 1.38 | Abdoullah Ba: 2+ 2.7 | Abdoullah Ba: 3+ 6.6 | Abdoullah Ba: 4+ 14.5 | Abdoullah Ba: 5+ 21
+- **Kevin Danso Fouls Committed**: Kevin Danso: 1+ 1.36 | Kevin Danso: 2+ 2.65 | Kevin Danso: 3+ 6.3 | Kevin Danso: 4+ 14 | Kevin Danso: 5+ 21
+- **Trai Hume Fouls Committed**: Trai Hume: 1+ 1.2 | Trai Hume: 2+ 1.98 | Trai Hume: 3+ 4 | Trai Hume: 4+ 8.75 | Trai Hume: 5+ 16 | Trai Hume: 6+ 22
+- **Jenson Jones Fouls Committed**: Jenson Jones: 1+ 1.53 | Jenson Jones: 2+ 3.4 | Jenson Jones: 3+ 8.75 | Jenson Jones: 4+ 17.5 | Jenson Jones: 5+ 23
+- **Reinildo Mandava Fouls Committed**: Reinildo Mandava: 1+ 1.57 | Reinildo Mandava: 2+ 3.7 | Reinildo Mandava: 3+ 9.75 | Reinildo Mandava: 4+ 18.5 | Reinildo Mandava: 5+ 24
+- **Thomas Meunier Fouls Committed**: Thomas Meunier: 1+ 1.24 | Thomas Meunier: 2+ 2.12 | Thomas Meunier: 3+ 4.55 | Thomas Meunier: 4+ 10 | Thomas Meunier: 5+ 17.5 | Thomas Meunier: 6+ 23
+- **Nordi Mukiele Fouls Committed**: Nordi Mukiele: 1+ 1.5 | Nordi Mukiele: 2+ 3.3 | Nordi Mukiele: 3+ 8.25 | Nordi Mukiele: 4+ 17 | Nordi Mukiele: 5+ 23
+- **Noah Sadiki Fouls Committed**: Noah Sadiki: 1+ 1.31 | Noah Sadiki: 2+ 2.42 | Noah Sadiki: 3+ 5.6 | Noah Sadiki: 4+ 12.5 | Noah Sadiki: 5+ 20 | Noah Sadiki: 6+ 24
+- **Jules Ahoka Fouls Committed**: Jules Ahoka: 1+ 1.21 | Jules Ahoka: 2+ 2 | Jules Ahoka: 3+ 4.1 | Jules Ahoka: 4+ 9 | Jules Ahoka: 5+ 16.5 | Jules Ahoka: 6+ 22
+- **Juan Riquelme Angulo Caicedo Fouls Committed**: Juan Riquelme Angulo Caicedo: 1+ 1.35 | Juan Riquelme Angulo Caicedo: 2+ 2.57 | Juan Riquelme Angulo Caicedo: 3+ 6.1 | Juan Riquelme Angulo Caicedo: 4+ 13.5 | Juan Riquelme Angulo Caicedo: 5+ 21
+- **Charlie Dinsdale Fouls Committed**: Charlie Dinsdale: 1+ 1.47 | Charlie Dinsdale: 2+ 3.1 | Charlie Dinsdale: 3+ 7.7 | Charlie Dinsdale: 4+ 16 | Charlie Dinsdale: 5+ 22
+- **Ben Kindon Fouls Committed**: Ben Kindon: 1+ 1.67 | Ben Kindon: 2+ 4.1 | Ben Kindon: 3+ 10.75 | Ben Kindon: 4+ 20 | Ben Kindon: 5+ 24
+- **Archie Lightfoot Fouls Committed**: Archie Lightfoot: 1+ 1.57 | Archie Lightfoot: 2+ 3.7 | Archie Lightfoot: 3+ 9.75 | Archie Lightfoot: 4+ 18.5 | Archie Lightfoot: 5+ 24
+- **Dayann Methalie Fouls Committed**: Dayann Methalie: 1+ 1.3 | Dayann Methalie: 2+ 2.37 | Dayann Methalie: 3+ 5.5 | Dayann Methalie: 4+ 12 | Dayann Methalie: 5+ 19.5 | Dayann Methalie: 6+ 24
+- **Tom Proctor Fouls Committed**: Tom Proctor: 1+ 1.47 | Tom Proctor: 2+ 3.1 | Tom Proctor: 3+ 7.7 | Tom Proctor: 4+ 16 | Tom Proctor: 5+ 22
+- **Felix Scott Fouls Committed**: Felix Scott: 1+ 1.5 | Felix Scott: 2+ 3.35 | Felix Scott: 3+ 8.5 | Felix Scott: 4+ 17 | Felix Scott: 5+ 23
+- **Evann Guessand Fouls Won**: Evann Guessand: 1+ 1.23 | Evann Guessand: 2+ 2.1 | Evann Guessand: 3+ 4.45 | Evann Guessand: 4+ 9.75 | Evann Guessand: 5+ 17.5 | Evann Guessand: 6+ 23
+- **Anan Khalaili Fouls Won**: Anan Khalaili: 1+ 1.42 | Anan Khalaili: 2+ 2.92 | Anan Khalaili: 3+ 7.1 | Anan Khalaili: 4+ 15 | Anan Khalaili: 5+ 22
+- **Jorgen Strand Larsen Fouls Won**: Jorgen Strand Larsen: 1+ 1.23 | Jorgen Strand Larsen: 2+ 2.07 | Jorgen Strand Larsen: 3+ 4.4 | Jorgen Strand Larsen: 4+ 9.75 | Jorgen Strand Larsen: 5+ 17.5 | Jorgen Strand Larsen: 6+ 23
+- **Jean-Philippe Mateta Fouls Won**: Jean-Philippe Mateta: 1+ 1.47 | Jean-Philippe Mateta: 2+ 3.1 | Jean-Philippe Mateta: 3+ 7.7 | Jean-Philippe Mateta: 4+ 16 | Jean-Philippe Mateta: 5+ 22
+- **Dwight McNeil Fouls Won**: Dwight McNeil: 1+ 1.38 | Dwight McNeil: 2+ 2.72 | Dwight McNeil: 3+ 6.7 | Dwight McNeil: 4+ 14.5 | Dwight McNeil: 5+ 22
+- **Eddie Nketiah Fouls Won**: Eddie Nketiah: 1+ 1.24 | Eddie Nketiah: 2+ 2.12 | Eddie Nketiah: 3+ 4.55 | Eddie Nketiah: 4+ 10 | Eddie Nketiah: 5+ 17.5 | Eddie Nketiah: 6+ 23
+- **Darío Osorio Fouls Won**: Darío Osorio: 1+ 1.17 | Darío Osorio: 2+ 1.85 | Darío Osorio: 3+ 3.55 | Darío Osorio: 4+ 7.6 | Darío Osorio: 5+ 14.5 | Darío Osorio: 6+ 21
+- **Yeremy Pino Fouls Won**: Yeremy Pino: 1+ 1.15 | Yeremy Pino: 2+ 1.78 | Yeremy Pino: 3+ 3.35 | Yeremy Pino: 4+ 7.1 | Yeremy Pino: 5+ 13.5 | Yeremy Pino: 6+ 20
+- **Ismaila Sarr Fouls Won**: Ismaila Sarr: 1+ 1.29 | Ismaila Sarr: 2+ 2.32 | Ismaila Sarr: 3+ 5.2 | Ismaila Sarr: 4+ 11.5 | Ismaila Sarr: 5+ 19.5 | Ismaila Sarr: 6+ 24
+- **Will Hughes Fouls Won**: Will Hughes: 1+ 1.31 | Will Hughes: 2+ 2.42 | Will Hughes: 3+ 5.6 | Will Hughes: 4+ 12 | Will Hughes: 5+ 20 | Will Hughes: 6+ 24
+- **Daichi Kamada Fouls Won**: Daichi Kamada: 1+ 1.28 | Daichi Kamada: 2+ 2.3 | Daichi Kamada: 3+ 5.1 | Daichi Kamada: 4+ 11.25 | Daichi Kamada: 5+ 19 | Daichi Kamada: 6+ 23
+- **Jefferson Lerma Fouls Won**: Jefferson Lerma: 1+ 1.34 | Jefferson Lerma: 2+ 2.55 | Jefferson Lerma: 3+ 6 | Jefferson Lerma: 4+ 13 | Jefferson Lerma: 5+ 21
+- **Zavier Gozo Fouls Won**: Zavier Gozo: 1+ 1.42 | Zavier Gozo: 2+ 2.92 | Zavier Gozo: 3+ 7.1 | Zavier Gozo: 4+ 15 | Zavier Gozo: 5+ 22
+- **Quinten Timber Fouls Won**: Quinten Timber: 2+ 1.4 | Quinten Timber: 3+ 2.22 | Quinten Timber: 4+ 4.1 | Quinten Timber: 5+ 8 | Quinten Timber: 6+ 14 | Quinten Timber: 7+ 20
+- **Adam Wharton Fouls Won**: Adam Wharton: 1+ 1.34 | Adam Wharton: 2+ 2.55 | Adam Wharton: 3+ 6 | Adam Wharton: 4+ 13 | Adam Wharton: 5+ 21
+- **Ben Chilwell Fouls Won**: Ben Chilwell: 1+ 1.3 | Ben Chilwell: 2+ 2.37 | Ben Chilwell: 3+ 5.4 | Ben Chilwell: 4+ 12 | Ben Chilwell: 5+ 19.5 | Ben Chilwell: 6+ 24
+- **Axel Disasi Fouls Won**: Axel Disasi: 1+ 1.62 | Axel Disasi: 2+ 3.95 | Axel Disasi: 3+ 10.25 | Axel Disasi: 4+ 19.5 | Axel Disasi: 5+ 24
+- **Chris Richards Fouls Won**: Chris Richards: 1+ 2.02 | Chris Richards: 2+ 6.1 | Chris Richards: 3+ 16 | Chris Richards: 4+ 23
+- **Nathanael Kalembo Fouls Won**: Nathanael Kalembo: 1+ 1.62 | Nathanael Kalembo: 2+ 3.95 | Nathanael Kalembo: 3+ 10.25 | Nathanael Kalembo: 4+ 19.5 | Nathanael Kalembo: 5+ 24
+- **Caleb Kporha Fouls Won**: Caleb Kporha: 1+ 1.62 | Caleb Kporha: 2+ 3.95 | Caleb Kporha: 3+ 10.25 | Caleb Kporha: 4+ 19.5 | Caleb Kporha: 5+ 24
+- **Oscar Mingueza Fouls Won**: Oscar Mingueza: 1+ 1.34 | Oscar Mingueza: 2+ 2.55 | Oscar Mingueza: 3+ 6 | Oscar Mingueza: 4+ 13 | Oscar Mingueza: 5+ 21
+- **Tyrick Mitchell Fouls Won**: Tyrick Mitchell: 1+ 1.62 | Tyrick Mitchell: 2+ 3.85 | Tyrick Mitchell: 3+ 10.25 | Tyrick Mitchell: 4+ 19 | Tyrick Mitchell: 5+ 24
+- **Takehiro Tomiyasu Fouls Won**: Takehiro Tomiyasu: 1+ 1.57 | Takehiro Tomiyasu: 2+ 3.65 | Takehiro Tomiyasu: 3+ 9.5 | Takehiro Tomiyasu: 4+ 18.5 | Takehiro Tomiyasu: 5+ 24
+- **Charlie Walker-Smith Fouls Won**: Charlie Walker-Smith: 1+ 2.02 | Charlie Walker-Smith: 2+ 6.1 | Charlie Walker-Smith: 3+ 16 | Charlie Walker-Smith: 4+ 23
+- **Honest Ahanor Fouls Won**: Honest Ahanor: 1+ 1.35 | Honest Ahanor: 2+ 2.6 | Honest Ahanor: 3+ 6.2 | Honest Ahanor: 4+ 13.5 | Honest Ahanor: 5+ 21
+- **Dean Benamar Fouls Won**: Dean Benamar: 1+ 1.67 | Dean Benamar: 2+ 4.15 | Dean Benamar: 3+ 11 | Dean Benamar: 4+ 20 | Dean Benamar: 5+ 24
+- **Jaydee Canvot Fouls Won**: Jaydee Canvot: 1+ 2.02 | Jaydee Canvot: 2+ 6.1 | Jaydee Canvot: 3+ 16 | Jaydee Canvot: 4+ 23
+- **Cheick Doucoure Fouls Won**: Cheick Doucoure: 1+ 1.55 | Cheick Doucoure: 2+ 3.6 | Cheick Doucoure: 3+ 9.25 | Cheick Doucoure: 4+ 18 | Cheick Doucoure: 5+ 23
+- **Seb Williams Fouls Won**: Seb Williams: 1+ 1.42 | Seb Williams: 2+ 2.9 | Seb Williams: 3+ 7 | Seb Williams: 4+ 15 | Seb Williams: 5+ 22
+- **George King Fouls Won**: George King: 1+ 2.02 | George King: 2+ 6.1 | George King: 3+ 16 | George King: 4+ 23
+- **Malick Fofana Fouls Won**: Malick Fofana: 1+ 1.29 | Malick Fofana: 2+ 2.35 | Malick Fofana: 3+ 5.3 | Malick Fofana: 4+ 11.75 | Malick Fofana: 5+ 19.5 | Malick Fofana: 6+ 24
+- **Finn Geragusyan Fouls Won**: Finn Geragusyan: 1+ 1.42 | Finn Geragusyan: 2+ 2.9 | Finn Geragusyan: 3+ 7.1 | Finn Geragusyan: 4+ 15 | Finn Geragusyan: 5+ 22
+- **Wilson Isidor Fouls Won**: Wilson Isidor: 1+ 1.42 | Wilson Isidor: 2+ 2.9 | Wilson Isidor: 3+ 7.1 | Wilson Isidor: 4+ 15 | Wilson Isidor: 5+ 22
+- **Trey Samuel-Ogunsuyi Fouls Won**: Trey Samuel-Ogunsuyi: 1+ 1.42 | Trey Samuel-Ogunsuyi: 2+ 2.9 | Trey Samuel-Ogunsuyi: 3+ 7.1 | Trey Samuel-Ogunsuyi: 4+ 15 | Trey Samuel-Ogunsuyi: 5+ 22
+- **Jocelin Ta Bi Fouls Won**: Jocelin Ta Bi: 1+ 1.13 | Jocelin Ta Bi: 2+ 1.7 | Jocelin Ta Bi: 3+ 3.05 | Jocelin Ta Bi: 4+ 6.3 | Jocelin Ta Bi: 5+ 12.5 | Jocelin Ta Bi: 6+ 19 | Jocelin Ta Bi: 7+ 23
+- **Chemsdine Talbi Fouls Won**: Chemsdine Talbi: 1+ 1.35 | Chemsdine Talbi: 2+ 2.57 | Chemsdine Talbi: 3+ 6.2 | Chemsdine Talbi: 4+ 13.5 | Chemsdine Talbi: 5+ 21
+- **Timur Tuterov Fouls Won**: Timur Tuterov: 1+ 1.27 | Timur Tuterov: 2+ 2.25 | Timur Tuterov: 3+ 5 | Timur Tuterov: 4+ 11 | Timur Tuterov: 5+ 19 | Timur Tuterov: 6+ 23
+- **Nilson Angulo Fouls Won**: Nilson Angulo: 1+ 1.1 | Nilson Angulo: 2+ 1.57 | Nilson Angulo: 3+ 2.72 | Nilson Angulo: 4+ 5.4 | Nilson Angulo: 5+ 10.5 | Nilson Angulo: 6+ 17.5 | Nilson Angulo: 7+ 22
+- **Alan Browne Fouls Won**: Alan Browne: 1+ 1.3 | Alan Browne: 2+ 2.37 | Alan Browne: 3+ 5.4 | Alan Browne: 4+ 12 | Alan Browne: 5+ 19.5 | Alan Browne: 6+ 24
+- **Jaydon Jones Fouls Won**: Jaydon Jones: 1+ 1.4 | Jaydon Jones: 2+ 2.77 | Jaydon Jones: 3+ 6.9 | Jaydon Jones: 4+ 14.5 | Jaydon Jones: 5+ 22
+- **Enzo Le Fee Fouls Won**: Enzo Le Fee: 1+ 1.14 | Enzo Le Fee: 2+ 1.7 | Enzo Le Fee: 3+ 3.15 | Enzo Le Fee: 4+ 6.5 | Enzo Le Fee: 5+ 12.5 | Enzo Le Fee: 6+ 19.5 | Enzo Le Fee: 7+ 23
+- **Luke O'Nien Fouls Won**: Luke O'Nien: 1+ 1.6 | Luke O'Nien: 2+ 3.85 | Luke O'Nien: 3+ 10 | Luke O'Nien: 4+ 19 | Luke O'Nien: 5+ 24
+- **Chris Rigg Fouls Won**: Chris Rigg: 1+ 1.26 | Chris Rigg: 2+ 2.22 | Chris Rigg: 3+ 4.85 | Chris Rigg: 4+ 10.75 | Chris Rigg: 5+ 18.5 | Chris Rigg: 6+ 23
+- **Jack Whittaker Fouls Won**: Jack Whittaker: 1+ 1.34 | Jack Whittaker: 2+ 2.57 | Jack Whittaker: 3+ 6.1 | Jack Whittaker: 4+ 13.5 | Jack Whittaker: 5+ 21
+- **Omar Alderete Fouls Won**: Omar Alderete: 1+ 1.91 | Omar Alderete: 2+ 5.5 | Omar Alderete: 3+ 14.5 | Omar Alderete: 4+ 22
+- **Aji Alese Fouls Won**: Aji Alese: 1+ 1.91 | Aji Alese: 2+ 5.5 | Aji Alese: 3+ 14.5 | Aji Alese: 4+ 22
+- **Abdoullah Ba Fouls Won**: Abdoullah Ba: 1+ 1.4 | Abdoullah Ba: 2+ 2.77 | Abdoullah Ba: 3+ 6.9 | Abdoullah Ba: 4+ 14.5 | Abdoullah Ba: 5+ 22
+- **Kevin Danso Fouls Won**: Kevin Danso: 1+ 1.75 | Kevin Danso: 2+ 4.6 | Kevin Danso: 3+ 12 | Kevin Danso: 4+ 21
+- **Trai Hume Fouls Won**: Trai Hume: 1+ 1.35 | Trai Hume: 2+ 2.57 | Trai Hume: 3+ 6.2 | Trai Hume: 4+ 13.5 | Trai Hume: 5+ 21
+- **Jenson Jones Fouls Won**: Jenson Jones: 1+ 1.55 | Jenson Jones: 2+ 3.5 | Jenson Jones: 3+ 9 | Jenson Jones: 4+ 18 | Jenson Jones: 5+ 23
+- **Reinildo Mandava Fouls Won**: Reinildo Mandava: 1+ 1.34 | Reinildo Mandava: 2+ 2.52 | Reinildo Mandava: 3+ 6 | Reinildo Mandava: 4+ 13 | Reinildo Mandava: 5+ 21
+- **Thomas Meunier Fouls Won**: Thomas Meunier: 1+ 1.55 | Thomas Meunier: 2+ 3.5 | Thomas Meunier: 3+ 9 | Thomas Meunier: 4+ 18 | Thomas Meunier: 5+ 23
+- **Nordi Mukiele Fouls Won**: Nordi Mukiele: 1+ 1.55 | Nordi Mukiele: 2+ 3.5 | Nordi Mukiele: 3+ 9 | Nordi Mukiele: 4+ 18 | Nordi Mukiele: 5+ 23
+- **Noah Sadiki Fouls Won**: Noah Sadiki: 1+ 1.28 | Noah Sadiki: 2+ 2.3 | Noah Sadiki: 3+ 5.1 | Noah Sadiki: 4+ 11.25 | Noah Sadiki: 5+ 19 | Noah Sadiki: 6+ 23
+- **Jules Ahoka Fouls Won**: Jules Ahoka: 1+ 1.12 | Jules Ahoka: 2+ 1.62 | Jules Ahoka: 3+ 2.9 | Jules Ahoka: 4+ 5.8 | Jules Ahoka: 5+ 11.5 | Jules Ahoka: 6+ 18.5 | Jules Ahoka: 7+ 23
+- **Juan Riquelme Angulo Caicedo Fouls Won**: Juan Riquelme Angulo Caicedo: 1+ 1.42 | Juan Riquelme Angulo Caicedo: 2+ 2.9 | Juan Riquelme Angulo Caicedo: 3+ 7.1 | Juan Riquelme Angulo Caicedo: 4+ 15 | Juan Riquelme Angulo Caicedo: 5+ 22
+- **Charlie Dinsdale Fouls Won**: Charlie Dinsdale: 1+ 1.34 | Charlie Dinsdale: 2+ 2.57 | Charlie Dinsdale: 3+ 6.1 | Charlie Dinsdale: 4+ 13.5 | Charlie Dinsdale: 5+ 21
+- **Ben Kindon Fouls Won**: Ben Kindon: 1+ 1.91 | Ben Kindon: 2+ 5.5 | Ben Kindon: 3+ 14.5 | Ben Kindon: 4+ 22
+- **Archie Lightfoot Fouls Won**: Archie Lightfoot: 1+ 1.6 | Archie Lightfoot: 2+ 3.75 | Archie Lightfoot: 3+ 9.75 | Archie Lightfoot: 4+ 18.5 | Archie Lightfoot: 5+ 24
+- **Dayann Methalie Fouls Won**: Dayann Methalie: 1+ 1.6 | Dayann Methalie: 2+ 3.75 | Dayann Methalie: 3+ 9.75 | Dayann Methalie: 4+ 18.5 | Dayann Methalie: 5+ 24
+- **Tom Proctor Fouls Won**: Tom Proctor: 1+ 1.34 | Tom Proctor: 2+ 2.57 | Tom Proctor: 3+ 6.1 | Tom Proctor: 4+ 13.5 | Tom Proctor: 5+ 21
+- **Felix Scott Fouls Won**: Felix Scott: 1+ 1.32 | Felix Scott: 2+ 2.5 | Felix Scott: 3+ 5.8 | Felix Scott: 4+ 12.5 | Felix Scott: 5+ 20
+- **Player to Score in Both Halves**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 11 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 15 | Brian Brobbey: Brian Brobbey (Sunderland) 15 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 19 | Wilson Isidor: Wilson Isidor (Sunderland) 21 | Timur Tuterov: Timur Tuterov (Sunderland) 29 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 35 | Evann Guessand: Evann Guessand (Crystal Palace FC) 40 | Darío Osorio: Darío Osorio (Crystal Palace FC) 40 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 40 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 50 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 50 | Enzo Le Fee: Enzo Le Fee (Sunderland) 50 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 50 | Seb Williams: Seb Williams (Crystal Palace FC) 65 | Nilson Angulo: Nilson Angulo (Sunderland) 65 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 75 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 80 | Tom Proctor: Tom Proctor (Sunderland) 80 | Felix Scott: Felix Scott (Sunderland) 80 | Malick Fofana: Malick Fofana (Sunderland) 100 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 100 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 120 | Chris Rigg: Chris Rigg (Sunderland) 120 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 150 | Jack Whittaker: Jack Whittaker (Sunderland) 150 | Finn Geragusyan: Finn Geragusyan (Sunderland) 175 | Quinten Timber: Quinten Timber (Crystal Palace FC) 200 | Habib Diarra: Habib Diarra (Sunderland) 200 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 200 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 250 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 250 | Trai Hume: Trai Hume (Sunderland) 250 | Will Hughes: Will Hughes (Crystal Palace FC) 300 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 300 | Adam Wharton: Adam Wharton (Crystal Palace FC) 300 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 300 | Dean Benamar: Dean Benamar (Crystal Palace FC) 300 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 300 | Granit Xhaka: Granit Xhaka (Sunderland) 300 | Thomas Meunier: Thomas Meunier (Sunderland) 300 | Noah Sadiki: Noah Sadiki (Sunderland) 300 | Jules Ahoka: Jules Ahoka (Sunderland) 300
+- **Player to Hit the Woodwork**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 8.2 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 8.3 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 9.8 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 10 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 10 | Wilson Isidor: Wilson Isidor (Sunderland) 10.75 | Darío Osorio: Darío Osorio (Crystal Palace FC) 11.25 | Evann Guessand: Evann Guessand (Crystal Palace FC) 12.75 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 13.25 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 14 | Seb Williams: Seb Williams (Crystal Palace FC) 14 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 14.5 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 14.75 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 14.75 | Malick Fofana: Malick Fofana (Sunderland) 16 | Finn Geragusyan: Finn Geragusyan (Sunderland) 16 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 16 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 16 | Timur Tuterov: Timur Tuterov (Sunderland) 16 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 16 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 17 | Nilson Angulo: Nilson Angulo (Sunderland) 17 | Enzo Le Fee: Enzo Le Fee (Sunderland) 17 | Chris Rigg: Chris Rigg (Sunderland) 17 | Jack Whittaker: Jack Whittaker (Sunderland) 17 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 17 | Tom Proctor: Tom Proctor (Sunderland) 17 | Felix Scott: Felix Scott (Sunderland) 17 | Trai Hume: Trai Hume (Sunderland) 18 | Quinten Timber: Quinten Timber (Crystal Palace FC) 20 | Jules Ahoka: Jules Ahoka (Sunderland) 20 | Will Hughes: Will Hughes (Crystal Palace FC) 21 | Nordi Mukiele: Nordi Mukiele (Sunderland) 21 | Adam Wharton: Adam Wharton (Crystal Palace FC) 22 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 23 | Alan Browne: Alan Browne (Sunderland) 25 | Jaydon Jones: Jaydon Jones (Sunderland) 25 | Abdoullah Ba: Abdoullah Ba (Sunderland) 25 | Noah Sadiki: Noah Sadiki (Sunderland) 25 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 26 | Omar Alderete: Omar Alderete (Sunderland) 29 | Thomas Meunier: Thomas Meunier (Sunderland) 29 | Axel Disasi: Axel Disasi (Crystal Palace FC) 33 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 33 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 33 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 33 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 33 | Kevin Danso: Kevin Danso (Sunderland) 33 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 34 | Dean Benamar: Dean Benamar (Crystal Palace FC) 34 | Chris Richards: Chris Richards (Crystal Palace FC) 36 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 36 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 36 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 36 | George King: George King (Crystal Palace FC) 36 | Jenson Jones: Jenson Jones (Sunderland) 40 | Dayann Methalie: Dayann Methalie (Sunderland) 40 | Luke O'Nien: Luke O'Nien (Sunderland) 41 | Reinildo Mandava: Reinildo Mandava (Sunderland) 42 | Archie Lightfoot: Archie Lightfoot (Sunderland) 42 | Aji Alese: Aji Alese (Sunderland) 45 | Ben Kindon: Ben Kindon (Sunderland) 45
+- **To Score With A Header**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 6.5 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 9.9 | Luke O'Nien: Luke O'Nien (Sunderland) 10.5 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 11.75 | Wilson Isidor: Wilson Isidor (Sunderland) 13.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 16 | Evann Guessand: Evann Guessand (Crystal Palace FC) 19 | Chris Richards: Chris Richards (Crystal Palace FC) 22 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 22 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 22 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 22 | George King: George King (Crystal Palace FC) 22 | Finn Geragusyan: Finn Geragusyan (Sunderland) 24 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 24 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 24 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 26 | Quinten Timber: Quinten Timber (Crystal Palace FC) 28 | Omar Alderete: Omar Alderete (Sunderland) 28 | Aji Alese: Aji Alese (Sunderland) 28 | Kevin Danso: Kevin Danso (Sunderland) 28 | Ben Kindon: Ben Kindon (Sunderland) 28 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 29 | Timur Tuterov: Timur Tuterov (Sunderland) 30 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 35 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 36 | Adam Wharton: Adam Wharton (Crystal Palace FC) 38 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 38 | Will Hughes: Will Hughes (Crystal Palace FC) 43 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 44 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 46 | Seb Williams: Seb Williams (Crystal Palace FC) 46 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 47 | Darío Osorio: Darío Osorio (Crystal Palace FC) 47 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 47 | Alan Browne: Alan Browne (Sunderland) 47 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 49 | Axel Disasi: Axel Disasi (Crystal Palace FC) 55 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 55 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 55 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 55 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 55 | Malick Fofana: Malick Fofana (Sunderland) 55 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 55 | Nilson Angulo: Nilson Angulo (Sunderland) 55 | Jaydon Jones: Jaydon Jones (Sunderland) 55 | Abdoullah Ba: Abdoullah Ba (Sunderland) 55 | Trai Hume: Trai Hume (Sunderland) 55 | Noah Sadiki: Noah Sadiki (Sunderland) 55 | Jules Ahoka: Jules Ahoka (Sunderland) 55 | Felix Scott: Felix Scott (Sunderland) 55 | Chris Rigg: Chris Rigg (Sunderland) 60 | Jack Whittaker: Jack Whittaker (Sunderland) 60 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 60 | Dayann Methalie: Dayann Methalie (Sunderland) 60 | Tom Proctor: Tom Proctor (Sunderland) 60
+- **First Home Team Goalscorer**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 2.75 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 3.6 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 3.85 | No Score 3.9 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 5.5 | Evann Guessand: Evann Guessand (Crystal Palace FC) 6.2 | Darío Osorio: Darío Osorio (Crystal Palace FC) 6.2 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 6.2 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 6.7 | Seb Williams: Seb Williams (Crystal Palace FC) 7.6 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 8.25 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 9.75 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 10.25 | Quinten Timber: Quinten Timber (Crystal Palace FC) 11 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 12 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 12 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 13 | Adam Wharton: Adam Wharton (Crystal Palace FC) 13 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 13 | Will Hughes: Will Hughes (Crystal Palace FC) 13.5 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 13.5 | Dean Benamar: Dean Benamar (Crystal Palace FC) 13.5 | Axel Disasi: Axel Disasi (Crystal Palace FC) 17 | Chris Richards: Chris Richards (Crystal Palace FC) 19.5 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 19.5 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 19.5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 19.5 | Charlie Walker-Smith: Charlie Walker-Smith (Crystal Palace FC) 25 | George King: George King (Crystal Palace FC) 25 | Nathanael Kalembo: Nathanael Kalembo (Crystal Palace FC) 27 | Caleb Kporha: Caleb Kporha (Crystal Palace FC) 27
+- **First Away Team Goalscorer**: No Score 2.62 | Wilson Isidor: Wilson Isidor (Sunderland) 3.85 | Timur Tuterov: Timur Tuterov (Sunderland) 4.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 4.75 | Trey Samuel-Ogunsuyi: Trey Samuel-Ogunsuyi (Sunderland) 5.4 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5.4 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 6 | Nilson Angulo: Nilson Angulo (Sunderland) 6.6 | Tom Proctor: Tom Proctor (Sunderland) 6.6 | Felix Scott: Felix Scott (Sunderland) 6.6 | Malick Fofana: Malick Fofana (Sunderland) 7.2 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 7.8 | Chris Rigg: Chris Rigg (Sunderland) 7.8 | Finn Geragusyan: Finn Geragusyan (Sunderland) 8.75 | Jack Whittaker: Jack Whittaker (Sunderland) 9 | Trai Hume: Trai Hume (Sunderland) 10 | Charlie Dinsdale: Charlie Dinsdale (Sunderland) 10 | Thomas Meunier: Thomas Meunier (Sunderland) 10.5 | Jules Ahoka: Jules Ahoka (Sunderland) 11.75 | Nordi Mukiele: Nordi Mukiele (Sunderland) 13 | Noah Sadiki: Noah Sadiki (Sunderland) 13 | Alan Browne: Alan Browne (Sunderland) 14 | Jaydon Jones: Jaydon Jones (Sunderland) 16.5 | Abdoullah Ba: Abdoullah Ba (Sunderland) 16.5 | Omar Alderete: Omar Alderete (Sunderland) 17 | Luke O'Nien: Luke O'Nien (Sunderland) 19 | Kevin Danso: Kevin Danso (Sunderland) 19 | Dayann Methalie: Dayann Methalie (Sunderland) 21 | Jenson Jones: Jenson Jones (Sunderland) 23 | Aji Alese: Aji Alese (Sunderland) 30 | Ben Kindon: Ben Kindon (Sunderland) 30 | Archie Lightfoot: Archie Lightfoot (Sunderland) 32 | Reinildo Mandava: Reinildo Mandava (Sunderland) 35
+- **Over/Under 2nd Half Corners**: Over 1.5 1.03 | Under 1.5 10 | Over 2.5 1.13 | Under 2.5 5.5 | Over 3.5 1.33 | Under 3.5 3.15 | Over 4.5 1.72 | Under 4.5 2.05 | Over 5.5 2.45 | Under 5.5 1.52 | Over 6.5 3.8 | Under 6.5 1.24 | Over 7.5 6 | Under 7.5 1.11 | Over 8.5 8.75 | Under 8.5 1.05 | Over 9.5 11.5 | Under 9.5 1.02
+- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.55 | Under 0.5 2.2 | Over 1.5 3.45 | Under 1.5 1.24
+- **Crystal Palace FC Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.18 | Under 0.5 1.57 | Over 1.5 5.9 | Under 1.5 1.07
+- **Sunderland Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.6 | Under 0.5 1.4 | Over 1.5 7.2 | Under 1.5 1.04
+- **Corners 3-Way**: Over 3 1.009 | Exactly 3 13.5 | Under 3 22 | Over 4 1.03 | Exactly 4 12.5 | Under 4 12.5 | Over 5 1.08 | Exactly 5 10 | Under 5 10 | Over 6 1.17 | Exactly 6 8.5 | Under 6 6.9 | Over 7 1.34 | Exactly 7 6.9 | Under 7 4.6 | Over 8 1.6 | Exactly 8 6.1 | Under 8 3.1 | Over 9 2 | Exactly 9 6.3 | Under 9 2.25 | Over 10 2.67 | Exactly 10 6.2 | Under 10 1.75 | Over 11 3.7 | Exactly 11 7 | Under 11 1.44 | Over 12 5.1 | Exactly 12 9 | Under 12 1.25 | Over 13 6.9 | Exactly 13 10.75 | Under 13 1.14 | Over 14 9 | Exactly 14 13 | Under 14 1.08 | Over 15 11 | Exactly 15 14 | Under 15 1.04 | Over 16 12.5 | Exactly 16 16 | Under 16 1.02 | Over 17 15 | Exactly 17 17.5 | Under 17 1.009
+- **First Half Team With Most Corners**: Crystal Palace FC 1.78 | Tie 3.9 | Sunderland 2.65
+- **First Half Crystal Palace FC Over/Under Corners**: Over 0.5 1.07 | Under 0.5 7.5 | Over 1.5 1.35 | Under 1.5 3.05 | Over 2.5 2.05 | Under 2.5 1.72 | Over 3.5 3.5 | Under 3.5 1.28 | Over 4.5 6.2 | Under 4.5 1.1 | Over 5.5 9.75 | Under 5.5 1.03 | Over 6.5 12.5 | Under 6.5 1.01
+- **First Half Sunderland Over/Under Corners**: Over 0.5 1.14 | Under 0.5 5.2 | Over 1.5 1.62 | Under 1.5 2.2 | Over 2.5 2.8 | Under 2.5 1.4 | Over 3.5 5.4 | Under 3.5 1.13 | Over 4.5 9.25 | Under 4.5 1.04 | Over 5.5 12.5 | Under 5.5 1.009
+- **First Half Corners 3-Way**: Over 1 1.05 | Exactly 1 6.1 | Under 1 14 | Over 2 1.18 | Exactly 2 4.9 | Under 2 8.75 | Over 3 1.45 | Exactly 3 4.15 | Under 3 4.55 | Over 4 2 | Exactly 4 3.9 | Under 4 2.6 | Over 5 3 | Exactly 5 4.2 | Under 5 1.75 | Over 6 4.8 | Exactly 6 5 | Under 6 1.36 | Over 7 7.4 | Exactly 7 6.3 | Under 7 1.16 | Over 8 10.25 | Exactly 8 7.8 | Under 8 1.07 | Over 9 12.5 | Exactly 9 8.25 | Under 9 1.03
+- **Team With Most Corners**: Crystal Palace FC 1.62 | Tie 6.4 | Sunderland 2.82
+- **Race to X Corners**: Crystal Palace FC to 3 1.57 | Sunderland to 3 2.35 | Neither to 3 25 | Crystal Palace FC to 5 1.9 | Sunderland to 5 3.3 | Neither to 5 3.75 | Crystal Palace FC to 7 3.35 | Sunderland to 7 7.2 | Neither to 7 1.5 | Crystal Palace FC to 9 7.4 | Sunderland to 9 19.5 | Neither to 9 1.1 | Crystal Palace FC to 11 13.5 | Sunderland to 11 32 | Neither to 11 1.007
+- **Next Corner Team (Corner 1)**: Crystal Palace FC 1.67 | Sunderland 2.12
+- **Asian (Over/Under) Total Corners**: Over 9.0 1.8 | Under 9.0 2.02
+- **Asian (Over/Under) - First Half Total Corners**: Over 4.5 2.02 | Under 4.5 1.78
+- **Corners Handicap (2-Way)**: Crystal Palace FC -1.5 2.02 | Sunderland +1.5 1.67
+- **Corners Handicap 3-Way**: Crystal Palace FC -1 2.02 | Tie -1 6.2 | Sunderland +1 2.12
+- **Half With Most Corners**: First Half 2.4 | Tie 6.1 | Second Half 1.93
+- **Total Corners**: 0-5 6.9 | 6-8 2.82 | 9-11 2.47 | 12-14 4.9 | 15+ 9
+- **Corner Ranges**: 0 1250 | 1-3 22 | 4-6 3.95 | 7-9 2.07 | 10-12 2.35 | 13-15 4.8 | 16-18 15 | 19+ 60
+- **Corners Correct Score**: 5 - 4 22 | 5 - 3 23 | 4 - 3 23 | 4 - 4 24 | 6 - 4 25 | 5 - 5 26 | 4 - 5 29 | 6 - 3 29 | 6 - 5 30 | 3 - 4 30 | 5 - 2 30 | 7 - 4 32 | 7 - 3 32 | 6 - 2 32 | 4 - 2 32 | 3 - 3 32 | 4 - 6 35 | 5 - 6 35 | 3 - 5 35 | 6 - 6 45 | 7 - 2 45 | 3 - 6 45 | 7 - 5 45 | 3 - 2 45 | 2 - 4 50 | 8 - 3 50 | 2 - 3 50 | 4 - 1 55 | 2 - 5 55 | 4 - 7 55 | 8 - 4 55 | 7 - 6 60 | 8 - 2 60 | 8 - 5 65 | 5 - 1 65 | 6 - 1 65 | 5 - 7 65 | 9 - 3 75 | 6 - 7 75 | 9 - 4 75 | 2 - 2 75 | 7 - 1 75 | 3 - 7 80 | 2 - 6 80 | 8 - 6 80 | 3 - 1 90 | 7 - 7 100 | 9 - 5 100 | 9 - 2 100 | 5 - 8 110 | 2 - 7 110 | 4 - 8 110 | 6 - 8 110 | 1 - 4 120 | 9 - 6 120
+- **Crystal Palace FC Total Cards Over/Under**: Over 0.5 1.22 | Under 0.5 4.05 | Over 1.5 1.95 | Under 1.5 1.8 | Over 2.5 3.8 | Under 2.5 1.24
+- **Sunderland Total Cards Over/Under**: Over 0.5 1.14 | Under 0.5 5.2 | Over 1.5 1.65 | Under 1.5 2.15 | Over 2.5 2.87 | Under 2.5 1.38
+- **Handicap - Cards**: Crystal Palace FC -0.5 3 | Sunderland +0.5 1.36 | Crystal Palace FC +0.5 1.7 | Sunderland -0.5 2.07 | Crystal Palace FC +1.5 1.24 | Sunderland -1.5 3.8
+- **Team with Most Cards**: Crystal Palace FC 3 | Draw 3.5 | Sunderland 2.07
+- **Crystal Palace FC Red Card**: Yes 8.25 | No 1.05
+- **Sunderland Red Card**: Yes 7 | No 1.08
+- **First Card Before 35:00**: Card Before Minute 35 1.82 | No Card Before Minute 35 1.85
+- **Team to Receive Next Booking 1**: Crystal Palace FC 2.1 | No Bookings 9.5 | Sunderland 1.78
+- **Crystal Palace FC First Half Total Cards Over/Under**: Over 0.5 2.07 | Under 0.5 1.7
+- **Sunderland First Half Total Cards Over/Under**: Over 0.5 1.85 | Under 0.5 1.88
+- **Race to X Cards**: Crystal Palace FC to 2 2.65 | Sunderland to 2 2.1 | Neither to 2 3.05 | Crystal Palace FC to 3 4.3 | Sunderland to 3 3.2 | Neither to 3 1.57 | Crystal Palace FC to 4 7.3 | Sunderland to 4 5.3 | Neither to 4 1.17 | Crystal Palace FC to 5 10.5 | Sunderland to 5 7.8 | Neither to 5 1.05
+- **Card shown in both halves**: Yes 1.65 | No 2.15
+- **Card/Card on both First Half/Second Half**: Yes 5.4
+- **Crystal Palace FC Second Half Total Cards Over/Under**: Over 0.5 1.5 | Under 0.5 2.5
+- **Sunderland Second Half Total Cards Over/Under**: Over 1.5 2.57 | Under 1.5 1.47
+- **Asian (Over/Under) Total Cards**: Over 3.5 2.05 | Under 3.5 1.75
+- **Asian (Over/Under) - First Half Total Cards**: Over 1.0 1.8 | Under 1.0 1.98
+- **Red Card First Half**: Yes 11.5 | No 1.015
+- **Red Card and Penalty Awarded**: Yes 11 | No 1.02
+- **Red Card or Penalty Awarded**: Yes 2.8
+- **Straight Red Card**: Yes 6.9
+- **Next Team to get Red Card**: Crystal Palace FC 9.75 | No Red Cards 1.15 | Sunderland 7.6
+- **Timed Card Over/Under (00:00 - 09:59)**: Over 0.5 7.1 | Under 0.5 1.08
+- **Crystal Palace FC Total Cards First Half**: 0-1 1.11 | 2+ 6
+- **Sunderland Total Cards First Half**: 0-1 1.16 | 2+ 4.85
+- **Last Carded Team**: Crystal Palace FC 2.1 | No Bookings 9.5 | Sunderland 1.78
+- **Cards Ranges**: 0 9.5 | 1-2 2.45 | 3-4 2.12 | 5-6 3.25 | 7-8 7.1 | 9-10 20 | 11+ 60
+- **Half-Time/Full-Time Cards**: Crystal Palace FC / Crystal Palace FC 5.8 | Crystal Palace FC / Draw 16 | Crystal Palace FC / Sunderland 27 | Draw / Crystal Palace FC 6.4 | Draw / Draw 5.1 | Draw / Sunderland 4.6 | Sunderland / Crystal Palace FC 37 | Sunderland / Draw 16 | Sunderland / Sunderland 3.75
+- **Cards Correct Score**: 1 - 0 14.5 | 2 - 0 24 | 2 - 1 11.25 | 3 - 0 60 | 3 - 1 24 | 3 - 2 19 | 4 - 2 45 | 4 - 3 50 | 0 - 0 9.5 | 1 - 1 8 | 2 - 2 10.5 | 3 - 3 24 | 0 - 1 11.25 | 0 - 2 15 | 1 - 2 9 | 0 - 3 29 | 1 - 3 15 | 2 - 3 15 | 1 - 4 32 | 2 - 4 29 | 3 - 4 40
+- **Crystal Palace FC Total Shots**: Over 11.5 1.24 | Under 11.5 3.85 | Over 12.5 1.38 | Under 12.5 2.87 | Over 13.5 1.6 | Under 13.5 2.25 | Over 14.5 1.91 | Under 14.5 1.83 | Over 15.5 2.35 | Under 15.5 1.55 | Over 16.5 2.95 | Under 16.5 1.36 | Over 17.5 3.85 | Under 17.5 1.24
+- **Sunderland Total Shots**: Over 8.5 1.21 | Under 8.5 4.05 | Over 9.5 1.38 | Under 9.5 2.92 | Over 10.5 1.62 | Under 10.5 2.2 | Over 11.5 2 | Under 11.5 1.75 | Over 12.5 2.55 | Under 12.5 1.47 | Over 13.5 3.35 | Under 13.5 1.3 | Over 14.5 4.5 | Under 14.5 1.18
+- **Shots on target Ranges**: 0 450 | 1-3 12.5 | 4-6 2.87 | 7-9 1.95 | 10-12 2.75 | 13-15 6.7 | 16+ 24
+- **Total Fouls Committed**: Over 24.5 1.93 | Under 24.5 1.82
+- **Crystal Palace FC Total Fouls Committed**: Over 12.5 1.83 | Under 12.5 1.91
+- **Sunderland Total Fouls Committed**: Over 11.5 1.85 | Under 11.5 1.9
+- **Total Offsides**: Over 1.5 1.26 | Under 1.5 3.6 | Over 2.5 1.78 | Under 2.5 1.98 | Over 3.5 2.87 | Under 3.5 1.38 | Over 4.5 5 | Under 4.5 1.15 | Over 5.5 8.25 | Under 5.5 1.05
+- **Crystal Palace FC Total Offsides**: Over 0.5 1.34 | Under 0.5 3.1 | Over 1.5 2.5 | Under 1.5 1.5 | Over 2.5 5.4 | Under 2.5 1.13
+- **Sunderland Total Offsides**: Over 0.5 1.24 | Under 0.5 3.8 | Over 1.5 2.05 | Under 1.5 1.72 | Over 2.5 4.1 | Under 2.5 1.21
+- **Woodwork Hit**: Over 0.5 2.1 | Under 0.5 1.7 | Over 1.5 4.75 | Under 1.5 1.1
+- **Shots on target Handicap 2-Way**: Crystal Palace FC -0.5 1.72 | Sunderland +0.5 2.05
+- **First Half Shots On Target**: Over 3.5 1.72 | Under 3.5 2.05
+- **Total Goal Kicks**: Over 11.5 1.18 | Under 11.5 4.45 | Over 12.5 1.3 | Under 12.5 3.3 | Over 13.5 1.47 | Under 13.5 2.55 | Over 14.5 1.72 | Under 14.5 2.05 | Over 15.5 2.07 | Under 15.5 1.7 | Over 16.5 2.57 | Under 16.5 1.47 | Over 17.5 3.3 | Under 17.5 1.3 | Over 18.5 4.25 | Under 18.5 1.2 | Over 19.5 5.5 | Under 19.5 1.12
+- **Crystal Palace FC Total Goal Kicks**: Over 4.5 1.13 | Under 4.5 5.4 | Over 5.5 1.28 | Under 5.5 3.45 | Over 6.5 1.55 | Under 6.5 2.35 | Over 7.5 1.98 | Under 7.5 1.78 | Over 8.5 2.67 | Under 8.5 1.44 | Over 9.5 3.8 | Under 9.5 1.24 | Over 10.5 5.4 | Under 10.5 1.13
+- **Sunderland Total Goal Kicks**: Over 4.5 1.11 | Under 4.5 5.8 | Over 5.5 1.25 | Under 5.5 3.7 | Over 6.5 1.5 | Under 6.5 2.5 | Over 7.5 1.88 | Under 7.5 1.85 | Over 8.5 2.5 | Under 8.5 1.5 | Over 9.5 3.5 | Under 9.5 1.27 | Over 10.5 5 | Under 10.5 1.15
+- **Total Throw Ins**: Over 36.5 1.78 | Under 36.5 1.95
+- **Crystal Palace FC Total Throw Ins**: Over 18.5 1.93 | Under 18.5 1.82
+- **Sunderland Total Throw Ins**: Over 18.5 1.9 | Under 18.5 1.83
+- **Total Passes**: Over 866.5 1.88
+- **Crystal Palace FC Total Passes**: Over 446.5 1.87
+- **Sunderland Total Passes**: Over 409.5 1.87
+- **Total Tackles**: Over 30.5 1.93 | Under 30.5 1.8
+- **Crystal Palace FC Total Tackles**: Over 15.5 1.93 | Under 15.5 1.82
+- **Sunderland Total Tackles**: Over 14.5 1.8 | Under 14.5 1.95
+- **Offsides Handicap 2-Way**: Crystal Palace FC +0.5 1.67 | Sunderland -0.5 2.12
+- **Goal Kicks Handicap 2-Way**: Crystal Palace FC +0.5 1.78 | Sunderland -0.5 1.98
+- **First Half Total Goal Kicks**: Over 6.5 1.72 | Under 6.5 2.05
+- **Throw Ins Handicap 2-Way**: Crystal Palace FC +0.5 1.78 | Sunderland -0.5 1.98
+- **First Half Total Throw Ins**: Over 19.5 1.93 | Under 19.5 1.82
+- **First Shot on target**: Crystal Palace FC 1.7 | Sunderland 2.07
+- **First Offside**: Crystal Palace FC 2.05 | Sunderland 1.72
+- **First Goal Kick**: Crystal Palace FC 1.9 | Sunderland 1.85
+- **First throw-in**: Crystal Palace FC 1.87 | Sunderland 1.87
+- **Halftime Double Chance**: Crystal Palace FC or Draw 1.24 | Crystal Palace FC or Sunderland 1.67 | Sunderland or Draw 1.45
+- **Handicap First Half**: Crystal Palace FC -2 0 28 | Draw -2 0 8.5 | Sunderland +2 0 1.08 | Crystal Palace FC -1 0 9 | Draw -1 0 3.6 | Sunderland +1 0 1.45 | Crystal Palace FC +1 0 1.24 | Draw +1 0 4.75 | Sunderland -1 0 16
+- **Win Either Half**: Crystal Palace FC 1.53 | Sunderland 2.12
+- **Half- or Full-Time Result**: Crystal Palace FC 1.72 | Draw 1.65 | Sunderland 2.52
+- **Halftime/Full Time - Double Chance**: Crystal Palace FC or Draw / Crystal Palace FC or Draw 1.47 | Crystal Palace FC or Draw / Crystal Palace FC or Sunderland 1.7 | Crystal Palace FC or Draw / Sunderland or Draw 2.7 | Crystal Palace FC or Sunderland / Crystal Palace FC or Draw 2.35 | Crystal Palace FC or Sunderland / Crystal Palace FC or Sunderland 2.12 | Crystal Palace FC or Sunderland / Sunderland or Draw 3.6 | Sunderland or Draw / Crystal Palace FC or Draw 2.22 | Sunderland or Draw / Crystal Palace FC or Sunderland 2.15 | Sunderland or Draw / Sunderland or Draw 2.02
+- **Next Team to Score First Half (Goal 1)**: Crystal Palace FC 2.42 | No Score 2.7 | Sunderland 3.2
+- **Both Teams to Score in First Half**: Yes 4.35 | No 1.19
+- **Correct Score in the First Half**: 1 - 0 3.9 | 2 - 0 10.75 | 2 - 1 20 | 3 - 0 45 | 3 - 1 80 | 3 - 2 300 | 4 - 0 200 | 4 - 1 450 | 0 - 0 2.7 | 1 - 1 7.2 | 2 - 2 70 | 0 - 1 5.3 | 0 - 2 19.5 | 1 - 2 27 | 0 - 3 100 | 1 - 3 150 | 2 - 3 350
+- **Halftime Draw No Bet**: Crystal Palace FC 1.55 | Sunderland 2.3
+- **Goal Scored in both Halves**: Yes 1.83 | No 1.91
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 14.5 | Yes and No 6.1 | No and Yes 3.85 | No and No 1.6
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.98 | Tie 3.3
+- **Crystal Palace FC to Win Both Halves**: Yes 5.2 | No 1.11
+- **Sunderland to Win Both Halves**: Yes 8.25 | No 1.03
+- **Second-Half Result**: Crystal Palace FC 2.35 | Draw 2.47 | Sunderland 3.7
+- **Second-Half Double Chance**: Crystal Palace FC or Draw 1.27 | Crystal Palace FC or Sunderland 1.5 | Sunderland or Draw 1.53
+- **Both Teams to Score in Second Half**: Yes 3.15 | No 1.33
+- **First Half Crystal Palace FC Exact Total Goals**: 0 1.8 | 1 2.5 | 2+ 5.5
+- **First Half Sunderland Exact Total Goals**: 0 1.52 | 1 2.82 | 2+ 7.5
+- **Second Half - Over/Under Total Goals Crystal Palace FC**: Over 0.5 1.62 | Under 0.5 2.22 | Over 1.5 3.85 | Under 1.5 1.23 | Over 2.5 9 | Under 2.5 1.04 | Over 3.5 13.5 | Under 3.5 1.006
+- **Second Half - Over/Under Total Goals Sunderland**: Over 0.5 2.02 | Under 0.5 1.75 | Over 1.5 5.6 | Under 1.5 1.12 | Over 2.5 11.5 | Under 2.5 1.015
+- **First Half Total Goals**: 0 2.7 | 1 2.5 | 2 4.15 | 3 10.25 | 4+ 13
+- **Total Goals Range First Half**: 0-1 1.39 | 0-2 1.09 | 1-2 1.6 | 2-3 2.82
+- **Halftime/Full Time and Over/Under Goals**: Crystal Palace FC / Crystal Palace FC and Over 1.5 4.1 | Crystal Palace FC / Crystal Palace FC and Under 1.5 15 | Crystal Palace FC / Draw and Over 1.5 16 | Draw / Crystal Palace FC and Over 1.5 8 | Draw / Crystal Palace FC and Under 1.5 11.5 | Draw / Draw and Over 1.5 9 | Draw / Draw and Under 1.5 8.5 | Draw / Sunderland and Over 1.5 13.5 | Draw / Sunderland and Under 1.5 16.5 | Sunderland / Draw and Over 1.5 15 | Sunderland / Sunderland and Over 1.5 8 | Sunderland / Sunderland and Under 1.5 24
+- **Halftime/Full Time and Over/Under Goals**: Crystal Palace FC / Crystal Palace FC and Over 2.5 5.4 | Crystal Palace FC / Crystal Palace FC and Under 2.5 8 | Crystal Palace FC / Draw and Over 2.5 40 | Crystal Palace FC / Draw and Under 2.5 25 | Draw / Crystal Palace FC and Over 2.5 10.75 | Draw / Crystal Palace FC and Under 2.5 9 | Draw / Draw and Over 2.5 32 | Draw / Draw and Under 2.5 6 | Draw / Sunderland and Over 2.5 17 | Draw / Sunderland and Under 2.5 14 | Sunderland / Draw and Over 2.5 35 | Sunderland / Draw and Under 2.5 25 | Sunderland / Sunderland and Over 2.5 10.25 | Sunderland / Sunderland and Under 2.5 15
+- **Halftime/Full Time and Over/Under Goals**: Crystal Palace FC / Crystal Palace FC and Over 3.5 9.75 | Crystal Palace FC / Crystal Palace FC and Under 3.5 4.85 | Crystal Palace FC / Draw and Over 3.5 40 | Crystal Palace FC / Draw and Under 3.5 25 | Draw / Crystal Palace FC and Over 3.5 24 | Draw / Crystal Palace FC and Under 3.5 6.2 | Draw / Draw and Over 3.5 32 | Draw / Draw and Under 3.5 5.9 | Draw / Sunderland and Over 3.5 45 | Draw / Sunderland and Under 3.5 9.5 | Sunderland / Draw and Over 3.5 35 | Sunderland / Draw and Under 3.5 25 | Sunderland / Sunderland and Over 3.5 20 | Sunderland / Sunderland and Under 3.5 8.75
+- **Match Result with Over/Under (1.5)**: Crystal Palace FC and Over 1.5 2.57 | Crystal Palace FC and Under 1.5 6.9 | Sunderland and Over 1.5 4.65 | Sunderland and Under 1.5 10.25 | Draw and Over 1.5 4.35 | Draw and Under 1.5 8.5
+- **Match Result with Over/Under (2.5)**: Crystal Palace FC and Over 2.5 3.3 | Crystal Palace FC and Under 2.5 4.25 | Sunderland and Over 2.5 5.8 | Sunderland and Under 2.5 7.1 | Draw and Over 2.5 11.75 | Draw and Under 2.5 4.1
+- **Match Result with Over/Under (3.5)**: Crystal Palace FC and Over 3.5 6.2 | Crystal Palace FC and Under 3.5 2.67 | Sunderland and Over 3.5 12 | Sunderland and Under 3.5 4.35 | Draw and Over 3.5 11.75 | Draw and Under 3.5 4.1
+- **Match Result with Over/Under (4.5)**: Crystal Palace FC and Over 4.5 10.5 | Crystal Palace FC and Under 4.5 2.27 | Sunderland and Over 4.5 18.5 | Sunderland and Under 4.5 3.8 | Draw and Over 4.5 55 | Draw and Under 4.5 3.25
+- **Match Result with Over/Under (5.5)**: Crystal Palace FC and Over 5.5 25 | Crystal Palace FC and Under 5.5 2.05 | Sunderland and Over 5.5 50 | Sunderland and Under 5.5 3.4 | Draw and Over 5.5 45 | Draw and Under 5.5 3.25
+- **Double Chance with Over/Under (1.5)**: Crystal Palace FC or Sunderland and Over 1.5 1.78 | Crystal Palace FC or Sunderland and Under 1.5 4.55 | Crystal Palace FC or Draw and Over 1.5 1.75 | Crystal Palace FC or Draw and Under 1.5 4.45 | Sunderland or Draw and Over 1.5 2.45 | Sunderland or Draw and Under 1.5 5.5
+- **Double Chance with Over/Under (2.5)**: Crystal Palace FC or Sunderland and Over 2.5 2.27 | Crystal Palace FC or Sunderland and Under 2.5 2.9 | Crystal Palace FC or Draw and Over 2.5 2.77 | Crystal Palace FC or Draw and Under 2.5 2.27 | Sunderland or Draw and Over 2.5 4.3 | Sunderland or Draw and Under 2.5 2.82
+- **Double Chance with Over/Under (3.5)**: Crystal Palace FC or Sunderland and Over 3.5 4.45 | Crystal Palace FC or Sunderland and Under 3.5 1.78 | Crystal Palace FC or Draw and Over 3.5 4.45 | Crystal Palace FC or Draw and Under 3.5 1.75 | Sunderland or Draw and Over 3.5 6.5 | Sunderland or Draw and Under 3.5 2.3
+- **Double Chance with Over/Under (4.5)**: Crystal Palace FC or Sunderland and Over 4.5 7.3 | Crystal Palace FC or Sunderland and Under 4.5 1.55 | Crystal Palace FC or Draw and Over 4.5 9.5 | Crystal Palace FC or Draw and Under 4.5 1.45 | Sunderland or Draw and Over 4.5 15 | Sunderland or Draw and Under 4.5 1.91
+- **Double Chance with Over/Under (5.5)**: Crystal Palace FC or Sunderland and Over 5.5 17.5 | Crystal Palace FC or Sunderland and Under 5.5 1.38 | Crystal Palace FC or Draw and Over 5.5 18 | Crystal Palace FC or Draw and Under 5.5 1.35 | Sunderland or Draw and Over 5.5 27 | Sunderland or Draw and Under 5.5 1.8
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.3 | No and Over 2.5 9.75 | Yes and Under 2.5 6.7 | No and Under 2.5 2.3
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.65 | No and Over 3.5 27 | Yes and Under 3.5 3.05 | No and Under 3.5 2.05
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 6.8 | No and Over 4.5 80 | Yes and Under 4.5 2.18 | No and Under 4.5 1.95
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 14 | No and Over 5.5 300 | Yes and Under 5.5 1.88 | No and Under 5.5 1.91
+- **Match Result / Both Teams to Score**: Crystal Palace FC / Yes 4.2 | Crystal Palace FC / No 3.35 | Draw / Yes 4.35 | Draw / No 8.5 | Sunderland / Yes 6.5 | Sunderland / No 6.2
+- **Double Chance / Both Teams to Score**: Crystal Palace FC or Sunderland and Yes 2.8 | Crystal Palace FC or Sunderland and No 2.35 | Crystal Palace FC or Draw and Yes 2.32 | Crystal Palace FC or Draw and No 2.7 | Sunderland or Draw and Yes 2.87 | Sunderland or Draw and No 4.2
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 4.05 | No 1.21
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.05 | Under 27:59 minutes 2 | No Score 8.5
+- **Crystal Palace FC to Score in Both Halves**: Yes 3.15 | No 1.33
+- **Sunderland to Score in Both Halves**: Yes 4.6 | No 1.17
+- **Own Goal**: Yes 11 | No 1.02
+- **Winning Margin**: Crystal Palace FC to win by exactly 1 goal 3.75 | Crystal Palace FC to win by exactly 2 goals 5.8 | Crystal Palace FC to win by 3 or more goals 8.75 | Draw 3.45 | Sunderland to win by exactly 1 goal 5.1 | Sunderland to win by exactly 2 goals 9.25 | Sunderland to win by 3 or more goals 19.5
+- **Penalty Awarded First Half**: Yes 6.9 | No 1.08
+- **Team to Score a Penalty**: Crystal Palace FC 8.25 | Sunderland 11.25
+- **Team to Miss a Penalty**: Crystal Palace FC 24 | Sunderland 32
+- **Crystal Palace FC Penalty Awarded**: Yes 5.7
+- **Sunderland Penalty Awarded**: Yes 7.1
+- **Two Penalties Awarded**: Yes 11.75
+- **Both teams to win a penalty**: Yes 26
+- **Run of Play**: Crystal Palace FC to score first and win 2.3 | Crystal Palace FC to score first and draw 8.5 | Crystal Palace FC to score first and lose 20 | Sunderland to score first and win 4 | Sunderland to score first and draw 7.9 | Sunderland to score first and lose 12 | No Score 8.5
+- **Crystal Palace FC Wins From Behind**: Yes 7.7 | No 1.05
+- **Sunderland Wins From Behind**: Yes 9 | No 1.03
+- **Match Result or Both Teams to Score**: Crystal Palace FC or GG 1.2 | Crystal Palace FC or NG 1.34 | Draw or GG 1.47 | Draw or NG 1.36 | Sunderland or GG 1.38 | Sunderland or NG 1.47
+- **Match Result or Over/Under Total Goals 2.5**: Crystal Palace FC or Over 2.5 1.35 | Crystal Palace FC or Under 2.5 1.2 | Draw or Over 2.5 1.33 | Draw or Under 2.5 1.5 | Sunderland or Over 2.5 1.5 | Sunderland or Under 2.5 1.36
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.65 | (0-1) (0-2) or (0-3) 6.5 | (4-0) (5-0) or (6-0) 35 | (0-4) (0-5) or (0-6) 150 | (2-1) (3-1) or (4-1) 5.4 | (1-2) (1-3) or (1-4) 8.5 | (3-2) (4-2) (4-3) or (5-1) 17.5 | (2-3) (2-4) (3-4) or (1-5) 26 | Crystal Palace FC to win by any other score 100 | Sunderland to win by any other score 250 | Score Draw 4.35 | No Score 8.5
+- **Anytime Correct Score**: 1 - 0 1.78 | 2 - 0 3.4 | 2 - 1 3.95 | 3 - 0 8 | 3 - 1 8.5 | 3 - 2 15.5 | 4 - 0 23 | 4 - 1 23 | 4 - 2 45 | 4 - 3 120 | 5 - 0 75 | 5 - 1 80 | 5 - 2 175 | 6 - 0 350 | 6 - 1 350 | 1 - 1 2.4 | 2 - 2 7.5 | 3 - 3 40 | 4 - 4 400 | 0 - 1 2.35 | 0 - 2 6.3 | 1 - 2 5.2 | 0 - 3 20 | 1 - 3 15 | 2 - 3 20 | 0 - 4 90 | 1 - 4 55 | 2 - 4 70 | 3 - 4 150 | 1 - 5 250 | 2 - 5 350
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 8.5 | 0 - 0 / 1 - 0 11.5 | 1 - 0 / 1 - 0 15 | 0 - 0 / 0 - 1 16.5 | 0 - 0 / 1 - 1 17 | 1 - 0 / 2 - 0 17.5 | 0 - 1 / 1 - 1 23 | 1 - 0 / 1 - 1 23 | 0 - 1 / 0 - 1 24 | 0 - 0 / 2 - 0 26 | 1 - 0 / 2 - 1 27 | 1 - 1 / 1 - 1 29 | 1 - 1 / 2 - 1 35 | 0 - 0 / 2 - 1 37 | 0 - 1 / 0 - 2 37 | 0 - 1 / 1 - 2 37 | 1 - 0 / 3 - 0 40 | 1 - 1 / 1 - 2 45 | 2 - 0 / 2 - 0 45 | 0 - 0 / 0 - 2 50 | 0 - 0 / 1 - 2 50 | 0 - 1 / 2 - 1 50 | 1 - 1 / 2 - 2 50 | 2 - 0 / 3 - 0 50 | 1 - 0 / 3 - 1 60 | 2 - 0 / 2 - 1 65 | 0 - 1 / 2 - 2 70 | 1 - 0 / 1 - 2 70 | 1 - 0 / 2 - 2 75 | 1 - 1 / 3 - 1 75 | 0 - 0 / 3 - 0 80 | 2 - 0 / 3 - 1 80 | 2 - 1 / 2 - 1 80 | 0 - 2 / 0 - 2 90 | 0 - 2 / 1 - 2 90 | 0 - 0 / 2 - 2 100 | 2 - 1 / 3 - 1 100 | 0 - 1 / 0 - 3 110 | 0 - 1 / 1 - 3 110 | 1 - 1 / 3 - 2 110 | 2 - 0 / 4 - 0 110 | 0 - 0 / 3 - 1 120 | 1 - 0 / 4 - 0 120 | 1 - 2 / 1 - 2 120 | 1 - 2 / 2 - 2 120 | 2 - 1 / 2 - 2 120 | 0 - 1 / 3 - 1 150 | 0 - 2 / 0 - 3 150 | 0 - 2 / 1 - 3 150 | 1 - 1 / 1 - 3 150 | 1 - 1 / 2 - 3 150 | 2 - 1 / 3 - 2 150 | 0 - 2 / 2 - 2 175 | 1 - 0 / 3 - 2 175 | 2 - 0 / 4 - 1 175 | 3 - 0 / 3 - 0 175 | 0 - 0 / 0 - 3 200 | 0 - 0 / 1 - 3 200 | 0 - 1 / 2 - 3 200 | 0 - 2 / 2 - 3 200 | 1 - 0 / 4 - 1 200 | 1 - 2 / 1 - 3 200 | 1 - 2 / 2 - 3 200 | 2 - 0 / 2 - 2 200 | 2 - 1 / 4 - 1 200 | 3 - 0 / 4 - 0 200 | 0 - 1 / 3 - 2 250 | 1 - 1 / 4 - 1 250 | 1 - 2 / 3 - 2 250 | 2 - 0 / 3 - 2 250 | 1 - 0 / 1 - 3 300 | 1 - 1 / 3 - 3 300 | 2 - 2 / 2 - 2 300 | 3 - 0 / 3 - 1 300 | 0 - 0 / 3 - 2 350 | 0 - 0 / 4 - 0 350 | 1 - 0 / 2 - 3 350 | 1 - 1 / 4 - 2 350 | 1 - 2 / 3 - 3 350 | 2 - 0 / 5 - 0 350 | 2 - 1 / 4 - 2 350 | 2 - 2 / 3 - 2 350 | 3 - 0 / 4 - 1 350 | 3 - 1 / 3 - 1 350 | 0 - 2 / 0 - 4 400 | 0 - 2 / 1 - 4 400 | 2 - 1 / 2 - 3 400 | 2 - 1 / 3 - 3 400 | 3 - 1 / 4 - 1 400 | 0 - 0 / 2 - 3 450 | 0 - 1 / 0 - 4 450 | 0 - 1 / 1 - 4 450 | 3 - 0 / 5 - 0 450 | 2 - 0 / 4 - 2 500 | 2 - 2 / 2 - 3 500 | 2 - 2 / 3 - 3 500 | 0 - 3 / 0 - 3 500 | 0 - 3 / 1 - 3 500
+- **Asian Handicap (Current Score 0 - 0)**: Crystal Palace FC -1.0 3.1 | Sunderland +1.0 1.4 | Crystal Palace FC -0.5 2.05 | Sunderland +0.5 1.82 | Crystal Palace FC 0.0 1.52 | Sunderland 0.0 2.65
+- **Asian (Over/Under) Goals**: Over 2.0 1.53 | Under 2.0 2.6 | Over 2.5 2.02 | Under 2.5 1.83 | Over 3.0 2.82 | Under 3.0 1.45
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Crystal Palace FC -0.5 2.75 | Sunderland +0.5 1.45 | Crystal Palace FC 0.0 1.6 | Sunderland 0.0 2.37
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.47 | Under 0.5 2.72 | Over 1.0 2 | Under 1.0 1.82 | Over 1.5 3 | Under 1.5 1.4
+- **First Goal Before 31:00**: Goal Before Minute 31 1.87 | No Goal Before Minute 31 1.88
+- **Goal Scored After Minute 72:00**: Goal After Minute 72 1.88 | No Goal After Minute 72 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4.35 | No Goal Before Minute 10:00 1.19 | Goal Before Minute 20:00 2.55 | No Goal Before Minute 20:00 1.47 | Goal Before Minute 30:00 1.9 | No Goal Before Minute 30:00 1.83 | Goal Before Minute 40:00 1.57 | No Goal Before Minute 40:00 2.3 | Goal Before Minute 50:00 1.37 | No Goal Before Minute 50:00 2.95 | Goal Before Minute 60:00 1.25 | No Goal Before Minute 60:00 3.75 | Goal Before Minute 70:00 1.17 | No Goal Before Minute 70:00 4.65 | Goal Before Minute 80:00 1.12 | No Goal Before Minute 80:00 5.8
+- **Crystal Palace FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.2 | No Goal Before Minute 10 10:00 1.1 | Goal Before Minute 20 20:00 3.7 | No Goal Before Minute 20 20:00 1.25 | Goal Before Minute 30 30:00 2.72 | No Goal Before Minute 30 30:00 1.42 | Goal Before Minute 40 40:00 2.15 | No Goal Before Minute 40 40:00 1.65 | Goal Before Minute 50 50:00 1.82 | No Goal Before Minute 50 50:00 1.93 | Goal Before Minute 60 60:00 1.6 | No Goal Before Minute 60 60:00 2.25 | Goal Before Minute 70 70:00 1.45 | No Goal Before Minute 70 70:00 2.65 | Goal Before Minute 80 80:00 1.34 | No Goal Before Minute 80 80:00 3.1
+- **Sunderland Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.3 | No Goal Before Minute 10 10:00 1.07 | Goal Before Minute 20 20:00 4.65 | No Goal Before Minute 20 20:00 1.17 | Goal Before Minute 30 30:00 3.4 | No Goal Before Minute 30 30:00 1.29 | Goal Before Minute 40 40:00 2.75 | No Goal Before Minute 40 40:00 1.42 | Goal Before Minute 50 50:00 2.27 | No Goal Before Minute 50 50:00 1.6 | Goal Before Minute 60 60:00 1.98 | No Goal Before Minute 60 60:00 1.78 | Goal Before Minute 70 70:00 1.75 | No Goal Before Minute 70 70:00 2 | Goal Before Minute 80 80:00 1.6 | No Goal Before Minute 80 80:00 2.25
+- **Result By Minute 00:00 - 09:59**: Crystal Palace FC 7.8 | Draw 1.18 | Sunderland 10.5
+- **Result By Minute 00:00 - 19:59**: Crystal Palace FC 4.7 | Draw 1.42 | Sunderland 6.5
+- **Result By Minute 00:00 - 29:59**: Crystal Palace FC 3.6 | Draw 1.67 | Sunderland 5.1
+- **Result By Minute 00:00 - 39:59**: Crystal Palace FC 3 | Draw 1.95 | Sunderland 4.45
+- **Result By Minute 00:00 - 49:59**: Crystal Palace FC 2.65 | Draw 2.25 | Sunderland 4.05
+- **Result By Minute 00:00 - 59:59**: Crystal Palace FC 2.42 | Draw 2.52 | Sunderland 3.85
+- **Result By Minute 00:00 - 69:59**: Crystal Palace FC 2.27 | Draw 2.77 | Sunderland 3.7
+- **Result By Minute 00:00 - 79:59**: Crystal Palace FC 2.15 | Draw 3 | Sunderland 3.65
+- **Result per Minute Range (00:00 - 14:59)**: Crystal Palace FC 5.7 | Draw 1.3 | Sunderland 7.8
+- **Result per Minute Range (15:00 - 29:59)**: Crystal Palace FC 5.3 | Draw 1.35 | Sunderland 7.3
+- **Result per Minute Range (30:00 - 45:00)**: Crystal Palace FC 4.8 | Draw 1.4 | Sunderland 6.7
+- **Result per Minute Range (45:00 - 59:59)**: Crystal Palace FC 4.8 | Draw 1.4 | Sunderland 6.7
+- **Result per Minute Range (60:00 - 74:59)**: Crystal Palace FC 4.6 | Draw 1.44 | Sunderland 6.4
+- **Result per Minute Range (75:00 - 90:00)**: Crystal Palace FC 3.85 | Draw 1.6 | Sunderland 5.5
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 3.2 | Under 0.5 1.32
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.92 | Under 0.5 1.37
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.62 | Under 0.5 1.45
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.65 | Under 0.5 1.45
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.5 | Under 0.5 1.5
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.35 | 10:00 - 19:59 5.3 | 20:00 - 29:59 6.3 | 30:00 - 39:59 7.6 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11.5 | 60:00 - 69:59 14.5 | 70:00 - 79:59 19 | 80:00 - 90+ 18.5 | No Score 8.5
+- **Time of Next Goal Crystal Palace FC (Goal 1)**: 00:00 - 09:59 6.2 | 10:00 - 19:59 7.5 | 20:00 - 29:59 8.25 | 30:00 - 39:59 9 | 40:00 - 49:59 9.25 | 50:00 - 59:59 11 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12.5 | No Score 3.9
+- **Time of Next Goal Sunderland (Goal 1)**: 00:00 - 09:59 7.3 | 10:00 - 19:59 9.75 | 20:00 - 29:59 10.25 | 30:00 - 39:59 11 | 40:00 - 49:59 10.75 | 50:00 - 59:59 12 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 11.75 | No Score 2.62
+- **Exact Total Goals**: 0 8.5 | 1 4.5 | 2 3.5 | 3 4.05 | 4 6 | 5 11 | 6 24 | 7+ 16.5
+- **Win Rest of Match [0 - 0]**: Crystal Palace FC 2.07 | Draw 3.45 | Sunderland 3.65
+- **Corners Odd/Even**: Odd 1.87 | Even 1.87
+- **Half-Time/Full-Time Corners**: Crystal Palace FC / Crystal Palace FC 2.2 | Crystal Palace FC / Draw 17.5 | Crystal Palace FC / Sunderland 16.5 | Draw / Crystal Palace FC 8.25 | Draw / Draw 21 | Draw / Sunderland 12.5 | Sunderland / Crystal Palace FC 11.25 | Sunderland / Draw 17 | Sunderland / Sunderland 4.3
+- **Second-Half Draw No Bet**: Crystal Palace FC 1.53 | Sunderland 2.4
+- **Over 1.5 Goals Scored in Both Halves**: Yes 5.5 | No 1.13
+- **Under 1.5 Goals Scored in Both Halves**: Yes 2.32 | No 1.57
+- **First Half Offsides Over/Under**: Over 1.5 2.15 | Under 1.5 1.65
+- **Next Set Piece after min (01:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.3 | Corner Kick 5.9
+- **Next Set Piece after min (02:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.3 | Corner Kick 5.9
+- **Next Set Piece after min (03:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.25 | Corner Kick 5.9
+- **What will happen at (00:00 - 00:59)**: Corner Kick 7.2 | Offside 14 | Booking 32 | Goal 27
+- **What will happen at (01:00 - 01:59)**: Corner Kick 7.3 | Offside 14 | Booking 32 | Goal 22
+- **What will happen at (02:00 - 02:59)**: Corner Kick 7.4 | Offside 14 | Booking 32 | Goal 18.5
+- **What will happen at (00:00 - 04:59)**: Corner Kick 2.35 | Offside 4.5 | Booking 11.25 | Goal 6.7
+- **What will happen at (05:00 - 09:59)**: Corner Kick 2.15 | Offside 4.6 | Booking 8.75 | Goal 5.9
+- **What will happen at (10:00 - 14:59)**: Corner Kick 2.15 | Offside 4.65 | Booking 6.8 | Goal 5.8
 
 ## Premier League
-### Hull City - Tottenham Hotspur · 14/12 17:00 · EN VIVO
-- **Match Result**: 1 1.31 | X 5 | 2 9.75
-- **Over/Under Total Goals**: Over 2.5 1.19 | Under 2.5 4.4
-- **Over/Under Total Goals**: Over 3.5 1.91 | Under 3.5 1.83
-- **Over/Under Total Goals**: Over 4.5 3.9 | Under 4.5 1.23
-- **Over/Under Total Goals**: Over 5.5 8.25 | Under 5.5 1.05
-- **Over/Under Total Goals**: Over 6.5 11.75 | Under 6.5 1.015
-- **Next Team to Score (Goal 3)**: Hull City 4.05 | No Score 4.4 | Tottenham Hotspur 1.6
-- **Double Chance**: Hull City or Draw 1.07 | Hull City or Tottenham Hotspur 1.17 | Tottenham Hotspur or Draw 3.55
-- **Both Teams to Score**: Yes 1.36 | No 3
-- **Draw No Bet**: Hull City 1.07 | Tottenham Hotspur 7.4
-- **Asian Handicap (Current Score 2 - 0)**: Hull City 0.0 4.4 | Tottenham Hotspur 0.0 1.22
-- **Asian Handicap (Current Score 2 - 0)**: Hull City +0.5 2.12 | Tottenham Hotspur -0.5 1.72
-- **Asian Handicap (Current Score 2 - 0)**: Hull City +1.0 1.52 | Tottenham Hotspur -1.0 2.55
-- **Asian Handicap (Current Score 2 - 0)**: Hull City +1.5 1.31 | Tottenham Hotspur -1.5 3.5
-- **Asian (Over/Under) Goals**: Over 3.0 1.35 | Under 3.0 3.25
-- **Asian (Over/Under) Goals**: Over 3.5 1.95 | Under 3.5 1.87
-- **Asian (Over/Under) Goals**: Over 4.0 3.05 | Under 4.0 1.39
-- **Hull City - Over/Under Total Goals**: Over 2.5 2.57 | Under 2.5 1.47
-- **Hull City - Over/Under Total Goals**: Over 3.5 8.75 | Under 3.5 1.05
-- **Hull City - Over/Under Total Goals**: Over 4.5 14 | Under 4.5 1.005
-- **Tottenham Hotspur - Over/Under Total Goals**: Over 0.5 1.36 | Under 0.5 3
-- **Tottenham Hotspur - Over/Under Total Goals**: Over 1.5 2.67 | Under 1.5 1.44
-- **Tottenham Hotspur - Over/Under Total Goals**: Over 2.5 6.6 | Under 2.5 1.09
-- **Tottenham Hotspur - Over/Under Total Goals**: Over 3.5 11.25 | Under 3.5 1.02
-- **Correct Score**: 2 - 0 4.4 | 2 - 1 3.7 | 3 - 0 9.25 | 3 - 1 7.8 | 3 - 2 12.5 | 4 - 0 37 | 4 - 1 30 | 4 - 2 50 | 4 - 3 110 | 5 - 0 200 | 5 - 1 175 | 5 - 2 300 | 5 - 3 700 | 2 - 2 5.7 | 3 - 3 27 | 4 - 4 350 | 2 - 3 14 | 2 - 4 45 | 3 - 4 90 | 2 - 5 175 | 3 - 5 350 | 2 - 6 800
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.1 | (4-0) (5-0) or (6-0) 30 | (2-1) (3-1) or (4-1) 2.47 | (3-2) (4-2) (4-3) or (5-1) 9 | (2-3) (2-4) (3-4) or (1-5) 9.75 | Hull City to win by any other score 150 | Tottenham Hotspur to win by any other score 90 | Score Draw 5
-- **Anytime Correct Score**: 2 - 1 1.6 | 3 - 0 4.05 | 3 - 1 4.75 | 3 - 2 7.9 | 4 - 0 22 | 4 - 1 20 | 4 - 2 32 | 4 - 3 80 | 5 - 0 150 | 5 - 1 120 | 5 - 2 200 | 2 - 2 3.3 | 3 - 3 18.5 | 4 - 4 250 | 2 - 3 8.25 | 2 - 4 27 | 3 - 4 60 | 2 - 5 120 | 3 - 5 250
-- **Match Result with Over/Under (2.5)**: Hull City and Over 2.5 1.67 | Hull City and Under 2.5 4.15 | Tottenham Hotspur and Over 2.5 8.5 | Draw and Over 2.5 4.55
-- **Match Result with Over/Under (3.5)**: Hull City and Over 3.5 3.5 | Hull City and Under 3.5 1.78 | Tottenham Hotspur and Over 3.5 8.5 | Draw and Over 3.5 4.55
-- **Match Result with Over/Under (4.5)**: Hull City and Over 4.5 6.5 | Hull City and Under 4.5 1.5 | Tottenham Hotspur and Over 4.5 8.5 | Draw and Over 4.5 22 | Draw and Under 4.5 5.2
-- **Match Result with Over/Under (5.5)**: Hull City and Over 5.5 22 | Hull City and Under 5.5 1.32 | Tottenham Hotspur and Over 5.5 20 | Tottenham Hotspur and Under 5.5 11.75 | Draw and Over 5.5 21 | Draw and Under 5.5 5.2
-- **Match Result or Over/Under Total Goals 2.5**: Hull City or Under 2.5 1.25 | Draw or Over 2.5 1.18 | Draw or Under 2.5 2.15 | Tottenham Hotspur or Over 2.5 1.18 | Tottenham Hotspur or Under 2.5 2.67
-- **Match Result / Both Teams to Score**: Hull City / Yes 2.02 | Hull City / No 2.85 | Draw / Yes 5 | Tottenham Hotspur / Yes 9.75
-- **Match Result or Both Teams to Score**: Hull City or NG 1.25 | Draw or GG 1.31 | Draw or NG 1.78 | Tottenham Hotspur or GG 1.31 | Tottenham Hotspur or NG 2.07
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.35 | No and Over 2.5 6.8 | No and Under 2.5 4.1
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 1.98 | No and Over 3.5 30 | Yes and Under 3.5 3.65 | No and Under 3.5 3.15
-- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 3.85 | No and Over 4.5 175 | Yes and Under 4.5 1.91 | No and Under 4.5 2.95
-- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 8.75 | Yes and Under 5.5 1.5 | No and Under 5.5 2.85
-- **Both Teams to Score or Over 2.5**: Yes 1.2 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 4.2
-- **Double Chance with Over/Under (2.5)**: Hull City or Tottenham Hotspur and Over 2.5 1.5 | Hull City or Tottenham Hotspur and Under 2.5 4.35 | Hull City or Draw and Over 2.5 1.33 | Hull City or Draw and Under 2.5 4.35 | Tottenham Hotspur or Draw and Over 2.5 3.4
-- **Double Chance with Over/Under (3.5)**: Hull City or Tottenham Hotspur and Over 3.5 2.85 | Hull City or Tottenham Hotspur and Under 3.5 1.85 | Hull City or Draw and Over 3.5 2.27 | Hull City or Draw and Under 3.5 1.85 | Tottenham Hotspur or Draw and Over 3.5 3.4
-- **Double Chance with Over/Under (4.5)**: Hull City or Tottenham Hotspur and Over 4.5 4.35 | Hull City or Tottenham Hotspur and Under 4.5 1.52 | Hull City or Draw and Over 4.5 5.9 | Hull City or Draw and Under 4.5 1.26 | Tottenham Hotspur or Draw and Over 4.5 7.2 | Tottenham Hotspur or Draw and Under 4.5 5.7
-- **Double Chance with Over/Under (5.5)**: Hull City or Tottenham Hotspur and Over 5.5 12.5 | Hull City or Tottenham Hotspur and Under 5.5 1.25 | Hull City or Draw and Over 5.5 13 | Hull City or Draw and Under 5.5 1.13 | Tottenham Hotspur or Draw and Over 5.5 12 | Tottenham Hotspur or Draw and Under 5.5 4.05
-- **Double Chance / Both Teams to Score**: Hull City or Tottenham Hotspur and Yes 1.78 | Hull City or Tottenham Hotspur and No 3 | Hull City or Draw and Yes 1.55 | Hull City or Draw and No 3 | Tottenham Hotspur or Draw and Yes 3.4
-- **Win Rest of Match [2 - 0]**: Hull City 6.3 | Draw 2.95 | Tottenham Hotspur 1.72
-- **Next Goal Before 50:00 (Goal 3)**: Goal Before Minute 50:00 4.3 | No Goal Before Minute 50:00 1.15
-- **Next Goal Before 60:00 (Goal 3)**: Goal Before Minute 60:00 2.2 | No Goal Before Minute 60:00 1.55
-- **Next Goal Before 70:00 (Goal 3)**: Goal Before Minute 70:00 1.62 | No Goal Before Minute 70:00 2.07
-- **Next Goal Before 80:00 (Goal 3)**: Goal Before Minute 80:00 1.35 | No Goal Before Minute 80:00 2.8
-- **Hull City Next Goal Before 50:00 (Goal 3)**: Goal Before Minute 50 8 | No Goal Before Minute 50 1.025
-- **Hull City Next Goal Before 60:00 (Goal 3)**: Goal Before Minute 60 5.6 | No Goal Before Minute 60 1.08
-- **Hull City Next Goal Before 70:00 (Goal 3)**: Goal Before Minute 70 4 | No Goal Before Minute 70 1.18
-- **Hull City Next Goal Before 80:00 (Goal 3)**: Goal Before Minute 80 3.15 | No Goal Before Minute 80 1.28
-- **Tottenham Hotspur Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 5.3 | No Goal Before Minute 50 1.1
-- **Tottenham Hotspur Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 2.75 | No Goal Before Minute 60 1.36
-- **Tottenham Hotspur Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 1.95 | No Goal Before Minute 70 1.7
-- **Tottenham Hotspur Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 1.6 | No Goal Before Minute 80 2.12
-- **Time of Next Goal (Goal 3)**: 40:00 - 49:59 4.85 | 50:00 - 59:59 3.9 | 60:00 - 69:59 5.1 | 70:00 - 79:59 6.7 | 80:00 - 90+ 6.9 | No Score 4.4
-- **Time of Next Goal Hull City (Goal 3)**: 40:00 - 49:59 13 | 50:00 - 59:59 9.25 | 60:00 - 69:59 9.75 | 70:00 - 79:59 10.25 | 80:00 - 90+ 8.25 | No Score 1.47
-- **Time of Next Goal Tottenham Hotspur (Goal 1)**: 40:00 - 49:59 6.2 | 50:00 - 59:59 4.7 | 60:00 - 69:59 5.7 | 70:00 - 79:59 6.8 | 80:00 - 90+ 6.4 | No Score 3
-- **Method of Goal Score (Goal 3)**: Shot 1.67 | Header 6.6 | Penalty 8 | Own Goal 35 | Free Kick 17.5 | No Score 4.4
-- **Next Corner Team (Corner 5)**: Hull City 3.3 | Tottenham Hotspur 1.29
-- **Over/Under Corners**: Over 8.5 1.33 | Under 8.5 3.05
-- **Over/Under Corners**: Over 9.5 1.67 | Under 9.5 2.07
-- **Over/Under Corners**: Over 10.5 2.25 | Under 10.5 1.57
-- **Over/Under Corners**: Over 11.5 3.3 | Under 11.5 1.29
-- **Over/Under Corners**: Over 12.5 4.85 | Under 12.5 1.14
-- **Corners 3-Way**: Over 8 1.33 | Exactly 8 5.6 | Under 8 5.1
-- **Corners 3-Way**: Over 9 1.67 | Exactly 9 5.1 | Under 9 3.05
-- **Corners 3-Way**: Over 10 2.25 | Exactly 10 5.2 | Under 10 2.07
-- **Corners 3-Way**: Over 11 3.3 | Exactly 11 5.6 | Under 11 1.57
-- **Corners 3-Way**: Over 12 4.85 | Exactly 12 7 | Under 12 1.29
-- **Hull City Over/Under Corners**: Over 2.5 1.21 | Under 2.5 3.75
-- **Hull City Over/Under Corners**: Over 3.5 1.93 | Under 3.5 1.75
-- **Hull City Over/Under Corners**: Over 4.5 3.7 | Under 4.5 1.22
-- **Tottenham Hotspur Over/Under Corners**: Over 5.5 1.45 | Under 5.5 2.5
-- **Tottenham Hotspur Over/Under Corners**: Over 6.5 1.98 | Under 6.5 1.72
-- **Tottenham Hotspur Over/Under Corners**: Over 7.5 2.92 | Under 7.5 1.34
-- **Second Half Hull City Over/Under Corners**: Over 1.5 2.02 | Under 1.5 1.75
-- **Second Half Tottenham Hotspur Over/Under Corners**: Over 4.5 2.07 | Under 4.5 1.7
-- **Team With Most Corners**: Hull City 7.4 | Tie 6.9 | Tottenham Hotspur 1.15
-- **Race to X Corners**: Hull City to 5 7.7 | Tottenham Hotspur to 5 1.25 | Neither to 5 5.8
-- **Race to X Corners**: Hull City to 7 32 | Tottenham Hotspur to 7 2 | Neither to 7 1.75
-- **Race to X Corners**: Hull City to 9 75 | Tottenham Hotspur to 9 4.65 | Neither to 9 1.15
-- **Race to X Corners**: Hull City to 11 90 | Tottenham Hotspur to 11 9.75 | Neither to 11 1.015
-- **Corners Odd/Even**: Odd 1.83 | Even 1.83
-- **Corners Correct Score**: 3 - 6 12.5 | 3 - 5 14 | 3 - 7 14.5 | 4 - 6 15.5 | 4 - 7 17 | 4 - 5 18.5 | 2 - 6 19 | 3 - 8 19 | 2 - 5 21 | 2 - 7 21 | 3 - 4 22 | 4 - 8 22 | 4 - 4 23 | 2 - 8 27 | 5 - 6 28 | 3 - 9 28 | 5 - 5 32 | 5 - 7 32 | 2 - 4 35 | 4 - 9 37 | 5 - 4 40 | 2 - 9 40 | 3 - 3 45 | 5 - 8 45 | 3 - 10 45 | 4 - 3 55 | 6 - 5 60 | 6 - 7 65 | 5 - 9 65 | 4 - 10 65 | 2 - 10 70 | 6 - 6 75 | 2 - 3 75 | 5 - 3 80 | 6 - 8 100 | 6 - 4 110 | 5 - 10 110 | 3 - 11 110
-- **Corner Ranges**: 4-6 8.5 | 7-9 1.93 | 10-12 1.85 | 13-15 4.1 | 16-18 16.5 | 19+ 120
-- **Timed Corners Over/Under (40:00 - 49:59)**: Over 1.5 1.87 | Under 1.5 1.78
-- **Total Cards Over/Under**: Over 5.5 1.57 | Under 5.5 2.32
-- **Total Cards Over/Under**: Over 6.5 2.25 | Under 6.5 1.6
-- **Total Cards Over/Under**: Over 7.5 3.4 | Under 7.5 1.29
-- **Asian (Over/Under) Total Cards**: Over 6.0 1.85 | Under 6.0 1.93
-- **Total Red Cards**: Over 0.5 3.7 | Under 0.5 1.25
-- **To Get a Card**: Nobel Mendy: Nobel Mendy (Hull City) 2.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 2.35 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 3.85 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 4.4 | James Maddison: James Maddison (Tottenham Hotspur) 4.6 | Archie Gray: Archie Gray (Tottenham Hotspur) 4.6 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 4.9 | Semi Ajayi: Semi Ajayi (Hull City) 5 | Lewie Coyle: Lewie Coyle (Hull City) 5.1 | Regan Slater: Regan Slater (Hull City) 5.3 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 5.4 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 5.6 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 5.9 | Ryan Giles: Ryan Giles (Hull City) 6.1 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 6.1 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 7.3 | Konstantinos Tzolakis: Konstantinos Tzolakis (Hull City) 8.25 | Sorba Thomas: Sorba Thomas (Hull City) 9 | Antonin Kinsky: Antonin Kinsky (Tottenham Hotspur) 16
-- **Team to Receive Next Booking 4**: Hull City 1.75 | No Bookings 8.75 | Tottenham Hotspur 2.1
-- **Straight Red Card**: Yes 5.1
-- **Hull City Red Card**: Yes 3.8 | No 1.23
-- **Tottenham Hotspur Red Card**: Yes 9.5 | No 1.025
-- **Hull City Total Cards Over/Under**: Over 4.5 1.75 | Under 4.5 2.02
-- **Tottenham Hotspur Total Cards Over/Under**: Over 1.5 2.12 | Under 1.5 1.67
-- **Hull City Second Half Total Cards Over/Under**: Over 1.5 1.78 | Under 1.5 1.98
-- **Tottenham Hotspur Second Half Total Cards Over/Under**: Over 1.5 2.2 | Under 1.5 1.62
-- **Handicap - Cards**: Hull City -3.5 1.98 | Tottenham Hotspur +3.5 1.65
-- **Handicap - Cards**: Hull City -4.5 3.5 | Tottenham Hotspur +4.5 1.21
-- **Handicap - Cards**: Hull City -2.5 1.31 | Tottenham Hotspur +2.5 2.87
-- **Race to X Cards (Card 5)**: Hull City 1.72 | Tottenham Hotspur 14.5 | Neither 1.88
-- **Race to X Cards (Card 6)**: Hull City 2.92 | Tottenham Hotspur 18 | Neither 1.28
-- **Race to X Cards (Card 7)**: Hull City 4.75 | Tottenham Hotspur 21 | Neither 1.08
-- **Race to X Cards (Card 8)**: Hull City 6.5 | Tottenham Hotspur 21 | Neither 1.02
-- **Cards Correct Score**: 4 - 1 7.3 | 5 - 1 8.5 | 4 - 0 9.5 | 5 - 2 10.75 | 4 - 2 11 | 3 - 1 12.5 | 3 - 0 12.5 | 5 - 0 13.5 | 6 - 1 14.5 | 6 - 2 16 | 5 - 3 21 | 3 - 2 23 | 4 - 3 25 | 6 - 3 26 | 6 - 0 27 | 7 - 2 32 | 7 - 1 35 | 7 - 3 45 | 5 - 4 55 | 3 - 3 60 | 6 - 4 60
-- **Cards Ranges**: 3-4 4.05 | 5-6 1.98 | 7-8 2.55 | 9-10 5 | 11+ 11.5
-- **Both teams to receive a card**: Yes 1.26 | No 3.6
-- **Both teams to receive 2+ cards**: Yes 2.12 | No 1.67
-- **Card shown in both halves**: Yes 1.04 | No 9.25
-- **Tottenham Hotspur Penalty Awarded**: Yes 8.5 | No 1.05
-- **Two Penalties Awarded**: Yes 6.9 | No 1.08
-- **Team to Score a Penalty**: Tottenham Hotspur 13
-- **Team to Miss a Penalty**: Hull City 75 | Tottenham Hotspur 37
-- **Red Card and Penalty Awarded**: Yes 3.7 | No 1.25
-- **Team with Most Cards**: Hull City 1.02 | Draw 13 | Tottenham Hotspur 13
-- **Next Player to Score (Goal 3)**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 5.7 | James Maddison: James Maddison (Tottenham Hotspur) 6.1 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 7.3 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 8 | O. McBurnie: O. McBurnie (Hull City) 11.75 | Sorba Thomas: Sorba Thomas (Hull City) 14.5 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 17.5 | Archie Gray: Archie Gray (Tottenham Hotspur) 19 | Matt Crooks: Matt Crooks (Hull City) 20 | Regan Slater: Regan Slater (Hull City) 21 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 25 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 26 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 27 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 30 | Lewie Coyle: Lewie Coyle (Hull City) 32 | Ryan Giles: Ryan Giles (Hull City) 32 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 37 | Nobel Mendy: Nobel Mendy (Hull City) 40 | Semi Ajayi: Semi Ajayi (Hull City) 60 | John Egan: John Egan (Hull City) 60
-- **Score Anytime**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 3.4 | James Maddison: James Maddison (Tottenham Hotspur) 3.6 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 4.25 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 4.65 | Sorba Thomas: Sorba Thomas (Hull City) 8 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 10 | Archie Gray: Archie Gray (Tottenham Hotspur) 10.5 | Matt Crooks: Matt Crooks (Hull City) 11.25 | Regan Slater: Regan Slater (Hull City) 11.5 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 14 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 14.5 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 15 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 17 | Lewie Coyle: Lewie Coyle (Hull City) 18.5 | Ryan Giles: Ryan Giles (Hull City) 18.5 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 21 | Nobel Mendy: Nobel Mendy (Hull City) 24 | John Egan: John Egan (Hull City) 35 | Semi Ajayi: Semi Ajayi (Hull City) 35
-- **To score 2+ Goals**: O. McBurnie: O. McBurnie (Hull City) 6.1 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 16.5 | James Maddison: James Maddison (Tottenham Hotspur) 18 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 24 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 27 | Sorba Thomas: Sorba Thomas (Hull City) 55 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 65 | Matt Crooks: Matt Crooks (Hull City) 70 | Regan Slater: Regan Slater (Hull City) 70 | Archie Gray: Archie Gray (Tottenham Hotspur) 70 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 80 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 80 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 80 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 90 | Lewie Coyle: Lewie Coyle (Hull City) 90 | Ryan Giles: Ryan Giles (Hull City) 90 | Nobel Mendy: Nobel Mendy (Hull City) 90 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 90 | Semi Ajayi: Semi Ajayi (Hull City) 100 | John Egan: John Egan (Hull City) 100
-- **Player Hat-Trick**: O. McBurnie: O. McBurnie (Hull City) 45 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 65 | James Maddison: James Maddison (Tottenham Hotspur) 65 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 80 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 80 | Sorba Thomas: Sorba Thomas (Hull City) 100 | Matt Crooks: Matt Crooks (Hull City) 100 | Regan Slater: Regan Slater (Hull City) 100 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 100 | Semi Ajayi: Semi Ajayi (Hull City) 100 | Lewie Coyle: Lewie Coyle (Hull City) 100 | John Egan: John Egan (Hull City) 100 | Ryan Giles: Ryan Giles (Hull City) 100 | Nobel Mendy: Nobel Mendy (Hull City) 100 | Archie Gray: Archie Gray (Tottenham Hotspur) 100 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 100 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 100 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 100 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 100 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 100
-- **Player to Score or Give an Assist**: Matt Crooks: Matt Crooks (Hull City) 6 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 7.2 | Regan Slater: Regan Slater (Hull City) 6 | Sorba Thomas: Sorba Thomas (Hull City) 5 | Lewie Coyle: Lewie Coyle (Hull City) 8 | Ryan Giles: Ryan Giles (Hull City) 6.7 | Archie Gray: Archie Gray (Tottenham Hotspur) 5.8 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 2.65 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 2.85 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 5.3 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 2.6 | James Maddison: James Maddison (Tottenham Hotspur) 2.72 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 6.3 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 5.8
-- **O. McBurnie Shots On Target**: O. McBurnie: 2+ 2.77 | O. McBurnie: 3+ 10.5 | O. McBurnie: 4+ 21
-- **Regan Slater Shots On Target**: Regan Slater: 2+ 4.7 | Regan Slater: 3+ 19 | Regan Slater: 4+ 25
-- **James Maddison Shots On Target**: James Maddison: 1+ 1.53 | James Maddison: 2+ 3.3 | James Maddison: 3+ 8.75 | James Maddison: 4+ 17.5 | James Maddison: 5+ 23
-- **Dominic Solanke Shots On Target**: Dominic Solanke: 1+ 1.67 | Dominic Solanke: 2+ 3.95 | Dominic Solanke: 3+ 11 | Dominic Solanke: 4+ 20
-- **Luca Williams Barnett Shots On Target**: Luca Williams Barnett: 1+ 1.75 | Luca Williams Barnett: 2+ 4.25 | Luca Williams Barnett: 3+ 12 | Luca Williams Barnett: 4+ 21
-- **Mohammed Kudus Shots On Target**: Mohammed Kudus: 1+ 1.98 | Mohammed Kudus: 2+ 5.9 | Mohammed Kudus: 3+ 15 | Mohammed Kudus: 4+ 23
-- **Sorba Thomas Shots On Target**: Sorba Thomas: 1+ 3.25 | Sorba Thomas: 2+ 13 | Sorba Thomas: 3+ 23
-- **Archie Gray Shots On Target**: Archie Gray: 1+ 3.7 | Archie Gray: 2+ 15 | Archie Gray: 3+ 24
-- **Rodrigo Bentancur Shots On Target**: Rodrigo Bentancur: 1+ 3.85 | Rodrigo Bentancur: 2+ 16 | Rodrigo Bentancur: 3+ 24
-- **Pedro Porro Shots On Target**: Pedro Porro: 1+ 3.95 | Pedro Porro: 2+ 16 | Pedro Porro: 3+ 24
-- **Matt Crooks Shots On Target**: Matt Crooks: 1+ 4.55 | Matt Crooks: 2+ 18.5 | Matt Crooks: 3+ 24
-- **Andrew Robertson Shots On Target**: Andrew Robertson: 1+ 4.65 | Andrew Robertson: 2+ 18.5 | Andrew Robertson: 3+ 25
-- **Lucas Gourna-Douath Shots On Target**: Lucas Gourna-Douath: 1+ 5.6 | Lucas Gourna-Douath: 2+ 21
-- **Tosin Adarabioyo Shots On Target**: Tosin Adarabioyo: 1+ 5.9 | Tosin Adarabioyo: 2+ 22
-- **Micky van de Ven Shots On Target**: Micky van de Ven: 1+ 6.1 | Micky van de Ven: 2+ 22
-- **Lewie Coyle Shots On Target**: Lewie Coyle: 1+ 6.3 | Lewie Coyle: 2+ 22
-- **Ryan Giles Shots On Target**: Ryan Giles: 1+ 6.3 | Ryan Giles: 2+ 22
-- **Semi Ajayi Shots On Target**: Semi Ajayi: 1+ 7.2 | Semi Ajayi: 2+ 23
-- **John Egan Shots On Target**: John Egan: 1+ 7.4 | John Egan: 2+ 23
-- **Nobel Mendy Shots On Target**: Nobel Mendy: 1+ 7.6 | Nobel Mendy: 2+ 24
-- **O. McBurnie Total shots**: O. McBurnie: 4+ 1.7 | O. McBurnie: 5+ 3.65 | O. McBurnie: 6+ 11 | O. McBurnie: 7+ 19.5
-- **James Maddison Total shots**: James Maddison: 3+ 1.4 | James Maddison: 4+ 2.12 | James Maddison: 5+ 3.85 | James Maddison: 6+ 7.3 | James Maddison: 7+ 13 | James Maddison: 8+ 19
-- **Regan Slater Total shots**: Regan Slater: 3+ 2.3 | Regan Slater: 4+ 7.7 | Regan Slater: 5+ 18
-- **Luca Williams Barnett Total shots**: Luca Williams Barnett: 2+ 1.08 | Luca Williams Barnett: 3+ 1.5 | Luca Williams Barnett: 4+ 2.35 | Luca Williams Barnett: 5+ 4.5 | Luca Williams Barnett: 6+ 8.75 | Luca Williams Barnett: 7+ 15 | Luca Williams Barnett: 8+ 21
-- **Mohammed Kudus Total shots**: Mohammed Kudus: 2+ 1.13 | Mohammed Kudus: 3+ 1.6 | Mohammed Kudus: 4+ 2.65 | Mohammed Kudus: 5+ 5.4 | Mohammed Kudus: 6+ 10.5 | Mohammed Kudus: 7+ 17 | Mohammed Kudus: 8+ 22
-- **Rodrigo Bentancur Total shots**: Rodrigo Bentancur: 2+ 1.53 | Rodrigo Bentancur: 3+ 3.15 | Rodrigo Bentancur: 4+ 8.5 | Rodrigo Bentancur: 5+ 17 | Rodrigo Bentancur: 6+ 23
-- **Tosin Adarabioyo Total shots**: Tosin Adarabioyo: 2+ 2.15 | Tosin Adarabioyo: 3+ 6.7 | Tosin Adarabioyo: 4+ 16.5 | Tosin Adarabioyo: 5+ 23
-- **Matt Crooks Total shots**: Matt Crooks: 2+ 2.25 | Matt Crooks: 3+ 7.5 | Matt Crooks: 4+ 18 | Matt Crooks: 5+ 24
-- **Dominic Solanke Total shots**: Dominic Solanke: 1+ 1.07 | Dominic Solanke: 2+ 1.42 | Dominic Solanke: 3+ 2.2 | Dominic Solanke: 4+ 4.05 | Dominic Solanke: 5+ 7.7 | Dominic Solanke: 6+ 13.5 | Dominic Solanke: 7+ 19.5
-- **Pedro Porro Total shots**: Pedro Porro: 1+ 1.31 | Pedro Porro: 2+ 2.35 | Pedro Porro: 3+ 5.3 | Pedro Porro: 4+ 11.5 | Pedro Porro: 5+ 19
-- **Archie Gray Total shots**: Archie Gray: 1+ 1.75 | Archie Gray: 2+ 4.55 | Archie Gray: 3+ 11.75 | Archie Gray: 4+ 21
-- **Sorba Thomas Total shots**: Sorba Thomas: 1+ 1.82 | Sorba Thomas: 2+ 4.05 | Sorba Thomas: 3+ 12.5 | Sorba Thomas: 4+ 21
-- **Andrew Robertson Total shots**: Andrew Robertson: 1+ 1.95 | Andrew Robertson: 2+ 5.6 | Andrew Robertson: 3+ 14.5 | Andrew Robertson: 4+ 22
-- **Micky van de Ven Total shots**: Micky van de Ven: 1+ 2.27 | Micky van de Ven: 2+ 7.6 | Micky van de Ven: 3+ 18
-- **Lucas Gourna-Douath Total shots**: Lucas Gourna-Douath: 1+ 2.7 | Lucas Gourna-Douath: 2+ 10.25 | Lucas Gourna-Douath: 3+ 21
-- **Lewie Coyle Total shots**: Lewie Coyle: 1+ 3.1 | Lewie Coyle: 2+ 13 | Lewie Coyle: 3+ 23
-- **Ryan Giles Total shots**: Ryan Giles: 1+ 3.15 | Ryan Giles: 2+ 13 | Ryan Giles: 3+ 23
-- **John Egan Total shots**: John Egan: 1+ 3.4 | John Egan: 2+ 14.5 | John Egan: 3+ 24
-- **Nobel Mendy Total shots**: Nobel Mendy: 1+ 3.45 | Nobel Mendy: 2+ 15 | Nobel Mendy: 3+ 24
-- **Semi Ajayi Total shots**: Semi Ajayi: 1+ 3.55 | Semi Ajayi: 2+ 15.5 | Semi Ajayi: 3+ 24
-- **Either Player to Score Anytime**: Dominic Solanke or James Maddison 2.05 | Mohammed Kudus or Luca Williams Barnett 2.5 | Sorba Thomas or Dominic Solanke 2.62 | Sorba Thomas or James Maddison 2.72 | Luca Williams Barnett or Matt Crooks 3.3 | Mohammed Kudus or Matt Crooks 3.5 | Luca Williams Barnett or Ryan Giles 3.6 | Mohammed Kudus or Ryan Giles 3.85 | Ryan Giles or Matt Crooks 7.5
-- **Either Player to Score or Assist**: Dominic Solanke or James Maddison 1.83 | Dominic Solanke or Luca Williams Barnett 1.9 | James Maddison or Luca Williams Barnett 1.9 | Mohammed Kudus or Sorba Thomas 2.02 | Dominic Solanke or Ryan Giles 2.18 | James Maddison or Ryan Giles 2.22 | Luca Williams Barnett or Ryan Giles 2.3
-- **Either Player to Get a Card**: Nobel Mendy or Rodrigo Bentancur 1.7 | Pedro Porro or James Maddison 2.52 | Pedro Porro or Andrew Robertson 2.6 | James Maddison or Andrew Robertson 2.65 | Pedro Porro or Regan Slater 2.67 | Regan Slater or James Maddison 2.75 | Regan Slater or Andrew Robertson 2.85
-- **Either Player to Assist**: Mohammed Kudus or Luca Williams Barnett 3 | Mohammed Kudus or James Maddison 3.2 | Luca Williams Barnett or James Maddison 3.9 | Andrew Robertson or Dominic Solanke 4.6 | Dominic Solanke or O. McBurnie 4.65 | Andrew Robertson or O. McBurnie 4.75 | Dominic Solanke or Sorba Thomas 5.1 | Andrew Robertson or Sorba Thomas 5.2 | Sorba Thomas or O. McBurnie 5.2
-- **Mohammed Kudus Total Assists**: Mohammed Kudus: 1+ 4.1 | Mohammed Kudus: 2+ 17 | Mohammed Kudus: 3+ 24
-- **Luca Williams Barnett Total Assists**: Luca Williams Barnett: 1+ 5.3 | Luca Williams Barnett: 2+ 20
-- **James Maddison Total Assists**: James Maddison: 1+ 6.1 | James Maddison: 2+ 22
-- **Dominic Solanke Total Assists**: Dominic Solanke: 1+ 6.3 | Dominic Solanke: 2+ 22
-- **Andrew Robertson Total Assists**: Andrew Robertson: 1+ 6.5 | Andrew Robertson: 2+ 22
-- **O. McBurnie Total Assists**: O. McBurnie: 1+ 6.5 | O. McBurnie: 2+ 23
-- **Ryan Giles Total Assists**: Ryan Giles: 1+ 6.8 | Ryan Giles: 2+ 23
-- **Rodrigo Bentancur Total Assists**: Rodrigo Bentancur: 1+ 7 | Rodrigo Bentancur: 2+ 23
-- **Pedro Porro Total Assists**: Pedro Porro: 1+ 7 | Pedro Porro: 2+ 23
-- **Regan Slater Total Assists**: Regan Slater: 1+ 7.3 | Regan Slater: 2+ 23
-- **Sorba Thomas Total Assists**: Sorba Thomas: 1+ 7.3 | Sorba Thomas: 2+ 23
-- **Matt Crooks Total Assists**: Matt Crooks: 1+ 7.4 | Matt Crooks: 2+ 23
-- **Lucas Gourna-Douath Total Assists**: Lucas Gourna-Douath: 1+ 7.4 | Lucas Gourna-Douath: 2+ 23
-- **Archie Gray Total Assists**: Archie Gray: 1+ 7.4 | Archie Gray: 2+ 23
-- **Lewie Coyle Total Assists**: Lewie Coyle: 1+ 7.9 | Lewie Coyle: 2+ 24
-- **Konstantinos Tzolakis Goalkeeper Saves**: Konstantinos Tzolakis: 2+ 1.33 | Konstantinos Tzolakis: 3+ 2.02 | Konstantinos Tzolakis: 4+ 3.4 | Konstantinos Tzolakis: 5+ 6.6 | Konstantinos Tzolakis: 6+ 12
-- **Antonin Kinsky Goalkeeper Saves**: Antonin Kinsky: 2+ 1.47 | Antonin Kinsky: 3+ 3.05 | Antonin Kinsky: 4+ 7.8 | Antonin Kinsky: 5+ 16
-- **Lewie Coyle Total Tackles**: Lewie Coyle: 3+ 1.21 | Lewie Coyle: 4+ 1.91 | Lewie Coyle: 5+ 3.75 | Lewie Coyle: 6+ 7.9 | Lewie Coyle: 7+ 14.5
-- **Pedro Porro Total Tackles**: Pedro Porro: 3+ 1.42 | Pedro Porro: 4+ 2.85 | Pedro Porro: 5+ 6.7 | Pedro Porro: 6+ 14
-- **Lucas Gourna-Douath Total Tackles**: Lucas Gourna-Douath: 2+ 1.18 | Lucas Gourna-Douath: 3+ 1.87 | Lucas Gourna-Douath: 4+ 3.25 | Lucas Gourna-Douath: 5+ 7.5 | Lucas Gourna-Douath: 6+ 14
-- **Matt Crooks Total Tackles**: Matt Crooks: 2+ 1.19 | Matt Crooks: 3+ 1.85 | Matt Crooks: 4+ 3.55 | Matt Crooks: 5+ 7.4 | Matt Crooks: 6+ 14
-- **Nobel Mendy Total Tackles**: Nobel Mendy: 2+ 1.39 | Nobel Mendy: 3+ 2.6 | Nobel Mendy: 4+ 6.3 | Nobel Mendy: 5+ 13.5
-- **James Maddison Total Tackles**: James Maddison: 2+ 1.5 | James Maddison: 3+ 3.25 | James Maddison: 4+ 8 | James Maddison: 5+ 16.5
-- **Micky van de Ven Total Tackles**: Micky van de Ven: 2+ 1.67 | Micky van de Ven: 3+ 3.6 | Micky van de Ven: 4+ 10.5 | Micky van de Ven: 5+ 19.5
-- **Regan Slater Total Tackles**: Regan Slater: 1+ 1.22 | Regan Slater: 2+ 2 | Regan Slater: 3+ 3.6 | Regan Slater: 4+ 8.75 | Regan Slater: 5+ 16
-- **Semi Ajayi Total Tackles**: Semi Ajayi: 1+ 1.26 | Semi Ajayi: 2+ 2.18 | Semi Ajayi: 3+ 3.95 | Semi Ajayi: 4+ 10 | Semi Ajayi: 5+ 17.5
-- **Ryan Giles Total Tackles**: Ryan Giles: 1+ 1.28 | Ryan Giles: 2+ 2.22 | Ryan Giles: 3+ 4.05 | Ryan Giles: 4+ 10.5 | Ryan Giles: 5+ 18
-- **Rodrigo Bentancur Total Tackles**: Rodrigo Bentancur: 1+ 1.31 | Rodrigo Bentancur: 2+ 2.35 | Rodrigo Bentancur: 3+ 4.25 | Rodrigo Bentancur: 4+ 11.5 | Rodrigo Bentancur: 5+ 19
-- **John Egan Total Tackles**: John Egan: 1+ 1.44 | John Egan: 2+ 2.77 | John Egan: 3+ 6.9 | John Egan: 4+ 14.5 | John Egan: 5+ 22
-- **Archie Gray Total Tackles**: Archie Gray: 1+ 1.52 | Archie Gray: 2+ 3.1 | Archie Gray: 3+ 8.25 | Archie Gray: 4+ 17 | Archie Gray: 5+ 23
-- **Andrew Robertson Total Tackles**: Andrew Robertson: 1+ 1.53 | Andrew Robertson: 2+ 3.15 | Andrew Robertson: 3+ 8.5 | Andrew Robertson: 4+ 17 | Andrew Robertson: 5+ 23
-- **Luca Williams Barnett Total Tackles**: Luca Williams Barnett: 1+ 1.7 | Luca Williams Barnett: 2+ 3.7 | Luca Williams Barnett: 3+ 11 | Luca Williams Barnett: 4+ 20
-- **Mohammed Kudus Total Tackles**: Mohammed Kudus: 1+ 1.75 | Mohammed Kudus: 2+ 3.9 | Mohammed Kudus: 3+ 12 | Mohammed Kudus: 4+ 21
-- **Tosin Adarabioyo Total Tackles**: Tosin Adarabioyo: 1+ 1.8 | Tosin Adarabioyo: 2+ 4 | Tosin Adarabioyo: 3+ 12.5 | Tosin Adarabioyo: 4+ 21
-- **O. McBurnie Total Tackles**: O. McBurnie: 1+ 1.83 | O. McBurnie: 2+ 4.1 | O. McBurnie: 3+ 13 | O. McBurnie: 4+ 21
-- **Sorba Thomas Total Tackles**: Sorba Thomas: 1+ 1.91 | Sorba Thomas: 2+ 4.35 | Sorba Thomas: 3+ 14 | Sorba Thomas: 4+ 22
-- **Dominic Solanke Total Tackles**: Dominic Solanke: 1+ 2.22 | Dominic Solanke: 2+ 7.3 | Dominic Solanke: 3+ 17.5 | Dominic Solanke: 4+ 24
-- **To Get a Red Card**: Matt Crooks: Matt Crooks (Hull City) 7.7 | Nobel Mendy: Nobel Mendy (Hull City) 8.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 8.5 | John Egan: John Egan (Hull City) 14 | O. McBurnie: O. McBurnie (Hull City) 15 | Semi Ajayi: Semi Ajayi (Hull City) 16.5 | Lewie Coyle: Lewie Coyle (Hull City) 17 | Regan Slater: Regan Slater (Hull City) 17.5 | Ryan Giles: Ryan Giles (Hull City) 19.5 | Konstantinos Tzolakis: Konstantinos Tzolakis (Hull City) 25 | Sorba Thomas: Sorba Thomas (Hull City) 27 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 32 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 37 | James Maddison: James Maddison (Tottenham Hotspur) 37 | Archie Gray: Archie Gray (Tottenham Hotspur) 40 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 40 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 45 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 45 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 45 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 50 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 55 | Antonin Kinsky: Antonin Kinsky (Tottenham Hotspur) 100
-- **Matt Crooks Fouls Committed**: Matt Crooks: 4+ 1.26 | Matt Crooks: 5+ 2.12 | Matt Crooks: 6+ 4.45 | Matt Crooks: 7+ 9.5 | Matt Crooks: 8+ 17 | Matt Crooks: 9+ 22
-- **Nobel Mendy Fouls Committed**: Nobel Mendy: 3+ 1.32 | Nobel Mendy: 4+ 2.37 | Nobel Mendy: 5+ 5.4 | Nobel Mendy: 6+ 11.5 | Nobel Mendy: 7+ 19
-- **Mohammed Kudus Fouls Committed**: Mohammed Kudus: 3+ 1.75 | Mohammed Kudus: 4+ 4.45 | Mohammed Kudus: 5+ 11.5 | Mohammed Kudus: 6+ 20
-- **Lucas Gourna-Douath Fouls Committed**: Lucas Gourna-Douath: 2+ 1.22 | Lucas Gourna-Douath: 3+ 1.98 | Lucas Gourna-Douath: 4+ 3.95 | Lucas Gourna-Douath: 5+ 8.5 | Lucas Gourna-Douath: 6+ 15.5 | Lucas Gourna-Douath: 7+ 21
-- **Sorba Thomas Fouls Committed**: Sorba Thomas: 2+ 1.7 | Sorba Thomas: 3+ 4.3 | Sorba Thomas: 4+ 11 | Sorba Thomas: 5+ 20
-- **John Egan Fouls Committed**: John Egan: 2+ 1.88 | John Egan: 3+ 5.2 | John Egan: 4+ 13.5 | John Egan: 5+ 22
-- **Semi Ajayi Fouls Committed**: Semi Ajayi: 2+ 2.12 | Semi Ajayi: 3+ 6.6 | Semi Ajayi: 4+ 16.5 | Semi Ajayi: 5+ 23
-- **Regan Slater Fouls Committed**: Regan Slater: 2+ 3.85 | Regan Slater: 3+ 11.75 | Regan Slater: 4+ 21
-- **Rodrigo Bentancur Fouls Committed**: Rodrigo Bentancur: 1+ 1.39 | Rodrigo Bentancur: 2+ 2.6 | Rodrigo Bentancur: 3+ 4.7 | Rodrigo Bentancur: 4+ 13.5 | Rodrigo Bentancur: 5+ 21
-- **O. McBurnie Fouls Committed**: O. McBurnie: 1+ 1.47 | O. McBurnie: 2+ 2.92 | O. McBurnie: 3+ 7.6 | O. McBurnie: 4+ 15.5 | O. McBurnie: 5+ 22
-- **Archie Gray Fouls Committed**: Archie Gray: 1+ 1.57 | Archie Gray: 2+ 3.3 | Archie Gray: 3+ 9.25 | Archie Gray: 4+ 18 | Archie Gray: 5+ 23
-- **Dominic Solanke Fouls Committed**: Dominic Solanke: 1+ 1.7 | Dominic Solanke: 2+ 3.7 | Dominic Solanke: 3+ 11 | Dominic Solanke: 4+ 20
-- **Lewie Coyle Fouls Committed**: Lewie Coyle: 1+ 1.7 | Lewie Coyle: 2+ 3.7 | Lewie Coyle: 3+ 11 | Lewie Coyle: 4+ 20
-- **James Maddison Fouls Committed**: James Maddison: 1+ 1.7 | James Maddison: 2+ 3.7 | James Maddison: 3+ 11 | James Maddison: 4+ 20
-- **Pedro Porro Fouls Committed**: Pedro Porro: 1+ 1.72 | Pedro Porro: 2+ 3.8 | Pedro Porro: 3+ 11.5 | Pedro Porro: 4+ 20
-- **Luca Williams Barnett Fouls Committed**: Luca Williams Barnett: 1+ 1.83 | Luca Williams Barnett: 2+ 4.05 | Luca Williams Barnett: 3+ 13 | Luca Williams Barnett: 4+ 21
-- **Ryan Giles Fouls Committed**: Ryan Giles: 1+ 2.07 | Ryan Giles: 2+ 6.3 | Ryan Giles: 3+ 16 | Ryan Giles: 4+ 23
-- **Andrew Robertson Fouls Committed**: Andrew Robertson: 1+ 2.12 | Andrew Robertson: 2+ 6.7 | Andrew Robertson: 3+ 16.5 | Andrew Robertson: 4+ 23
-- **Micky van de Ven Fouls Committed**: Micky van de Ven: 1+ 2.15 | Micky van de Ven: 2+ 6.9 | Micky van de Ven: 3+ 17 | Micky van de Ven: 4+ 23
-- **Tosin Adarabioyo Fouls Committed**: Tosin Adarabioyo: 1+ 2.35 | Tosin Adarabioyo: 2+ 8 | Tosin Adarabioyo: 3+ 18.5
-- **Dominic Solanke Fouls Won**: Dominic Solanke: 4+ 1.6 | Dominic Solanke: 5+ 3.7 | Dominic Solanke: 6+ 9.5 | Dominic Solanke: 7+ 18
-- **Mohammed Kudus Fouls Won**: Mohammed Kudus: 3+ 1.39 | Mohammed Kudus: 4+ 2.72 | Mohammed Kudus: 5+ 6.4 | Mohammed Kudus: 6+ 13.5 | Mohammed Kudus: 7+ 21
-- **James Maddison Fouls Won**: James Maddison: 2+ 1.21 | James Maddison: 3+ 1.98 | James Maddison: 4+ 4 | James Maddison: 5+ 8.5 | James Maddison: 6+ 15.5 | James Maddison: 7+ 22
-- **Luca Williams Barnett Fouls Won**: Luca Williams Barnett: 2+ 1.38 | Luca Williams Barnett: 3+ 2.57 | Luca Williams Barnett: 4+ 6.2 | Luca Williams Barnett: 5+ 13 | Luca Williams Barnett: 6+ 21
-- **Rodrigo Bentancur Fouls Won**: Rodrigo Bentancur: 2+ 1.82 | Rodrigo Bentancur: 3+ 4.9 | Rodrigo Bentancur: 4+ 12.5 | Rodrigo Bentancur: 5+ 21
-- **Micky van de Ven Fouls Won**: Micky van de Ven: 2+ 1.91 | Micky van de Ven: 3+ 5.5 | Micky van de Ven: 4+ 14 | Micky van de Ven: 5+ 22
-- **Lucas Gourna-Douath Fouls Won**: Lucas Gourna-Douath: 1+ 1.26 | Lucas Gourna-Douath: 2+ 2.18 | Lucas Gourna-Douath: 3+ 4.7 | Lucas Gourna-Douath: 4+ 10 | Lucas Gourna-Douath: 5+ 17.5 | Lucas Gourna-Douath: 6+ 23
-- **O. McBurnie Fouls Won**: O. McBurnie: 1+ 1.42 | O. McBurnie: 2+ 2.87 | O. McBurnie: 3+ 6.8 | O. McBurnie: 4+ 14.5 | O. McBurnie: 5+ 21
-- **Pedro Porro Fouls Won**: Pedro Porro: 1+ 1.65 | Pedro Porro: 2+ 4 | Pedro Porro: 3+ 10.25 | Pedro Porro: 4+ 19
-- **Sorba Thomas Fouls Won**: Sorba Thomas: 1+ 1.7 | Sorba Thomas: 2+ 4.25 | Sorba Thomas: 3+ 11 | Sorba Thomas: 4+ 20
-- **Lewie Coyle Fouls Won**: Lewie Coyle: 1+ 1.75 | Lewie Coyle: 2+ 4.55 | Lewie Coyle: 3+ 11.75 | Lewie Coyle: 4+ 20
-- **Regan Slater Fouls Won**: Regan Slater: 1+ 1.8 | Regan Slater: 2+ 4.8 | Regan Slater: 3+ 12.5 | Regan Slater: 4+ 21
-- **Archie Gray Fouls Won**: Archie Gray: 1+ 1.8 | Archie Gray: 2+ 4.85 | Archie Gray: 3+ 12.5 | Archie Gray: 4+ 21
-- **Matt Crooks Fouls Won**: Matt Crooks: 1+ 1.91 | Matt Crooks: 2+ 5.4 | Matt Crooks: 3+ 14 | Matt Crooks: 4+ 22
-- **Andrew Robertson Fouls Won**: Andrew Robertson: 1+ 2 | Andrew Robertson: 2+ 5.9 | Andrew Robertson: 3+ 15 | Andrew Robertson: 4+ 23
-- **Semi Ajayi Fouls Won**: Semi Ajayi: 1+ 2.37 | Semi Ajayi: 2+ 8.25 | Semi Ajayi: 3+ 19
-- **Ryan Giles Fouls Won**: Ryan Giles: 1+ 2.4 | Ryan Giles: 2+ 8.5 | Ryan Giles: 3+ 19
-- **John Egan Fouls Won**: John Egan: 1+ 2.45 | John Egan: 2+ 8.75 | John Egan: 3+ 19.5
-- **Tosin Adarabioyo Fouls Won**: Tosin Adarabioyo: 1+ 2.55 | Tosin Adarabioyo: 2+ 9.25 | Tosin Adarabioyo: 3+ 20
-- **Nobel Mendy Fouls Won**: Nobel Mendy: 1+ 2.6 | Nobel Mendy: 2+ 9.5 | Nobel Mendy: 3+ 20
-- **Handicap Match Result**: Hull City -4 45 | Draw -4 13 | Tottenham Hotspur +4 1.02
-- **Handicap Match Result**: Hull City -3 23 | Draw -3 6.6 | Tottenham Hotspur +3 1.13
-- **Handicap Match Result**: Hull City -2 6.3 | Draw -2 2.95 | Tottenham Hotspur +2 1.72
-- **Handicap Match Result**: Hull City -1 2.12 | Draw -1 3.05 | Tottenham Hotspur +1 3.55
-- **Handicap Match Result**: Hull City +1 1.07 | Draw +1 9.5 | Tottenham Hotspur -1 23
-- **Handicap Match Result**: Hull City +2 1.015 | Draw +2 15 | Tottenham Hotspur -2 37
-- **Winning Margin**: Hull City to win by exactly 1 goal 3.05 | Hull City to win by exactly 2 goals 2.95 | Hull City to win by 3 or more goals 6.3 | Draw 5 | Tottenham Hotspur to win by exactly 1 goal 9.5 | Tottenham Hotspur to win by exactly 2 goals 15 | Tottenham Hotspur to win by 3 or more goals 37
-- **Goals**: 2-3 1.83 | 4-6 1.9 | 7+ 11.75
-- **Goals (extra)**: 0-2 4.4 | 0-3 1.83 | 0-4 1.23 | 1-2 4.4 | 1-3 1.83 | 1-4 1.23 | 1-5 1.05 | 2-4 1.23 | 2-5 1.05 | 2-6 1.015 | 3-4 1.55 | 3-5 1.3 | 3-6 1.22 | 5-6 3.7
-- **Exact Total Goals**: 2 4.4 | 3 2.8 | 4 3.25 | 5 5.8 | 6 13 | 7+ 11.75
-- **Hull City Goals**: 2 1.47 | 3 2.95 | 4+ 8.75
-- **Tottenham Hotspur Goals**: 0 3 | 1 2.52 | 2 3.9 | 3 9.5 | 4+ 11.25
-- **Result per Minute Range (45:00 - 59:59)**: Hull City 9.75 | Draw 1.47 | Tottenham Hotspur 3.5
-- **Result per Minute Range (60:00 - 74:59)**: Hull City 9.5 | Draw 1.5 | Tottenham Hotspur 3.35
-- **Result per Minute Range (75:00 - 90:00)**: Hull City 8.25 | Draw 1.7 | Tottenham Hotspur 2.8
-- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.47 | Under 0.5 1.5
-- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.35 | Under 0.5 1.55
-- **Result By Minute 00:00 - 49:59**: Hull City 1.005 | Draw 15.5 | Tottenham Hotspur 100
-- **Result By Minute 00:00 - 59:59**: Hull City 1.04 | Draw 11.25 | Tottenham Hotspur 55
-- **Result By Minute 00:00 - 69:59**: Hull City 1.1 | Draw 8 | Tottenham Hotspur 30
-- **Result By Minute 00:00 - 79:59**: Hull City 1.18 | Draw 6.2 | Tottenham Hotspur 17.5
-- **Over/Under Second Half Goals**: Over 1.5 2.02 | Under 1.5 1.78
-- **Over/Under Second Half Goals**: Over 0.5 1.22 | Under 0.5 4.15
-- **Over/Under Second Half Goals**: Over 2.5 4.05 | Under 2.5 1.23
-- **Over/Under Second Half Goals**: Over 3.5 8.5 | Under 3.5 1.06
-- **Over/Under Second Half Goals**: Over 4.5 13.5 | Under 4.5 1.015
-- **Second Half - Over/Under Total Goals Hull City**: Over 0.5 2.57 | Under 0.5 1.47
-- **Second Half - Over/Under Total Goals Hull City**: Over 1.5 8 | Under 1.5 1.06
-- **Second Half - Over/Under Total Goals Hull City**: Over 2.5 14 | Under 2.5 1.005
-- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 1.5 2.72 | Under 1.5 1.42
-- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 0.5 1.39 | Under 0.5 2.85
-- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 2.5 6.2 | Under 2.5 1.1
-- **Second Half - Over/Under Total Goals Tottenham Hotspur**: Over 3.5 11.25 | Under 3.5 1.02
-- **Second-Half Result**: Hull City 6.1 | Draw 2.82 | Tottenham Hotspur 1.72
-- **Second-Half Double Chance**: Hull City or Draw 1.98 | Hull City or Tottenham Hotspur 1.39 | Tottenham Hotspur or Draw 1.13
-- **Second-Half Draw No Bet**: Hull City 4.3 | Tottenham Hotspur 1.19
-- **Both Teams to Score in Second Half**: Yes 3.6 | No 1.26
-- **Total Shots**: Over 25.5 1.87 | Under 25.5 1.83
-- **Hull City Total Shots**: Over 9.5 1.82 | Under 9.5 1.88
-- **Tottenham Hotspur Total Shots**: Over 15.5 1.78 | Under 15.5 1.93
-- **Shots On Target**: Over 6.5 1.65 | Under 6.5 2.12
-- **Shots on target Ranges**: 1-3 9.25 | 4-6 1.9 | 7-9 1.78 | 10-12 4.1 | 13-15 18.5 | 16+ 120
-- **Hull City Shots On Target**: Over 3.5 2.15 | Under 3.5 1.62
-- **Tottenham Hotspur Shots On Target**: Over 3.5 1.88 | Under 3.5 1.83
-- **Total Offsides**: Over 2.5 1.53 | Under 2.5 2.32
-- **Second Half Injury Time Goal Scored**: Yes 5.3 | No 1.14
-- **Total Goals Odd/Even**: Odd 1.95 | Even 1.82
-- **To Score With A Header**: Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 6.6 | James Maddison: James Maddison (Tottenham Hotspur) 6.6 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 8.85 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 11.7 | Sorba Thomas: Sorba Thomas (Hull City) 18.6 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 20.4 | Archie Gray: Archie Gray (Tottenham Hotspur) 21.6 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 22.5 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 23.4 | Matt Crooks: Matt Crooks (Hull City) 25.5 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 25.5 | Regan Slater: Regan Slater (Hull City) 26.25 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 29.25 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 39 | Ryan Giles: Ryan Giles (Hull City) 42 | Lewie Coyle: Lewie Coyle (Hull City) 43.5 | Nobel Mendy: Nobel Mendy (Hull City) 55.5
-- **To Score From outside the box**: James Maddison: James Maddison (Tottenham Hotspur) 8.8 | Dominic Solanke: Dominic Solanke (Tottenham Hotspur) 10.4 | Luca Williams Barnett: Luca Williams Barnett (Tottenham Hotspur) 11.8 | Mohammed Kudus: Mohammed Kudus (Tottenham Hotspur) 15.6 | Sorba Thomas: Sorba Thomas (Hull City) 24.8 | Pedro Porro: Pedro Porro (Tottenham Hotspur) 27.2 | Archie Gray: Archie Gray (Tottenham Hotspur) 28.8 | Rodrigo Bentancur: Rodrigo Bentancur (Tottenham Hotspur) 30 | Micky van de Ven: Micky van de Ven (Tottenham Hotspur) 31.2 | Matt Crooks: Matt Crooks (Hull City) 34 | Andrew Robertson: Andrew Robertson (Tottenham Hotspur) 34 | Regan Slater: Regan Slater (Hull City) 35 | Tosin Adarabioyo: Tosin Adarabioyo (Tottenham Hotspur) 39 | Lucas Gourna-Douath: Lucas Gourna-Douath (Hull City) 52 | Ryan Giles: Ryan Giles (Hull City) 56 | Lewie Coyle: Lewie Coyle (Hull City) 58 | Nobel Mendy: Nobel Mendy (Hull City) 74
-
-## Serie A
-### Juventus FC - AC Monza · 14/12 16:45 · EN VIVO
-- **Match Result**: 1 1.15 | X 6.5 | 2 23
-- **Over/Under Total Goals**: Over 1.5 1.19 | Under 1.5 4.35
-- **Over/Under Total Goals**: Over 2.5 1.93 | Under 2.5 1.82
-- **Over/Under Total Goals**: Over 3.5 3.85 | Under 3.5 1.23
-- **Over/Under Total Goals**: Over 4.5 8.25 | Under 4.5 1.05
-- **Over/Under Total Goals**: Over 5.5 11.75 | Under 5.5 1.015
-- **Next Team to Score (Goal 2)**: Juventus FC 1.65 | No Score 4.35 | AC Monza 3.85
-- **Double Chance**: Juventus FC or Draw 1.02 | Juventus FC or AC Monza 1.11 | AC Monza or Draw 5.9
-- **Both Teams to Score**: Yes 2.47 | No 1.5
-- **Draw No Bet**: Juventus FC 1.02 | AC Monza 11.25
-- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -1.5 3.65 | AC Monza +1.5 1.29
-- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -1.0 2.7 | AC Monza +1.0 1.47
-- **Asian Handicap (Current Score 1 - 0)**: Juventus FC -0.5 1.78 | AC Monza +0.5 2.05
-- **Asian Handicap (Current Score 1 - 0)**: Juventus FC 0.0 1.24 | AC Monza 0.0 4.05
-- **Asian (Over/Under) Goals**: Over 2.0 1.35 | Under 2.0 3.2
-- **Asian (Over/Under) Goals**: Over 2.5 1.95 | Under 2.5 1.85
-- **Asian (Over/Under) Goals**: Over 3.0 3.05 | Under 3.0 1.39
-- **Juventus FC - Over/Under Total Goals**: Over 1.5 1.38 | Under 1.5 2.92
-- **Juventus FC - Over/Under Total Goals**: Over 2.5 2.77 | Under 2.5 1.42
-- **Juventus FC - Over/Under Total Goals**: Over 3.5 6.7 | Under 3.5 1.08
-- **Juventus FC - Over/Under Total Goals**: Over 4.5 11.25 | Under 4.5 1.02
-- **AC Monza - Over/Under Total Goals**: Over 0.5 2.47 | Under 0.5 1.5
-- **AC Monza - Over/Under Total Goals**: Over 1.5 8.5 | Under 1.5 1.05
-- **AC Monza - Over/Under Total Goals**: Over 2.5 13 | Under 2.5 1.006
-- **Correct Score**: 1 - 0 3.9 | 2 - 0 3.8 | 2 - 1 7.6 | 3 - 0 6.1 | 3 - 1 12.5 | 3 - 2 40 | 4 - 0 14.5 | 4 - 1 29 | 4 - 2 110 | 4 - 3 600 | 5 - 0 45 | 5 - 1 90 | 5 - 2 350 | 6 - 0 175 | 6 - 1 350 | 7 - 0 700 | 1 - 1 8.75 | 2 - 2 28 | 3 - 3 250 | 1 - 2 35 | 1 - 3 200 | 2 - 3 150
-- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 1.65 | (4-0) (5-0) or (6-0) 10 | (2-1) (3-1) or (4-1) 4.2 | (1-2) (1-3) or (1-4) 26 | (3-2) (4-2) (4-3) or (5-1) 23 | (2-3) (2-4) (3-4) or (1-5) 110 | Juventus FC to win by any other score 100 | Score Draw 6.5
-- **Anytime Correct Score**: 2 - 0 1.65 | 2 - 1 4.05 | 3 - 0 3.45 | 3 - 1 7.5 | 3 - 2 29 | 4 - 0 9 | 4 - 1 19 | 4 - 2 75 | 5 - 0 29 | 5 - 1 60 | 5 - 2 250 | 6 - 0 120 | 6 - 1 250 | 1 - 1 3.85 | 2 - 2 16 | 3 - 3 200 | 1 - 2 15 | 1 - 3 100 | 2 - 3 100
-- **Match Result with Over/Under (2.5)**: Juventus FC and Over 2.5 2.07 | Juventus FC and Under 2.5 2.1 | AC Monza and Over 2.5 22 | Draw and Over 2.5 22 | Draw and Under 2.5 7.9
-- **Match Result with Over/Under (3.5)**: Juventus FC and Over 3.5 4.1 | Juventus FC and Under 3.5 1.42 | AC Monza and Over 3.5 60 | AC Monza and Under 3.5 28 | Draw and Over 3.5 21 | Draw and Under 3.5 7.9
-- **Match Result with Over/Under (4.5)**: Juventus FC and Over 4.5 8.25 | Juventus FC and Under 4.5 1.22 | AC Monza and Over 4.5 75 | AC Monza and Under 4.5 22 | Draw and Over 4.5 120 | Draw and Under 4.5 5.8
-- **Match Result with Over/Under (5.5)**: Juventus FC and Over 5.5 19.5 | Juventus FC and Under 5.5 1.15 | AC Monza and Over 5.5 250 | AC Monza and Under 5.5 16.5 | Draw and Over 5.5 110 | Draw and Under 5.5 5.8
-- **Match Result or Over/Under Total Goals 2.5**: Juventus FC or Over 2.5 1.07 | Juventus FC or Under 2.5 1.04 | Draw or Over 2.5 1.52 | Draw or Under 2.5 1.6 | AC Monza or Over 2.5 1.72 | AC Monza or Under 2.5 1.6
-- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 3.15 | No and Over 2.5 4.15 | Yes and Under 2.5 8.75 | No and Under 2.5 2.18
-- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 5.4 | No and Over 3.5 10.5 | Yes and Under 3.5 3.95 | No and Under 3.5 1.67
-- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 11 | No and Over 4.5 32 | Yes and Under 4.5 2.8 | No and Under 4.5 1.53
-- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 27 | No and Over 5.5 100 | Yes and Under 5.5 2.42 | No and Under 5.5 1.5
-- **Both Teams to Score or Over 2.5**: Yes 1.65 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.15
-- **Double Chance with Over/Under (2.5)**: Juventus FC or AC Monza and Over 2.5 2.05 | Juventus FC or AC Monza and Under 2.5 2.18 | Juventus FC or Draw and Over 2.5 2.05 | Juventus FC or Draw and Under 2.5 1.83 | AC Monza or Draw and Over 2.5 13.5 | AC Monza or Draw and Under 2.5 9
-- **Double Chance with Over/Under (3.5)**: Juventus FC or AC Monza and Over 3.5 4.25 | Juventus FC or AC Monza and Under 3.5 1.4 | Juventus FC or Draw and Over 3.5 3.9 | Juventus FC or Draw and Under 3.5 1.29 | AC Monza or Draw and Over 3.5 20 | AC Monza or Draw and Under 3.5 7.2
-- **Double Chance with Over/Under (4.5)**: Juventus FC or AC Monza and Over 4.5 8.5 | Juventus FC or AC Monza and Under 4.5 1.21 | Juventus FC or Draw and Over 4.5 8.75 | Juventus FC or Draw and Under 4.5 1.1 | AC Monza or Draw and Over 4.5 65 | AC Monza or Draw and Under 4.5 5.4
-- **Double Chance with Over/Under (5.5)**: Juventus FC or AC Monza and Over 5.5 20 | Juventus FC or AC Monza and Under 5.5 1.13 | Juventus FC or Draw and Over 5.5 19 | Juventus FC or Draw and Under 5.5 1.04 | AC Monza or Draw and Over 5.5 100 | AC Monza or Draw and Under 5.5 4.7
-- **Win Rest of Match [1 - 0]**: Juventus FC 1.78 | Draw 2.9 | AC Monza 5.9
-- **Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50:00 5.6 | No Goal Before Minute 50:00 1.08
-- **Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60:00 2.37 | No Goal Before Minute 60:00 1.47
-- **Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70:00 1.67 | No Goal Before Minute 70:00 2
-- **Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80:00 1.37 | No Goal Before Minute 80:00 2.72
-- **Juventus FC Next Goal Before 50:00 (Goal 2)**: Goal Before Minute 50 6.9 | No Goal Before Minute 50 1.05
-- **Juventus FC Next Goal Before 60:00 (Goal 2)**: Goal Before Minute 60 3 | No Goal Before Minute 60 1.3
-- **Juventus FC Next Goal Before 70:00 (Goal 2)**: Goal Before Minute 70 2.05 | No Goal Before Minute 70 1.62
-- **Juventus FC Next Goal Before 80:00 (Goal 2)**: Goal Before Minute 80 1.65 | No Goal Before Minute 80 2.05
-- **AC Monza Next Goal Before 50:00 (Goal 1)**: Goal Before Minute 50 8.5 | No Goal Before Minute 50 1.02
-- **AC Monza Next Goal Before 60:00 (Goal 1)**: Goal Before Minute 60 5.8 | No Goal Before Minute 60 1.08
-- **AC Monza Next Goal Before 70:00 (Goal 1)**: Goal Before Minute 70 4 | No Goal Before Minute 70 1.18
-- **AC Monza Next Goal Before 80:00 (Goal 1)**: Goal Before Minute 80 3.05 | No Goal Before Minute 80 1.29
-- **Time of Next Goal (Goal 2)**: 40:00 - 49:59 6.8 | 50:00 - 59:59 3.6 | 60:00 - 69:59 4.7 | 70:00 - 79:59 6.2 | 80:00 - 90+ 6.5 | No Score 4.35
-- **Time of Next Goal Juventus FC (Goal 2)**: 40:00 - 49:59 9 | 50:00 - 59:59 4.45 | 60:00 - 69:59 5.4 | 70:00 - 79:59 6.5 | 80:00 - 90+ 6.1 | No Score 2.92
-- **Time of Next Goal AC Monza (Goal 1)**: 40:00 - 49:59 18 | 50:00 - 59:59 8.5 | 60:00 - 69:59 9 | 70:00 - 79:59 9.5 | 80:00 - 90+ 7.7 | No Score 1.5
-- **Method of Goal Score (Goal 2)**: Shot 1.67 | Header 6.6 | Penalty 8.25 | Own Goal 35 | Free Kick 17.5 | No Score 4.35
-- **Next Corner Team (Corner 2)**: Juventus FC 1.57 | AC Monza 2.25
-- **Over/Under Corners**: Over 3.5 1.14 | Under 3.5 5
-- **Over/Under Corners**: Over 4.5 1.36 | Under 4.5 2.9
-- **Over/Under Corners**: Over 5.5 1.8 | Under 5.5 1.91
-- **Over/Under Corners**: Over 6.5 2.6 | Under 6.5 1.44
-- **Over/Under Corners**: Over 7.5 4 | Under 7.5 1.21
-- **Corners 3-Way**: Over 4 1.36 | Exactly 4 5.1 | Under 4 5
-- **Corners 3-Way**: Over 5 1.8 | Exactly 5 4.55 | Under 5 2.9
-- **Corners 3-Way**: Over 6 2.6 | Exactly 6 4.65 | Under 6 1.91
-- **Corners 3-Way**: Over 7 4 | Exactly 7 5.7 | Under 7 1.44
-- **Corners 3-Way**: Over 8 6.1 | Exactly 8 7.4 | Under 8 1.21
-- **Juventus FC Over/Under Corners**: Over 2.5 1.23 | Under 2.5 3.6
-- **Juventus FC Over/Under Corners**: Over 3.5 1.7 | Under 3.5 2
-- **Juventus FC Over/Under Corners**: Over 4.5 2.65 | Under 4.5 1.4
-- **AC Monza Over/Under Corners**: Over 0.5 1.14 | Under 0.5 4.65
-- **AC Monza Over/Under Corners**: Over 1.5 1.65 | Under 1.5 2.05
-- **AC Monza Over/Under Corners**: Over 2.5 2.92 | Under 2.5 1.34
-- **Team With Most Corners**: Juventus FC 1.25 | Tie 5.7 | AC Monza 5.7
-- **Race to X Corners**: Juventus FC to 3 1.35 | AC Monza to 3 5.9 | Neither to 3 5.3
-- **Race to X Corners**: Juventus FC to 5 2.75 | AC Monza to 5 18.5 | Neither to 5 1.47
-- **Race to X Corners**: Juventus FC to 7 7.7 | AC Monza to 7 55 | Neither to 7 1.05
-- **Corners Odd/Even**: Odd 1.83 | Even 1.83
-- **Corners Correct Score**: 3 - 1 12 | 4 - 2 12.5 | 4 - 1 12.5 | 3 - 2 12.5 | 2 - 1 16 | 5 - 1 16.5 | 5 - 2 17.5 | 2 - 2 18 | 3 - 3 19.5 | 4 - 3 21 | 4 - 0 22 | 3 - 0 23 | 2 - 3 27 | 5 - 3 28 | 6 - 1 28 | 6 - 2 29 | 5 - 0 30 | 2 - 0 32 | 3 - 4 37 | 4 - 4 40 | 6 - 3 45 | 1 - 2 45 | 6 - 0 50 | 1 - 1 50 | 5 - 4 55 | 7 - 1 55 | 2 - 4 55 | 7 - 2 60 | 1 - 3 70 | 1 - 0 80 | 7 - 3 100 | 6 - 4 100 | 3 - 5 100 | 4 - 5 110 | 7 - 0 110 | 2 - 5 110 | 8 - 2 120
-- **Corner Ranges**: 1-3 5 | 4-6 1.55 | 7-9 2.3 | 10-12 7.8 | 13-15 50
-- **Timed Corners Over/Under (40:00 - 49:59)**: Over 0.5 2.67 | Under 0.5 1.38
-- **Total Cards Over/Under**: Over 3.5 1.18 | Under 3.5 4.55
-- **Total Cards Over/Under**: Over 4.5 1.67 | Under 4.5 2.12
-- **Total Cards Over/Under**: Over 5.5 2.67 | Under 5.5 1.44
-- **Asian (Over/Under) Total Cards**: Over 5.0 2.15 | Under 5.0 1.67
-- **Total Red Cards**: Over 0.5 6.7 | Under 0.5 1.09
-- **To Get a Card**: Leonardo Colombo: Leonardo Colombo (AC Monza) 3.3 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 4.7 | Andrea Carboni: Andrea Carboni (AC Monza) 4.8 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 5 | Eddy Kouadio: Eddy Kouadio (AC Monza) 5.1 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 5.1 | Weston McKennie: Weston McKennie (Juventus FC) 5.5 | Matteo Pessina: Matteo Pessina (AC Monza) 5.6 | Zeki Çelik: Zeki Çelik (Juventus FC) 6.3 | Bremer: Bremer (Juventus FC) 6.4 | Idrissa Toure: Idrissa Toure (AC Monza) 6.8 | Ricardo Mangas: Ricardo Mangas (AC Monza) 6.8 | Francisco Conceição: Francisco Conceição (Juventus FC) 6.8 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 7.6 | Dany Mota: Dany Mota (AC Monza) 9 | Nick Woltemade: Nick Woltemade (Juventus FC) 10.25 | Gustavo Varela: Gustavo Varela (AC Monza) 16.5 | Demba Thiam: Demba Thiam (AC Monza) 16.5 | Guglielmo Vicario: Guglielmo Vicario (Juventus FC) 35
-- **Team to Receive Next Booking 4**: Juventus FC 2.45 | No Bookings 4.55 | AC Monza 1.95
-- **Straight Red Card**: Yes 8
-- **Juventus FC Red Card**: Yes 9.5 | No 1.025
-- **AC Monza Red Card**: Yes 6.9 | No 1.07
-- **Juventus FC Total Cards Over/Under**: Over 1.5 1.62 | Under 1.5 2.22
-- **AC Monza Total Cards Over/Under**: Over 2.5 1.42 | Under 2.5 2.75
-- **Handicap - Cards**: Juventus FC +1.5 1.52 | AC Monza -1.5 2.2
-- **Handicap - Cards**: Juventus FC +0.5 3.2 | AC Monza -0.5 1.26
-- **Handicap - Cards**: Juventus FC +2.5 1.12 | AC Monza -2.5 4.6
-- **Race to X Cards (Card 4)**: Juventus FC 8 | AC Monza 2.95 | Neither 1.4
-- **Race to X Cards (Card 5)**: Juventus FC 12.5 | AC Monza 5.5 | Neither 1.09
-- **Race to X Cards (Card 6)**: Juventus FC 15 | AC Monza 7.8 | Neither 1.015
-- **Cards Correct Score**: 1 - 2 4.75 | 1 - 3 5.3 | 2 - 3 5.7 | 2 - 2 7.2 | 2 - 4 9.25 | 1 - 4 11.25 | 3 - 3 12.5 | 3 - 4 16 | 3 - 2 20 | 2 - 5 23 | 1 - 5 32 | 3 - 5 32 | 4 - 3 40 | 4 - 4 50
-- **Cards Ranges**: 3-4 2.12 | 5-6 1.83 | 7-8 3.75 | 9-10 11 | 11+ 40
-- **Both teams to receive 2+ cards**: Yes 1.62 | No 2.22
-- **Card shown in both halves**: Yes 1.16 | No 4.8
-- **Penalty Awarded**: Yes 4.25 | No 1.2
-- **Juventus FC Penalty Awarded**: Yes 5.9 | No 1.11
-- **AC Monza Penalty Awarded**: Yes 8.5 | No 1.05
-- **Two Penalties Awarded**: Yes 12 | No 1.015
-- **Team to Score a Penalty**: Juventus FC 7.7 | AC Monza 12.5
-- **Team to Miss a Penalty**: Juventus FC 22 | AC Monza 37
-- **Red Card and Penalty Awarded**: Yes 12 | No 1.015
-- **Team with Most Cards**: Juventus FC 6.5 | Draw 4.55 | AC Monza 1.26
-- **Next Player to Score (Goal 2)**: Nick Woltemade: Nick Woltemade (Juventus FC) 6 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 7 | Francisco Conceição: Francisco Conceição (Juventus FC) 8.5 | Gustavo Varela: Gustavo Varela (AC Monza) 9.5 | Weston McKennie: Weston McKennie (Juventus FC) 11.25 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 12.5 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 16.5 | Dany Mota: Dany Mota (AC Monza) 16.5 | Jay Robinson: Jay Robinson (AC Monza) 17.5 | Zeki Çelik: Zeki Çelik (Juventus FC) 18 | Bremer: Bremer (Juventus FC) 21 | Idrissa Toure: Idrissa Toure (AC Monza) 21 | Matteo Pessina: Matteo Pessina (AC Monza) 26 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 27 | Ricardo Mangas: Ricardo Mangas (AC Monza) 29 | Leonardo Colombo: Leonardo Colombo (AC Monza) 32 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 35 | Andrea Carboni: Andrea Carboni (AC Monza) 40 | Eddy Kouadio: Eddy Kouadio (AC Monza) 45 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 50
-- **Score Anytime**: Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 4.1 | Francisco Conceição: Francisco Conceição (Juventus FC) 4.9 | Gustavo Varela: Gustavo Varela (AC Monza) 5.4 | Weston McKennie: Weston McKennie (Juventus FC) 6.4 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 7.1 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 9 | Dany Mota: Dany Mota (AC Monza) 9.25 | Jay Robinson: Jay Robinson (AC Monza) 9.75 | Zeki Çelik: Zeki Çelik (Juventus FC) 10 | Bremer: Bremer (Juventus FC) 12 | Idrissa Toure: Idrissa Toure (AC Monza) 12 | Matteo Pessina: Matteo Pessina (AC Monza) 14.5 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 15 | Ricardo Mangas: Ricardo Mangas (AC Monza) 16 | Leonardo Colombo: Leonardo Colombo (AC Monza) 18.5 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 19.5 | Andrea Carboni: Andrea Carboni (AC Monza) 22 | Eddy Kouadio: Eddy Kouadio (AC Monza) 26 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 29
-- **To score 2+ Goals**: Nick Woltemade: Nick Woltemade (Juventus FC) 3.4 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 22 | Francisco Conceição: Francisco Conceição (Juventus FC) 29 | Gustavo Varela: Gustavo Varela (AC Monza) 32 | Weston McKennie: Weston McKennie (Juventus FC) 40 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 45 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 60 | Dany Mota: Dany Mota (AC Monza) 60 | Jay Robinson: Jay Robinson (AC Monza) 65 | Zeki Çelik: Zeki Çelik (Juventus FC) 65 | Bremer: Bremer (Juventus FC) 75 | Idrissa Toure: Idrissa Toure (AC Monza) 75 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 80 | Matteo Pessina: Matteo Pessina (AC Monza) 80 | Ricardo Mangas: Ricardo Mangas (AC Monza) 80 | Leonardo Colombo: Leonardo Colombo (AC Monza) 90 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 90 | Andrea Carboni: Andrea Carboni (AC Monza) 90 | Eddy Kouadio: Eddy Kouadio (AC Monza) 90 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 100
-- **Player Hat-Trick**: Nick Woltemade: Nick Woltemade (Juventus FC) 17.5 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 75 | Francisco Conceição: Francisco Conceição (Juventus FC) 80 | Gustavo Varela: Gustavo Varela (AC Monza) 90 | Weston McKennie: Weston McKennie (Juventus FC) 90 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 90 | Bremer: Bremer (Juventus FC) 100 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 100 | Zeki Çelik: Zeki Çelik (Juventus FC) 100 | Dany Mota: Dany Mota (AC Monza) 100 | Jay Robinson: Jay Robinson (AC Monza) 100 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 100 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 100 | Matteo Pessina: Matteo Pessina (AC Monza) 100 | Andrea Carboni: Andrea Carboni (AC Monza) 100 | Ricardo Mangas: Ricardo Mangas (AC Monza) 100 | Eddy Kouadio: Eddy Kouadio (AC Monza) 100 | Leonardo Colombo: Leonardo Colombo (AC Monza) 100 | Idrissa Toure: Idrissa Toure (AC Monza) 100 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 100
-- **Player to Score or Give an Assist**: Francisco Conceição: Francisco Conceição (Juventus FC) 2.9 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 2.55 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 4.15 | Bremer: Bremer (Juventus FC) 7.2 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 3.6 | Zeki Çelik: Zeki Çelik (Juventus FC) 4.15 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 5.1 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 8 | Dany Mota: Dany Mota (AC Monza) 4.8 | Gustavo Varela: Gustavo Varela (AC Monza) 3.75 | Jay Robinson: Jay Robinson (AC Monza) 5.6 | Matteo Pessina: Matteo Pessina (AC Monza) 7.4 | Andrea Carboni: Andrea Carboni (AC Monza) 11.75 | Ricardo Mangas: Ricardo Mangas (AC Monza) 6.4 | Eddy Kouadio: Eddy Kouadio (AC Monza) 12.5 | Leonardo Colombo: Leonardo Colombo (AC Monza) 9.25 | Idrissa Toure: Idrissa Toure (AC Monza) 6.7 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 13
-- **Andrea Cambiaso Shots On Target**: Andrea Cambiaso: 3+ 2.57 | Andrea Cambiaso: 4+ 9.25 | Andrea Cambiaso: 5+ 20
-- **Nick Woltemade Shots On Target**: Nick Woltemade: 2+ 1.7 | Nick Woltemade: 3+ 4.25 | Nick Woltemade: 4+ 11.25 | Nick Woltemade: 5+ 20
-- **Gustavo Varela Shots On Target**: Gustavo Varela: 2+ 1.78 | Gustavo Varela: 3+ 4.75 | Gustavo Varela: 4+ 12.5 | Gustavo Varela: 5+ 21
-- **Francisco Conceição Shots On Target**: Francisco Conceição: 1+ 1.78 | Francisco Conceição: 2+ 4.75 | Francisco Conceição: 3+ 12.5 | Francisco Conceição: 4+ 21
-- **Kerim Alajbegovic Shots On Target**: Kerim Alajbegovic: 1+ 1.78 | Kerim Alajbegovic: 2+ 4.75 | Kerim Alajbegovic: 3+ 12.5 | Kerim Alajbegovic: 4+ 21
-- **Jay Robinson Shots On Target**: Jay Robinson: 1+ 2.55 | Jay Robinson: 2+ 9.25 | Jay Robinson: 3+ 20
-- **Weston McKennie Shots On Target**: Weston McKennie: 1+ 2.57 | Weston McKennie: 2+ 9.25 | Weston McKennie: 3+ 20
-- **Dany Mota Shots On Target**: Dany Mota: 1+ 2.72 | Dany Mota: 2+ 10.25 | Dany Mota: 3+ 21
-- **Teun Koopmeiners Shots On Target**: Teun Koopmeiners: 1+ 3.2 | Teun Koopmeiners: 2+ 13 | Teun Koopmeiners: 3+ 23
-- **Zeki Çelik Shots On Target**: Zeki Çelik: 1+ 3.8 | Zeki Çelik: 2+ 15.5 | Zeki Çelik: 3+ 24
-- **Idrissa Toure Shots On Target**: Idrissa Toure: 1+ 3.9 | Idrissa Toure: 2+ 16 | Idrissa Toure: 3+ 24
-- **Pierre Kalulu Shots On Target**: Pierre Kalulu: 1+ 4.35 | Pierre Kalulu: 2+ 18 | Pierre Kalulu: 3+ 24
-- **Ricardo Mangas Shots On Target**: Ricardo Mangas: 1+ 4.55 | Ricardo Mangas: 2+ 18.5 | Ricardo Mangas: 3+ 25
-- **Leonardo Colombo Shots On Target**: Leonardo Colombo: 1+ 4.7 | Leonardo Colombo: 2+ 19 | Leonardo Colombo: 3+ 25
-- **Bremer Shots On Target**: Bremer: 1+ 4.8 | Bremer: 2+ 19 | Bremer: 3+ 25
-- **Matteo Pessina Shots On Target**: Matteo Pessina: 1+ 5.5 | Matteo Pessina: 2+ 21
-- **Jhon Lucumí Shots On Target**: Jhon Lucumí: 1+ 5.8 | Jhon Lucumí: 2+ 22
-- **Andrea Carboni Shots On Target**: Andrea Carboni: 1+ 5.9 | Andrea Carboni: 2+ 22
-- **Eddy Kouadio Shots On Target**: Eddy Kouadio: 1+ 6 | Eddy Kouadio: 2+ 22
-- **Jan Ziolkowski Shots On Target**: Jan Ziolkowski: 1+ 7.3 | Jan Ziolkowski: 2+ 23
-- **Andrea Cambiaso Total shots**: Andrea Cambiaso: 3+ 1.78 | Andrea Cambiaso: 4+ 4.75 | Andrea Cambiaso: 5+ 12.5 | Andrea Cambiaso: 6+ 21
-- **Bremer Total shots**: Bremer: 3+ 2.02 | Bremer: 4+ 6.1 | Bremer: 5+ 15.5 | Bremer: 6+ 23
-- **Kerim Alajbegovic Total shots**: Kerim Alajbegovic: 2+ 1.13 | Kerim Alajbegovic: 3+ 1.67 | Kerim Alajbegovic: 4+ 2.82 | Kerim Alajbegovic: 5+ 6 | Kerim Alajbegovic: 6+ 11.5 | Kerim Alajbegovic: 7+ 18.5
-- **Gustavo Varela Total shots**: Gustavo Varela: 2+ 1.14 | Gustavo Varela: 3+ 1.62 | Gustavo Varela: 4+ 2.85 | Gustavo Varela: 5+ 5.6 | Gustavo Varela: 6+ 11 | Gustavo Varela: 7+ 17.5 | Gustavo Varela: 8+ 22
-- **Nick Woltemade Total shots**: Nick Woltemade: 2+ 1.16 | Nick Woltemade: 3+ 1.78 | Nick Woltemade: 4+ 3.3 | Nick Woltemade: 5+ 6.8 | Nick Woltemade: 6+ 13 | Nick Woltemade: 7+ 19.5
-- **Jay Robinson Total shots**: Jay Robinson: 2+ 1.33 | Jay Robinson: 3+ 2.4 | Jay Robinson: 4+ 5.5 | Jay Robinson: 5+ 11.75 | Jay Robinson: 6+ 19.5
-- **Weston McKennie Total shots**: Weston McKennie: 2+ 1.47 | Weston McKennie: 3+ 2.9 | Weston McKennie: 4+ 7.5 | Weston McKennie: 5+ 15.5 | Weston McKennie: 6+ 22
-- **Francisco Conceição Total shots**: Francisco Conceição: 1+ 1.12 | Francisco Conceição: 2+ 1.62 | Francisco Conceição: 3+ 2.7 | Francisco Conceição: 4+ 5.6 | Francisco Conceição: 5+ 10.75 | Francisco Conceição: 6+ 17.5 | Francisco Conceição: 7+ 22
-- **Dany Mota Total shots**: Dany Mota: 1+ 1.29 | Dany Mota: 2+ 2.3 | Dany Mota: 3+ 5.1 | Dany Mota: 4+ 11 | Dany Mota: 5+ 18.5
-- **Teun Koopmeiners Total shots**: Teun Koopmeiners: 1+ 1.67 | Teun Koopmeiners: 2+ 4.1 | Teun Koopmeiners: 3+ 10.5 | Teun Koopmeiners: 4+ 19.5
-- **Idrissa Toure Total shots**: Idrissa Toure: 1+ 1.85 | Idrissa Toure: 2+ 5.1 | Idrissa Toure: 3+ 13 | Idrissa Toure: 4+ 22
-- **Zeki Çelik Total shots**: Zeki Çelik: 1+ 1.95 | Zeki Çelik: 2+ 5.5 | Zeki Çelik: 3+ 14.5 | Zeki Çelik: 4+ 22
-- **Ricardo Mangas Total shots**: Ricardo Mangas: 1+ 1.98 | Ricardo Mangas: 2+ 5.8 | Ricardo Mangas: 3+ 15 | Ricardo Mangas: 4+ 22
-- **Leonardo Colombo Total shots**: Leonardo Colombo: 1+ 2 | Leonardo Colombo: 2+ 5.9 | Leonardo Colombo: 3+ 15 | Leonardo Colombo: 4+ 23
-- **Pierre Kalulu Total shots**: Pierre Kalulu: 1+ 2.05 | Pierre Kalulu: 2+ 6.2 | Pierre Kalulu: 3+ 15.5 | Pierre Kalulu: 4+ 23
-- **Matteo Pessina Total shots**: Matteo Pessina: 1+ 2.25 | Matteo Pessina: 2+ 7.5 | Matteo Pessina: 3+ 18 | Matteo Pessina: 4+ 24
-- **Jhon Lucumí Total shots**: Jhon Lucumí: 1+ 2.55 | Jhon Lucumí: 2+ 9.25 | Jhon Lucumí: 3+ 20
-- **Andrea Carboni Total shots**: Andrea Carboni: 1+ 2.57 | Andrea Carboni: 2+ 9.5 | Andrea Carboni: 3+ 20
-- **Eddy Kouadio Total shots**: Eddy Kouadio: 1+ 2.85 | Eddy Kouadio: 2+ 11.25 | Eddy Kouadio: 3+ 22
-- **Jan Ziolkowski Total shots**: Jan Ziolkowski: 1+ 2.9 | Jan Ziolkowski: 2+ 11.5 | Jan Ziolkowski: 3+ 22
-- **Either Player to Score Anytime**: Francisco Conceição or Weston McKennie 3.05 | Kerim Alajbegovic or Dany Mota 3.05 | Kerim Alajbegovic or Jay Robinson 3.1 | Francisco Conceição or Teun Koopmeiners 3.15 | Weston McKennie or Teun Koopmeiners 3.65 | Jay Robinson or Dany Mota 5.1
-- **Either Player to Score or Assist**: Kerim Alajbegovic or Francisco Conceição 1.9 | Dany Mota or Zeki Çelik 2.62 | Jay Robinson or Zeki Çelik 2.77 | Dany Mota or Jay Robinson 3.5
-- **Either Player to Get a Card**: Leonardo Colombo or Teun Koopmeiners 2.22 | Andrea Carboni or Eddy Kouadio 2.75 | Jhon Lucumí or Andrea Carboni 2.75 | Jhon Lucumí or Eddy Kouadio 2.8 | Andrea Carboni or Zeki Çelik 3 | Jhon Lucumí or Zeki Çelik 3.05 | Eddy Kouadio or Zeki Çelik 3.1
-- **Either Player to Assist**: Kerim Alajbegovic or Francisco Conceição 2.95 | Kerim Alajbegovic or Zeki Çelik 3.1 | Francisco Conceição or Zeki Çelik 3.25 | Nick Woltemade or Pierre Kalulu 3.5 | Nick Woltemade or Teun Koopmeiners 3.95 | Pierre Kalulu or Teun Koopmeiners 4
-- **Weston McKennie Total Assists**: Weston McKennie: 2+ 4.75 | Weston McKennie: 3+ 19
-- **Kerim Alajbegovic Total Assists**: Kerim Alajbegovic: 1+ 4.4 | Kerim Alajbegovic: 2+ 18
-- **Andrea Cambiaso Total Assists**: Andrea Cambiaso: 1+ 4.5 | Andrea Cambiaso: 2+ 18
-- **Francisco Conceição Total Assists**: Francisco Conceição: 1+ 4.7 | Francisco Conceição: 2+ 19
-- **Zeki Çelik Total Assists**: Zeki Çelik: 1+ 5.2 | Zeki Çelik: 2+ 20
-- **Nick Woltemade Total Assists**: Nick Woltemade: 1+ 5.2 | Nick Woltemade: 2+ 20
-- **Pierre Kalulu Total Assists**: Pierre Kalulu: 1+ 5.3 | Pierre Kalulu: 2+ 20
-- **Teun Koopmeiners Total Assists**: Teun Koopmeiners: 1+ 6.3 | Teun Koopmeiners: 2+ 22
-- **Dany Mota Total Assists**: Dany Mota: 1+ 6.4 | Dany Mota: 2+ 22
-- **Ricardo Mangas Total Assists**: Ricardo Mangas: 1+ 6.8 | Ricardo Mangas: 2+ 23
-- **Gustavo Varela Total Assists**: Gustavo Varela: 1+ 6.9 | Gustavo Varela: 2+ 23
-- **Jay Robinson Total Assists**: Jay Robinson: 1+ 7.3 | Jay Robinson: 2+ 23
-- **Idrissa Toure Total Assists**: Idrissa Toure: 1+ 8 | Idrissa Toure: 2+ 24
-- **Matteo Pessina Total Assists**: Matteo Pessina: 1+ 8 | Matteo Pessina: 2+ 24
-- **Jhon Lucumí Total Assists**: Jhon Lucumí: 1+ 8.5 | Jhon Lucumí: 2+ 24
-- **Bremer Total Assists**: Bremer: 1+ 8.75 | Bremer: 2+ 24
-- **Leonardo Colombo Total Assists**: Leonardo Colombo: 1+ 8.75 | Leonardo Colombo: 2+ 24
-- **Andrea Carboni Total Assists**: Andrea Carboni: 1+ 9.5
-- **Jan Ziolkowski Total Assists**: Jan Ziolkowski: 1+ 9.5
-- **Eddy Kouadio Total Assists**: Eddy Kouadio: 1+ 9.5
-- **To Get a Red Card**: Leonardo Colombo: Leonardo Colombo (AC Monza) 15 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 15 | Andrea Carboni: Andrea Carboni (AC Monza) 21 | Eddy Kouadio: Eddy Kouadio (AC Monza) 22 | Matteo Pessina: Matteo Pessina (AC Monza) 23 | Idrissa Toure: Idrissa Toure (AC Monza) 27 | Ricardo Mangas: Ricardo Mangas (AC Monza) 28 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 28 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 29 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 30 | Weston McKennie: Weston McKennie (Juventus FC) 32 | Jay Robinson: Jay Robinson (AC Monza) 32 | Dany Mota: Dany Mota (AC Monza) 35 | Bremer: Bremer (Juventus FC) 35 | Zeki Çelik: Zeki Çelik (Juventus FC) 35 | Francisco Conceição: Francisco Conceição (Juventus FC) 37 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 40 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 40 | Nick Woltemade: Nick Woltemade (Juventus FC) 50 | Gustavo Varela: Gustavo Varela (AC Monza) 55 | Demba Thiam: Demba Thiam (AC Monza) 55 | Guglielmo Vicario: Guglielmo Vicario (Juventus FC) 120
-- **Jan Ziolkowski Fouls Committed**: Jan Ziolkowski: 3+ 1.65 | Jan Ziolkowski: 4+ 3.55 | Jan Ziolkowski: 5+ 10.25 | Jan Ziolkowski: 6+ 19
-- **Teun Koopmeiners Fouls Committed**: Teun Koopmeiners: 3+ 1.7 | Teun Koopmeiners: 4+ 4.25 | Teun Koopmeiners: 5+ 11 | Teun Koopmeiners: 6+ 20
-- **Kerim Alajbegovic Fouls Committed**: Kerim Alajbegovic: 2+ 1.82 | Kerim Alajbegovic: 3+ 4.05 | Kerim Alajbegovic: 4+ 13 | Kerim Alajbegovic: 5+ 21
-- **Matteo Pessina Fouls Committed**: Matteo Pessina: 2+ 1.9 | Matteo Pessina: 3+ 5.3 | Matteo Pessina: 4+ 14 | Matteo Pessina: 5+ 22
-- **Zeki Çelik Fouls Committed**: Zeki Çelik: 2+ 1.95 | Zeki Çelik: 3+ 5.5 | Zeki Çelik: 4+ 14.5 | Zeki Çelik: 5+ 22
-- **Jay Robinson Fouls Committed**: Jay Robinson: 2+ 2.12 | Jay Robinson: 3+ 6.6 | Jay Robinson: 4+ 16.5 | Jay Robinson: 5+ 23
-- **Leonardo Colombo Fouls Committed**: Leonardo Colombo: 1+ 1.6 | Leonardo Colombo: 2+ 3.4 | Leonardo Colombo: 3+ 9.5 | Leonardo Colombo: 4+ 18.5
-- **Francisco Conceição Fouls Committed**: Francisco Conceição: 1+ 1.72 | Francisco Conceição: 2+ 3.75 | Francisco Conceição: 3+ 11.25 | Francisco Conceição: 4+ 20
-- **Andrea Carboni Fouls Committed**: Andrea Carboni: 1+ 1.75 | Andrea Carboni: 2+ 3.85 | Andrea Carboni: 3+ 11.75 | Andrea Carboni: 4+ 20
-- **Ricardo Mangas Fouls Committed**: Ricardo Mangas: 1+ 1.78 | Ricardo Mangas: 2+ 3.95 | Ricardo Mangas: 3+ 12 | Ricardo Mangas: 4+ 21
-- **Idrissa Toure Fouls Committed**: Idrissa Toure: 1+ 1.87 | Idrissa Toure: 2+ 4.2 | Idrissa Toure: 3+ 13.5 | Idrissa Toure: 4+ 22
-- **Weston McKennie Fouls Committed**: Weston McKennie: 1+ 1.88 | Weston McKennie: 2+ 4.25 | Weston McKennie: 3+ 13.5 | Weston McKennie: 4+ 22
-- **Bremer Fouls Committed**: Bremer: 1+ 1.88 | Bremer: 2+ 4.25 | Bremer: 3+ 13.5 | Bremer: 4+ 22
-- **Eddy Kouadio Fouls Committed**: Eddy Kouadio: 1+ 1.9 | Eddy Kouadio: 2+ 4.3 | Eddy Kouadio: 3+ 14 | Eddy Kouadio: 4+ 22
-- **Nick Woltemade Fouls Committed**: Nick Woltemade: 1+ 1.91 | Nick Woltemade: 2+ 4.35 | Nick Woltemade: 3+ 14 | Nick Woltemade: 4+ 22
-- **Andrea Cambiaso Fouls Committed**: Andrea Cambiaso: 1+ 1.91 | Andrea Cambiaso: 2+ 4.3 | Andrea Cambiaso: 3+ 14 | Andrea Cambiaso: 4+ 22
-- **Dany Mota Fouls Committed**: Dany Mota: 1+ 1.95 | Dany Mota: 2+ 4.4 | Dany Mota: 3+ 14.5 | Dany Mota: 4+ 22
-- **Gustavo Varela Fouls Committed**: Gustavo Varela: 1+ 2.02 | Gustavo Varela: 2+ 6 | Gustavo Varela: 3+ 15 | Gustavo Varela: 4+ 23
-- **Pierre Kalulu Fouls Committed**: Pierre Kalulu: 1+ 2.15 | Pierre Kalulu: 2+ 6.8 | Pierre Kalulu: 3+ 16.5 | Pierre Kalulu: 4+ 23
-- **Jhon Lucumí Fouls Committed**: Jhon Lucumí: 1+ 2.2 | Jhon Lucumí: 2+ 7.1 | Jhon Lucumí: 3+ 17.5 | Jhon Lucumí: 4+ 24
-- **Francisco Conceição Fouls Won**: Francisco Conceição: 3+ 1.45 | Francisco Conceição: 4+ 3.05 | Francisco Conceição: 5+ 7.3 | Francisco Conceição: 6+ 15 | Francisco Conceição: 7+ 22
-- **Nick Woltemade Fouls Won**: Nick Woltemade: 3+ 1.67 | Nick Woltemade: 4+ 4.15 | Nick Woltemade: 5+ 10.75 | Nick Woltemade: 6+ 19.5
-- **Idrissa Toure Fouls Won**: Idrissa Toure: 3+ 2.52 | Idrissa Toure: 4+ 9.25 | Idrissa Toure: 5+ 20
-- **Ricardo Mangas Fouls Won**: Ricardo Mangas: 2+ 1.85 | Ricardo Mangas: 3+ 5 | Ricardo Mangas: 4+ 13 | Ricardo Mangas: 5+ 21
-- **Leonardo Colombo Fouls Won**: Leonardo Colombo: 2+ 1.87 | Leonardo Colombo: 3+ 5.2 | Leonardo Colombo: 4+ 13.5 | Leonardo Colombo: 5+ 22
-- **Kerim Alajbegovic Fouls Won**: Kerim Alajbegovic: 1+ 1.4 | Kerim Alajbegovic: 2+ 2.62 | Kerim Alajbegovic: 3+ 6.4 | Kerim Alajbegovic: 4+ 13.5 | Kerim Alajbegovic: 5+ 21
-- **Dany Mota Fouls Won**: Dany Mota: 1+ 1.45 | Dany Mota: 2+ 3 | Dany Mota: 3+ 7.3 | Dany Mota: 4+ 15 | Dany Mota: 5+ 22
-- **Gustavo Varela Fouls Won**: Gustavo Varela: 1+ 1.6 | Gustavo Varela: 2+ 3.7 | Gustavo Varela: 3+ 9.5 | Gustavo Varela: 4+ 18
-- **Jay Robinson Fouls Won**: Jay Robinson: 1+ 1.67 | Jay Robinson: 2+ 4.1 | Jay Robinson: 3+ 10.5 | Jay Robinson: 4+ 19.5
-- **Matteo Pessina Fouls Won**: Matteo Pessina: 1+ 1.83 | Matteo Pessina: 2+ 5 | Matteo Pessina: 3+ 13 | Matteo Pessina: 4+ 21
-- **Teun Koopmeiners Fouls Won**: Teun Koopmeiners: 1+ 2.02 | Teun Koopmeiners: 2+ 6 | Teun Koopmeiners: 3+ 15.5 | Teun Koopmeiners: 4+ 23
-- **Weston McKennie Fouls Won**: Weston McKennie: 1+ 2.25 | Weston McKennie: 2+ 7.5 | Weston McKennie: 3+ 18 | Weston McKennie: 4+ 24
-- **Andrea Cambiaso Fouls Won**: Andrea Cambiaso: 1+ 2.25 | Andrea Cambiaso: 2+ 7.5 | Andrea Cambiaso: 3+ 18 | Andrea Cambiaso: 4+ 24
-- **Zeki Çelik Fouls Won**: Zeki Çelik: 1+ 2.32 | Zeki Çelik: 2+ 7.9 | Zeki Çelik: 3+ 18.5
-- **Pierre Kalulu Fouls Won**: Pierre Kalulu: 1+ 2.35 | Pierre Kalulu: 2+ 8 | Pierre Kalulu: 3+ 18.5
-- **Jan Ziolkowski Fouls Won**: Jan Ziolkowski: 1+ 2.37 | Jan Ziolkowski: 2+ 8.25 | Jan Ziolkowski: 3+ 19
-- **Jhon Lucumí Fouls Won**: Jhon Lucumí: 1+ 2.6 | Jhon Lucumí: 2+ 9.5 | Jhon Lucumí: 3+ 20
-- **Bremer Fouls Won**: Bremer: 1+ 2.62 | Bremer: 2+ 9.75 | Bremer: 3+ 21
-- **Eddy Kouadio Fouls Won**: Eddy Kouadio: 1+ 2.77 | Eddy Kouadio: 2+ 10.75 | Eddy Kouadio: 3+ 21
-- **Andrea Carboni Fouls Won**: Andrea Carboni: 1+ 2.8 | Andrea Carboni: 2+ 10.75 | Andrea Carboni: 3+ 22
-- **First Team to Score 3 Goals**: Juventus FC 2.6 | Neither 1.42 | AC Monza 55
-- **Handicap Match Result**: Juventus FC -5 35 | Draw -5 15 | AC Monza +5 1.015
-- **Handicap Match Result**: Juventus FC -4 22 | Draw -4 9.75 | AC Monza +4 1.07
-- **Handicap Match Result**: Juventus FC -3 9.5 | Draw -3 5.2 | AC Monza +3 1.28
-- **Handicap Match Result**: Juventus FC -2 3.75 | Draw -2 3.1 | AC Monza +2 2.05
-- **Handicap Match Result**: Juventus FC -1 1.78 | Draw -1 2.9 | AC Monza +1 5.9
-- **Handicap Match Result**: Juventus FC +1 1.02 | Draw +1 13 | AC Monza -1 45
-- **Winning Margin**: Juventus FC to win by exactly 1 goal 2.9 | Juventus FC to win by exactly 2 goals 3.1 | Juventus FC to win by 3 or more goals 3.75 | Draw 6.5 | AC Monza to win by exactly 1 goal 13 | AC Monza to win by exactly 2 goals 19 | AC Monza to win by 3 or more goals 60
-- **Goals**: 0-1 4.35 | 2-3 1.6 | 4-6 3.75 | 7+ 18
-- **Goals (extra)**: 0-2 1.82 | 0-3 1.23 | 0-4 1.05 | 1-2 1.82 | 1-3 1.23 | 1-4 1.05 | 1-5 1.015 | 2-4 1.3 | 2-5 1.22 | 2-6 1.2 | 3-4 2.1 | 3-5 1.88 | 3-6 1.82 | 5-6 8
-- **Exact Total Goals**: 1 4.35 | 2 2.77 | 3 3.35 | 4 5.7 | 5 13 | 6 35 | 7+ 18
-- **Juventus FC Goals**: 1 2.92 | 2 2.5 | 3 4.05 | 4+ 6.7
-- **AC Monza Goals**: 0 1.5 | 1 2.92 | 2 10.5 | 3 55 | 4+ 45
-- **Result per Minute Range (45:00 - 59:59)**: Juventus FC 3.55 | Draw 1.47 | AC Monza 9.25
-- **Result per Minute Range (60:00 - 74:59)**: Juventus FC 3.35 | Draw 1.52 | AC Monza 8.75
-- **Result per Minute Range (75:00 - 90:00)**: Juventus FC 2.82 | Draw 1.72 | AC Monza 7.7
-- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.45 | Under 0.5 1.5
-- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.3 | Under 0.5 1.57
-- **Result By Minute 00:00 - 49:59**: Juventus FC 1.025 | Draw 11.25 | AC Monza 200
-- **Result By Minute 00:00 - 59:59**: Juventus FC 1.08 | Draw 7.7 | AC Monza 75
-- **Result By Minute 00:00 - 69:59**: Juventus FC 1.12 | Draw 6.6 | AC Monza 45
-- **Result By Minute 00:00 - 79:59**: Juventus FC 1.14 | Draw 6.4 | AC Monza 30
-- **Second-Half Result**: Juventus FC 1.75 | Draw 2.82 | AC Monza 5.7
-- **Second-Half Double Chance**: Juventus FC or Draw 1.14 | Juventus FC or AC Monza 1.39 | AC Monza or Draw 1.95
-- **Second-Half Draw No Bet**: Juventus FC 1.22 | AC Monza 4.05
-- **Both Teams to Score in Second Half**: Yes 3.45 | No 1.28
-- **Second Half Injury Time Goal Scored**: Yes 5.1 | No 1.14
-- **Total Goals Odd/Even**: Odd 1.83 | Even 1.95
-- **Next Set Piece after min (47:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
-- **Next Set Piece after min (48:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
-- **Next Set Piece after min (49:00)**: Throw In 1.95 | Free Kick 2.85 | Goal Kick 4.05 | Corner Kick 6.3
-- **What will happen at (47:00 - 47:59)**: Corner Kick 7.1 | Offside 13.5 | Booking 18 | Goal 14.5
-- **What will happen at (48:00 - 48:59)**: Corner Kick 6.9 | Offside 13.5 | Booking 18 | Goal 14.5
-- **What will happen at (49:00 - 49:59)**: Corner Kick 7 | Offside 13.5 | Booking 18 | Goal 14.5
-- **What will happen at (50:00 - 54:59)**: Corner Kick 2.18 | Offside 4.55 | Booking 4.75 | Goal 4.55
-- **What will happen at (55:00 - 59:59)**: Corner Kick 2.2 | Offside 4.8 | Booking 4.55 | Goal 4.5
-- **What will happen at (60:00 - 64:59)**: Corner Kick 2.25 | Offside 4.8 | Booking 4.4 | Goal 4.45
-- **What will happen first at (50:00 - 54:59)**: 5 Throw-Ins 7.7 | 1 Goal 4.55 | 5 Corners or Free Kicks 14.5 | None 1.21
-- **What will happen first at (55:00 - 59:59)**: 5 Throw-Ins 7.9 | 1 Goal 4.5 | 5 Corners or Free Kicks 15 | None 1.2
-- **What will happen first at (60:00 - 64:59)**: 5 Throw-Ins 8.25 | 1 Goal 4.35 | 5 Corners or Free Kicks 15.5 | None 1.2
-- **Both teams to: (47:00 - 47:59)**: Throw In 11.5 | Free Kick 28
-- **Both teams to: (48:00 - 48:59)**: Throw In 11.5 | Free Kick 28
-- **Both teams to: (49:00 - 49:59)**: Throw In 11.5 | Free Kick 28
-- **To Score With A Header**: Gustavo Varela: Gustavo Varela (AC Monza) 8.61 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 10.95 | Francisco Conceição: Francisco Conceição (Juventus FC) 13.05 | Dany Mota: Dany Mota (AC Monza) 13.95 | Jay Robinson: Jay Robinson (AC Monza) 13.95 | Weston McKennie: Weston McKennie (Juventus FC) 17.1 | Matteo Pessina: Matteo Pessina (AC Monza) 18.3 | Ricardo Mangas: Ricardo Mangas (AC Monza) 18.3 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 18.9 | Idrissa Toure: Idrissa Toure (AC Monza) 23.4 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 24 | Leonardo Colombo: Leonardo Colombo (AC Monza) 25.5 | Zeki Çelik: Zeki Çelik (Juventus FC) 27 | Bremer: Bremer (Juventus FC) 31.5 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 40.5 | Andrea Carboni: Andrea Carboni (AC Monza) 40.5 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 40.5 | Eddy Kouadio: Eddy Kouadio (AC Monza) 51 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 52.5
-- **To Score From outside the box**: Gustavo Varela: Gustavo Varela (AC Monza) 11.48 | Kerim Alajbegovic: Kerim Alajbegovic (Juventus FC) 14.6 | Francisco Conceição: Francisco Conceição (Juventus FC) 17.4 | Dany Mota: Dany Mota (AC Monza) 18.6 | Jay Robinson: Jay Robinson (AC Monza) 18.6 | Weston McKennie: Weston McKennie (Juventus FC) 22.8 | Matteo Pessina: Matteo Pessina (AC Monza) 24.4 | Ricardo Mangas: Ricardo Mangas (AC Monza) 24.4 | Teun Koopmeiners: Teun Koopmeiners (Juventus FC) 25.2 | Idrissa Toure: Idrissa Toure (AC Monza) 31.2 | Andrea Cambiaso: Andrea Cambiaso (Juventus FC) 32 | Leonardo Colombo: Leonardo Colombo (AC Monza) 34 | Zeki Çelik: Zeki Çelik (Juventus FC) 36 | Bremer: Bremer (Juventus FC) 42 | Jhon Lucumí: Jhon Lucumí (Juventus FC) 54 | Andrea Carboni: Andrea Carboni (AC Monza) 54 | Jan Ziolkowski: Jan Ziolkowski (AC Monza) 54 | Eddy Kouadio: Eddy Kouadio (AC Monza) 68 | Pierre Kalulu: Pierre Kalulu (Juventus FC) 70
-- **To score 2+ Goals**: Nick Woltemade (Juventus FC) 3.75
-- **Score Anytime**: Jay Robinson (AC Monza) 10.75
-- **Juventus FC Over/Under Corners**: Over 7.5 10.25
-- **Score Anytime**: Francisco Conceição (Juventus FC) 5.4
-- **Score Anytime**: Gustavo Varela (AC Monza) 5.9
+### Sunderland - Crystal Palace FC · 20/12 11:00
+- **Match Result**: 1 2.37 | X 3.35 | 2 3.05
+- **Over/Under Total Goals**: Over 0.5 1.07 | Under 0.5 8.5 | Over 1.5 1.34 | Under 1.5 3.25 | Over 2.5 2.02 | Under 2.5 1.8 | Over 3.5 3.45 | Under 3.5 1.31 | Over 4.5 6.5 | Under 4.5 1.12 | Over 5.5 11.5 | Under 5.5 1.04 | Over 6.5 16.5 | Under 6.5 1.01
+- **Double Chance**: Sunderland or Draw 1.4 | Sunderland or Crystal Palace FC 1.31 | Crystal Palace FC or Draw 1.62
+- **Both Teams to Score**: Yes 1.75 | No 2
+- **Over/Under Corners**: Over 3.5 1.009 | Under 3.5 12.5 | Over 4.5 1.03 | Under 4.5 10 | Over 5.5 1.08 | Under 5.5 6.9 | Over 6.5 1.17 | Under 6.5 4.6 | Over 7.5 1.34 | Under 7.5 3.1 | Over 8.5 1.6 | Under 8.5 2.25 | Over 9.5 2.02 | Under 9.5 1.75 | Over 10.5 2.67 | Under 10.5 1.44 | Over 11.5 3.7 | Under 11.5 1.25 | Over 12.5 5.1 | Under 12.5 1.14 | Over 13.5 6.9 | Under 13.5 1.08 | Over 14.5 9 | Under 14.5 1.04 | Over 15.5 11.25 | Under 15.5 1.02 | Over 16.5 12.5 | Under 16.5 1.009 | Over 17.5 15 | Under 17.5 1.005
+- **Sunderland Over/Under Corners**: Over 1.5 1.025 | Under 1.5 10.75 | Over 2.5 1.1 | Under 2.5 6.3 | Over 3.5 1.26 | Under 3.5 3.6 | Over 4.5 1.57 | Under 4.5 2.3 | Over 5.5 2.15 | Under 5.5 1.65 | Over 6.5 3.15 | Under 6.5 1.33 | Over 7.5 4.7 | Under 7.5 1.17 | Over 8.5 6.9 | Under 8.5 1.08 | Over 9.5 9.75 | Under 9.5 1.03
+- **Crystal Palace FC Over/Under Corners**: Over 0.5 1.01 | Under 0.5 12.5 | Over 1.5 1.08 | Under 1.5 7.1 | Over 2.5 1.25 | Under 2.5 3.7 | Over 3.5 1.62 | Under 3.5 2.2 | Over 4.5 2.35 | Under 4.5 1.55 | Over 5.5 3.55 | Under 5.5 1.27 | Over 6.5 5.8 | Under 6.5 1.12 | Over 7.5 8.75 | Under 7.5 1.05 | Over 8.5 11.5 | Under 8.5 1.015
+- **Total Cards Over/Under**: Over 2.5 1.24 | Under 2.5 3.8 | Over 3.5 1.53 | Under 3.5 2.4 | Over 4.5 2.05 | Under 4.5 1.72 | Over 5.5 2.9 | Under 5.5 1.38 | Over 6.5 4.3 | Under 6.5 1.2
+- **Both teams to receive a card**: Yes 1.21 | No 4.1
+- **Score Anytime**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 2.2 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 4.4 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 0 4.4 | Brian Brobbey: Brian Brobbey (Sunderland) 0 2.7 | Brian Brobbey: Brian Brobbey (Sunderland) 0 5.7 | Brian Brobbey: Brian Brobbey (Sunderland) 0 5.7 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 2.7 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 5.7 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 0 5.7 | Wilson Isidor: Wilson Isidor (Sunderland) 0 2.77 | Wilson Isidor: Wilson Isidor (Sunderland) 0 5.9 | Wilson Isidor: Wilson Isidor (Sunderland) 0 5.9 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 2.82 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 6 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 0 6 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 2.9 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 6.2 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 0 6.2 | Timur Tuterov: Timur Tuterov (Sunderland) 0 3 | Timur Tuterov: Timur Tuterov (Sunderland) 0 6.4 | Timur Tuterov: Timur Tuterov (Sunderland) 0 6.4 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 3.1 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 6.7 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 0 6.7 | Malick Fofana: Malick Fofana (Sunderland) 0 3.65 | Malick Fofana: Malick Fofana (Sunderland) 0 8 | Malick Fofana: Malick Fofana (Sunderland) 0 8 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 3.65 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 8.25 | Enzo Le Fee: Enzo Le Fee (Sunderland) 0 8.25 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 3.7 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 8.25 | Evann Guessand: Evann Guessand (Crystal Palace FC) 0 8.25 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 3.75 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 8.5 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 0 8.5 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 3.85 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 8.75 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 0 8.75 | Nilson Angulo: Nilson Angulo (Sunderland) 0 4 | Nilson Angulo: Nilson Angulo (Sunderland) 0 9 | Nilson Angulo: Nilson Angulo (Sunderland) 0 9 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 4.25 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 9.75 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 0 9.75 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 4.35 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 10 | Darío Osorio: Darío Osorio (Crystal Palace FC) 0 10 | Habib Diarra: Habib Diarra (Sunderland) 0 4.6 | Habib Diarra: Habib Diarra (Sunderland) 0 10.5 | Habib Diarra: Habib Diarra (Sunderland) 0 10.5 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 4.7 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 10.75 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 0 11 | Tom Proctor: Tom Proctor (Sunderland) 0 4.85 | Tom Proctor: Tom Proctor (Sunderland) 0 11.25 | Tom Proctor: Tom Proctor (Sunderland) 0 11.25 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 4.9 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 11.25 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 0 11.5 | Trai Hume: Trai Hume (Sunderland) 0 4.9 | Trai Hume: Trai Hume (Sunderland) 0 11.25 | Trai Hume: Trai Hume (Sunderland) 0 11.5 | Chris Rigg: Chris Rigg (Sunderland) 0 5 | Chris Rigg: Chris Rigg (Sunderland) 0 11.5 | Chris Rigg: Chris Rigg (Sunderland) 0 11.75 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 6.2 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 15 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 0 15 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 6.7 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 16 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 0 16.5 | Granit Xhaka: Granit Xhaka (Sunderland) 0 6.9 | Granit Xhaka: Granit Xhaka (Sunderland) 0 16.5 | Granit Xhaka: Granit Xhaka (Sunderland) 0 16.5 | Noah Sadiki: Noah Sadiki (Sunderland) 0 7.2 | Noah Sadiki: Noah Sadiki (Sunderland) 0 17 | Noah Sadiki: Noah Sadiki (Sunderland) 0 17.5 | Alan Browne: Alan Browne (Sunderland) 0 7.3 | Alan Browne: Alan Browne (Sunderland) 0 17.5 | Alan Browne: Alan Browne (Sunderland) 0 17.5 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 7.6 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 18 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 0 18.5 | Jules Ahoka: Jules Ahoka (Sunderland) 0 7.8 | Jules Ahoka: Jules Ahoka (Sunderland) 0 18.5 | Jules Ahoka: Jules Ahoka (Sunderland) 0 19 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 7.8 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 18.5 | Quinten Timber: Quinten Timber (Crystal Palace FC) 0 19 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 7.8 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 19 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 0 19.5 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 7.9 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 19 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 0 19.5 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 8 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 19.5 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 0 20 | Will Hughes: Will Hughes (Crystal Palace FC) 0 8.25 | Will Hughes: Will Hughes (Crystal Palace FC) 0 20 | Will Hughes: Will Hughes (Crystal Palace FC) 0 21 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 8.25 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 20 | Adam Wharton: Adam Wharton (Crystal Palace FC) 0 20 | Thomas Meunier: Thomas Meunier (Sunderland) 0 8.5 | Thomas Meunier: Thomas Meunier (Sunderland) 0 21 | Thomas Meunier: Thomas Meunier (Sunderland) 0 21 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 8.5 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 21 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 0 21 | Jenson Jones: Jenson Jones (Sunderland) 0 8.75 | Jenson Jones: Jenson Jones (Sunderland) 0 21 | Jenson Jones: Jenson Jones (Sunderland) 0 21 | Dayann Methalie: Dayann Methalie (Sunderland) 0 8.75 | Dayann Methalie: Dayann Methalie (Sunderland) 0 21 | Dayann Methalie: Dayann Methalie (Sunderland) 0 21 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 10.5 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 25 | Nordi Mukiele: Nordi Mukiele (Sunderland) 0 26 | Omar Alderete: Omar Alderete (Sunderland) 0 10.75 | Omar Alderete: Omar Alderete (Sunderland) 0 26 | Omar Alderete: Omar Alderete (Sunderland) 0 27 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 11 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 27 | Reinildo Mandava: Reinildo Mandava (Sunderland) 0 28 | Chris Richards: Chris Richards (Crystal Palace FC) 0 11.75 | Chris Richards: Chris Richards (Crystal Palace FC) 0 29 | Chris Richards: Chris Richards (Crystal Palace FC) 0 30 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 11.75 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 29 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 0 30 | Luke O'Nien: Luke O'Nien (Sunderland) 0 12 | Luke O'Nien: Luke O'Nien (Sunderland) 0 30 | Luke O'Nien: Luke O'Nien (Sunderland) 0 32 | Kevin Danso: Kevin Danso (Sunderland) 0 12.5 | Kevin Danso: Kevin Danso (Sunderland) 0 32 | Kevin Danso: Kevin Danso (Sunderland) 0 32 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 12.5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 30 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 0 32 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 13 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 32 | Axel Disasi: Axel Disasi (Crystal Palace FC) 0 32 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 13.5 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 35 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 0 35 | No Score 0 8.5 | No Score 0 8.5
+- **First-Half Result**: Sunderland 3 | Draw 2.07 | Crystal Palace FC 3.65
+- **Over/Under First Half Goals**: Over 0.5 1.45 | Under 0.5 2.67 | Over 1.5 2.95 | Under 1.5 1.38 | Over 2.5 7 | Under 2.5 1.09 | Over 3.5 13 | Under 3.5 1.02
+- **Over/Under 1st Half Corners**: Over 1.5 1.05 | Under 1.5 8.75 | Over 2.5 1.18 | Under 2.5 4.5 | Over 3.5 1.45 | Under 3.5 2.6 | Over 4.5 2 | Under 4.5 1.75 | Over 5.5 3.05 | Under 5.5 1.35 | Over 6.5 4.85 | Under 6.5 1.16 | Over 7.5 7.5 | Under 7.5 1.07 | Over 8.5 10.25 | Under 8.5 1.03 | Over 9.5 12.5 | Under 9.5 1.01
+- **Total Cards (Over/Under) First Half**: Over 0.5 1.29 | Under 0.5 3.4 | Over 1.5 2 | Under 1.5 1.75
+- **Sunderland - Over/Under Total Goals**: Over 0.5 1.28 | Under 0.5 3.45 | Over 1.5 2.27 | Under 1.5 1.6 | Over 2.5 4.85 | Under 2.5 1.16 | Over 3.5 9.5 | Under 3.5 1.04 | Over 4.5 13 | Under 4.5 1.007
+- **Crystal Palace FC - Over/Under Total Goals**: Over 0.5 1.38 | Under 0.5 2.92 | Over 1.5 2.67 | Under 1.5 1.44 | Over 2.5 6 | Under 2.5 1.11 | Over 3.5 11 | Under 3.5 1.02
+- **Both Teams to Score or Over 2.5**: Yes 1.57 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.3
+- **Draw No Bet**: Sunderland 1.67 | Crystal Palace FC 2.12
+- **Handicap Match Result**: Sunderland -3 0 23 | Draw -3 0 11.25 | Crystal Palace FC +3 0 1.06 | Sunderland -2 0 11 | Draw -2 0 6.5 | Crystal Palace FC +2 0 1.2 | Sunderland -1 0 4.75 | Draw -1 0 4 | Crystal Palace FC +1 0 1.62 | Sunderland +1 0 1.4 | Draw +1 0 4.6 | Crystal Palace FC -1 0 6.7 | Sunderland +2 0 1.12 | Draw +2 0 8 | Crystal Palace FC -2 0 16
+- **Halftime/Full Time**: Sunderland / Sunderland 3.85 | Sunderland / Draw 14 | Sunderland / Crystal Palace FC 35 | Draw / Sunderland 5.4 | Draw / Draw 4.85 | Draw / Crystal Palace FC 6.6 | Crystal Palace FC / Sunderland 30 | Crystal Palace FC / Draw 14.5 | Crystal Palace FC / Crystal Palace FC 5.1
+- **Correct Score**: 1 - 0 7.6 | 2 - 0 12 | 2 - 1 9.75 | 3 - 0 26 | 3 - 1 21 | 3 - 2 32 | 4 - 0 70 | 4 - 1 60 | 4 - 2 90 | 4 - 3 200 | 5 - 0 250 | 5 - 1 200 | 5 - 2 300 | 5 - 3 700 | 6 - 0 1000 | 6 - 1 800 | 0 - 0 8.5 | 1 - 1 6.5 | 2 - 2 15 | 3 - 3 70 | 4 - 4 600 | 0 - 1 9 | 0 - 2 16.5 | 1 - 2 11.25 | 0 - 3 40 | 1 - 3 28 | 2 - 3 37 | 0 - 4 120 | 1 - 4 90 | 2 - 4 120 | 3 - 4 250 | 0 - 5 500 | 1 - 5 350 | 2 - 5 500 | 3 - 5 1000
+- **Next Team to Score (Goal 1)**: Sunderland 1.9 | No Score 8.5 | Crystal Palace FC 2.18
+- **Over/Under First Half Goals Sunderland**: Over 0.5 2.07 | Under 0.5 1.7 | Over 1.5 6 | Under 1.5 1.11 | Over 2.5 12 | Under 2.5 1.015
+- **Over/Under First Half Goals Crystal Palace FC**: Over 0.5 2.3 | Under 0.5 1.57 | Over 1.5 7 | Under 1.5 1.08 | Over 2.5 13 | Under 2.5 1.009
+- **Over/Under Second Half Goals**: Over 0.5 1.26 | Under 0.5 3.75 | Over 1.5 2.15 | Under 1.5 1.67 | Over 2.5 4.45 | Under 2.5 1.2
+- **Goals**: 0-2 1.8 | 0-3 1.31 | 0-4 1.12 | 1-2 1.91 | 1-3 1.4 | 1-4 1.2 | 1-5 1.12 | 2-4 1.5 | 2-5 1.37 | 2-6 1.32 | 3-4 2.32 | 3-5 2 | 3-6 1.9 | 5-6 6.4
+- **Goals (extra)**: 0-1 3.25 | 2-3 1.95 | 4-6 3.5 | 7+ 16.5
+- **Method of Goal Score (Goal 1)**: Shot 1.5 | Header 5.8 | Penalty 7.1 | Own Goal 30 | Free Kick 15.5 | No Score 8.5
+- **Total Goals Odd/Even**: Odd 1.93 | Even 1.85
+- **First Team to Score 2 Goals**: Sunderland 2 2.7 | Neither 2 2.25 | Crystal Palace FC 2 3.4 | Sunderland 3 5.2 | Neither 3 1.28 | Crystal Palace FC 3 7.1
+- **Sunderland Goals**: 0 3.45 | 0 2.92 | 1 0 2.57 | 1 0 2.45 | 2 0 3.6 | 2 0 3.95 | 3 0 7.4 | 3 0 9.25 | 4+ 9.5 | 4+ 11
+- **Total Red Cards**: Over 0.5 3.95 | Under 0.5 1.23 | Over 1.5 12 | Under 1.5 1.015
+- **Both teams to receive 2+ cards**: Yes 2.02 | No 1.75
+- **Shots On Target**: Over 7.5 1.6 | Under 7.5 2.25 | Over 8.5 2.05 | Under 8.5 1.72 | Over 9.5 2.75 | Under 9.5 1.42
+- **Sunderland Shots On Target**: Over 3.5 1.44 | Under 3.5 2.67 | Over 4.5 1.95 | Under 4.5 1.8 | Over 5.5 2.87 | Under 5.5 1.39
+- **Crystal Palace FC Shots On Target**: Over 2.5 1.33 | Under 2.5 3.15 | Over 3.5 1.8 | Under 3.5 1.93 | Over 4.5 2.75 | Under 4.5 1.42
+- **Total Shots**: Over 24.5 1.65 | Under 24.5 2.15 | Over 25.5 1.88 | Under 25.5 1.85 | Over 26.5 2.2 | Under 26.5 1.62
+- **To score 2+ Goals**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 7.5 | Brian Brobbey: Brian Brobbey (Sunderland) 11.25 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 11.25 | Wilson Isidor: Wilson Isidor (Sunderland) 12 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 12.5 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 13 | Timur Tuterov: Timur Tuterov (Sunderland) 13.5 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 14.5 | Malick Fofana: Malick Fofana (Sunderland) 19.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 20 | Evann Guessand: Evann Guessand (Crystal Palace FC) 20 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 21 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 22 | Nilson Angulo: Nilson Angulo (Sunderland) 23 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 25 | Darío Osorio: Darío Osorio (Crystal Palace FC) 26 | Habib Diarra: Habib Diarra (Sunderland) 29 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 30 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 32 | Chris Rigg: Chris Rigg (Sunderland) 32 | Trai Hume: Trai Hume (Sunderland) 32 | Tom Proctor: Tom Proctor (Sunderland) 32 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 45 | Alan Browne: Alan Browne (Sunderland) 50 | Granit Xhaka: Granit Xhaka (Sunderland) 50 | Noah Sadiki: Noah Sadiki (Sunderland) 50 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 50 | Jules Ahoka: Jules Ahoka (Sunderland) 55 | Quinten Timber: Quinten Timber (Crystal Palace FC) 55 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 55 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 55 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 55 | Jenson Jones: Jenson Jones (Sunderland) 60 | Thomas Meunier: Thomas Meunier (Sunderland) 60 | Dayann Methalie: Dayann Methalie (Sunderland) 60 | Will Hughes: Will Hughes (Crystal Palace FC) 60 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 60 | Adam Wharton: Adam Wharton (Crystal Palace FC) 60 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 60 | Omar Alderete: Omar Alderete (Sunderland) 70 | Reinildo Mandava: Reinildo Mandava (Sunderland) 70 | Nordi Mukiele: Nordi Mukiele (Sunderland) 70 | Luke O'Nien: Luke O'Nien (Sunderland) 75 | Chris Richards: Chris Richards (Crystal Palace FC) 75 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 75 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 75 | Kevin Danso: Kevin Danso (Sunderland) 80 | Axel Disasi: Axel Disasi (Crystal Palace FC) 80 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 80
+- **Player Hat-Trick**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 30 | Brian Brobbey: Brian Brobbey (Sunderland) 45 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 45 | Wilson Isidor: Wilson Isidor (Sunderland) 50 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 50 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 50 | Timur Tuterov: Timur Tuterov (Sunderland) 55 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 55 | Malick Fofana: Malick Fofana (Sunderland) 70 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 70 | Enzo Le Fee: Enzo Le Fee (Sunderland) 70 | Evann Guessand: Evann Guessand (Crystal Palace FC) 70 | Nilson Angulo: Nilson Angulo (Sunderland) 75 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 75 | Habib Diarra: Habib Diarra (Sunderland) 80 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 80 | Darío Osorio: Darío Osorio (Crystal Palace FC) 80 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 80 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 90 | Chris Rigg: Chris Rigg (Sunderland) 90 | Trai Hume: Trai Hume (Sunderland) 90 | Tom Proctor: Tom Proctor (Sunderland) 90 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 90 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 90 | Alan Browne: Alan Browne (Sunderland) 100 | Luke O'Nien: Luke O'Nien (Sunderland) 100 | Granit Xhaka: Granit Xhaka (Sunderland) 100 | Omar Alderete: Omar Alderete (Sunderland) 100 | Kevin Danso: Kevin Danso (Sunderland) 100 | Jenson Jones: Jenson Jones (Sunderland) 100 | Reinildo Mandava: Reinildo Mandava (Sunderland) 100 | Thomas Meunier: Thomas Meunier (Sunderland) 100 | Nordi Mukiele: Nordi Mukiele (Sunderland) 100 | Noah Sadiki: Noah Sadiki (Sunderland) 100 | Jules Ahoka: Jules Ahoka (Sunderland) 100 | Dayann Methalie: Dayann Methalie (Sunderland) 100 | Will Hughes: Will Hughes (Crystal Palace FC) 100 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 100 | Quinten Timber: Quinten Timber (Crystal Palace FC) 100 | Adam Wharton: Adam Wharton (Crystal Palace FC) 100 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 100 | Axel Disasi: Axel Disasi (Crystal Palace FC) 100 | Chris Richards: Chris Richards (Crystal Palace FC) 100 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 100 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 100 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 100 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 100 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 100 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 100
+- **Player to Score or Give an Assist**: Brian Brobbey: Brian Brobbey (Sunderland) 2.15 | Malick Fofana: Malick Fofana (Sunderland) 2.57 | Wilson Isidor: Wilson Isidor (Sunderland) 2.22 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 2.47 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 2.55 | Timur Tuterov: Timur Tuterov (Sunderland) 2.35 | Nilson Angulo: Nilson Angulo (Sunderland) 2.5 | Alan Browne: Alan Browne (Sunderland) 4.4 | Habib Diarra: Habib Diarra (Sunderland) 2.65 | Enzo Le Fee: Enzo Le Fee (Sunderland) 2.37 | Chris Rigg: Chris Rigg (Sunderland) 3.05 | Granit Xhaka: Granit Xhaka (Sunderland) 3.8 | Trai Hume: Trai Hume (Sunderland) 2.9 | Jenson Jones: Jenson Jones (Sunderland) 4.15 | Reinildo Mandava: Reinildo Mandava (Sunderland) 4.6 | Thomas Meunier: Thomas Meunier (Sunderland) 3.25 | Nordi Mukiele: Nordi Mukiele (Sunderland) 4.8 | Noah Sadiki: Noah Sadiki (Sunderland) 4.05 | Evann Guessand: Evann Guessand (Crystal Palace FC) 2.45 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 3.6 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 2.02 | Jules Ahoka: Jules Ahoka (Sunderland) 4.35 | Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 1.78 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 2.27 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 2.67 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 2.07 | Darío Osorio: Darío Osorio (Crystal Palace FC) 2.47 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 2.42 | Dayann Methalie: Dayann Methalie (Sunderland) 4.2 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 2.18 | Tom Proctor: Tom Proctor (Sunderland) 2.92 | Will Hughes: Will Hughes (Crystal Palace FC) 4.3 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 3.45 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 2.95 | Quinten Timber: Quinten Timber (Crystal Palace FC) 4.1 | Adam Wharton: Adam Wharton (Crystal Palace FC) 3.85 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 3.75 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 3.6 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 4.05 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 4.25
+- **Brian Brobbey Total Assists**: Brian Brobbey: 1+ 5.1 | Brian Brobbey: 2+ 20
+- **Malick Fofana Total Assists**: Malick Fofana: 1+ 4.9 | Malick Fofana: 2+ 19.5
+- **Wilson Isidor Total Assists**: Wilson Isidor: 1+ 5.2 | Wilson Isidor: 2+ 20
+- **Jocelin Ta Bi Total Assists**: Jocelin Ta Bi: 1+ 3.45 | Jocelin Ta Bi: 2+ 14 | Jocelin Ta Bi: 3+ 23
+- **Chemsdine Talbi Total Assists**: Chemsdine Talbi: 1+ 4.65 | Chemsdine Talbi: 2+ 18.5
+- **Timur Tuterov Total Assists**: Timur Tuterov: 1+ 5.4 | Timur Tuterov: 2+ 21
+- **Nilson Angulo Total Assists**: Nilson Angulo: 1+ 4.15 | Nilson Angulo: 2+ 17 | Nilson Angulo: 3+ 24
+- **Alan Browne Total Assists**: Alan Browne: 1+ 6.4 | Alan Browne: 2+ 22
+- **Habib Diarra Total Assists**: Habib Diarra: 1+ 4.1 | Habib Diarra: 2+ 17 | Habib Diarra: 3+ 24
+- **Enzo Le Fee Total Assists**: Enzo Le Fee: 1+ 4.1 | Enzo Le Fee: 2+ 17 | Enzo Le Fee: 3+ 24
+- **Chris Rigg Total Assists**: Chris Rigg: 1+ 4.9 | Chris Rigg: 2+ 19.5
+- **Granit Xhaka Total Assists**: Granit Xhaka: 1+ 5.4 | Granit Xhaka: 2+ 21
+- **Trai Hume Total Assists**: Trai Hume: 1+ 4.55 | Trai Hume: 2+ 18.5
+- **Jenson Jones Total Assists**: Jenson Jones: 1+ 5.4 | Jenson Jones: 2+ 21
+- **Reinildo Mandava Total Assists**: Reinildo Mandava: 1+ 5.4 | Reinildo Mandava: 2+ 21
+- **Thomas Meunier Total Assists**: Thomas Meunier: 1+ 4 | Thomas Meunier: 2+ 16.5 | Thomas Meunier: 3+ 24
+- **Nordi Mukiele Total Assists**: Nordi Mukiele: 1+ 5.8 | Nordi Mukiele: 2+ 21
+- **Noah Sadiki Total Assists**: Noah Sadiki: 1+ 5.8 | Noah Sadiki: 2+ 21
+- **Jules Ahoka Total Assists**: Jules Ahoka: 1+ 6 | Jules Ahoka: 2+ 22
+- **Juan Riquelme Angulo Caicedo Total Assists**: Juan Riquelme Angulo Caicedo: 1+ 5.2 | Juan Riquelme Angulo Caicedo: 2+ 20
+- **Dayann Methalie Total Assists**: Dayann Methalie: 1+ 5.4 | Dayann Methalie: 2+ 21
+- **Tom Proctor Total Assists**: Tom Proctor: 1+ 4.65 | Tom Proctor: 2+ 18.5
+- **Evann Guessand Total Assists**: Evann Guessand: 1+ 4.25 | Evann Guessand: 2+ 17.5 | Evann Guessand: 3+ 24
+- **Anan Khalaili Total Assists**: Anan Khalaili: 1+ 5.1 | Anan Khalaili: 2+ 20
+- **Jorgen Strand Larsen Total Assists**: Jorgen Strand Larsen: 1+ 4.25 | Jorgen Strand Larsen: 2+ 17.5 | Jorgen Strand Larsen: 3+ 24
+- **Jean-Philippe Mateta Total Assists**: Jean-Philippe Mateta: 1+ 4.1 | Jean-Philippe Mateta: 2+ 17 | Jean-Philippe Mateta: 3+ 24
+- **Dwight McNeil Total Assists**: Dwight McNeil: 1+ 4.1 | Dwight McNeil: 2+ 17 | Dwight McNeil: 3+ 24
+- **Eddie Nketiah Total Assists**: Eddie Nketiah: 1+ 4.1 | Eddie Nketiah: 2+ 17 | Eddie Nketiah: 3+ 24
+- **Darío Osorio Total Assists**: Darío Osorio: 1+ 3.8 | Darío Osorio: 2+ 15.5 | Darío Osorio: 3+ 24
+- **Yeremy Pino Total Assists**: Yeremy Pino: 1+ 4.05 | Yeremy Pino: 2+ 16.5 | Yeremy Pino: 3+ 24
+- **Ismaila Sarr Total Assists**: Ismaila Sarr: 1+ 4.15 | Ismaila Sarr: 2+ 17 | Ismaila Sarr: 3+ 24
+- **Will Hughes Total Assists**: Will Hughes: 1+ 5.7 | Will Hughes: 2+ 21
+- **Daichi Kamada Total Assists**: Daichi Kamada: 1+ 5 | Daichi Kamada: 2+ 19.5
+- **Zavier Gozo Total Assists**: Zavier Gozo: 1+ 5.4 | Zavier Gozo: 2+ 21
+- **Quinten Timber Total Assists**: Quinten Timber: 1+ 5.6 | Quinten Timber: 2+ 21
+- **Adam Wharton Total Assists**: Adam Wharton: 1+ 5 | Adam Wharton: 2+ 19.5
+- **Ben Chilwell Total Assists**: Ben Chilwell: 1+ 5 | Ben Chilwell: 2+ 20
+- **Oscar Mingueza Total Assists**: Oscar Mingueza: 1+ 4.65 | Oscar Mingueza: 2+ 18.5
+- **Tyrick Mitchell Total Assists**: Tyrick Mitchell: 1+ 5.4 | Tyrick Mitchell: 2+ 21
+- **Cheick Doucoure Total Assists**: Cheick Doucoure: 1+ 5.8 | Cheick Doucoure: 2+ 21
+- **Brian Brobbey Total Passes**: Brian Brobbey: 19+ 1.67 | Brian Brobbey: 21+ 1.9 | Brian Brobbey: 23+ 2.15 | Brian Brobbey: 25+ 2.47 | Brian Brobbey: 27+ 2.87 | Brian Brobbey: 29+ 3.35 | Brian Brobbey: 31+ 3.95
+- **Malick Fofana Total Passes**: Malick Fofana: 29+ 1.62 | Malick Fofana: 32+ 1.85 | Malick Fofana: 35+ 2.15 | Malick Fofana: 38+ 2.5 | Malick Fofana: 41+ 2.95 | Malick Fofana: 44+ 3.5 | Malick Fofana: 47+ 4.25
+- **Wilson Isidor Total Passes**: Wilson Isidor: 16+ 1.65 | Wilson Isidor: 18+ 1.9 | Wilson Isidor: 20+ 2.2 | Wilson Isidor: 22+ 2.6 | Wilson Isidor: 24+ 3.1 | Wilson Isidor: 26+ 3.7 | Wilson Isidor: 28+ 4.5
+- **Jocelin Ta Bi Total Passes**: Jocelin Ta Bi: 33+ 1.62 | Jocelin Ta Bi: 36+ 1.83 | Jocelin Ta Bi: 39+ 2.07 | Jocelin Ta Bi: 42+ 2.37 | Jocelin Ta Bi: 45+ 2.72 | Jocelin Ta Bi: 48+ 3.2 | Jocelin Ta Bi: 51+ 3.7
+- **Chemsdine Talbi Total Passes**: Chemsdine Talbi: 30+ 1.65 | Chemsdine Talbi: 33+ 1.87 | Chemsdine Talbi: 36+ 2.15 | Chemsdine Talbi: 39+ 2.5 | Chemsdine Talbi: 42+ 2.92 | Chemsdine Talbi: 45+ 3.5 | Chemsdine Talbi: 48+ 4.15
+- **Timur Tuterov Total Passes**: Timur Tuterov: 18+ 1.62 | Timur Tuterov: 20+ 1.82 | Timur Tuterov: 22+ 2.07 | Timur Tuterov: 24+ 2.37 | Timur Tuterov: 26+ 2.75 | Timur Tuterov: 28+ 3.2 | Timur Tuterov: 30+ 3.8
+- **Nilson Angulo Total Passes**: Nilson Angulo: 30+ 1.62 | Nilson Angulo: 33+ 1.83 | Nilson Angulo: 36+ 2.1 | Nilson Angulo: 39+ 2.45 | Nilson Angulo: 42+ 2.87 | Nilson Angulo: 45+ 3.4 | Nilson Angulo: 48+ 4.05
+- **Alan Browne Total Passes**: Alan Browne: 49+ 1.67 | Alan Browne: 53+ 1.85 | Alan Browne: 57+ 2.07 | Alan Browne: 61+ 2.35 | Alan Browne: 65+ 2.67 | Alan Browne: 69+ 3.1 | Alan Browne: 73+ 3.55
+- **Habib Diarra Total Passes**: Habib Diarra: 34+ 1.65 | Habib Diarra: 37+ 1.83 | Habib Diarra: 40+ 2.07 | Habib Diarra: 43+ 2.35 | Habib Diarra: 46+ 2.72 | Habib Diarra: 49+ 3.15 | Habib Diarra: 52+ 3.65
+- **Enzo Le Fee Total Passes**: Enzo Le Fee: 56+ 1.67 | Enzo Le Fee: 60+ 1.83 | Enzo Le Fee: 64+ 2.05 | Enzo Le Fee: 68+ 2.27 | Enzo Le Fee: 72+ 2.55 | Enzo Le Fee: 76+ 2.87 | Enzo Le Fee: 80+ 3.25
+- **Luke O'Nien Total Passes**: Luke O'Nien: 56+ 1.65 | Luke O'Nien: 61+ 1.85 | Luke O'Nien: 66+ 2.1 | Luke O'Nien: 71+ 2.4 | Luke O'Nien: 76+ 2.77 | Luke O'Nien: 81+ 3.2 | Luke O'Nien: 86+ 3.8
+- **Chris Rigg Total Passes**: Chris Rigg: 32+ 1.67 | Chris Rigg: 35+ 1.88 | Chris Rigg: 38+ 2.15 | Chris Rigg: 41+ 2.47 | Chris Rigg: 44+ 2.87 | Chris Rigg: 47+ 3.4 | Chris Rigg: 50+ 4
+- **Granit Xhaka Total Passes**: Granit Xhaka: 68+ 1.65 | Granit Xhaka: 73+ 1.83 | Granit Xhaka: 78+ 2.05 | Granit Xhaka: 83+ 2.32 | Granit Xhaka: 88+ 2.65 | Granit Xhaka: 93+ 3.05 | Granit Xhaka: 98+ 3.55
+- **Omar Alderete Total Passes**: Omar Alderete: 56+ 1.67 | Omar Alderete: 60+ 1.85 | Omar Alderete: 64+ 2.05 | Omar Alderete: 68+ 2.27 | Omar Alderete: 72+ 2.57 | Omar Alderete: 76+ 2.9 | Omar Alderete: 80+ 3.3
+- **Kevin Danso Total Passes**: Kevin Danso: 60+ 1.67 | Kevin Danso: 65+ 1.87 | Kevin Danso: 70+ 2.12 | Kevin Danso: 75+ 2.4 | Kevin Danso: 80+ 2.77 | Kevin Danso: 85+ 3.2 | Kevin Danso: 90+ 3.7
+- **Trai Hume Total Passes**: Trai Hume: 44+ 1.7 | Trai Hume: 47+ 1.85 | Trai Hume: 50+ 2.05 | Trai Hume: 53+ 2.27 | Trai Hume: 56+ 2.52 | Trai Hume: 59+ 2.82 | Trai Hume: 62+ 3.2
+- **Jenson Jones Total Passes**: Jenson Jones: 43+ 1.7 | Jenson Jones: 46+ 1.88 | Jenson Jones: 49+ 2.07 | Jenson Jones: 52+ 2.32 | Jenson Jones: 55+ 2.6 | Jenson Jones: 58+ 2.92 | Jenson Jones: 61+ 3.3
+- **Reinildo Mandava Total Passes**: Reinildo Mandava: 45+ 1.7 | Reinildo Mandava: 48+ 1.87 | Reinildo Mandava: 51+ 2.07 | Reinildo Mandava: 54+ 2.27 | Reinildo Mandava: 57+ 2.55 | Reinildo Mandava: 60+ 2.85 | Reinildo Mandava: 63+ 3.2
+- **Thomas Meunier Total Passes**: Thomas Meunier: 54+ 1.67 | Thomas Meunier: 58+ 1.85 | Thomas Meunier: 62+ 2.05 | Thomas Meunier: 66+ 2.3 | Thomas Meunier: 70+ 2.6 | Thomas Meunier: 74+ 2.95 | Thomas Meunier: 78+ 3.35
+- **Nordi Mukiele Total Passes**: Nordi Mukiele: 60+ 1.65 | Nordi Mukiele: 65+ 1.85 | Nordi Mukiele: 70+ 2.07 | Nordi Mukiele: 75+ 2.37 | Nordi Mukiele: 80+ 2.7 | Nordi Mukiele: 85+ 3.1 | Nordi Mukiele: 90+ 3.65
+- **Noah Sadiki Total Passes**: Noah Sadiki: 45+ 1.67 | Noah Sadiki: 48+ 1.83 | Noah Sadiki: 51+ 2.02 | Noah Sadiki: 54+ 2.22 | Noah Sadiki: 57+ 2.47 | Noah Sadiki: 60+ 2.77 | Noah Sadiki: 63+ 3.1
+- **Robin Roefs Total Passes**: 34+ 1.65 | 37+ 1.85 | 40+ 2.1 | 43+ 2.4 | 46+ 2.75 | 49+ 3.2 | 52+ 3.7
+- **Jules Ahoka Total Passes**: Jules Ahoka: 45+ 1.7 | Jules Ahoka: 48+ 1.85 | Jules Ahoka: 51+ 2.02 | Jules Ahoka: 54+ 2.25 | Jules Ahoka: 57+ 2.5 | Jules Ahoka: 60+ 2.8 | Jules Ahoka: 63+ 3.15
+- **Juan Riquelme Angulo Caicedo Total Passes**: Juan Riquelme Angulo Caicedo: 22+ 1.65 | Juan Riquelme Angulo Caicedo: 24+ 1.82 | Juan Riquelme Angulo Caicedo: 26+ 2.02 | Juan Riquelme Angulo Caicedo: 28+ 2.27 | Juan Riquelme Angulo Caicedo: 30+ 2.57 | Juan Riquelme Angulo Caicedo: 32+ 2.92 | Juan Riquelme Angulo Caicedo: 34+ 3.35
+- **Dayann Methalie Total Passes**: Dayann Methalie: 43+ 1.67 | Dayann Methalie: 46+ 1.82 | Dayann Methalie: 49+ 2.02 | Dayann Methalie: 52+ 2.22 | Dayann Methalie: 55+ 2.5 | Dayann Methalie: 58+ 2.8 | Dayann Methalie: 61+ 3.15
+- **Tom Proctor Total Passes**: Tom Proctor: 39+ 1.65 | Tom Proctor: 42+ 1.83 | Tom Proctor: 45+ 2.05 | Tom Proctor: 48+ 2.3 | Tom Proctor: 51+ 2.57 | Tom Proctor: 54+ 2.92 | Tom Proctor: 57+ 3.35
+- **Evann Guessand Total Passes**: Evann Guessand: 28+ 1.62 | Evann Guessand: 31+ 1.85 | Evann Guessand: 34+ 2.15 | Evann Guessand: 37+ 2.52 | Evann Guessand: 40+ 3 | Evann Guessand: 43+ 3.6 | Evann Guessand: 46+ 4.35
+- **Anan Khalaili Total Passes**: Anan Khalaili: 34+ 1.65 | Anan Khalaili: 37+ 1.83 | Anan Khalaili: 40+ 2.07 | Anan Khalaili: 43+ 2.35 | Anan Khalaili: 46+ 2.72 | Anan Khalaili: 49+ 3.15 | Anan Khalaili: 52+ 3.65
+- **Jorgen Strand Larsen Total Passes**: Jorgen Strand Larsen: 21+ 1.7 | Jorgen Strand Larsen: 23+ 1.88 | Jorgen Strand Larsen: 25+ 2.12 | Jorgen Strand Larsen: 27+ 2.4 | Jorgen Strand Larsen: 29+ 2.75 | Jorgen Strand Larsen: 31+ 3.15 | Jorgen Strand Larsen: 33+ 3.65
+- **Jean-Philippe Mateta Total Passes**: Jean-Philippe Mateta: 16+ 1.62 | Jean-Philippe Mateta: 18+ 1.87 | Jean-Philippe Mateta: 20+ 2.18 | Jean-Philippe Mateta: 22+ 2.55 | Jean-Philippe Mateta: 24+ 3.05 | Jean-Philippe Mateta: 26+ 3.6 | Jean-Philippe Mateta: 28+ 4.35
+- **Dwight McNeil Total Passes**: Dwight McNeil: 26+ 1.65 | Dwight McNeil: 28+ 1.82 | Dwight McNeil: 30+ 2 | Dwight McNeil: 32+ 2.25 | Dwight McNeil: 34+ 2.52 | Dwight McNeil: 36+ 2.85 | Dwight McNeil: 38+ 3.25
+- **Eddie Nketiah Total Passes**: Eddie Nketiah: 19+ 1.65 | Eddie Nketiah: 21+ 1.85 | Eddie Nketiah: 23+ 2.1 | Eddie Nketiah: 25+ 2.42 | Eddie Nketiah: 27+ 2.77 | Eddie Nketiah: 29+ 3.25 | Eddie Nketiah: 31+ 3.8
+- **Darío Osorio Total Passes**: Darío Osorio: 26+ 1.65 | Darío Osorio: 28+ 1.82 | Darío Osorio: 30+ 2.02 | Darío Osorio: 32+ 2.27 | Darío Osorio: 34+ 2.55 | Darío Osorio: 36+ 2.87 | Darío Osorio: 38+ 3.3
+- **Yeremy Pino Total Passes**: Yeremy Pino: 36+ 1.67 | Yeremy Pino: 39+ 1.87 | Yeremy Pino: 42+ 2.1 | Yeremy Pino: 45+ 2.4 | Yeremy Pino: 48+ 2.75 | Yeremy Pino: 51+ 3.15 | Yeremy Pino: 54+ 3.65
+- **Ismaila Sarr Total Passes**: Ismaila Sarr: 21+ 1.65 | Ismaila Sarr: 23+ 1.83 | Ismaila Sarr: 25+ 2.05 | Ismaila Sarr: 27+ 2.32 | Ismaila Sarr: 29+ 2.62 | Ismaila Sarr: 31+ 3 | Ismaila Sarr: 33+ 3.45
+- **Will Hughes Total Passes**: Will Hughes: 42+ 1.7 | Will Hughes: 45+ 1.88 | Will Hughes: 48+ 2.07 | Will Hughes: 51+ 2.32 | Will Hughes: 54+ 2.62 | Will Hughes: 57+ 2.95 | Will Hughes: 60+ 3.35
+- **Daichi Kamada Total Passes**: Daichi Kamada: 40+ 1.67 | Daichi Kamada: 43+ 1.85 | Daichi Kamada: 46+ 2.07 | Daichi Kamada: 49+ 2.32 | Daichi Kamada: 52+ 2.6 | Daichi Kamada: 55+ 2.95 | Daichi Kamada: 58+ 3.4
+- **Jefferson Lerma Total Passes**: Jefferson Lerma: 45+ 1.72 | Jefferson Lerma: 48+ 1.88 | Jefferson Lerma: 51+ 2.07 | Jefferson Lerma: 54+ 2.3 | Jefferson Lerma: 57+ 2.57 | Jefferson Lerma: 60+ 2.87 | Jefferson Lerma: 63+ 3.25
+- **Zavier Gozo Total Passes**: Zavier Gozo: 33+ 1.62 | Zavier Gozo: 36+ 1.83 | Zavier Gozo: 39+ 2.07 | Zavier Gozo: 42+ 2.37 | Zavier Gozo: 45+ 2.75 | Zavier Gozo: 48+ 3.2 | Zavier Gozo: 51+ 3.75
+- **Quinten Timber Total Passes**: Quinten Timber: 38+ 1.67 | Quinten Timber: 41+ 1.85 | Quinten Timber: 44+ 2.07 | Quinten Timber: 47+ 2.32 | Quinten Timber: 50+ 2.65 | Quinten Timber: 53+ 3 | Quinten Timber: 56+ 3.45
+- **Adam Wharton Total Passes**: Adam Wharton: 44+ 1.67 | Adam Wharton: 47+ 1.83 | Adam Wharton: 50+ 2.02 | Adam Wharton: 53+ 2.22 | Adam Wharton: 56+ 2.47 | Adam Wharton: 59+ 2.77 | Adam Wharton: 62+ 3.1
+- **Ben Chilwell Total Passes**: Ben Chilwell: 31+ 1.65 | Ben Chilwell: 34+ 1.87 | Ben Chilwell: 37+ 2.15 | Ben Chilwell: 40+ 2.47 | Ben Chilwell: 43+ 2.9 | Ben Chilwell: 46+ 3.45 | Ben Chilwell: 49+ 4.05
+- **Axel Disasi Total Passes**: Axel Disasi: 50+ 1.67 | Axel Disasi: 54+ 1.87 | Axel Disasi: 58+ 2.1 | Axel Disasi: 62+ 2.37 | Axel Disasi: 66+ 2.7 | Axel Disasi: 70+ 3.1 | Axel Disasi: 74+ 3.55
+- **Chris Richards Total Passes**: Chris Richards: 54+ 1.67 | Chris Richards: 58+ 1.83 | Chris Richards: 62+ 2.05 | Chris Richards: 66+ 2.3 | Chris Richards: 70+ 2.57 | Chris Richards: 74+ 2.92 | Chris Richards: 78+ 3.3
+- **Oscar Mingueza Total Passes**: Oscar Mingueza: 37+ 1.65 | Oscar Mingueza: 40+ 1.83 | Oscar Mingueza: 43+ 2.05 | Oscar Mingueza: 46+ 2.32 | Oscar Mingueza: 49+ 2.62 | Oscar Mingueza: 52+ 3 | Oscar Mingueza: 55+ 3.45
+- **Tyrick Mitchell Total Passes**: Tyrick Mitchell: 40+ 1.7 | Tyrick Mitchell: 43+ 1.88 | Tyrick Mitchell: 46+ 2.1 | Tyrick Mitchell: 49+ 2.35 | Tyrick Mitchell: 52+ 2.65 | Tyrick Mitchell: 55+ 3 | Tyrick Mitchell: 58+ 3.45
+- **Takehiro Tomiyasu Total Passes**: Takehiro Tomiyasu: 53+ 1.67 | Takehiro Tomiyasu: 57+ 1.85 | Takehiro Tomiyasu: 61+ 2.05 | Takehiro Tomiyasu: 65+ 2.3 | Takehiro Tomiyasu: 69+ 2.6 | Takehiro Tomiyasu: 73+ 2.95 | Takehiro Tomiyasu: 77+ 3.35
+- **Dean Henderson Total Passes**: 31+ 1.62 | 34+ 1.83 | 37+ 2.1 | 40+ 2.42 | 43+ 2.82 | 46+ 3.3 | 49+ 3.95
+- **Honest Ahanor Total Passes**: Honest Ahanor: 59+ 1.65 | Honest Ahanor: 64+ 1.83 | Honest Ahanor: 69+ 2.07 | Honest Ahanor: 74+ 2.35 | Honest Ahanor: 79+ 2.7 | Honest Ahanor: 84+ 3.1 | Honest Ahanor: 89+ 3.65
+- **Jaydee Canvot Total Passes**: Jaydee Canvot: 52+ 1.67 | Jaydee Canvot: 56+ 1.85 | Jaydee Canvot: 60+ 2.07 | Jaydee Canvot: 64+ 2.32 | Jaydee Canvot: 68+ 2.62 | Jaydee Canvot: 72+ 3 | Jaydee Canvot: 76+ 3.4
+- **Cheick Doucoure Total Passes**: Cheick Doucoure: 46+ 1.72 | Cheick Doucoure: 49+ 1.87 | Cheick Doucoure: 52+ 2.05 | Cheick Doucoure: 55+ 2.27 | Cheick Doucoure: 58+ 2.52 | Cheick Doucoure: 61+ 2.82 | Cheick Doucoure: 64+ 3.15
+- **To Score From outside the box**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 8.72 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 10.68 | Brian Brobbey: Brian Brobbey (Sunderland) 10.8 | Wilson Isidor: Wilson Isidor (Sunderland) 11.08 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 11.2 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 11.6 | Timur Tuterov: Timur Tuterov (Sunderland) 12 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 12.2 | Malick Fofana: Malick Fofana (Sunderland) 14.6 | Enzo Le Fee: Enzo Le Fee (Sunderland) 14.6 | Evann Guessand: Evann Guessand (Crystal Palace FC) 14.8 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 15 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 15.2 | Nilson Angulo: Nilson Angulo (Sunderland) 16 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 17 | Darío Osorio: Darío Osorio (Crystal Palace FC) 17.2 | Habib Diarra: Habib Diarra (Sunderland) 18.4 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 18.6 | Tom Proctor: Tom Proctor (Sunderland) 19.4 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 19.6 | Trai Hume: Trai Hume (Sunderland) 19.6 | Chris Rigg: Chris Rigg (Sunderland) 20 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 24.8 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 26.8 | Granit Xhaka: Granit Xhaka (Sunderland) 27.6 | Noah Sadiki: Noah Sadiki (Sunderland) 28.8 | Alan Browne: Alan Browne (Sunderland) 29.2 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 30 | Quinten Timber: Quinten Timber (Crystal Palace FC) 30.8 | Jules Ahoka: Jules Ahoka (Sunderland) 31.2 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 31.2 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 31.2 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 32 | Will Hughes: Will Hughes (Crystal Palace FC) 33 | Adam Wharton: Adam Wharton (Crystal Palace FC) 33 | Thomas Meunier: Thomas Meunier (Sunderland) 34 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 34 | Jenson Jones: Jenson Jones (Sunderland) 35 | Dayann Methalie: Dayann Methalie (Sunderland) 35 | Nordi Mukiele: Nordi Mukiele (Sunderland) 42 | Omar Alderete: Omar Alderete (Sunderland) 43 | Reinildo Mandava: Reinildo Mandava (Sunderland) 44 | Chris Richards: Chris Richards (Crystal Palace FC) 47 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 47 | Luke O'Nien: Luke O'Nien (Sunderland) 48 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 48 | Kevin Danso: Kevin Danso (Sunderland) 50 | Axel Disasi: Axel Disasi (Crystal Palace FC) 50 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 54
+- **Score Anytime - First Half**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 3.45 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 4.05 | Brian Brobbey: Brian Brobbey (Sunderland) 4.1 | Wilson Isidor: Wilson Isidor (Sunderland) 4.2 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 4.25 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 4.3 | Timur Tuterov: Timur Tuterov (Sunderland) 4.45 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 4.55 | Malick Fofana: Malick Fofana (Sunderland) 5.2 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5.2 | Evann Guessand: Evann Guessand (Crystal Palace FC) 5.3 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 5.4 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 5.5 | Nilson Angulo: Nilson Angulo (Sunderland) 5.6 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 5.9 | Darío Osorio: Darío Osorio (Crystal Palace FC) 6 | Habib Diarra: Habib Diarra (Sunderland) 6.3 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 6.4 | Tom Proctor: Tom Proctor (Sunderland) 6.6 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 6.7 | Trai Hume: Trai Hume (Sunderland) 6.7 | Chris Rigg: Chris Rigg (Sunderland) 6.8 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 8.25 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 8.75 | Granit Xhaka: Granit Xhaka (Sunderland) 9 | Alan Browne: Alan Browne (Sunderland) 9.25 | Noah Sadiki: Noah Sadiki (Sunderland) 9.25 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 9.5 | Jules Ahoka: Jules Ahoka (Sunderland) 9.75 | Quinten Timber: Quinten Timber (Crystal Palace FC) 9.75 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 10 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 10 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 10.25 | Will Hughes: Will Hughes (Crystal Palace FC) 10.5 | Adam Wharton: Adam Wharton (Crystal Palace FC) 10.5 | Jenson Jones: Jenson Jones (Sunderland) 10.75 | Thomas Meunier: Thomas Meunier (Sunderland) 10.75 | Dayann Methalie: Dayann Methalie (Sunderland) 10.75 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 10.75 | Nordi Mukiele: Nordi Mukiele (Sunderland) 12.5 | Omar Alderete: Omar Alderete (Sunderland) 13 | Reinildo Mandava: Reinildo Mandava (Sunderland) 13.5 | Chris Richards: Chris Richards (Crystal Palace FC) 14 | Luke O'Nien: Luke O'Nien (Sunderland) 14.5 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 14.5 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 14.5 | Kevin Danso: Kevin Danso (Sunderland) 15 | Axel Disasi: Axel Disasi (Crystal Palace FC) 15.5 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 16
+- **Player to Score in Both Halves**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 18 | Brian Brobbey: Brian Brobbey (Sunderland) 24 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 25 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 26 | Wilson Isidor: Wilson Isidor (Sunderland) 32 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 35 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 35 | Timur Tuterov: Timur Tuterov (Sunderland) 40 | Enzo Le Fee: Enzo Le Fee (Sunderland) 60 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 70 | Malick Fofana: Malick Fofana (Sunderland) 75 | Evann Guessand: Evann Guessand (Crystal Palace FC) 75 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 75 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 80 | Nilson Angulo: Nilson Angulo (Sunderland) 80 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 90
+- **First Home Team Goalscorer**: No Score 3.45 | Brian Brobbey: Brian Brobbey (Sunderland) 3.9 | Wilson Isidor: Wilson Isidor (Sunderland) 4.05 | Juan Riquelme Angulo Caicedo: Juan Riquelme Angulo Caicedo (Sunderland) 4.25 | Timur Tuterov: Timur Tuterov (Sunderland) 4.4 | Malick Fofana: Malick Fofana (Sunderland) 5.5 | Enzo Le Fee: Enzo Le Fee (Sunderland) 5.6 | Chemsdine Talbi: Chemsdine Talbi (Sunderland) 5.8 | Nilson Angulo: Nilson Angulo (Sunderland) 6.2 | Habib Diarra: Habib Diarra (Sunderland) 7.2 | Tom Proctor: Tom Proctor (Sunderland) 7.7 | Jocelin Ta Bi: Jocelin Ta Bi (Sunderland) 7.8 | Trai Hume: Trai Hume (Sunderland) 7.8 | Chris Rigg: Chris Rigg (Sunderland) 8 | Granit Xhaka: Granit Xhaka (Sunderland) 11.25 | Noah Sadiki: Noah Sadiki (Sunderland) 11.75 | Alan Browne: Alan Browne (Sunderland) 12 | Jules Ahoka: Jules Ahoka (Sunderland) 13 | Jenson Jones: Jenson Jones (Sunderland) 14.5 | Thomas Meunier: Thomas Meunier (Sunderland) 14.5 | Dayann Methalie: Dayann Methalie (Sunderland) 14.5 | Nordi Mukiele: Nordi Mukiele (Sunderland) 17.5 | Omar Alderete: Omar Alderete (Sunderland) 18.5 | Reinildo Mandava: Reinildo Mandava (Sunderland) 18.5 | Luke O'Nien: Luke O'Nien (Sunderland) 21 | Kevin Danso: Kevin Danso (Sunderland) 22
+- **First Away Team Goalscorer**: Jean-Philippe Mateta: Jean-Philippe Mateta (Crystal Palace FC) 2.8 | No Score 2.92 | Jorgen Strand Larsen: Jorgen Strand Larsen (Crystal Palace FC) 3.6 | Eddie Nketiah: Eddie Nketiah (Crystal Palace FC) 3.85 | Ismaila Sarr: Ismaila Sarr (Crystal Palace FC) 4.25 | Evann Guessand: Evann Guessand (Crystal Palace FC) 5.3 | Yeremy Pino: Yeremy Pino (Crystal Palace FC) 5.5 | Zavier Gozo: Zavier Gozo (Crystal Palace FC) 6.2 | Darío Osorio: Darío Osorio (Crystal Palace FC) 6.3 | Dwight McNeil: Dwight McNeil (Crystal Palace FC) 6.9 | Daichi Kamada: Daichi Kamada (Crystal Palace FC) 9.5 | Anan Khalaili: Anan Khalaili (Crystal Palace FC) 10.25 | Ben Chilwell: Ben Chilwell (Crystal Palace FC) 11.75 | Quinten Timber: Quinten Timber (Crystal Palace FC) 12 | Oscar Mingueza: Oscar Mingueza (Crystal Palace FC) 12 | Cheick Doucoure: Cheick Doucoure (Crystal Palace FC) 12 | Tyrick Mitchell: Tyrick Mitchell (Crystal Palace FC) 12.5 | Will Hughes: Will Hughes (Crystal Palace FC) 13 | Adam Wharton: Adam Wharton (Crystal Palace FC) 13 | Jefferson Lerma: Jefferson Lerma (Crystal Palace FC) 13.5 | Chris Richards: Chris Richards (Crystal Palace FC) 19 | Honest Ahanor: Honest Ahanor (Crystal Palace FC) 19 | Jaydee Canvot: Jaydee Canvot (Crystal Palace FC) 20 | Axel Disasi: Axel Disasi (Crystal Palace FC) 21 | Takehiro Tomiyasu: Takehiro Tomiyasu (Crystal Palace FC) 22
+- **Over/Under 2nd Half Corners**: Over 1.5 1.03 | Under 1.5 10 | Over 2.5 1.13 | Under 2.5 5.5 | Over 3.5 1.33 | Under 3.5 3.15 | Over 4.5 1.72 | Under 4.5 2.05 | Over 5.5 2.45 | Under 5.5 1.52 | Over 6.5 3.8 | Under 6.5 1.24 | Over 7.5 6 | Under 7.5 1.11 | Over 8.5 8.75 | Under 8.5 1.05 | Over 9.5 11.5 | Under 9.5 1.015
+- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.55 | Under 0.5 2.2 | Over 1.5 3.45 | Under 1.5 1.24
+- **Sunderland Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.18 | Under 0.5 1.57 | Over 1.5 6 | Under 1.5 1.07
+- **Crystal Palace FC Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.6 | Under 0.5 1.4 | Over 1.5 7.2 | Under 1.5 1.04
+- **Corners 3-Way**: Over 3 1.009 | Exactly 3 14 | Under 3 21 | Over 4 1.03 | Exactly 4 12.5 | Under 4 12.5 | Over 5 1.08 | Exactly 5 10.25 | Under 5 10 | Over 6 1.17 | Exactly 6 8.5 | Under 6 6.9 | Over 7 1.34 | Exactly 7 6.9 | Under 7 4.6 | Over 8 1.6 | Exactly 8 6.1 | Under 8 3.1 | Over 9 2.02 | Exactly 9 6.2 | Under 9 2.25 | Over 10 2.67 | Exactly 10 6.3 | Under 10 1.75 | Over 11 3.7 | Exactly 11 7.2 | Under 11 1.44 | Over 12 5.1 | Exactly 12 9 | Under 12 1.25 | Over 13 6.9 | Exactly 13 10.75 | Under 13 1.14 | Over 14 9 | Exactly 14 13 | Under 14 1.08 | Over 15 11.25 | Exactly 15 14 | Under 15 1.04 | Over 16 12.5 | Exactly 16 16 | Under 16 1.02 | Over 17 15 | Exactly 17 18 | Under 17 1.009
+- **First Half Team With Most Corners**: Sunderland 1.75 | Tie 3.95 | Crystal Palace FC 2.65
+- **First Half Sunderland Over/Under Corners**: Over 0.5 1.07 | Under 0.5 7.5 | Over 1.5 1.35 | Under 1.5 3.05 | Over 2.5 2.05 | Under 2.5 1.72 | Over 3.5 3.5 | Under 3.5 1.28 | Over 4.5 6.2 | Under 4.5 1.1 | Over 5.5 9.75 | Under 5.5 1.03 | Over 6.5 12.5 | Under 6.5 1.01
+- **First Half Crystal Palace FC Over/Under Corners**: Over 0.5 1.14 | Under 0.5 5.2 | Over 1.5 1.62 | Under 1.5 2.2 | Over 2.5 2.82 | Under 2.5 1.4 | Over 3.5 5.4 | Under 3.5 1.13 | Over 4.5 9.5 | Under 4.5 1.04 | Over 5.5 12.5 | Under 5.5 1.009
+- **First Half Corners 3-Way**: Over 1 1.05 | Exactly 1 6 | Under 1 14 | Over 2 1.18 | Exactly 2 4.9 | Under 2 8.75 | Over 3 1.45 | Exactly 3 4.15 | Under 3 4.5 | Over 4 2 | Exactly 4 3.85 | Under 4 2.6 | Over 5 3.05 | Exactly 5 4.2 | Under 5 1.75 | Over 6 4.85 | Exactly 6 5 | Under 6 1.35 | Over 7 7.5 | Exactly 7 6.3 | Under 7 1.16 | Over 8 10.25 | Exactly 8 7.8 | Under 8 1.07 | Over 9 12.5 | Exactly 9 8.25 | Under 9 1.03
+- **Team With Most Corners**: Sunderland 1.6 | Tie 6.3 | Crystal Palace FC 2.87
+- **Race to X Corners**: Sunderland to 3 1.57 | Crystal Palace FC to 3 2.35 | Neither to 3 25 | Sunderland to 5 1.88 | Crystal Palace FC to 5 3.35 | Neither to 5 3.75 | Sunderland to 7 3.3 | Crystal Palace FC to 7 7.4 | Neither to 7 1.5 | Sunderland to 9 7.2 | Crystal Palace FC to 9 20 | Neither to 9 1.1 | Sunderland to 11 13 | Crystal Palace FC to 11 32 | Neither to 11 1.007
+- **Next Corner Team (Corner 1)**: Sunderland 1.67 | Crystal Palace FC 2.12
+- **Asian (Over/Under) Total Corners**: Over 9.0 1.8 | Under 9.0 2.02
+- **Asian (Over/Under) - First Half Total Corners**: Over 4.5 2.05 | Under 4.5 1.75
+- **Corners Handicap (2-Way)**: Sunderland -1.5 2 | Crystal Palace FC +1.5 1.7
+- **Corners Handicap 3-Way**: Sunderland -1 2 | Tie -1 6.2 | Crystal Palace FC +1 2.15
+- **Half With Most Corners**: First Half 2.4 | Tie 6.2 | Second Half 1.91
+- **Total Corners**: 0-5 6.9 | 6-8 2.82 | 9-11 2.47 | 12-14 4.9 | 15+ 9
+- **Corner Ranges**: 0 1250 | 1-3 22 | 4-6 3.95 | 7-9 2.07 | 10-12 2.35 | 13-15 4.8 | 16-18 15 | 19+ 60
+- **Corners Correct Score**: 5 - 4 22 | 5 - 3 24 | 4 - 3 24 | 4 - 4 24 | 6 - 4 25 | 5 - 5 27 | 6 - 3 28 | 4 - 5 30 | 5 - 2 30 | 7 - 3 32 | 3 - 4 32 | 6 - 5 32 | 6 - 2 32 | 4 - 2 32 | 3 - 3 32 | 7 - 4 32 | 5 - 6 35 | 3 - 5 35 | 4 - 6 37 | 6 - 6 45 | 3 - 6 45 | 7 - 5 45 | 3 - 2 45 | 7 - 2 50 | 2 - 4 50 | 8 - 3 50 | 2 - 3 50 | 8 - 4 55 | 4 - 1 60 | 8 - 2 60 | 2 - 5 60 | 4 - 7 60 | 7 - 6 65 | 8 - 5 65 | 5 - 1 65 | 6 - 1 65 | 5 - 7 65 | 9 - 4 70 | 9 - 3 75 | 7 - 1 75 | 3 - 7 80 | 6 - 7 80 | 2 - 2 80 | 2 - 6 80 | 3 - 1 90 | 8 - 6 90 | 7 - 7 100 | 9 - 5 100 | 9 - 2 100 | 2 - 7 110 | 4 - 8 110 | 8 - 1 120 | 1 - 4 120 | 10 - 3 120 | 5 - 8 120 | 3 - 8 120 | 9 - 6 120 | 6 - 8 120
+- **Sunderland Total Cards Over/Under**: Over 1.5 1.55 | Under 1.5 2.35 | Over 2.5 2.62 | Under 2.5 1.45 | Over 3.5 4.9 | Under 3.5 1.15
+- **Crystal Palace FC Total Cards Over/Under**: Over 1.5 1.4 | Under 1.5 2.82 | Over 2.5 2.15 | Under 2.5 1.65 | Over 3.5 3.8 | Under 3.5 1.24
+- **Handicap - Cards**: Sunderland -0.5 2.8 | Crystal Palace FC +0.5 1.4 | Sunderland +0.5 1.72 | Crystal Palace FC -0.5 2.05 | Sunderland +1.5 1.28 | Crystal Palace FC -1.5 3.5
+- **Team with Most Cards**: Sunderland 2.8 | Draw 3.95 | Crystal Palace FC 2.05
+- **Sunderland Red Card**: Yes 6.6 | No 1.09
+- **Crystal Palace FC Red Card**: Yes 5.7 | No 1.12
+- **First Card Before 30:00**: Card Before Minute 30 1.85 | No Card Before Minute 30 1.82
+- **Team to Receive Next Booking 1**: Sunderland 1.98 | No Bookings 28 | Crystal Palace FC 1.75
+- **Sunderland First Half Total Cards Over/Under**: Over 0.5 1.78 | Under 0.5 1.98
+- **Crystal Palace FC First Half Total Cards Over/Under**: Over 0.5 1.62 | Under 0.5 2.2
+- **Race to X Cards**: Sunderland to 2 2.27 | Crystal Palace FC to 2 1.9 | Neither to 2 4.65 | Sunderland to 3 3.25 | Crystal Palace FC to 3 2.57 | Neither to 3 2.07 | Sunderland to 4 5.2 | Crystal Palace FC to 4 4 | Neither to 4 1.36 | Sunderland to 5 8 | Crystal Palace FC to 5 6.3 | Neither to 5 1.11 | Sunderland to 6 10.75 | Crystal Palace FC to 6 8.5 | Neither to 6 1.03
+- **Card shown in both halves**: Yes 1.4 | No 2.82
+- **Card/Card on both First Half/Second Half**: Yes 3.85
+- **Sunderland Second Half Total Cards Over/Under**: Over 1.5 2.4 | Under 1.5 1.53
+- **Crystal Palace FC Second Half Total Cards Over/Under**: Over 1.5 2.07 | Under 1.5 1.7
+- **Asian (Over/Under) Total Cards**: Over 4.0 1.75 | Under 4.0 2.05
+- **Asian (Over/Under) - First Half Total Cards**: Over 1.5 2.05 | Under 1.5 1.75
+- **Red Card First Half**: Yes 10.25 | No 1.03
+- **Red Card and Penalty Awarded**: Yes 9.5 | No 1.04
+- **Red Card or Penalty Awarded**: Yes 2.35
+- **Straight Red Card**: Yes 5.5
+- **Next Team to get Red Card**: Sunderland 7.6 | No Red Cards 1.23 | Crystal Palace FC 6.3
+- **Timed Card Over/Under (00:00 - 09:59)**: Over 0.5 6.2 | Under 0.5 1.1
+- **Sunderland Total Cards First Half**: 0-1 1.18 | 2+ 4.5
+- **Crystal Palace FC Total Cards First Half**: 0-1 1.24 | 2+ 3.85
+- **Last Carded Team**: Sunderland 1.98 | No Bookings 28 | Crystal Palace FC 1.75
+- **Cards Ranges**: 0 28 | 1-2 3.45 | 3-4 2.3 | 5-6 2.72 | 7-8 4.7 | 9-10 10.5 | 11+ 25
+- **Half-Time/Full-Time Cards**: Sunderland / Sunderland 5.2 | Sunderland / Draw 15 | Sunderland / Crystal Palace FC 21 | Draw / Sunderland 6.6 | Draw / Draw 6.5 | Draw / Crystal Palace FC 5 | Crystal Palace FC / Sunderland 27 | Crystal Palace FC / Draw 15 | Crystal Palace FC / Crystal Palace FC 3.55
+- **Cards Correct Score**: 1 - 0 23 | 2 - 0 30 | 2 - 1 13 | 3 - 0 60 | 3 - 1 22 | 3 - 2 15.5 | 4 - 1 50 | 4 - 2 30 | 4 - 3 30 | 0 - 0 28 | 1 - 1 11.25 | 2 - 2 10.5 | 3 - 3 17 | 4 - 4 40 | 0 - 1 19 | 0 - 2 21 | 1 - 2 10.75 | 0 - 3 35 | 1 - 3 15 | 2 - 3 13 | 1 - 4 28 | 2 - 4 21 | 3 - 4 25 | 2 - 5 45 | 3 - 5 45
+- **Sunderland Total Shots**: Over 13.5 1.7 | Under 13.5 2.07 | Over 14.5 2.05 | Under 14.5 1.72 | Over 15.5 2.57 | Under 15.5 1.47
+- **Crystal Palace FC Total Shots**: Over 10.5 1.6 | Under 10.5 2.25 | Over 11.5 1.98 | Under 11.5 1.78 | Over 12.5 2.5 | Under 12.5 1.5
+- **Shots on target Ranges**: 0 400 | 1-3 11.75 | 4-6 2.8 | 7-9 1.95 | 10-12 2.8 | 13-15 7 | 16+ 26
+- **Total Fouls Committed**: Over 24.5 1.98 | Under 24.5 1.78
+- **Sunderland Total Fouls Committed**: Over 11.5 1.93 | Under 11.5 1.8
+- **Crystal Palace FC Total Fouls Committed**: Over 12.5 1.82 | Under 12.5 1.93
+- **Total Offsides**: Over 2.5 1.78 | Under 2.5 1.95
+- **Sunderland Total Offsides**: Over 1.5 2.1 | Under 1.5 1.67
+- **Crystal Palace FC Total Offsides**: Over 1.5 2.45 | Under 1.5 1.52
+- **Woodwork Hit**: Over 0.5 2.1 | Under 0.5 1.7 | Over 1.5 4.75 | Under 1.5 1.1
+- **Shots on target Handicap 2-Way**: Sunderland -0.5 1.75 | Crystal Palace FC +0.5 2.02
+- **First Half Shots On Target**: Over 3.5 1.75 | Under 3.5 2
+- **Total Goal Kicks**: Over 14.5 1.72 | Under 14.5 2.05
+- **Sunderland Total Goal Kicks**: Over 6.5 1.88 | Under 6.5 1.85
+- **Crystal Palace FC Total Goal Kicks**: Over 8.5 1.98 | Under 8.5 1.78
+- **Total Throw Ins**: Over 36.5 1.8 | Under 36.5 1.93
+- **Sunderland Total Throw Ins**: Over 18.5 1.83 | Under 18.5 1.91
+- **Crystal Palace FC Total Throw Ins**: Over 18.5 2.05 | Under 18.5 1.72
+- **Total Passes**: Over 863.5 1.87
+- **Sunderland Total Passes**: Over 432.5 1.87
+- **Crystal Palace FC Total Passes**: Over 420.5 1.87
+- **Total Tackles**: Over 29.5 1.78 | Under 29.5 1.98
+- **Sunderland Total Tackles**: Over 14.5 1.95 | Under 14.5 1.78
+- **Crystal Palace FC Total Tackles**: Over 15.5 1.87 | Under 15.5 1.87
+- **Offsides Handicap 2-Way**: Sunderland -0.5 2.2 | Crystal Palace FC +0.5 1.62
+- **Goal Kicks Handicap 2-Way**: Sunderland +1.5 1.98 | Crystal Palace FC -1.5 1.78
+- **First Half Total Goal Kicks**: Over 6.5 1.72 | Under 6.5 2.05
+- **Throw Ins Handicap 2-Way**: Sunderland -0.5 1.85 | Crystal Palace FC +0.5 1.9
+- **First Half Total Throw Ins**: Over 19.5 1.93 | Under 19.5 1.8
+- **First Shot on target**: Sunderland 1.72 | Crystal Palace FC 2.05
+- **First Offside**: Sunderland 1.75 | Crystal Palace FC 2
+- **First Goal Kick**: Sunderland 2.07 | Crystal Palace FC 1.7
+- **First throw-in**: Sunderland 1.85 | Crystal Palace FC 1.9
+- **Halftime Double Chance**: Sunderland or Draw 1.29 | Sunderland or Crystal Palace FC 1.67 | Crystal Palace FC or Draw 1.38
+- **Handicap First Half**: Sunderland -2 0 32 | Draw -2 0 9.25 | Crystal Palace FC +2 0 1.06 | Sunderland -1 0 10.5 | Draw -1 0 3.85 | Crystal Palace FC +1 0 1.38 | Sunderland +1 0 1.29 | Draw +1 0 4.35 | Crystal Palace FC -1 0 14
+- **Win Either Half**: Sunderland 1.67 | Crystal Palace FC 1.93
+- **Half- or Full-Time Result**: Sunderland 1.87 | Draw 1.62 | Crystal Palace FC 2.25
+- **Halftime/Full Time - Double Chance**: Sunderland or Draw / Sunderland or Draw 1.57 | Sunderland or Draw / Sunderland or Crystal Palace FC 1.82 | Sunderland or Draw / Crystal Palace FC or Draw 2.5 | Sunderland or Crystal Palace FC / Sunderland or Draw 2.6 | Sunderland or Crystal Palace FC / Sunderland or Crystal Palace FC 2.18 | Sunderland or Crystal Palace FC / Crystal Palace FC or Draw 3.1 | Crystal Palace FC or Draw / Sunderland or Draw 2.32 | Crystal Palace FC or Draw / Sunderland or Crystal Palace FC 2.02 | Crystal Palace FC or Draw / Crystal Palace FC or Draw 1.83
+- **Next Team to Score First Half (Goal 1)**: Sunderland 2.6 | No Score 2.67 | Crystal Palace FC 3
+- **Both Teams to Score in First Half**: Yes 4.3 | No 1.19
+- **Correct Score in the First Half**: 1 - 0 4.2 | 2 - 0 12.5 | 2 - 1 22 | 3 - 0 55 | 3 - 1 90 | 3 - 2 300 | 4 - 0 300 | 4 - 1 500 | 0 - 0 2.67 | 1 - 1 7.2 | 2 - 2 70 | 0 - 1 4.85 | 0 - 2 16.5 | 1 - 2 25 | 0 - 3 80 | 1 - 3 120 | 2 - 3 350 | 0 - 4 500
+- **Halftime Draw No Bet**: Sunderland 1.7 | Crystal Palace FC 2.05
+- **Goal Scored in both Halves**: Yes 1.85 | No 1.9
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 14.5 | Yes and No 6.1 | No and Yes 3.8 | No and No 1.6
+- **Half With Most Goals**: First Half 3.15 | Second Half 1.98 | Tie 3.25
+- **Sunderland to Win Both Halves**: Yes 6 | No 1.08
+- **Crystal Palace FC to Win Both Halves**: Yes 7.3 | No 1.05
+- **Second-Half Result**: Sunderland 2.65 | Draw 2.45 | Crystal Palace FC 3.2
+- **Second-Half Double Chance**: Sunderland or Draw 1.33 | Sunderland or Crystal Palace FC 1.5 | Crystal Palace FC or Draw 1.44
+- **Both Teams to Score in Second Half**: Yes 3.1 | No 1.33
+- **First Half Sunderland Exact Total Goals**: 0 1.7 | 1 2.57 | 2+ 6
+- **First Half Crystal Palace FC Exact Total Goals**: 0 1.57 | 1 2.72 | 2+ 7
+- **Second Half - Over/Under Total Goals Sunderland**: Over 0.5 1.72 | Under 0.5 2.05 | Over 1.5 4.25 | Under 1.5 1.2 | Over 2.5 9.75 | Under 2.5 1.03 | Over 3.5 15 | Under 3.5 1.005
+- **Second Half - Over/Under Total Goals Crystal Palace FC**: Over 0.5 1.88 | Under 0.5 1.87 | Over 1.5 5.1 | Under 1.5 1.15 | Over 2.5 11 | Under 2.5 1.02
+- **First Half Total Goals**: 0 2.67 | 1 2.5 | 2 4.2 | 3 10.5 | 4+ 13
+- **Total Goals Range First Half**: 0-1 1.38 | 0-2 1.09 | 1-2 1.6 | 2-3 2.85
+- **Halftime/Full Time and Over/Under Goals**: Sunderland / Sunderland and Over 1.5 4.8 | Sunderland / Sunderland and Under 1.5 17 | Sunderland / Draw and Over 1.5 15 | Draw / Sunderland and Over 1.5 9 | Draw / Sunderland and Under 1.5 12.5 | Draw / Draw and Over 1.5 8.75 | Draw / Draw and Under 1.5 8.5 | Draw / Crystal Palace FC and Over 1.5 11.5 | Draw / Crystal Palace FC and Under 1.5 14.5 | Crystal Palace FC / Draw and Over 1.5 15 | Crystal Palace FC / Crystal Palace FC and Over 1.5 6.5 | Crystal Palace FC / Crystal Palace FC and Under 1.5 20
+- **Halftime/Full Time and Over/Under Goals**: Sunderland / Sunderland and Over 2.5 6.3 | Sunderland / Sunderland and Under 2.5 9.5 | Sunderland / Draw and Over 2.5 35 | Sunderland / Draw and Under 2.5 24 | Draw / Sunderland and Over 2.5 11.75 | Draw / Sunderland and Under 2.5 10 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 5.8 | Draw / Crystal Palace FC and Over 2.5 15 | Draw / Crystal Palace FC and Under 2.5 12 | Crystal Palace FC / Draw and Over 2.5 37 | Crystal Palace FC / Draw and Under 2.5 24 | Crystal Palace FC / Crystal Palace FC and Over 2.5 8.75 | Crystal Palace FC / Crystal Palace FC and Under 2.5 12
+- **Halftime/Full Time and Over/Under Goals**: Sunderland / Sunderland and Over 3.5 11.5 | Sunderland / Sunderland and Under 3.5 5.6 | Sunderland / Draw and Over 3.5 35 | Sunderland / Draw and Under 3.5 24 | Draw / Sunderland and Over 3.5 27 | Draw / Sunderland and Under 3.5 6.8 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 5.8 | Draw / Crystal Palace FC and Over 3.5 37 | Draw / Crystal Palace FC and Under 3.5 8.25 | Crystal Palace FC / Draw and Over 3.5 35 | Crystal Palace FC / Draw and Under 3.5 24 | Crystal Palace FC / Crystal Palace FC and Over 3.5 16.5 | Crystal Palace FC / Crystal Palace FC and Under 3.5 7.2
+- **Match Result with Over/Under (1.5)**: Sunderland and Over 1.5 2.95 | Sunderland and Under 1.5 7.6 | Crystal Palace FC and Over 1.5 3.9 | Crystal Palace FC and Under 1.5 9 | Draw and Over 1.5 4.25 | Draw and Under 1.5 8.5
+- **Match Result with Over/Under (2.5)**: Sunderland and Over 2.5 3.75 | Sunderland and Under 2.5 4.85 | Crystal Palace FC and Over 2.5 4.9 | Crystal Palace FC and Under 2.5 6 | Draw and Over 2.5 11.5 | Draw and Under 2.5 4
+- **Match Result with Over/Under (3.5)**: Sunderland and Over 3.5 7.2 | Sunderland and Under 3.5 3 | Crystal Palace FC and Over 3.5 10 | Crystal Palace FC and Under 3.5 3.7 | Draw and Over 3.5 11.25 | Draw and Under 3.5 4
+- **Match Result with Over/Under (4.5)**: Sunderland and Over 4.5 11.75 | Sunderland and Under 4.5 2.57 | Crystal Palace FC and Over 4.5 16 | Crystal Palace FC and Under 4.5 3.2 | Draw and Over 4.5 55 | Draw and Under 4.5 3.2
+- **Match Result with Over/Under (5.5)**: Sunderland and Over 5.5 29 | Sunderland and Under 5.5 2.3 | Crystal Palace FC and Over 5.5 40 | Crystal Palace FC and Under 5.5 2.87 | Draw and Over 5.5 55 | Draw and Under 5.5 3.2
+- **Double Chance with Over/Under (1.5)**: Sunderland or Crystal Palace FC and Over 1.5 1.82 | Sunderland or Crystal Palace FC and Under 1.5 4.5 | Sunderland or Draw and Over 1.5 1.88 | Sunderland or Draw and Under 1.5 4.7 | Crystal Palace FC or Draw and Over 1.5 2.2 | Crystal Palace FC or Draw and Under 1.5 5.1
+- **Double Chance with Over/Under (2.5)**: Sunderland or Crystal Palace FC and Over 2.5 2.32 | Sunderland or Crystal Palace FC and Under 2.5 2.92 | Sunderland or Draw and Over 2.5 3.05 | Sunderland or Draw and Under 2.5 2.4 | Crystal Palace FC or Draw and Over 2.5 3.75 | Crystal Palace FC or Draw and Under 2.5 2.6
+- **Double Chance with Over/Under (3.5)**: Sunderland or Crystal Palace FC and Over 3.5 4.6 | Sunderland or Crystal Palace FC and Under 3.5 1.8 | Sunderland or Draw and Over 3.5 4.85 | Sunderland or Draw and Under 3.5 1.85 | Crystal Palace FC or Draw and Over 3.5 5.9 | Crystal Palace FC or Draw and Under 3.5 2.07
+- **Double Chance with Over/Under (4.5)**: Sunderland or Crystal Palace FC and Over 4.5 7.5 | Sunderland or Crystal Palace FC and Under 4.5 1.55 | Sunderland or Draw and Over 4.5 10.5 | Sunderland or Draw and Under 4.5 1.55 | Crystal Palace FC or Draw and Over 4.5 13 | Crystal Palace FC or Draw and Under 4.5 1.75
+- **Double Chance with Over/Under (5.5)**: Sunderland or Crystal Palace FC and Over 5.5 18.5 | Sunderland or Crystal Palace FC and Under 5.5 1.39 | Sunderland or Draw and Over 5.5 19.5 | Sunderland or Draw and Under 5.5 1.44 | Crystal Palace FC or Draw and Over 5.5 24 | Crystal Palace FC or Draw and Under 5.5 1.65
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.27 | No and Over 2.5 10.75 | Yes and Under 2.5 6.5 | No and Under 2.5 2.3
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.65 | No and Over 3.5 32 | Yes and Under 3.5 2.95 | No and Under 3.5 2.07
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 6.8 | No and Over 4.5 100 | Yes and Under 4.5 2.15 | No and Under 4.5 1.98
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 14.5 | No and Over 5.5 350 | Yes and Under 5.5 1.85 | No and Under 5.5 1.93
+- **Match Result / Both Teams to Score**: Sunderland / Yes 4.6 | Sunderland / No 3.95 | Draw / Yes 4.25 | Draw / No 8.5 | Crystal Palace FC / Yes 5.7 | Crystal Palace FC / No 5.1
+- **Double Chance / Both Teams to Score**: Sunderland or Crystal Palace FC and Yes 2.77 | Sunderland or Crystal Palace FC and No 2.42 | Sunderland or Draw and Yes 2.4 | Sunderland or Draw and No 3.05 | Crystal Palace FC or Draw and Yes 2.65 | Crystal Palace FC or Draw and No 3.65
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 3.7 | No 1.25
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.02 | Under 27:59 minutes 2.02 | No Score 8.5
+- **Sunderland to Score in Both Halves**: Yes 3.5 | No 1.28
+- **Crystal Palace FC to Score in Both Halves**: Yes 4.15 | No 1.21
+- **Own Goal**: Yes 11 | No 1.02
+- **Winning Margin**: Sunderland to win by exactly 1 goal 4 | Sunderland to win by exactly 2 goals 6.5 | Sunderland to win by 3 or more goals 11 | Draw 3.35 | Crystal Palace FC to win by exactly 1 goal 4.6 | Crystal Palace FC to win by exactly 2 goals 8 | Crystal Palace FC to win by 3 or more goals 16
+- **Penalty Awarded First Half**: Yes 6.4 | No 1.09
+- **Team to Score a Penalty**: Sunderland 7.8 | Crystal Palace FC 9.5
+- **Team to Miss a Penalty**: Sunderland 22 | Crystal Palace FC 27
+- **Sunderland Penalty Awarded**: Yes 5.5
+- **Crystal Palace FC Penalty Awarded**: Yes 6.3
+- **Two Penalties Awarded**: Yes 11.25
+- **Both teams to win a penalty**: Yes 25
+- **Run of Play**: Sunderland to score first and win 2.62 | Sunderland to score first and draw 8 | Sunderland to score first and lose 17 | Crystal Palace FC to score first and win 3.35 | Crystal Palace FC to score first and draw 8 | Crystal Palace FC to score first and lose 14 | No Score 8.5
+- **Sunderland Wins From Behind**: Yes 8 | No 1.05
+- **Crystal Palace FC Wins From Behind**: Yes 8.75 | No 1.04
+- **Match Result or Both Teams to Score**: Sunderland or GG 1.24 | Sunderland or NG 1.38 | Draw or GG 1.45 | Draw or NG 1.36 | Crystal Palace FC or GG 1.31 | Crystal Palace FC or NG 1.45
+- **Match Result or Over/Under Total Goals 2.5**: Sunderland or Over 2.5 1.4 | Sunderland or Under 2.5 1.23 | Draw or Over 2.5 1.33 | Draw or Under 2.5 1.47 | Crystal Palace FC or Over 2.5 1.45 | Crystal Palace FC or Under 2.5 1.31
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.2 | (0-1) (0-2) or (0-3) 5.4 | (4-0) (5-0) or (6-0) 50 | (0-4) (0-5) or (0-6) 90 | (2-1) (3-1) or (4-1) 6 | (1-2) (1-3) or (1-4) 7.4 | (3-2) (4-2) (4-3) or (5-1) 19 | (2-3) (2-4) (3-4) or (1-5) 23 | Sunderland to win by any other score 120 | Crystal Palace FC to win by any other score 200 | Score Draw 4.25 | No Score 8.5
+- **Anytime Correct Score**: 1 - 0 1.9 | 2 - 0 4 | 2 - 1 4.15 | 3 - 0 10.25 | 3 - 1 9.75 | 3 - 2 16 | 4 - 0 32 | 4 - 1 29 | 4 - 2 45 | 4 - 3 120 | 5 - 0 120 | 5 - 1 110 | 5 - 2 200 | 1 - 1 2.35 | 2 - 2 7.3 | 3 - 3 37 | 4 - 4 350 | 0 - 1 2.18 | 0 - 2 5.2 | 1 - 2 4.75 | 0 - 3 15.5 | 1 - 3 13 | 2 - 3 18.5 | 0 - 4 55 | 1 - 4 45 | 2 - 4 60 | 3 - 4 150 | 0 - 5 250 | 1 - 5 200 | 2 - 5 300
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 8.5 | 0 - 0 / 1 - 0 12.5 | 0 - 0 / 0 - 1 14.5 | 0 - 0 / 1 - 1 16.5 | 1 - 0 / 1 - 0 17 | 0 - 1 / 0 - 1 20 | 1 - 0 / 2 - 0 21 | 0 - 1 / 1 - 1 22 | 1 - 0 / 1 - 1 22 | 1 - 0 / 2 - 1 28 | 1 - 1 / 1 - 1 28 | 0 - 1 / 0 - 2 29 | 0 - 0 / 2 - 0 30 | 0 - 1 / 1 - 2 32 | 1 - 1 / 2 - 1 35 | 0 - 0 / 0 - 2 40 | 0 - 0 / 2 - 1 40 | 1 - 1 / 1 - 2 40 | 0 - 0 / 1 - 2 45 | 1 - 0 / 3 - 0 50 | 1 - 1 / 2 - 2 50 | 2 - 0 / 2 - 0 50 | 0 - 1 / 2 - 1 55 | 1 - 0 / 1 - 2 60 | 1 - 0 / 3 - 1 65 | 2 - 0 / 3 - 0 65 | 0 - 1 / 2 - 2 70 | 0 - 2 / 0 - 2 70 | 1 - 0 / 2 - 2 70 | 2 - 0 / 2 - 1 70 | 0 - 1 / 0 - 3 80 | 0 - 2 / 1 - 2 80 | 0 - 1 / 1 - 3 90 | 1 - 1 / 3 - 1 90 | 2 - 0 / 3 - 1 90 | 2 - 1 / 2 - 1 90 | 0 - 0 / 2 - 2 100 | 0 - 0 / 3 - 0 100 | 0 - 2 / 0 - 3 100 | 1 - 1 / 1 - 3 110 | 1 - 1 / 3 - 2 110 | 1 - 2 / 1 - 2 110 | 2 - 1 / 3 - 1 110 | 0 - 2 / 1 - 3 120 | 1 - 1 / 2 - 3 120 | 1 - 2 / 2 - 2 120 | 2 - 1 / 2 - 2 120 | 0 - 0 / 0 - 3 150 | 0 - 0 / 3 - 1 150 | 1 - 2 / 1 - 3 150 | 2 - 0 / 4 - 0 150 | 2 - 1 / 3 - 2 150 | 0 - 0 / 1 - 3 175 | 0 - 1 / 3 - 1 175 | 0 - 2 / 2 - 2 175 | 1 - 0 / 3 - 2 175 | 1 - 0 / 4 - 0 175 | 1 - 2 / 2 - 3 175 | 2 - 0 / 2 - 2 175 | 0 - 1 / 2 - 3 200 | 2 - 0 / 3 - 2 200 | 2 - 0 / 4 - 1 200 | 0 - 1 / 3 - 2 250 | 0 - 2 / 2 - 3 250 | 1 - 0 / 1 - 3 250 | 1 - 0 / 4 - 1 250 | 2 - 1 / 4 - 1 250 | 3 - 0 / 3 - 0 250 | 0 - 1 / 0 - 4 300 | 0 - 2 / 0 - 4 300 | 0 - 2 / 1 - 4 300 | 1 - 0 / 2 - 3 300 | 1 - 1 / 3 - 3 300 | 1 - 1 / 4 - 1 300 | 1 - 2 / 3 - 2 300 | 2 - 2 / 2 - 2 300 | 3 - 0 / 3 - 1 300 | 3 - 0 / 4 - 0 300 | 0 - 0 / 3 - 2 350 | 0 - 1 / 1 - 4 350 | 0 - 3 / 0 - 3 350 | 2 - 1 / 2 - 3 350 | 2 - 1 / 4 - 2 350 | 2 - 2 / 3 - 2 350 | 0 - 0 / 2 - 3 400 | 0 - 3 / 1 - 3 400 | 1 - 1 / 4 - 2 400 | 1 - 2 / 1 - 4 400 | 1 - 2 / 3 - 3 400 | 2 - 1 / 3 - 3 400 | 2 - 2 / 2 - 3 400 | 3 - 0 / 4 - 1 400 | 3 - 1 / 3 - 1 400 | 0 - 0 / 4 - 0 450 | 1 - 1 / 1 - 4 450 | 2 - 2 / 3 - 3 500 | 1 - 2 / 2 - 4 500
+- **Asian Handicap (Current Score 0 - 0)**: Sunderland -0.5 2.35 | Crystal Palace FC +0.5 1.62 | Sunderland 0.0 1.72 | Crystal Palace FC 0.0 2.2 | Sunderland +0.5 1.42 | Crystal Palace FC -0.5 3
+- **Asian (Over/Under) Goals**: Over 2.0 1.55 | Under 2.0 2.55 | Over 2.5 2.05 | Under 2.5 1.82 | Over 3.0 2.85 | Under 3.0 1.45
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Sunderland -0.5 3 | Crystal Palace FC +0.5 1.39 | Sunderland 0.0 1.75 | Crystal Palace FC 0.0 2.1 | Sunderland +0.5 1.29 | Crystal Palace FC -0.5 3.6
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.47 | Under 0.5 2.7 | Over 1.0 2.02 | Under 1.0 1.8 | Over 1.5 3 | Under 1.5 1.39
+- **First Goal Before 31:00**: Goal Before Minute 31 1.87 | No Goal Before Minute 31 1.87
+- **Goal Scored After Minute 71:00**: Goal After Minute 71 1.85 | No Goal After Minute 71 1.9
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4.35 | No Goal Before Minute 10:00 1.19 | Goal Before Minute 20:00 2.57 | No Goal Before Minute 20:00 1.47 | Goal Before Minute 30:00 1.91 | No Goal Before Minute 30:00 1.83 | Goal Before Minute 40:00 1.57 | No Goal Before Minute 40:00 2.3 | Goal Before Minute 50:00 1.37 | No Goal Before Minute 50:00 2.92 | Goal Before Minute 60:00 1.25 | No Goal Before Minute 60:00 3.7 | Goal Before Minute 70:00 1.17 | No Goal Before Minute 70:00 4.6 | Goal Before Minute 80:00 1.12 | No Goal Before Minute 80:00 5.7
+- **Sunderland Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.4 | No Goal Before Minute 10 10:00 1.09 | Goal Before Minute 20 20:00 3.95 | No Goal Before Minute 20 20:00 1.23 | Goal Before Minute 30 30:00 2.87 | No Goal Before Minute 30 30:00 1.38 | Goal Before Minute 40 40:00 2.3 | No Goal Before Minute 40 40:00 1.57 | Goal Before Minute 50 50:00 1.93 | No Goal Before Minute 50 50:00 1.82 | Goal Before Minute 60 60:00 1.7 | No Goal Before Minute 60 60:00 2.07 | Goal Before Minute 70 70:00 1.52 | No Goal Before Minute 70 70:00 2.42 | Goal Before Minute 80 80:00 1.4 | No Goal Before Minute 80 80:00 2.8
+- **Crystal Palace FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.4 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.2 | No Goal Before Minute 30 30:00 1.32 | Goal Before Minute 40 40:00 2.57 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.12 | No Goal Before Minute 50 50:00 1.67 | Goal Before Minute 60 60:00 1.85 | No Goal Before Minute 60 60:00 1.88 | Goal Before Minute 70 70:00 1.65 | No Goal Before Minute 70 70:00 2.15 | Goal Before Minute 80 80:00 1.52 | No Goal Before Minute 80 80:00 2.42
+- **Result By Minute 00:00 - 09:59**: Sunderland 8.5 | Draw 1.18 | Crystal Palace FC 9.75
+- **Result By Minute 00:00 - 19:59**: Sunderland 5.1 | Draw 1.42 | Crystal Palace FC 6
+- **Result By Minute 00:00 - 29:59**: Sunderland 3.9 | Draw 1.67 | Crystal Palace FC 4.65
+- **Result By Minute 00:00 - 39:59**: Sunderland 3.35 | Draw 1.93 | Crystal Palace FC 4
+- **Result By Minute 00:00 - 49:59**: Sunderland 2.95 | Draw 2.22 | Crystal Palace FC 3.6
+- **Result By Minute 00:00 - 59:59**: Sunderland 2.72 | Draw 2.47 | Crystal Palace FC 3.35
+- **Result By Minute 00:00 - 69:59**: Sunderland 2.57 | Draw 2.72 | Crystal Palace FC 3.2
+- **Result By Minute 00:00 - 79:59**: Sunderland 2.45 | Draw 2.95 | Crystal Palace FC 3.1
+- **Result per Minute Range (00:00 - 14:59)**: Sunderland 6.2 | Draw 1.3 | Crystal Palace FC 7.2
+- **Result per Minute Range (15:00 - 29:59)**: Sunderland 5.7 | Draw 1.34 | Crystal Palace FC 6.7
+- **Result per Minute Range (30:00 - 45:00)**: Sunderland 5.2 | Draw 1.4 | Crystal Palace FC 6.1
+- **Result per Minute Range (45:00 - 59:59)**: Sunderland 5.2 | Draw 1.4 | Crystal Palace FC 6.1
+- **Result per Minute Range (60:00 - 74:59)**: Sunderland 5 | Draw 1.44 | Crystal Palace FC 5.8
+- **Result per Minute Range (75:00 - 90:00)**: Sunderland 4.2 | Draw 1.57 | Crystal Palace FC 5.1
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 3.2 | Under 0.5 1.32
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.95 | Under 0.5 1.37
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.65 | Under 0.5 1.44
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.65 | Under 0.5 1.44
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.5 | Under 0.5 1.5
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.35 | 10:00 - 19:59 5.3 | 20:00 - 29:59 6.4 | 30:00 - 39:59 7.7 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11.5 | 60:00 - 69:59 14.5 | 70:00 - 79:59 18.5 | 80:00 - 90+ 18.5 | No Score 8.5
+- **Time of Next Goal Sunderland (Goal 1)**: 00:00 - 09:59 6.4 | 10:00 - 19:59 8 | 20:00 - 29:59 8.75 | 30:00 - 39:59 9.5 | 40:00 - 49:59 9.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12.5 | No Score 3.45
+- **Time of Next Goal Crystal Palace FC (Goal 1)**: 00:00 - 09:59 7 | 10:00 - 19:59 9 | 20:00 - 29:59 9.75 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10.25 | 50:00 - 59:59 11.75 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.92
+- **Exact Total Goals**: 0 8.5 | 1 4.45 | 2 3.5 | 3 4.1 | 4 6 | 5 11.25 | 6 24 | 7+ 16.5
+- **Win Rest of Match [0 - 0]**: Sunderland 2.37 | Draw 3.35 | Crystal Palace FC 3.05
+- **Corners Odd/Even**: Odd 1.87 | Even 1.87
+- **Half-Time/Full-Time Corners**: Sunderland / Sunderland 2.2 | Sunderland / Draw 17.5 | Sunderland / Crystal Palace FC 16.5 | Draw / Sunderland 8.25 | Draw / Draw 21 | Draw / Crystal Palace FC 12.5 | Crystal Palace FC / Sunderland 11.25 | Crystal Palace FC / Draw 16.5 | Crystal Palace FC / Crystal Palace FC 4.4
+- **Second-Half Draw No Bet**: Sunderland 1.7 | Crystal Palace FC 2.07
+- **Over 1.5 Goals Scored in Both Halves**: Yes 5.5 | No 1.13
+- **Under 1.5 Goals Scored in Both Halves**: Yes 2.3 | No 1.57
+- **First Half Offsides Over/Under**: Over 1.5 2.2 | Under 1.5 1.62
+- **Next Set Piece after min (01:00)**: Throw In 2.12 | Free Kick 2.55 | Goal Kick 4.3 | Corner Kick 5.9
+- **Next Set Piece after min (02:00)**: Throw In 2.12 | Free Kick 2.52 | Goal Kick 4.25 | Corner Kick 5.9
+- **Next Set Piece after min (03:00)**: Throw In 2.12 | Free Kick 2.52 | Goal Kick 4.25 | Corner Kick 5.9
+- **What will happen at (00:00 - 00:59)**: Corner Kick 7.2 | Offside 14 | Booking 29 | Goal 28
+- **What will happen at (01:00 - 01:59)**: Corner Kick 7.3 | Offside 14 | Booking 29 | Goal 22
+- **What will happen at (02:00 - 02:59)**: Corner Kick 7.4 | Offside 14 | Booking 29 | Goal 18.5
+- **What will happen at (00:00 - 04:59)**: Corner Kick 2.35 | Offside 4.5 | Booking 10 | Goal 6.7
+- **What will happen at (05:00 - 09:59)**: Corner Kick 2.15 | Offside 4.6 | Booking 7.7 | Goal 5.9
+- **What will happen at (10:00 - 14:59)**: Corner Kick 2.15 | Offside 4.65 | Booking 5.8 | Goal 5.8
