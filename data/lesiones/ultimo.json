@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T16:48-03:00",
+ "generado": "2026-12-17T19:29-03:00",
  "partidos": [
   "POR @ IND",
   "DAL @ PHI",
@@ -74,12 +74,12 @@
   ],
   "PHI": [
    {
-    "jugador": "Labaron Philon Jr.",
-    "estado": "Day-To-Day",
+    "jugador": "Jabari Walker",
+    "estado": "Out",
     "detalle": "Illness Other"
    },
    {
-    "jugador": "Jabari Walker",
+    "jugador": "Labaron Philon Jr.",
     "estado": "Day-To-Day",
     "detalle": "Illness Other"
    },
@@ -177,6 +177,11 @@
   ],
   "CHA": [
    {
+    "jugador": "Coby White",
+    "estado": "Out",
+    "detalle": "Calf Leg"
+   },
+   {
     "jugador": "Kon Knueppel",
     "estado": "Out",
     "detalle": "Hamstring Leg Strain"
@@ -186,12 +191,12 @@
    {
     "jugador": "Isaiah Hartenstein",
     "estado": "Day-To-Day",
-    "detalle": "Back Torso Spasms"
+    "detalle": ""
    },
    {
     "jugador": "Alex Caruso",
     "estado": "Day-To-Day",
-    "detalle": "Ankle Leg"
+    "detalle": "Ankle Leg Sprain"
    },
    {
     "jugador": "Jalen Williams",
@@ -245,14 +250,9 @@
   ],
   "TOR": [
    {
-    "jugador": "Kawhi Leonard",
+    "jugador": "Collin Murray-Boyles",
     "estado": "Out",
-    "detalle": "Knee Leg Inflammation"
-   },
-   {
-    "jugador": "Kevin McCullar Jr.",
-    "estado": "Day-To-Day",
-    "detalle": "Hamstring Leg"
+    "detalle": "Lower Leg Leg Bruise"
    },
    {
     "jugador": "Jamison Battle",
@@ -261,16 +261,26 @@
    },
    {
     "jugador": "Scottie Barnes",
-    "estado": "Day-To-Day",
+    "estado": "Out",
     "detalle": "Knee Leg"
    },
    {
-    "jugador": "Collin Murray-Boyles",
+    "jugador": "Kawhi Leonard",
     "estado": "Out",
-    "detalle": "Lower Leg Leg Bruise"
+    "detalle": "Knee Leg Surgery"
+   },
+   {
+    "jugador": "Kevin McCullar Jr.",
+    "estado": "Day-To-Day",
+    "detalle": "Hamstring Leg"
    }
   ],
   "GS": [
+   {
+    "jugador": "Draymond Green",
+    "estado": "Day-To-Day",
+    "detalle": "Abdomen Torso"
+   },
    {
     "jugador": "De'Anthony Melton",
     "estado": "Day-To-Day",
@@ -290,23 +300,13 @@
     "jugador": "Jimmy Butler III",
     "estado": "Out",
     "detalle": "Knee Leg Surgery"
-   },
-   {
-    "jugador": "Kristaps Porzingis",
-    "estado": "Out",
-    "detalle": "Illness Other"
    }
   ],
   "BOS": [
    {
-    "jugador": "Derrick White",
+    "jugador": "Baylor Scheierman",
     "estado": "Day-To-Day",
     "detalle": "Rest Other"
-   },
-   {
-    "jugador": "Paul George",
-    "estado": "Day-To-Day",
-    "detalle": "Knee Leg"
    },
    {
     "jugador": "Payton Pritchard",
@@ -367,14 +367,14 @@
   ],
   "DET": [
    {
-    "jugador": "Isaiah Joe",
-    "estado": "Day-To-Day",
-    "detalle": "Illness Other"
-   },
-   {
     "jugador": "Paul Reed",
     "estado": "Out",
     "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Isaiah Joe",
+    "estado": "Day-To-Day",
+    "detalle": "Illness Other"
    },
    {
     "jugador": "Javonte Green",
@@ -403,12 +403,12 @@
   "LAC": [
    {
     "jugador": "Zeke Nnaji",
-    "estado": "Day-To-Day",
+    "estado": "Out",
     "detalle": "Not Injury Related"
    },
    {
     "jugador": "Aaron Gordon",
-    "estado": "Day-To-Day",
+    "estado": "Out",
     "detalle": "Not Injury Related"
    },
    {
@@ -546,9 +546,9 @@
   ],
   "NO": [
    {
-    "jugador": "AJ Johnson",
-    "estado": "Day-To-Day",
-    "detalle": "Knee Leg Soreness"
+    "jugador": "Bennedict Mathurin",
+    "estado": "Out",
+    "detalle": "Foot Leg Plantar Fasciitis"
    },
    {
     "jugador": "Karlo Matkovic",
@@ -556,9 +556,14 @@
     "detalle": "Achilles Leg Soreness"
    },
    {
-    "jugador": "Bennedict Mathurin",
-    "estado": "Out",
-    "detalle": "Foot Leg Plantar Fasciitis"
+    "jugador": "Bryce McGowens",
+    "estado": "Day-To-Day",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "AJ Johnson",
+    "estado": "Day-To-Day",
+    "detalle": "Knee Leg Soreness"
    }
   ],
   "SAC": [
