@@ -7,7 +7,18 @@
   "linea": 1.5,
   "lado": "menos",
   "cuota": 1.7,
-  "puntos": 3.1,
+  "puntos": 3.2,
   "partido": "Indiana Pacers - Portland Trail Blazers"
+ },
+ {
+  "n": 2,
+  "clave": "Philadelphia 76ers - Dallas Mavericks|Joel Embiid|triples|0.5|menos",
+  "jugador": "Joel Embiid",
+  "stat": "triples",
+  "linea": 0.5,
+  "lado": "menos",
+  "cuota": 2.2,
+  "puntos": 0.6,
+  "partido": "Philadelphia 76ers - Dallas Mavericks"
  }
 ]

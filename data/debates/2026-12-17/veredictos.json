@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17 17:05 (Chile)",
+ "generado": "2026-12-17 19:40 (Chile)",
  "props": {
   "Indiana Pacers - Portland Trail Blazers|Sidy Cissoko|triples|1.5|menos": {
    "votos": {
@@ -62,6 +62,69 @@
     "pr": 61,
     "stake_u": 0.05,
     "texto": "Categoría Buena: 3,1 puntos con el promedio (rango 2 a 6), 5 casas con los dos lados y sin alarmas, solo simple. El extremo bajo (2,3) también es positivo. Probabilidad estimada 59 a 63%, central 61%, contra 58,8% implícita de Betano. A favor: justa de referencia 61,9% y 5 casas alineadas; 7 de 10 y 4 de 5 en este lado con promedio 1,2 bajo la línea. En contra: dos partidos de 4 triples (cola de varianza) y sin datos contra IND; modelo propio solo +1,3, en prueba. Stake: p = 0,59; Kelly = (0,59 × 1,70 − 1) / 0,70 = 0,0043; /4 = 0,0011; /0,02 = 0,05 u (tope 0,5 u). Es un edge mínimo, no una certeza. Revisar: alineación confirmada y minutos esperados, y que la cuota siga en 1,70 (con p = 0,58 el stake sería 0)."
+   }
+  },
+  "Philadelphia 76ers - Dallas Mavericks|Joel Embiid|triples|0.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 50
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 44
+    },
+    "mod": {
+     "v": "EN CONTRA",
+     "pr": 41.7
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 49
+    }
+   },
+   "bots": {
+    "pre": "La cuota 2,20 implica 45,5 % y la prob. justa de 4 casas es 46,0 %: ventaja de 0,6 puntos con el promedio y -3,3 con la casa más pesimista. Es precio de mercado, sin margen real. El ROI histórico de Betano en este mercado (13,1 %, n=186) no basta para apostar.",
+    "rac": "Viene cumpliendo el Menos de 0,5: 4/5 en L5, 7/10 en L10, 11/15 en L15 y 14/20 en la temporada. En los últimos 10 metió triples solo en 3 partidos (2, 1 y 2). La forma favorece el lado Menos y la racha acompaña bastante.",
+    "reg": "El promedio de L10 es 0,5, justo en la línea. La temporada (70 %) y L5 (80 %) son parecidas, así que no hay racha extrema que corregir. Si hay algo, el L5 algo más alto que la temporada puede bajar un poco. Sin ventaja clara de regresión: paso.",
+    "min": "Juega 32,2 min en L5, con 3 días de descanso, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. La oportunidad es estable, pero el mercado ya la recoge. Si juega menos de lo normal, ayuda al Menos, aunque eso no lo sé hoy. Sin ventaja de rol: paso.",
+    "riv": "No hay valores previos contra DAL, así que no tengo cruce directo. Los últimos 10 rivales (ORL, DET, ATL, MEM, IND, MIL, BKN, TOR) muestran 0 triples en 7 y 1 o 2 en 3. Sin dato del rival de hoy ni de su defensa del perímetro: no puedo tomar posición.",
+    "var": "Piso de 0 y línea en 0,5: con un solo triple se pierde. Hizo triples en 3 de los últimos 10 (2, 1, 2) y el promedio 0,5 está sobre la línea. La dispersión es alta para un mercado binario tan ajustado. La racha es buena, pero el riesgo de un 1 o 2 es real. Paso.",
+    "cal": "Muestra de 20 partidos, 4 casas de referencia y las 4 con los dos lados, línea más/menos y sin alarmas. Base aceptable pero con muestra de temporada corta. Alcanza para una apuesta pequeña, aunque la ventaja mínima no justifica más. Débil a favor.",
+    "dia": "Por qué pierde: el promedio L10 es 0,5, un solo triple lo anula y hizo triples en 3 de 10. Las casas dan 46 % y mi cálculo con el extremo bajo da -3,3 puntos. El modelo propio da 41,7 %, menos que Betano. La ventaja con el promedio es 0,6 puntos: ruido.",
+    "mod": "Mi modelo (tasa por minuto x 32,2 min, Poisson) da 41,7 % para el Menos de 0,5, 3,8 puntos menos que el 45,5 % implícito de Betano. Por reglas, EN CONTRA. El modelo está en prueba y sin validar, pero no encuentra ventaja en este lado.",
+    "agr": "El EV con la prob. justa de 46 % es apenas +1,2 % (0,46 x 2,20 = 1,012). Es positivo pero mínimo. La racha acompaña (14/20 en la temporada) y no hay alarmas. Tomaría el lado a favor, aunque aceptando que la ventaja es casi nula y el extremo bajo es negativo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 46,
+    "stake_u": 0,
+    "texto": "Rango de probabilidad 42-52 %, central 46 %. Ventaja contra la cuota: +0,6 puntos con el promedio, -3,3 con el extremo bajo. A favor: 14/20 de la temporada y 4/5 en L5 en el Menos de 0,5; 4 casas con los dos lados, sin alarmas ni lesiones y con ROI histórico de Betano de 13,1 % en el mercado. En contra: el modelo propio da 41,7 %, bajo la implícita de 45,5 %, y el extremo bajo es negativo; además hizo triples en 3 de los últimos 10 y no hay datos contra DAL. Stake: p = 42 %; Kelly = (0,42 x 2,2 - 1) / 1,2 = -0,063; cuarto de Kelly negativo, entonces 0 u. Revisar: minutos esperados, reporte de lesiones antes del partido y cambios de línea o cuota."
    }
   }
  }
