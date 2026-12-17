@@ -1,0 +1,68 @@
+{
+ "generado": "2026-12-17 17:05 (Chile)",
+ "props": {
+  "Indiana Pacers - Portland Trail Blazers|Sidy Cissoko|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 63
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 57
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 61
+    }
+   },
+   "bots": {
+    "pre": "La justa de referencia es 61,9% contra 58,8% implícita de Betano: 3,1 puntos con el promedio y 2,3 con el extremo bajo, con 5 casas con los dos lados. Es un edge pequeño pero real. Betano en este mercado no es caro (ROI 0,0 en 881). Voto a favor, con stake mínimo.",
+    "rac": "Cumple el menos de 1,5 en 4 de los últimos 5, 7 de 10 y 10 de 15. En la temporada va 16 de 26 (61,5%). La forma reciente acompaña claramente este lado. Los 4 triples de hace poco son excepciones, no tendencia. A favor.",
+    "reg": "Promedio de L10 es 1,2, bajo la línea de 1,5, y la temporada (61,5%) es casi igual a la tasa reciente (70% en L10). No hay racha extrema que corregir: reciente y temporada están alineados. Hay algo de regresión hacia 60%, que sigue favoreciendo el menos. A favor, con confianza moderada.",
+    "min": "Promedia 25,8 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares en Portland. Descansó 2 días. El rol parece estable, sin factor que cambie la oportunidad. Con minutos así el menos de 1,5 es razonable. A favor, sin mucho entusiasmo.",
+    "riv": "No hay datos contra Indiana, así que el cruce no se puede evaluar. Los últimos 10 rivales son muy variados (DEN, DAL, SA, PHI) y los dos partidos de 4 triples fueron contra DAL y SA, sin patrón claro. Sin mirar al rival, el promedio no me alcanza. Paso.",
+    "var": "Piso de 0 y promedio de 1,2, pero la distribución es bimodal: seis partidos de 0 o 1 y dos explosiones de 4 triples. Un solo 2 estuvo sobre la línea moderadamente. Una cola así hace que el menos pierda más de lo que sugiere el promedio. Riesgo medio-alto, paso.",
+    "cal": "Muestra de 26 partidos, 5 casas de referencia y las 5 con los dos lados, línea mas/menos estándar y sin alarmas. La base es suficiente para decidir, aunque el edge es chico. Los datos alcanzan. A favor, sin mayor convicción.",
+    "dia": "Cuota 1,70 y 3,1 puntos de ventaja es un margen mínimo que cualquier ruido borra. Dos partidos de 4 triples en 10 muestran que puede explotar y perder la apuesta de golpe. Sin historial contra IND. Temporada 16 de 26 es solo 61,5%. La falla es el margen casi nulo. En contra.",
+    "mod": "Mi modelo (tasa por minuto por 25,8 minutos, Poisson) da 60,1% contra 58,8% implícita: 1,3 puntos a favor. Es diferencia pequeña y el modelo está en prueba, sin validar. Igual da más que la implícita, así que voto a favor.",
+    "agr": "EV positivo: 61,9% justo contra 58,8% implícita, con 5 casas coincidiendo y sin alarmas. Aunque el margen es chico, la racha acompaña (4 de 5) y el extremo bajo sigue siendo positivo (2,3). Acepto el riesgo de los 4 triples ocasionales. A favor."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 61,
+    "stake_u": 0.05,
+    "texto": "Categoría Buena: 3,1 puntos con el promedio (rango 2 a 6), 5 casas con los dos lados y sin alarmas, solo simple. El extremo bajo (2,3) también es positivo. Probabilidad estimada 59 a 63%, central 61%, contra 58,8% implícita de Betano. A favor: justa de referencia 61,9% y 5 casas alineadas; 7 de 10 y 4 de 5 en este lado con promedio 1,2 bajo la línea. En contra: dos partidos de 4 triples (cola de varianza) y sin datos contra IND; modelo propio solo +1,3, en prueba. Stake: p = 0,59; Kelly = (0,59 × 1,70 − 1) / 0,70 = 0,0043; /4 = 0,0011; /0,02 = 0,05 u (tope 0,5 u). Es un edge mínimo, no una certeza. Revisar: alineación confirmada y minutos esperados, y que la cuota siga en 1,70 (con p = 0,58 el stake sería 0)."
+   }
+  }
+ }
+}

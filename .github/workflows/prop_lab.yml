@@ -50,7 +50,7 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
-          ALTERNAS: ${{ inputs.alternas || '1' }}
+          ALTERNAS: ${{ inputs.alternas || '0' }}
         run: python scripts/referencia_odds_api.py
       - name: 3b) Backtest con las cuotas guardadas (historial de Betano)
         run: python scripts/backtest.py > /dev/null
