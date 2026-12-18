@@ -1,0 +1,165 @@
+# Cuotas Betano Chile — futbol — 17/12/2026 23:38 (hora Chile)
+Modo: completo · Eventos: 4
+
+## Coupe de France
+### Stade Bordelais - FC Lorient · 18/12 16:45
+- **Match Result**: 1 16 | X 7.2 | 2 1.13
+- **To Qualify**: Stade Bordelais 7.3 | FC Lorient 1.07
+- **Method Of Qualification**: Stade Bordelais in Regular Time 16 | FC Lorient in Regular Time 1.13 | Stade Bordelais on Penalties 10.75 | FC Lorient on Penalties 10.75
+- **Over/Under Total Goals**: Over 1.5 1.11 | Under 1.5 5.3 | Over 2.5 1.36 | Under 2.5 2.82 | Over 3.5 1.88 | Under 3.5 1.78 | Over 4.5 2.87 | Under 4.5 1.35 | Over 5.5 4.6 | Under 5.5 1.15
+- **Double Chance**: Stade Bordelais or Draw 3.75 | Stade Bordelais or FC Lorient 1.07 | FC Lorient or Draw 1.025
+- **Both Teams to Score**: Yes 2.25 | No 1.55
+- **Over/Under Corners**: Over 9.5 2 | Under 9.5 1.75
+- **First-Half Result**: Stade Bordelais 11 | Draw 3.1 | FC Lorient 1.42
+- **Over/Under First Half Goals**: Over 0.5 1.19 | Under 0.5 3.6 | Over 1.5 1.85 | Under 1.5 1.72 | Over 2.5 3.35 | Under 2.5 1.22
+- **Over/Under 1st Half Corners**: Over 4.5 2.05 | Under 4.5 1.72
+- **Stade Bordelais - Over/Under Total Goals**: Over 0.5 2.18 | Under 0.5 1.62
+- **FC Lorient - Over/Under Total Goals**: Over 2.5 1.6 | Under 2.5 2.22
+- **Draw No Bet**: Stade Bordelais 8.5 | FC Lorient 1.03
+- **Handicap Match Result**: Stade Bordelais +2 0 2.9 | Draw +2 0 4 | FC Lorient -2 0 1.95
+- **Halftime/Full Time**: Stade Bordelais / Stade Bordelais 28 | Stade Bordelais / Draw 28 | Stade Bordelais / FC Lorient 21 | Draw / Stade Bordelais 30 | Draw / Draw 10.5 | Draw / FC Lorient 3.8 | FC Lorient / Stade Bordelais 120 | FC Lorient / Draw 27 | FC Lorient / FC Lorient 1.44
+- **Correct Score**: 1 - 0 24 | 2 - 0 45 | 2 - 1 27 | 3 - 0 70 | 3 - 1 55 | 3 - 2 45 | 0 - 0 19.5 | 1 - 1 11.25 | 2 - 2 20 | 3 - 3 45 | 0 - 1 7.2 | 0 - 2 5.1 | 1 - 2 8.25 | 0 - 3 5.1 | 1 - 3 8 | 2 - 3 20 | 0 - 4 6.2 | 1 - 4 9.75 | 2 - 4 24 | 3 - 4 50 | 0 - 5 9 | 1 - 5 14 | 2 - 5 32 | 3 - 5 60 | 0 - 6 14.5 | 1 - 6 22 | 2 - 6 40 | 3 - 6 65 | 0 - 7 25 | 1 - 7 35 | 2 - 7 55 | 0 - 8 40 | 1 - 8 50 | 2 - 8 65 | 0 - 9 55 | 1 - 9 65 | 0 - 10 70
+- **Next Team to Score (Goal 1)**: Stade Bordelais 4.9 | No Score 19.5 | FC Lorient 1.17
+- **Over/Under First Half Goals Stade Bordelais**: Over 0.5 3.75 | Under 0.5 1.23
+- **Over/Under First Half Goals FC Lorient**: Over 1.5 2.25 | Under 1.5 1.57
+- **Over/Under Second Half Goals**: Over 1.5 1.57 | Under 1.5 2.2
+- **Goals**: 0-1 5.3 | 2-3 2.25 | 4-6 2.15 | 7+ 7
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Stade Bordelais Goals**: 0 1.62 | 0 17 | 1 0 2.77 | 1 0 6 | 2 0 8.75 | 2 0 4 | 3 0 40 | 3 0 3.9 | 4+ 200 | 4+ 2.42
+- **Corners 3-Way**: Over 9 2 | Exactly 9 5.9 | Under 9 2.15
+- **First Half Corners 3-Way**: Over 4 2.05 | Exactly 4 3.6 | Under 4 2.27
+- **Halftime Double Chance**: Stade Bordelais or Draw 2.75 | Stade Bordelais or FC Lorient 1.28 | FC Lorient or Draw 1.05
+- **Handicap First Half**: Stade Bordelais +1 0 2.75 | Draw +1 0 2.85 | FC Lorient -1 0 2.67
+- **Correct Score in the First Half**: 1 - 0 14.5 | 2 - 0 90 | 2 - 1 70 | 0 - 0 3.6 | 1 - 1 10.75 | 2 - 2 90 | 0 - 1 3.1 | 0 - 2 4.3 | 1 - 2 15 | 0 - 3 8.5 | 1 - 3 30 | 2 - 3 200 | 0 - 4 22 | 1 - 4 75 | 0 - 5 70 | 1 - 5 250 | 0 - 6 250
+- **Halftime Draw No Bet**: Stade Bordelais 5.8 | FC Lorient 1.07
+- **Goal Scored in both Halves**: Yes 1.38 | No 2.82
+- **Half With Most Goals**: First Half 2.8 | Second Half 1.95 | Tie 3.85
+- **Second-Half Result**: Stade Bordelais 10.75 | Draw 3.75 | FC Lorient 1.32
+- **First Half Stade Bordelais Exact Total Goals**: 0 1.23 | 1 3.7 | 2+ 18.5
+- **First Half FC Lorient Exact Total Goals**: 0 3.35 | 1 2.5 | 2+ 2.25
+- **Asian Handicap (Current Score 0 - 0)**: Stade Bordelais +2.5 1.78 | FC Lorient -2.5 1.93
+- **Asian (Over/Under) Goals**: Over 3.5 1.9 | Under 3.5 1.8
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Stade Bordelais +1.0 1.87 | FC Lorient -1.0 1.8
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 1.9 | Under 1.5 1.78
+- **Second-Half Draw No Bet**: Stade Bordelais 6.1 | FC Lorient 1.06
+
+### Aviron Bayonnais FC - Angers SCO · 18/12 16:45
+- **Match Result**: 1 5 | X 3.8 | 2 1.6
+- **To Qualify**: Aviron Bayonnais FC 3.05 | Angers SCO 1.34
+- **Method Of Qualification**: Aviron Bayonnais FC in Regular Time 5 | Angers SCO in Regular Time 1.6 | Aviron Bayonnais FC on Penalties 6.5 | Angers SCO on Penalties 6.5
+- **Over/Under Total Goals**: Over 0.5 1.06 | Under 0.5 7 | Over 1.5 1.29 | Under 1.5 3.2 | Over 2.5 1.85 | Under 2.5 1.82 | Over 3.5 3 | Under 3.5 1.32 | Over 4.5 5.1 | Under 4.5 1.12
+- **Double Chance**: Aviron Bayonnais FC or Draw 2.3 | Aviron Bayonnais FC or Angers SCO 1.22 | Angers SCO or Draw 1.15
+- **Both Teams to Score**: Yes 1.9 | No 1.78
+- **Over/Under Corners**: Over 9.5 2.02 | Under 9.5 1.75
+- **First-Half Result**: Aviron Bayonnais FC 5.2 | Draw 2.2 | Angers SCO 2.12
+- **Over/Under First Half Goals**: Over 0.5 1.36 | Under 0.5 2.62 | Over 1.5 2.5 | Under 1.5 1.39 | Over 2.5 4.85 | Under 2.5 1.09
+- **Over/Under 1st Half Corners**: Over 4.5 2.02 | Under 4.5 1.75
+- **Aviron Bayonnais FC - Over/Under Total Goals**: Over 0.5 1.65 | Under 0.5 2.12
+- **Angers SCO - Over/Under Total Goals**: Over 1.5 1.72 | Under 1.5 2
+- **Draw No Bet**: Aviron Bayonnais FC 3.6 | Angers SCO 1.23
+- **Handicap Match Result**: Aviron Bayonnais FC +1 0 2.3 | Draw +1 0 3.45 | Angers SCO -1 0 2.6
+- **Halftime/Full Time**: Aviron Bayonnais FC / Aviron Bayonnais FC 8.5 | Aviron Bayonnais FC / Draw 16.5 | Aviron Bayonnais FC / Angers SCO 24 | Draw / Aviron Bayonnais FC 10.5 | Draw / Draw 5.4 | Draw / Angers SCO 4.15 | Angers SCO / Aviron Bayonnais FC 55 | Angers SCO / Draw 15.5 | Angers SCO / Angers SCO 2.37
+- **Correct Score**: 1 - 0 9.25 | 2 - 0 17 | 2 - 1 11.25 | 3 - 0 35 | 3 - 1 26 | 3 - 2 27 | 4 - 0 60 | 4 - 1 50 | 4 - 2 55 | 4 - 3 60 | 0 - 0 7 | 1 - 1 5.8 | 2 - 2 11.75 | 3 - 3 35 | 4 - 4 70 | 0 - 1 5.2 | 0 - 2 5.6 | 1 - 2 6.3 | 0 - 3 8.25 | 1 - 3 9.25 | 2 - 3 16.5 | 0 - 4 14.5 | 1 - 4 16 | 2 - 4 27 | 3 - 4 50 | 0 - 5 28 | 1 - 5 30 | 2 - 5 45 | 3 - 5 60 | 0 - 6 45 | 1 - 6 50 | 2 - 6 60 | 0 - 7 65 | 1 - 7 65
+- **Next Team to Score (Goal 1)**: Aviron Bayonnais FC 2.95 | No Score 7 | Angers SCO 1.47
+- **Over/Under First Half Goals Aviron Bayonnais FC**: Over 0.5 2.8 | Under 0.5 1.39
+- **Over/Under First Half Goals Angers SCO**: Over 0.5 1.7 | Under 0.5 2.05
+- **Over/Under Second Half Goals**: Over 1.5 2.05 | Under 1.5 1.65
+- **Goals**: 0-1 3.2 | 2-3 1.91 | 4-6 3.2 | 7+ 30
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.83
+- **Aviron Bayonnais FC Goals**: 0 2.12 | 0 5.3 | 1 0 2.47 | 1 0 3.05 | 2 0 5.4 | 2 0 3.35 | 3 0 17.5 | 3 0 5.4 | 4+ 60 | 4+ 7.7
+- **Corners 3-Way**: Over 9 2.02 | Exactly 9 5.9 | Under 9 2.15
+- **First Half Corners 3-Way**: Over 4 2.02 | Exactly 4 3.65 | Under 4 2.32
+- **Halftime Double Chance**: Aviron Bayonnais FC or Draw 1.67 | Aviron Bayonnais FC or Angers SCO 1.55 | Angers SCO or Draw 1.15
+- **Handicap First Half**: Aviron Bayonnais FC +1 0 1.67 | Draw +1 0 3.1 | Angers SCO -1 0 5.8
+- **Correct Score in the First Half**: 1 - 0 6.6 | 2 - 0 29 | 2 - 1 35 | 3 - 0 175 | 3 - 1 200 | 3 - 2 500 | 0 - 0 2.62 | 1 - 1 7.8 | 2 - 2 75 | 0 - 1 3.35 | 0 - 2 7.5 | 1 - 2 17.5 | 0 - 3 24 | 1 - 3 55 | 2 - 3 250 | 0 - 4 100 | 1 - 4 250 | 0 - 5 500
+- **Halftime Draw No Bet**: Aviron Bayonnais FC 2.95 | Angers SCO 1.29
+- **Goal Scored in both Halves**: Yes 1.75 | No 1.98
+- **Half With Most Goals**: First Half 2.95 | Second Half 2.05 | Tie 3.3
+- **Second-Half Result**: Aviron Bayonnais FC 4.85 | Draw 2.55 | Angers SCO 1.93
+- **First Half Aviron Bayonnais FC Exact Total Goals**: 0 1.39 | 1 3.05 | 2+ 11.25
+- **First Half Angers SCO Exact Total Goals**: 0 2.05 | 1 2.42 | 2+ 4.2
+- **Asian Handicap (Current Score 0 - 0)**: Aviron Bayonnais FC +1.0 1.75 | Angers SCO -1.0 1.98
+- **Asian (Over/Under) Goals**: Over 2.5 1.87 | Under 2.5 1.83
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Aviron Bayonnais FC +0.5 1.65 | Angers SCO -0.5 2.07
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.78 | Under 1.0 1.88
+- **Second-Half Draw No Bet**: Aviron Bayonnais FC 3 | Angers SCO 1.28
+
+### Oberlauterbach - RC Strasbourg · 18/12 16:45
+- **Match Result**: 1 32 | X 13.5 | 2 1.015
+- **To Qualify**: Oberlauterbach 12.5 | RC Strasbourg 1.009
+- **Method Of Qualification**: Oberlauterbach in Regular Time 32 | RC Strasbourg in Regular Time 1.015 | Oberlauterbach on Penalties 15.5 | RC Strasbourg on Penalties 15.5
+- **Over/Under Total Goals**: Over 3.5 1.22 | Under 3.5 3.7 | Over 4.5 1.5 | Under 4.5 2.37 | Over 5.5 2 | Under 5.5 1.7 | Over 6.5 2.85 | Under 6.5 1.35 | Over 7.5 4.2 | Under 7.5 1.17
+- **Both Teams to Score**: Yes 2.57 | No 1.42
+- **Over/Under Corners**: Over 9.5 2 | Under 9.5 1.75
+- **First-Half Result**: Oberlauterbach 21 | Draw 5 | RC Strasbourg 1.15
+- **Over/Under First Half Goals**: Over 1.5 1.36 | Under 1.5 2.6 | Over 2.5 2.05 | Under 2.5 1.57 | Over 3.5 3.4 | Under 3.5 1.21
+- **Over/Under 1st Half Corners**: Over 4.5 2.07 | Under 4.5 1.7
+- **Oberlauterbach - Over/Under Total Goals**: Over 0.5 2.6 | Under 0.5 1.44
+- **RC Strasbourg - Over/Under Total Goals**: Over 4.5 1.67 | Under 4.5 2.07
+- **Handicap Match Result**: Oberlauterbach +4 0 2.65 | Draw +4 0 4.8 | RC Strasbourg -4 0 1.91
+- **Halftime/Full Time**: Oberlauterbach / Oberlauterbach 75 | Oberlauterbach / Draw 55 | Oberlauterbach / RC Strasbourg 21 | Draw / Oberlauterbach 80 | Draw / Draw 26 | Draw / RC Strasbourg 4.65 | RC Strasbourg / Oberlauterbach 150 | RC Strasbourg / Draw 55 | RC Strasbourg / RC Strasbourg 1.14
+- **Correct Score**: 1 - 0 55 | 2 - 1 55 | 3 - 2 65 | 0 - 0 55 | 1 - 1 30 | 2 - 2 40 | 3 - 3 60 | 0 - 1 18.5 | 0 - 2 9.75 | 1 - 2 17.5 | 0 - 3 6.6 | 1 - 3 12.5 | 2 - 3 32 | 0 - 4 5.5 | 1 - 4 10.75 | 2 - 4 29 | 3 - 4 60 | 0 - 5 5.5 | 1 - 5 10.75 | 2 - 5 29 | 3 - 5 60 | 0 - 6 6.4 | 1 - 6 12 | 2 - 6 32 | 3 - 6 60 | 0 - 7 8.25 | 1 - 7 15.5 | 2 - 7 37 | 3 - 7 65 | 0 - 8 11.75 | 1 - 8 21 | 2 - 8 45 | 0 - 9 17.5 | 1 - 9 30 | 2 - 9 55 | 0 - 10 27 | 1 - 10 40 | 2 - 10 65 | 0 - 11 40 | 1 - 11 55 | 0 - 12 55 | 1 - 12 65 | 0 - 13 65
+- **Next Team to Score (Goal 1)**: Oberlauterbach 6.6 | No Score 55 | RC Strasbourg 1.06
+- **Over/Under First Half Goals Oberlauterbach**: Over 0.5 4.5 | Under 0.5 1.17
+- **Over/Under First Half Goals RC Strasbourg**: Over 2.5 2.37 | Under 2.5 1.52
+- **Over/Under Second Half Goals**: Over 2.5 1.6 | Under 2.5 2.15
+- **Goals**: 0-1 21 | 2-3 4.25 | 4-6 1.83 | 7+ 2.85
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Oberlauterbach Goals**: 0 1.44 | 0 80 | 1 0 3.05 | 1 0 19 | 2 0 11.75 | 2 0 8.5 | 3 0 65 | 3 0 5.5 | 4+ 1.31
+- **Corners 3-Way**: Over 9 2 | Exactly 9 5.9 | Under 9 2.22
+- **First Half Corners 3-Way**: Over 4 2.07 | Exactly 4 3.6 | Under 4 2.25
+- **Halftime Double Chance**: Oberlauterbach or Draw 3.8 | Oberlauterbach or RC Strasbourg 1.11 | RC Strasbourg or Draw 1.015
+- **Handicap First Half**: Oberlauterbach +2 0 2.3 | Draw +2 0 3.5 | RC Strasbourg -2 0 2.72
+- **Correct Score in the First Half**: 1 - 0 37 | 2 - 1 150 | 0 - 0 8.25 | 1 - 1 18.5 | 2 - 2 150 | 0 - 1 4.05 | 0 - 2 3.75 | 1 - 2 17 | 0 - 3 5 | 1 - 3 22 | 2 - 3 200 | 0 - 4 8.5 | 1 - 4 40 | 0 - 5 18 | 1 - 5 80 | 0 - 6 45 | 1 - 6 200 | 0 - 7 120
+- **Halftime Draw No Bet**: Oberlauterbach 8 | RC Strasbourg 1.015
+- **Goal Scored in both Halves**: Yes 1.13 | No 5.2
+- **Half With Most Goals**: First Half 2.9 | Second Half 1.75 | Tie 4.75
+- **Second-Half Result**: Oberlauterbach 16 | Draw 6.5 | RC Strasbourg 1.11
+- **First Half Oberlauterbach Exact Total Goals**: 0 1.17 | 1 4.2 | 2+ 25
+- **First Half RC Strasbourg Exact Total Goals**: 0 6.4 | 1 3.25 | 2+ 1.47
+- **Asian Handicap (Current Score 0 - 0)**: Oberlauterbach +4.5 1.8 | RC Strasbourg -4.5 1.9
+- **Asian (Over/Under) Goals**: Over 5.5 2.02 | Under 5.5 1.72
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Oberlauterbach +2.0 1.7 | RC Strasbourg -2.0 2
+- **Asian (Over/Under) - First Half Total Goals**: Over 2.0 1.62 | Under 2.0 2.1
+- **Second-Half Draw No Bet**: Oberlauterbach 8.5 | RC Strasbourg 1.01
+
+### Pontarlier - AS Saint Etienne · 18/12 17:00
+- **Match Result**: 1 9 | X 4.6 | 2 1.31
+- **To Qualify**: Pontarlier 4.5 | AS Saint Etienne 1.18
+- **Method Of Qualification**: Pontarlier in Regular Time 9 | AS Saint Etienne in Regular Time 1.31 | Pontarlier on Penalties 7.6 | AS Saint Etienne on Penalties 7.6
+- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 7.1 | Over 1.5 1.28 | Under 1.5 3.25 | Over 2.5 1.83 | Under 2.5 1.85 | Over 3.5 2.95 | Under 3.5 1.33 | Over 4.5 5 | Under 4.5 1.12
+- **Double Chance**: Pontarlier or Draw 3.3 | Pontarlier or AS Saint Etienne 1.16 | AS Saint Etienne or Draw 1.07
+- **Both Teams to Score**: Yes 2.3 | No 1.52
+- **Over/Under Corners**: Over 9.5 1.93 | Under 9.5 1.82
+- **First-Half Result**: Pontarlier 7.9 | Draw 2.3 | AS Saint Etienne 1.8
+- **Over/Under First Half Goals**: Over 0.5 1.37 | Under 0.5 2.57 | Over 1.5 2.55 | Under 1.5 1.37 | Over 2.5 5 | Under 2.5 1.09
+- **Over/Under 1st Half Corners**: Over 4.5 1.95 | Under 4.5 1.78
+- **Pontarlier - Over/Under Total Goals**: Over 0.5 2.1 | Under 0.5 1.65
+- **AS Saint Etienne - Over/Under Total Goals**: Over 1.5 1.52 | Under 1.5 2.37
+- **Draw No Bet**: Pontarlier 5.9 | AS Saint Etienne 1.09
+- **Handicap Match Result**: Pontarlier +1 0 3.3 | Draw +1 0 3.45 | AS Saint Etienne -1 0 1.93
+- **Halftime/Full Time**: Pontarlier / Pontarlier 16 | Pontarlier / Draw 21 | Pontarlier / AS Saint Etienne 24 | Draw / Pontarlier 16.5 | Draw / Draw 6.1 | Draw / AS Saint Etienne 3.5 | AS Saint Etienne / Pontarlier 100 | AS Saint Etienne / Draw 21 | AS Saint Etienne / AS Saint Etienne 1.88
+- **Correct Score**: 1 - 0 13 | 2 - 0 28 | 2 - 1 18 | 3 - 0 55 | 3 - 1 45 | 3 - 2 40 | 4 - 1 70 | 4 - 2 70 | 0 - 0 7.1 | 1 - 1 7.2 | 2 - 2 17 | 3 - 3 45 | 0 - 1 4.7 | 0 - 2 4.5 | 1 - 2 6.9 | 0 - 3 5.9 | 1 - 3 9 | 2 - 3 21 | 0 - 4 9.5 | 1 - 4 14 | 2 - 4 30 | 3 - 4 55 | 0 - 5 17.5 | 1 - 5 25 | 2 - 5 45 | 3 - 5 65 | 0 - 6 32 | 1 - 6 40 | 2 - 6 60 | 0 - 7 50 | 1 - 7 60 | 0 - 8 70
+- **Next Team to Score (Goal 1)**: Pontarlier 4.1 | No Score 7.1 | AS Saint Etienne 1.3
+- **Over/Under First Half Goals Pontarlier**: Over 0.5 3.75 | Under 0.5 1.23
+- **Over/Under First Half Goals AS Saint Etienne**: Over 0.5 1.57 | Under 0.5 2.25
+- **Over/Under Second Half Goals**: Over 1.5 2 | Under 1.5 1.7
+- **Goals**: 0-1 3.25 | 2-3 1.91 | 4-6 3.15 | 7+ 29
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
+- **Pontarlier Goals**: 0 1.65 | 0 7.1 | 1 0 2.7 | 1 0 3.5 | 2 0 8.25 | 2 0 3.35 | 3 0 37 | 3 0 4.6 | 4+ 175 | 4+ 5.3
+- **Corners 3-Way**: Over 9 1.93 | Exactly 9 5.8 | Under 9 2.27
+- **First Half Corners 3-Way**: Over 4 1.95 | Exactly 4 3.65 | Under 4 2.4
+- **Halftime Double Chance**: Pontarlier or Draw 1.93 | Pontarlier or AS Saint Etienne 1.5 | AS Saint Etienne or Draw 1.08
+- **Handicap First Half**: Pontarlier +1 0 1.93 | Draw +1 0 2.85 | AS Saint Etienne -1 0 4.5
+- **Correct Score in the First Half**: 1 - 0 9.25 | 2 - 0 55 | 2 - 1 60 | 3 - 0 500 | 3 - 1 500 | 0 - 0 2.57 | 1 - 1 9.75 | 2 - 2 120 | 0 - 1 2.92 | 0 - 2 5.8 | 1 - 2 19.5 | 0 - 3 16.5 | 1 - 3 55 | 2 - 3 350 | 0 - 4 60 | 1 - 4 200 | 0 - 5 250
+- **Halftime Draw No Bet**: Pontarlier 4.25 | AS Saint Etienne 1.14
+- **Goal Scored in both Halves**: Yes 1.72 | No 2
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.98 | Tie 3.35
+- **Second-Half Result**: Pontarlier 7.7 | Draw 2.8 | AS Saint Etienne 1.57
+- **First Half Pontarlier Exact Total Goals**: 0 1.23 | 1 3.7 | 2+ 18.5
+- **First Half AS Saint Etienne Exact Total Goals**: 0 2.25 | 1 2.4 | 2+ 3.55
+- **Asian Handicap (Current Score 0 - 0)**: Pontarlier +1.5 1.8 | AS Saint Etienne -1.5 1.91
+- **Asian (Over/Under) Goals**: Over 2.5 1.85 | Under 2.5 1.87
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Pontarlier +0.5 1.88 | AS Saint Etienne -0.5 1.8
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.82 | Under 1.0 1.85
+- **Second-Half Draw No Bet**: Pontarlier 4.5 | AS Saint Etienne 1.13
