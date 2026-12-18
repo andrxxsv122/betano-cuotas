@@ -1,30 +1,404 @@
-# Cuotas Betano Chile — futbol — 17/12/2026 23:34 (hora Chile)
-Modo: resumen · Eventos: 9
+# Cuotas Betano Chile — futbol — 17/12/2026 23:37 (hora Chile)
+Modo: completo · Eventos: 5
 
 ## Coupe de France
 ### OGC Nice - Toulouse FC · 18/12 14:00
 - **Match Result**: 1 2.07 | X 3.75 | 2 3.1
+- **To Qualify**: OGC Nice 1.62 | Toulouse FC 2.2
+- **Method Of Qualification**: OGC Nice in Regular Time 2.07 | Toulouse FC in Regular Time 3.1 | OGC Nice on Penalties 6.7 | Toulouse FC on Penalties 6.7
+- **Over/Under Total Goals**: Over 0.5 1.04 | Under 0.5 9.5 | Over 1.5 1.2 | Under 1.5 4.15 | Over 2.5 1.62 | Under 2.5 2.2 | Over 3.5 2.5 | Under 3.5 1.5 | Over 4.5 4.2 | Under 4.5 1.2 | Over 5.5 7.1 | Under 5.5 1.08 | Over 6.5 10.5 | Under 6.5 1.025
+- **Double Chance**: OGC Nice or Draw 1.38 | OGC Nice or Toulouse FC 1.26 | Toulouse FC or Draw 1.78
+- **Both Teams to Score**: Yes 1.55 | No 2.3
+- **Over/Under Corners**: Over 7.5 1.29 | Under 7.5 3.4 | Over 8.5 1.52 | Under 8.5 2.42 | Over 9.5 1.87 | Under 9.5 1.87 | Over 10.5 2.45 | Under 10.5 1.52 | Over 11.5 3.3 | Under 11.5 1.3
+- **OGC Nice Over/Under Corners**: Over 5.5 2.15
+- **Toulouse FC Over/Under Corners**: Over 4.5 2.07
+- **Total Cards Over/Under**: Over 4.5 1.95 | Under 4.5 1.78
+- **Both teams to receive a card**: Yes 1.2 | No 4.3
+- **Score Anytime**: Elye Wahi: Elye Wahi (OGC Nice) 0 2.07 | Elye Wahi: Elye Wahi (OGC Nice) 0 4.65 | Elye Wahi: Elye Wahi (OGC Nice) 0 4.65 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 0 2.77 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 0 6.7 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 0 6.7 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 0 2.77 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 0 6.6 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 0 6.6 | Gauthier Hein: Gauthier Hein (OGC Nice) 0 2.9 | Gauthier Hein: Gauthier Hein (OGC Nice) 0 7.1 | Gauthier Hein: Gauthier Hein (OGC Nice) 0 7.1 | Isak Jansson: Isak Jansson (OGC Nice) 0 2.9 | Isak Jansson: Isak Jansson (OGC Nice) 0 7.1 | Isak Jansson: Isak Jansson (OGC Nice) 0 7.1 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 0 3.05 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 0 7.3 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 0 7.3 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 0 3.05 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 0 7.3 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 0 7.3 | Sofiane Diop: Sofiane Diop (OGC Nice) 0 3.1 | Sofiane Diop: Sofiane Diop (OGC Nice) 0 7.7 | Sofiane Diop: Sofiane Diop (OGC Nice) 0 7.7 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 0 3.1 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 0 7.7 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 0 7.7 | Djelan Morana: Djelan Morana (OGC Nice) 0 3.3 | Djelan Morana: Djelan Morana (OGC Nice) 0 8.25 | Djelan Morana: Djelan Morana (OGC Nice) 0 8.25 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 0 3.5 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 0 8.75 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 0 8.75 | Julian Vignolo: Julian Vignolo (Toulouse FC) 0 3.5 | Julian Vignolo: Julian Vignolo (Toulouse FC) 0 8.75 | Julian Vignolo: Julian Vignolo (Toulouse FC) 0 8.75 | Everton: Everton (OGC Nice) 0 3.9 | Everton: Everton (OGC Nice) 0 10 | Everton: Everton (OGC Nice) 0 10 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 0 3.9 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 0 9.75 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 0 9.75 | Aron Donnum: Aron Donnum (Toulouse FC) 0 3.9 | Aron Donnum: Aron Donnum (Toulouse FC) 0 9.75 | Aron Donnum: Aron Donnum (Toulouse FC) 0 9.75 | Sion Oppong: Sion Oppong (Toulouse FC) 0 3.9 | Sion Oppong: Sion Oppong (Toulouse FC) 0 9.75 | Sion Oppong: Sion Oppong (Toulouse FC) 0 9.75 | Morgan Sanson: Morgan Sanson (OGC Nice) 0 4.25 | Morgan Sanson: Morgan Sanson (OGC Nice) 0 11 | Morgan Sanson: Morgan Sanson (OGC Nice) 0 11 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 0 4.65 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 0 12 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 0 12 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 0 4.65 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 0 12 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 0 12 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 0 4.65 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 0 12 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 0 12 | Ali Abdi: Ali Abdi (OGC Nice) 0 5 | Ali Abdi: Ali Abdi (OGC Nice) 0 13 | Ali Abdi: Ali Abdi (OGC Nice) 0 13.5 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 0 5 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 0 13 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 0 13.5 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 0 6.1 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 0 16.5 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 0 16.5 | Cristian Casseres: Cristian Casseres (Toulouse FC) 0 6.1 | Cristian Casseres: Cristian Casseres (Toulouse FC) 0 16 | Cristian Casseres: Cristian Casseres (Toulouse FC) 0 16.5 | Mathis Amougou: Mathis Amougou (Toulouse FC) 0 7.5 | Mathis Amougou: Mathis Amougou (Toulouse FC) 0 20 | Mathis Amougou: Mathis Amougou (Toulouse FC) 0 21 | Abu Francis: Abu Francis (Toulouse FC) 0 7.5 | Abu Francis: Abu Francis (Toulouse FC) 0 20 | Abu Francis: Abu Francis (Toulouse FC) 0 21 | Axel Witsel: Axel Witsel (OGC Nice) 0 7.8 | Axel Witsel: Axel Witsel (OGC Nice) 0 21 | Axel Witsel: Axel Witsel (OGC Nice) 0 22 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 0 7.8 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 0 21 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 0 22 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 0 7.8 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 0 21 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 0 22 | Alexis Vossah: Alexis Vossah (Toulouse FC) 0 8.5 | Alexis Vossah: Alexis Vossah (Toulouse FC) 0 23 | Alexis Vossah: Alexis Vossah (Toulouse FC) 0 24 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 0 9.25 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 0 25 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 0 26 | Ismail Diallo: Ismail Diallo (Toulouse FC) 0 9.75 | Ismail Diallo: Ismail Diallo (Toulouse FC) 0 27 | Ismail Diallo: Ismail Diallo (Toulouse FC) 0 28 | Xavier Mandza: Xavier Mandza (OGC Nice) 0 11 | Xavier Mandza: Xavier Mandza (OGC Nice) 0 30 | Xavier Mandza: Xavier Mandza (OGC Nice) 0 32 | Alidu Seidu: Alidu Seidu (OGC Nice) 0 11 | Alidu Seidu: Alidu Seidu (OGC Nice) 0 30 | Alidu Seidu: Alidu Seidu (OGC Nice) 0 32 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 0 13.5 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 0 37 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 0 40 | Mark McKenzie: Mark McKenzie (Toulouse FC) 0 13.5 | Mark McKenzie: Mark McKenzie (Toulouse FC) 0 37 | Mark McKenzie: Mark McKenzie (Toulouse FC) 0 40 | Christ Tape: Christ Tape (Toulouse FC) 0 13.5 | Christ Tape: Christ Tape (Toulouse FC) 0 37 | Christ Tape: Christ Tape (Toulouse FC) 0 40 | No Score 0 9.5 | No Score 0 9.5
+- **First-Half Result**: OGC Nice 2.6 | Draw 2.27 | Toulouse FC 3.5
+- **Over/Under First Half Goals**: Over 0.5 1.33 | Under 0.5 3.15 | Over 1.5 2.42 | Under 1.5 1.53 | Over 2.5 5.2 | Under 2.5 1.14 | Over 3.5 9.75 | Under 3.5 1.03
+- **Over/Under 1st Half Corners**: Over 3.5 1.4 | Under 3.5 2.8 | Over 4.5 1.9 | Under 4.5 1.83 | Over 5.5 2.82 | Under 5.5 1.4
+- **Total Cards (Over/Under) First Half**: Over 1.5 1.95 | Under 1.5 1.8
+- **OGC Nice - Over/Under Total Goals**: Over 0.5 1.18 | Under 0.5 4.45 | Over 1.5 1.85 | Under 1.5 1.9 | Over 2.5 3.5 | Under 2.5 1.27 | Over 3.5 7 | Under 3.5 1.08 | Over 4.5 11.25 | Under 4.5 1.02
+- **Toulouse FC - Over/Under Total Goals**: Over 0.5 1.31 | Under 0.5 3.25 | Over 1.5 2.35 | Under 1.5 1.55 | Over 2.5 5 | Under 2.5 1.15 | Over 3.5 9.5 | Under 3.5 1.04
+- **Both Teams to Score or Over 2.5**: Yes 1.38 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.9
+- **Draw No Bet**: OGC Nice 1.57 | Toulouse FC 2.32
+- **Handicap Match Result**: OGC Nice -3 0 17.5 | Draw -3 0 10 | Toulouse FC +3 0 1.1 | OGC Nice -2 0 8 | Draw -2 0 6 | Toulouse FC +2 0 1.28 | OGC Nice -1 0 3.8 | Draw -1 0 4.1 | Toulouse FC +1 0 1.78 | OGC Nice +1 0 1.38 | Draw +1 0 5.1 | Toulouse FC -1 0 6.6 | OGC Nice +2 0 1.13 | Draw +2 0 8.5 | Toulouse FC -2 0 15
+- **Halftime/Full Time**: OGC Nice / OGC Nice 3.25 | OGC Nice / Draw 14.5 | OGC Nice / Toulouse FC 32 | Draw / OGC Nice 5.4 | Draw / Draw 6.1 | Draw / Toulouse FC 7.4 | Toulouse FC / OGC Nice 23 | Toulouse FC / Draw 14 | Toulouse FC / Toulouse FC 5.2
+- **Correct Score**: 1 - 0 9.25 | 2 - 0 12.5 | 2 - 1 9.25 | 3 - 0 21 | 3 - 1 16 | 3 - 2 23 | 4 - 0 50 | 4 - 1 37 | 4 - 2 55 | 4 - 3 110 | 5 - 0 150 | 5 - 1 100 | 5 - 2 150 | 5 - 3 300 | 5 - 4 900 | 6 - 0 450 | 6 - 1 350 | 6 - 2 500 | 6 - 3 1000 | 0 - 0 9.5 | 1 - 1 7.8 | 2 - 2 13 | 3 - 3 50 | 4 - 4 300 | 0 - 1 12 | 0 - 2 20 | 1 - 2 11.75 | 0 - 3 45 | 1 - 3 25 | 2 - 3 28 | 0 - 4 120 | 1 - 4 70 | 2 - 4 80 | 3 - 4 150 | 0 - 5 450 | 1 - 5 250 | 2 - 5 300 | 3 - 5 450 | 4 - 5 1000 | 1 - 6 1000 | 2 - 6 1250
+- **Next Team to Score (Goal 1)**: OGC Nice 1.75 | No Score 9.5 | Toulouse FC 2.12
+- **Over/Under First Half Goals OGC Nice**: Over 0.5 1.8 | Under 0.5 1.93 | Over 1.5 4.7 | Under 1.5 1.17 | Over 2.5 10.5 | Under 2.5 1.025
+- **Over/Under First Half Goals Toulouse FC**: Over 0.5 2.1 | Under 0.5 1.67 | Over 1.5 6.1 | Under 1.5 1.1 | Over 2.5 12 | Under 2.5 1.015
+- **Over/Under Second Half Goals**: Over 0.5 1.18 | Under 0.5 4.65 | Over 1.5 1.82 | Under 1.5 1.95 | Over 2.5 3.45 | Under 2.5 1.3
+- **Goals**: 0-2 2.2 | 0-3 1.5 | 0-4 1.2 | 1-2 2.25 | 1-3 1.53 | 1-4 1.25 | 1-5 1.13 | 2-4 1.47 | 2-5 1.31 | 2-6 1.23 | 3-4 2.12 | 3-5 1.75 | 3-6 1.62 | 5-6 4.5
+- **Goals (extra)**: 0-1 4.15 | 2-3 2.05 | 4-6 2.7 | 7+ 10.5
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
+- **First Team to Score 2 Goals**: OGC Nice 2 2.22 | Neither 2 2.92 | Toulouse FC 2 3.15 | OGC Nice 3 3.8 | Neither 3 1.47 | Toulouse FC 3 6
+- **Total Red Cards**: Over 0.5 3.8 | Under 0.5 1.24 | Over 1.5 11.75 | Under 1.5 1.015
+- **Both teams to receive 2+ cards**: Yes 1.95 | No 1.8
+- **To score 2+ Goals**: Elye Wahi: Elye Wahi (OGC Nice) 6.7 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 11.75 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 12 | Gauthier Hein: Gauthier Hein (OGC Nice) 13 | Isak Jansson: Isak Jansson (OGC Nice) 13 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 14 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 14 | Sofiane Diop: Sofiane Diop (OGC Nice) 14.5 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 14.5 | Djelan Morana: Djelan Morana (OGC Nice) 16.5 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 18 | Julian Vignolo: Julian Vignolo (Toulouse FC) 18 | Everton: Everton (OGC Nice) 22 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 22 | Aron Donnum: Aron Donnum (Toulouse FC) 22 | Sion Oppong: Sion Oppong (Toulouse FC) 22 | Morgan Sanson: Morgan Sanson (OGC Nice) 25 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 29 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 29 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 29 | Ali Abdi: Ali Abdi (OGC Nice) 32 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 32 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 40 | Cristian Casseres: Cristian Casseres (Toulouse FC) 40 | Axel Witsel: Axel Witsel (OGC Nice) 55 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 55 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 55 | Mathis Amougou: Mathis Amougou (Toulouse FC) 55 | Abu Francis: Abu Francis (Toulouse FC) 55 | Alexis Vossah: Alexis Vossah (Toulouse FC) 60 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 65 | Ismail Diallo: Ismail Diallo (Toulouse FC) 65 | Xavier Mandza: Xavier Mandza (OGC Nice) 75 | Alidu Seidu: Alidu Seidu (OGC Nice) 75 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 80 | Mark McKenzie: Mark McKenzie (Toulouse FC) 80 | Christ Tape: Christ Tape (Toulouse FC) 80
+- **Player Hat-Trick**: Elye Wahi: Elye Wahi (OGC Nice) 26 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 50 | Gauthier Hein: Gauthier Hein (OGC Nice) 50 | Isak Jansson: Isak Jansson (OGC Nice) 50 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 50 | Sofiane Diop: Sofiane Diop (OGC Nice) 55 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 55 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 55 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 55 | Djelan Morana: Djelan Morana (OGC Nice) 60 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 65 | Julian Vignolo: Julian Vignolo (Toulouse FC) 65 | Everton: Everton (OGC Nice) 75 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 75 | Aron Donnum: Aron Donnum (Toulouse FC) 75 | Sion Oppong: Sion Oppong (Toulouse FC) 75 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 80 | Morgan Sanson: Morgan Sanson (OGC Nice) 80 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 80 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 80 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 90 | Ali Abdi: Ali Abdi (OGC Nice) 90 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 90 | Cristian Casseres: Cristian Casseres (Toulouse FC) 90 | Xavier Mandza: Xavier Mandza (OGC Nice) 100 | Axel Witsel: Axel Witsel (OGC Nice) 100 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 100 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 100 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 100 | Alidu Seidu: Alidu Seidu (OGC Nice) 100 | Mathis Amougou: Mathis Amougou (Toulouse FC) 100 | Abu Francis: Abu Francis (Toulouse FC) 100 | Alexis Vossah: Alexis Vossah (Toulouse FC) 100 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 100 | Mark McKenzie: Mark McKenzie (Toulouse FC) 100 | Ismail Diallo: Ismail Diallo (Toulouse FC) 100 | Christ Tape: Christ Tape (Toulouse FC) 100
+- **To Score From outside the box**: Elye Wahi: Elye Wahi (OGC Nice) 8.2 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 10.8 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 11.08 | Gauthier Hein: Gauthier Hein (OGC Nice) 11.48 | Isak Jansson: Isak Jansson (OGC Nice) 11.48 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 12.2 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 12.2 | Sofiane Diop: Sofiane Diop (OGC Nice) 12.4 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 12.4 | Djelan Morana: Djelan Morana (OGC Nice) 12.8 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 14 | Julian Vignolo: Julian Vignolo (Toulouse FC) 14 | Morgan Sanson: Morgan Sanson (OGC Nice) 15.6 | Everton: Everton (OGC Nice) 15.6 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 15.6 | Aron Donnum: Aron Donnum (Toulouse FC) 15.6 | Sion Oppong: Sion Oppong (Toulouse FC) 15.6 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 18.6 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 18.6 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 18.6 | Ali Abdi: Ali Abdi (OGC Nice) 20 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 20 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 24.4 | Cristian Casseres: Cristian Casseres (Toulouse FC) 24.4 | Axel Witsel: Axel Witsel (OGC Nice) 30 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 30 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 30 | Mathis Amougou: Mathis Amougou (Toulouse FC) 30 | Abu Francis: Abu Francis (Toulouse FC) 30 | Alexis Vossah: Alexis Vossah (Toulouse FC) 34 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 37 | Ismail Diallo: Ismail Diallo (Toulouse FC) 39 | Xavier Mandza: Xavier Mandza (OGC Nice) 44 | Alidu Seidu: Alidu Seidu (OGC Nice) 44 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 54 | Mark McKenzie: Mark McKenzie (Toulouse FC) 54 | Christ Tape: Christ Tape (Toulouse FC) 54
+- **Score Anytime - First Half**: Elye Wahi: Elye Wahi (OGC Nice) 3.3 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 4.2 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 4.2 | Gauthier Hein: Gauthier Hein (OGC Nice) 4.35 | Isak Jansson: Isak Jansson (OGC Nice) 4.35 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 4.5 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 4.5 | Sofiane Diop: Sofiane Diop (OGC Nice) 4.6 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 4.6 | Djelan Morana: Djelan Morana (OGC Nice) 4.8 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 5.1 | Julian Vignolo: Julian Vignolo (Toulouse FC) 5.1 | Everton: Everton (OGC Nice) 5.5 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 5.5 | Aron Donnum: Aron Donnum (Toulouse FC) 5.5 | Sion Oppong: Sion Oppong (Toulouse FC) 5.5 | Morgan Sanson: Morgan Sanson (OGC Nice) 6 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 6.4 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 6.4 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 6.4 | Ali Abdi: Ali Abdi (OGC Nice) 6.8 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 6.8 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 8 | Cristian Casseres: Cristian Casseres (Toulouse FC) 8 | Mathis Amougou: Mathis Amougou (Toulouse FC) 9.5 | Abu Francis: Abu Francis (Toulouse FC) 9.5 | Axel Witsel: Axel Witsel (OGC Nice) 10 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 10 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 10 | Alexis Vossah: Alexis Vossah (Toulouse FC) 10.75 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 11.25 | Ismail Diallo: Ismail Diallo (Toulouse FC) 12 | Xavier Mandza: Xavier Mandza (OGC Nice) 13.5 | Alidu Seidu: Alidu Seidu (OGC Nice) 13.5 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 16 | Mark McKenzie: Mark McKenzie (Toulouse FC) 16 | Christ Tape: Christ Tape (Toulouse FC) 16
+- **Player to Score in Both Halves**: Elye Wahi: Elye Wahi (OGC Nice) 12 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 21 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 21 | Gauthier Hein: Gauthier Hein (OGC Nice) 23 | Isak Jansson: Isak Jansson (OGC Nice) 23 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 23 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 23 | Sofiane Diop: Sofiane Diop (OGC Nice) 26 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 26 | Djelan Morana: Djelan Morana (OGC Nice) 29 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 35 | Julian Vignolo: Julian Vignolo (Toulouse FC) 35 | Everton: Everton (OGC Nice) 40 | Aron Donnum: Aron Donnum (Toulouse FC) 40 | Morgan Sanson: Morgan Sanson (OGC Nice) 50 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 50 | Sion Oppong: Sion Oppong (Toulouse FC) 50 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 65 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 80 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 80 | Ali Abdi: Ali Abdi (OGC Nice) 100 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 100 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 150 | Cristian Casseres: Cristian Casseres (Toulouse FC) 150 | Axel Witsel: Axel Witsel (OGC Nice) 300 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 300 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 300 | Mathis Amougou: Mathis Amougou (Toulouse FC) 300 | Abu Francis: Abu Francis (Toulouse FC) 300
+- **First Home Team Goalscorer**: Elye Wahi: Elye Wahi (OGC Nice) 3.15 | No Score 4.45 | Mohamed Amoura: Mohamed Amoura (OGC Nice) 4.5 | Gauthier Hein: Gauthier Hein (OGC Nice) 4.75 | Isak Jansson: Isak Jansson (OGC Nice) 4.75 | Sofiane Diop: Sofiane Diop (OGC Nice) 5.2 | Nathan N'Goumou: Nathan N'Goumou (OGC Nice) 5.2 | Djelan Morana: Djelan Morana (OGC Nice) 5.5 | Everton: Everton (OGC Nice) 6.7 | Morgan Sanson: Morgan Sanson (OGC Nice) 7.4 | Hicham Boudaoui: Hicham Boudaoui (OGC Nice) 8.25 | Jonathan Clauss: Jonathan Clauss (OGC Nice) 8.25 | Ali Abdi: Ali Abdi (OGC Nice) 9 | Djibril Coulibaly: Djibril Coulibaly (OGC Nice) 9 | Aboulaye Camara: Aboulaye Camara (OGC Nice) 11 | Axel Witsel: Axel Witsel (OGC Nice) 14.5 | Youssouf Ndayishimiye: Youssouf Ndayishimiye (OGC Nice) 14.5 | Niels Nkounkou: Niels Nkounkou (OGC Nice) 14.5 | Hamza Koutoune: Hamza Koutoune (OGC Nice) 17 | Xavier Mandza: Xavier Mandza (OGC Nice) 21 | Alidu Seidu: Alidu Seidu (OGC Nice) 21
+- **First Away Team Goalscorer**: No Score 3.25 | Casper Tengstedt: Casper Tengstedt (Toulouse FC) 4 | Santiago Hidalgo: Santiago Hidalgo (Toulouse FC) 4.45 | Jacen Russell-Rowe: Jacen Russell-Rowe (Toulouse FC) 4.45 | Ilyas Azizi: Ilyas Azizi (Toulouse FC) 5.3 | Julian Vignolo: Julian Vignolo (Toulouse FC) 5.3 | Niklas Schmidt: Niklas Schmidt (Toulouse FC) 5.9 | Aron Donnum: Aron Donnum (Toulouse FC) 5.9 | Sion Oppong: Sion Oppong (Toulouse FC) 5.9 | Thomas Jorgensen: Thomas Jorgensen (Toulouse FC) 7.3 | Cristian Casseres: Cristian Casseres (Toulouse FC) 9.75 | Mathis Amougou: Mathis Amougou (Toulouse FC) 12.5 | Abu Francis: Abu Francis (Toulouse FC) 12.5 | Alexis Vossah: Alexis Vossah (Toulouse FC) 14 | Ismail Diallo: Ismail Diallo (Toulouse FC) 16.5 | Seny Koumbassa: Seny Koumbassa (Toulouse FC) 23 | Mark McKenzie: Mark McKenzie (Toulouse FC) 23 | Christ Tape: Christ Tape (Toulouse FC) 23
+- **Over/Under 2nd Half Corners**: Over 3.5 1.3 | Under 3.5 3.35 | Over 4.5 1.65 | Under 4.5 2.15 | Over 5.5 2.32 | Under 5.5 1.57
+- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.52 | Under 0.5 2.25 | Over 1.5 3.35 | Under 1.5 1.25
+- **OGC Nice Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.15 | Under 0.5 1.57 | Over 1.5 5.9 | Under 1.5 1.07
+- **Toulouse FC Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.5 | Under 0.5 1.42 | Over 1.5 6.8 | Under 1.5 1.05
+- **Corners 3-Way**: Over 8 1.52 | Exactly 8 6.2 | Under 8 3.4 | Over 9 1.87 | Exactly 9 6.2 | Under 9 2.42 | Over 10 2.45 | Exactly 10 6 | Under 10 1.87 | Over 11 3.3 | Exactly 11 6.8 | Under 11 1.52 | Over 12 4.6 | Exactly 12 8 | Under 12 1.3
+- **First Half Team With Most Corners**: OGC Nice 1.82 | Tie 3.95 | Toulouse FC 2.52
+- **First Half OGC Nice Over/Under Corners**: Over 2.5 2.02 | Under 2.5 1.75
+- **First Half Toulouse FC Over/Under Corners**: Over 1.5 1.55 | Under 1.5 2.37
+- **First Half Corners 3-Way**: Over 3 1.4 | Exactly 3 4.15 | Under 3 4.2 | Over 4 1.9 | Exactly 4 3.8 | Under 4 2.8 | Over 5 2.82 | Exactly 5 4.05 | Under 5 1.83
+- **Team With Most Corners**: OGC Nice 1.65 | Tie 6.1 | Toulouse FC 2.57
+- **Race to X Corners**: OGC Nice to 3 1.55 | Toulouse FC to 3 2 | Neither to 3 19.5 | OGC Nice to 5 1.82 | Toulouse FC to 5 2.7 | Neither to 5 3.6 | OGC Nice to 7 3 | Toulouse FC to 7 5.1 | Neither to 7 1.5 | OGC Nice to 9 5.4 | Toulouse FC to 9 10.5 | Neither to 9 1.09
+- **Next Corner Team (Corner 1)**: OGC Nice 1.7 | Toulouse FC 2.07
+- **Corners Handicap (2-Way)**: OGC Nice -0.5 1.65 | Toulouse FC +0.5 1.93
+- **Corners Handicap 3-Way**: OGC Nice -1 2.07 | Tie -1 6.2 | Toulouse FC +1 1.93
+- **Half With Most Corners**: First Half 2.4 | Tie 6.2 | Second Half 1.91
+- **Total Corners**: 0-5 9.5 | 6-8 2.95 | 9-11 2.4 | 12-14 4.35 | 15+ 11
+- **OGC Nice Total Cards Over/Under**: Over 1.5 1.55 | Under 1.5 2.37
+- **Toulouse FC Total Cards Over/Under**: Over 2.5 2.05 | Under 2.5 1.72
+- **Handicap - Cards**: OGC Nice +0.5 1.78 | Toulouse FC -0.5 1.95
+- **Team with Most Cards**: OGC Nice 3.05 | Draw 4.05 | Toulouse FC 1.95
+- **OGC Nice Red Card**: Yes 6.5 | No 1.09
+- **Toulouse FC Red Card**: Yes 5.5 | No 1.13
+- **First Card Before 30:00**: Card Before Minute 30 1.82 | No Card Before Minute 30 1.85
+- **Team to Receive Next Booking 1**: OGC Nice 2.02 | No Bookings 32 | Toulouse FC 1.72
+- **Card/Card on both First Half/Second Half**: Yes 3.7
+- **Red Card First Half**: Yes 10 | No 1.03
+- **Red Card and Penalty Awarded**: Yes 8.5 | No 1.05
+- **Next Team to get Red Card**: OGC Nice 7.5 | No Red Cards 1.24 | Toulouse FC 6
+- **OGC Nice Total Cards First Half**: 0-1 1.18 | 2+ 4.45
+- **Toulouse FC Total Cards First Half**: 0-1 1.26 | 2+ 3.65
+- **Last Carded Team**: OGC Nice 2.02 | No Bookings 32 | Toulouse FC 1.72
+- **Woodwork Hit**: Over 0.5 1.9 | Under 0.5 1.85 | Over 1.5 4 | Under 1.5 1.15
+- **Halftime Double Chance**: OGC Nice or Draw 1.3 | OGC Nice or Toulouse FC 1.55 | Toulouse FC or Draw 1.47
+- **Handicap First Half**: OGC Nice -2 0 23 | Draw -2 0 8 | Toulouse FC +2 0 1.1 | OGC Nice -1 0 7.9 | Draw -1 0 3.65 | Toulouse FC +1 0 1.47 | OGC Nice +1 0 1.3 | Draw +1 0 4.45 | Toulouse FC -1 0 12
+- **Win Either Half**: OGC Nice 1.5 | Toulouse FC 1.87
+- **Half- or Full-Time Result**: OGC Nice 1.7 | Draw 1.78 | Toulouse FC 2.27
+- **Halftime/Full Time - Double Chance**: OGC Nice or Draw / OGC Nice or Draw 1.57 | OGC Nice or Draw / OGC Nice or Toulouse FC 1.72 | OGC Nice or Draw / Toulouse FC or Draw 2.87 | OGC Nice or Toulouse FC / OGC Nice or Draw 2.3 | OGC Nice or Toulouse FC / OGC Nice or Toulouse FC 1.95 | OGC Nice or Toulouse FC / Toulouse FC or Draw 3.1 | Toulouse FC or Draw / OGC Nice or Draw 2.47 | Toulouse FC or Draw / OGC Nice or Toulouse FC 2.05 | Toulouse FC or Draw / Toulouse FC or Draw 2.05
+- **Next Team to Score First Half (Goal 1)**: OGC Nice 2.3 | No Score 3.15 | Toulouse FC 2.82
+- **Both Teams to Score in First Half**: Yes 3.65 | No 1.26
+- **Correct Score in the First Half**: 1 - 0 4.2 | 2 - 0 10.25 | 2 - 1 16.5 | 3 - 0 37 | 3 - 1 60 | 3 - 2 175 | 4 - 0 175 | 4 - 1 300 | 0 - 0 3.15 | 1 - 1 6.7 | 2 - 2 50 | 0 - 1 5.2 | 0 - 2 16 | 1 - 2 20 | 0 - 3 70 | 1 - 3 90 | 2 - 3 200 | 0 - 4 400 | 1 - 4 500
+- **Halftime Draw No Bet**: OGC Nice 1.62 | Toulouse FC 2.15
+- **Goal Scored in both Halves**: Yes 1.57 | No 2.25
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.91 | Tie 3.55
+- **OGC Nice to Win Both Halves**: Yes 4.85 | No 1.12
+- **Toulouse FC to Win Both Halves**: Yes 6.8 | No 1.05
+- **Second-Half Result**: OGC Nice 2.35 | Draw 2.72 | Toulouse FC 3.25
+- **Second-Half Double Chance**: OGC Nice or Draw 1.32 | OGC Nice or Toulouse FC 1.42 | Toulouse FC or Draw 1.55
+- **Both Teams to Score in Second Half**: Yes 2.65 | No 1.44
+- **First Half OGC Nice Exact Total Goals**: 0 1.93 | 1 2.45 | 2+ 4.7
+- **First Half Toulouse FC Exact Total Goals**: 0 1.67 | 1 2.62 | 2+ 6.1
+- **Second Half - Over/Under Total Goals OGC Nice**: Over 0.5 1.52 | Under 0.5 2.42 | Over 1.5 3.35 | Under 1.5 1.3 | Over 2.5 7.7 | Under 2.5 1.06 | Over 3.5 12.5 | Under 3.5 1.01
+- **Second Half - Over/Under Total Goals Toulouse FC**: Over 0.5 1.75 | Under 0.5 2 | Over 1.5 4.4 | Under 1.5 1.19 | Over 2.5 10 | Under 2.5 1.03
+- **First Half Total Goals**: 0 3.15 | 1 2.57 | 2 3.75 | 3 8 | 4+ 9.75
+- **Total Goals Range First Half**: 0-1 1.53 | 0-2 1.14 | 1-2 1.55 | 2-3 2.45
+- **Halftime/Full Time and Over/Under Goals**: OGC Nice / OGC Nice and Over 1.5 3.8 | OGC Nice / OGC Nice and Under 1.5 22 | OGC Nice / Draw and Over 1.5 15 | Draw / OGC Nice and Over 1.5 7.7 | Draw / OGC Nice and Under 1.5 17 | Draw / Draw and Over 1.5 9.5 | Draw / Draw and Under 1.5 9.5 | Draw / Toulouse FC and Over 1.5 11.25 | Draw / Toulouse FC and Under 1.5 22 | Toulouse FC / Draw and Over 1.5 14.5 | Toulouse FC / Toulouse FC and Over 1.5 6.2 | Toulouse FC / Toulouse FC and Under 1.5 30
+- **Halftime/Full Time and Over/Under Goals**: OGC Nice / OGC Nice and Over 2.5 4.7 | OGC Nice / OGC Nice and Under 2.5 10.25 | OGC Nice / Draw and Over 2.5 30 | OGC Nice / Draw and Under 2.5 29 | Draw / OGC Nice and Over 2.5 9.75 | Draw / OGC Nice and Under 2.5 12 | Draw / Draw and Over 2.5 25 | Draw / Draw and Under 2.5 8 | Draw / Toulouse FC and Over 2.5 13.5 | Draw / Toulouse FC and Under 2.5 16 | Toulouse FC / Draw and Over 2.5 29 | Toulouse FC / Draw and Under 2.5 28 | Toulouse FC / Toulouse FC and Over 2.5 7.6 | Toulouse FC / Toulouse FC and Under 2.5 15.5
+- **Halftime/Full Time and Over/Under Goals**: OGC Nice / OGC Nice and Over 3.5 7.5 | OGC Nice / OGC Nice and Under 3.5 5.6 | OGC Nice / Draw and Over 3.5 30 | OGC Nice / Draw and Under 3.5 29 | Draw / OGC Nice and Over 3.5 19 | Draw / OGC Nice and Under 3.5 7.5 | Draw / Draw and Over 3.5 26 | Draw / Draw and Under 3.5 8 | Draw / Toulouse FC and Over 3.5 29 | Draw / Toulouse FC and Under 3.5 10.25 | Toulouse FC / Draw and Over 3.5 29 | Toulouse FC / Draw and Under 3.5 29 | Toulouse FC / Toulouse FC and Over 3.5 13 | Toulouse FC / Toulouse FC and Under 3.5 8.5
+- **Halftime/Full Time and Over/Under Goals**: OGC Nice / OGC Nice and Over 4.5 12 | OGC Nice / OGC Nice and Under 4.5 4.35 | OGC Nice / Draw and Over 4.5 110 | OGC Nice / Draw and Under 4.5 17 | Draw / OGC Nice and Over 4.5 30 | Draw / OGC Nice and Under 4.5 6.6 | Draw / Draw and Over 4.5 110 | Draw / Draw and Under 4.5 6.6 | Draw / Toulouse FC and Over 4.5 45 | Draw / Toulouse FC and Under 4.5 9 | Toulouse FC / Draw and Over 4.5 100 | Toulouse FC / Draw and Under 4.5 16.5 | Toulouse FC / Toulouse FC and Over 4.5 20 | Toulouse FC / Toulouse FC and Under 4.5 6.8
+- **Halftime/Full Time and Over/Under Goals**: OGC Nice / OGC Nice and Over 5.5 26 | OGC Nice / OGC Nice and Under 5.5 3.7 | OGC Nice / Draw and Over 5.5 110 | OGC Nice / Draw and Under 5.5 17 | Draw / OGC Nice and Over 5.5 75 | Draw / OGC Nice and Under 5.5 5.8 | Draw / Draw and Over 5.5 110 | Draw / Draw and Under 5.5 6.5 | Draw / Toulouse FC and Over 5.5 120 | Draw / Toulouse FC and Under 5.5 8 | Toulouse FC / Draw and Over 5.5 100 | Toulouse FC / Draw and Under 5.5 16.5 | Toulouse FC / Toulouse FC and Over 5.5 45 | Toulouse FC / Toulouse FC and Under 5.5 5.8
+- **Match Result with Over/Under (1.5)**: OGC Nice and Over 1.5 2.4 | OGC Nice and Under 1.5 9.25 | Toulouse FC and Over 1.5 3.65 | Toulouse FC and Under 1.5 12 | Draw and Over 1.5 4.3 | Draw and Under 1.5 9.5
+- **Match Result with Over/Under (2.5)**: OGC Nice and Over 2.5 2.9 | OGC Nice and Under 2.5 5.5 | Toulouse FC and Over 2.5 4.4 | Toulouse FC and Under 2.5 7.8 | Draw and Over 2.5 9.5 | Draw and Under 2.5 5.2
+- **Match Result with Over/Under (3.5)**: OGC Nice and Over 3.5 4.85 | OGC Nice and Under 3.5 3.1 | Toulouse FC and Over 3.5 7.8 | Toulouse FC and Under 3.5 4.4 | Draw and Over 3.5 9.5 | Draw and Under 3.5 5.2
+- **Match Result with Over/Under (4.5)**: OGC Nice and Over 4.5 7.4 | OGC Nice and Under 4.5 2.55 | Toulouse FC and Over 4.5 11.5 | Toulouse FC and Under 4.5 3.7 | Draw and Over 4.5 35 | Draw and Under 4.5 3.8
+- **Match Result with Over/Under (5.5)**: OGC Nice and Over 5.5 15.5 | OGC Nice and Under 5.5 2.18 | Toulouse FC and Over 5.5 26 | Toulouse FC and Under 5.5 3.15 | Draw and Over 5.5 32 | Draw and Under 5.5 3.8
+- **Double Chance with Over/Under (1.5)**: OGC Nice or Toulouse FC and Over 1.5 1.57 | OGC Nice or Toulouse FC and Under 1.5 5.8 | OGC Nice or Draw and Over 1.5 1.67 | OGC Nice or Draw and Under 1.5 6.4 | Toulouse FC or Draw and Over 1.5 2.15 | Toulouse FC or Draw and Under 1.5 7.3
+- **Double Chance with Over/Under (2.5)**: OGC Nice or Toulouse FC and Over 2.5 1.9 | OGC Nice or Toulouse FC and Under 2.5 3.55 | OGC Nice or Draw and Over 2.5 2.37 | OGC Nice or Draw and Under 2.5 2.92 | Toulouse FC or Draw and Over 2.5 3.25 | Toulouse FC or Draw and Under 2.5 3.45
+- **Double Chance with Over/Under (3.5)**: OGC Nice or Toulouse FC and Over 3.5 3.25 | OGC Nice or Toulouse FC and Under 3.5 1.98 | OGC Nice or Draw and Over 3.5 3.5 | OGC Nice or Draw and Under 3.5 2.12 | Toulouse FC or Draw and Over 3.5 4.7 | Toulouse FC or Draw and Under 3.5 2.6
+- **Double Chance with Over/Under (4.5)**: OGC Nice or Toulouse FC and Over 4.5 5 | OGC Nice or Toulouse FC and Under 4.5 1.62 | OGC Nice or Draw and Over 4.5 6.6 | OGC Nice or Draw and Under 4.5 1.65 | Toulouse FC or Draw and Over 4.5 9.5 | Toulouse FC or Draw and Under 4.5 2.05
+- **Double Chance with Over/Under (5.5)**: OGC Nice or Toulouse FC and Over 5.5 10.75 | OGC Nice or Toulouse FC and Under 5.5 1.39 | OGC Nice or Draw and Over 5.5 11.75 | OGC Nice or Draw and Under 5.5 1.5 | Toulouse FC or Draw and Over 5.5 16 | Toulouse FC or Draw and Under 5.5 1.85
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.87 | No and Over 2.5 8.75 | Yes and Under 2.5 7.8 | No and Under 2.5 2.92
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.7 | No and Over 3.5 22 | Yes and Under 3.5 3.15 | No and Under 3.5 2.5
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 4.55 | No and Over 4.5 65 | Yes and Under 4.5 2.12 | No and Under 4.5 2.35
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 8.5 | No and Over 5.5 200 | Yes and Under 5.5 1.75 | No and Under 5.5 2.27
+- **Match Result / Both Teams to Score**: OGC Nice / Yes 3.55 | OGC Nice / No 4.05 | Draw / Yes 4.3 | Draw / No 9.5 | Toulouse FC / Yes 5 | Toulouse FC / No 6.4
+- **Double Chance / Both Teams to Score**: OGC Nice or Toulouse FC and Yes 2.27 | OGC Nice or Toulouse FC and No 2.7 | OGC Nice or Draw and Yes 2.15 | OGC Nice or Draw and No 3.45 | Toulouse FC or Draw and Yes 2.55 | Toulouse FC or Draw and No 5
+- **Penalty Awarded**: Yes 3.05 | No 1.35
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.15 | Under 27:59 minutes 1.78 | No Score 9.5
+- **OGC Nice to Score in Both Halves**: Yes 2.75 | No 1.42
+- **Toulouse FC to Score in Both Halves**: Yes 3.6 | No 1.26
+- **Own Goal**: Yes 10 | No 1.03
+- **Winning Margin**: OGC Nice to win by exactly 1 goal 4.1 | OGC Nice to win by exactly 2 goals 6 | OGC Nice to win by 3 or more goals 8 | Draw 3.75 | Toulouse FC to win by exactly 1 goal 5.1 | Toulouse FC to win by exactly 2 goals 8.5 | Toulouse FC to win by 3 or more goals 15
+- **Penalty Awarded First Half**: Yes 5.4 | No 1.13
+- **Team to Score a Penalty**: OGC Nice 6.5 | Toulouse FC 6.8
+- **Team to Miss a Penalty**: OGC Nice 18.5 | Toulouse FC 19.5
+- **Two Penalties Awarded**: Yes 9.5
+- **Both teams to win a penalty**: Yes 20
+- **Run of Play**: OGC Nice to score first and win 2.4 | OGC Nice to score first and draw 8.5 | OGC Nice to score first and lose 15 | Toulouse FC to score first and win 3.6 | Toulouse FC to score first and draw 8 | Toulouse FC to score first and lose 10.5 | No Score 9.5
+- **OGC Nice Wins From Behind**: Yes 6.3 | No 1.06
+- **Toulouse FC Wins From Behind**: Yes 7.1 | No 1.04
+- **Match Result or Both Teams to Score**: OGC Nice or GG 1.16 | OGC Nice or NG 1.4 | Draw or GG 1.36 | Draw or NG 1.47 | Toulouse FC or GG 1.25 | Toulouse FC or NG 1.53
+- **Match Result or Over/Under Total Goals 2.5**: Draw or Over 2.5 1.25 | OGC Nice or Over 2.5 1.26 | OGC Nice or Under 2.5 1.28 | Toulouse FC or Over 2.5 1.33 | Toulouse FC or Under 2.5 1.45 | Draw or Under 2.5 1.7
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.55 | (0-1) (0-2) or (0-3) 6.9 | (4-0) (5-0) or (6-0) 32 | (0-4) (0-5) or (0-6) 80 | (2-1) (3-1) or (4-1) 5.1 | (1-2) (1-3) or (1-4) 7.2 | (3-2) (4-2) (4-3) or (5-1) 12.5 | (2-3) (2-4) (3-4) or (1-5) 17 | OGC Nice to win by any other score 50 | Toulouse FC to win by any other score 100 | Score Draw 4.3 | No Score 9.5
+- **Anytime Correct Score**: 1 - 0 1.75 | 2 - 0 3.3 | 2 - 1 3.4 | 3 - 0 7.4 | 3 - 1 6.8 | 3 - 2 10.75 | 4 - 0 19 | 4 - 1 16.5 | 4 - 2 26 | 4 - 3 55 | 5 - 0 60 | 5 - 1 50 | 5 - 2 75 | 5 - 3 200 | 6 - 0 250 | 6 - 1 175 | 6 - 2 300 | 1 - 1 2.2 | 2 - 2 5.7 | 3 - 3 23 | 4 - 4 200 | 0 - 1 2.12 | 0 - 2 5.1 | 1 - 2 4.2 | 0 - 3 14 | 1 - 3 10.25 | 2 - 3 13 | 0 - 4 45 | 1 - 4 32 | 2 - 4 37 | 3 - 4 70 | 0 - 5 200 | 1 - 5 120 | 2 - 5 150 | 3 - 5 300
+- **Goal In Injury Time Of First Half**: Yes 9 | No 1.04
+- **Asian Handicap (Current Score 0 - 0)**: OGC Nice -0.5 2.05 | Toulouse FC +0.5 1.75 | OGC Nice 0.0 1.57 | Toulouse FC 0.0 2.35
+- **Asian (Over/Under) Goals**: Over 2.5 1.62 | Under 2.5 2.25 | Over 3.0 2.02 | Under 3.0 1.78 | Over 3.5 2.52 | Under 3.5 1.5
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: OGC Nice -0.5 2.62 | Toulouse FC +0.5 1.47 | OGC Nice 0.0 1.65 | Toulouse FC 0.0 2.22
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.65 | Under 1.0 2.2 | Over 1.5 2.45 | Under 1.5 1.53
+- **First Goal Before 26:00**: Goal Before Minute 26 1.88 | No Goal Before Minute 26 1.85
+- **Goal Scored After Minute 75:00**: Goal After Minute 75 1.82 | No Goal After Minute 75 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.85 | No Goal Before Minute 10:00 1.24 | Goal Before Minute 20:00 2.27 | No Goal Before Minute 20:00 1.6 | Goal Before Minute 30:00 1.7 | No Goal Before Minute 30:00 2.07 | Goal Before Minute 40:00 1.44 | No Goal Before Minute 40:00 2.67 | Goal Before Minute 50:00 1.27 | No Goal Before Minute 50:00 3.6 | Goal Before Minute 60:00 1.17 | No Goal Before Minute 60:00 4.65 | Goal Before Minute 70:00 1.11 | No Goal Before Minute 70:00 5.9 | Goal Before Minute 80:00 1.07 | No Goal Before Minute 80:00 7.4
+- **OGC Nice Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.7 | No Goal Before Minute 10 10:00 1.12 | Goal Before Minute 20 20:00 3.4 | No Goal Before Minute 20 20:00 1.29 | Goal Before Minute 30 30:00 2.47 | No Goal Before Minute 30 30:00 1.5 | Goal Before Minute 40 40:00 2 | No Goal Before Minute 40 40:00 1.75 | Goal Before Minute 50 50:00 1.7 | No Goal Before Minute 50 50:00 2.07 | Goal Before Minute 60 60:00 1.5 | No Goal Before Minute 60 60:00 2.5 | Goal Before Minute 70 70:00 1.37 | No Goal Before Minute 70 70:00 2.95 | Goal Before Minute 80 80:00 1.27 | No Goal Before Minute 80 80:00 3.5
+- **Toulouse FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.5 | No Goal Before Minute 10 10:00 1.09 | Goal Before Minute 20 20:00 4 | No Goal Before Minute 20 20:00 1.22 | Goal Before Minute 30 30:00 2.92 | No Goal Before Minute 30 30:00 1.37 | Goal Before Minute 40 40:00 2.35 | No Goal Before Minute 40 40:00 1.55 | Goal Before Minute 50 50:00 1.95 | No Goal Before Minute 50 50:00 1.78 | Goal Before Minute 60 60:00 1.72 | No Goal Before Minute 60 60:00 2.05 | Goal Before Minute 70 70:00 1.55 | No Goal Before Minute 70 70:00 2.35 | Goal Before Minute 80 80:00 1.42 | No Goal Before Minute 80 80:00 2.7
+- **Result By Minute 00:00 - 09:59**: OGC Nice 7.2 | Draw 1.22 | Toulouse FC 9
+- **Result By Minute 00:00 - 19:59**: OGC Nice 4.4 | Draw 1.5 | Toulouse FC 5.6
+- **Result By Minute 00:00 - 29:59**: OGC Nice 3.4 | Draw 1.82 | Toulouse FC 4.45
+- **Result By Minute 00:00 - 39:59**: OGC Nice 2.9 | Draw 2.15 | Toulouse FC 3.85
+- **Result By Minute 00:00 - 49:59**: OGC Nice 2.6 | Draw 2.5 | Toulouse FC 3.55
+- **Result By Minute 00:00 - 59:59**: OGC Nice 2.4 | Draw 2.8 | Toulouse FC 3.35
+- **Result By Minute 00:00 - 69:59**: OGC Nice 2.27 | Draw 3.1 | Toulouse FC 3.25
+- **Result By Minute 00:00 - 79:59**: OGC Nice 2.18 | Draw 3.4 | Toulouse FC 3.2
+- **Result per Minute Range (00:00 - 14:59)**: OGC Nice 5.3 | Draw 1.37 | Toulouse FC 6.7
+- **Result per Minute Range (15:00 - 29:59)**: OGC Nice 4.9 | Draw 1.42 | Toulouse FC 6.2
+- **Result per Minute Range (30:00 - 45:00)**: OGC Nice 4.45 | Draw 1.5 | Toulouse FC 5.7
+- **Result per Minute Range (45:00 - 59:59)**: OGC Nice 4.45 | Draw 1.5 | Toulouse FC 5.7
+- **Result per Minute Range (60:00 - 74:59)**: OGC Nice 4.25 | Draw 1.53 | Toulouse FC 5.4
+- **Result per Minute Range (75:00 - 90:00)**: OGC Nice 3.65 | Draw 1.72 | Toulouse FC 4.7
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.8 | Under 0.5 1.4
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.57 | Under 0.5 1.47
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.32 | Under 0.5 1.57
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.35 | Under 0.5 1.55
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.22 | Under 0.5 1.62
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.85 | 10:00 - 19:59 4.75 | 20:00 - 29:59 5.9 | 30:00 - 39:59 7.4 | 40:00 - 49:59 8.75 | 50:00 - 59:59 12.5 | 60:00 - 69:59 16.5 | 70:00 - 79:59 22 | 80:00 - 90+ 24 | No Score 9.5
+- **Time of Next Goal OGC Nice (Goal 1)**: 00:00 - 09:59 5.7 | 10:00 - 19:59 6.9 | 20:00 - 29:59 7.7 | 30:00 - 39:59 8.5 | 40:00 - 49:59 9 | 50:00 - 59:59 10.75 | 60:00 - 69:59 12.5 | 70:00 - 79:59 15 | 80:00 - 90+ 13.5 | No Score 4.45
+- **Time of Next Goal Toulouse FC (Goal 1)**: 00:00 - 09:59 6.5 | 10:00 - 19:59 8.25 | 20:00 - 29:59 9 | 30:00 - 39:59 9.75 | 40:00 - 49:59 9.75 | 50:00 - 59:59 11.25 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 3.25
+- **Exact Total Goals**: 0 9.5 | 1 5.9 | 2 3.95 | 3 3.95 | 4 5 | 5 8 | 6 15 | 7+ 10.5
+- **Win Rest of Match [0 - 0]**: OGC Nice 2.1 | Draw 3.85 | Toulouse FC 3.2
+- **Second-Half Draw No Bet**: OGC Nice 1.62 | Toulouse FC 2.22
 
 ### Nimes Olympique - AS Cannes · 18/12 14:00
 - **Match Result**: 1 2.47 | X 3.15 | 2 2.6
+- **To Qualify**: Nimes Olympique 1.83 | AS Cannes 1.9
+- **Method Of Qualification**: Nimes Olympique in Regular Time 2.47 | AS Cannes in Regular Time 2.6 | Nimes Olympique on Penalties 5.7 | AS Cannes on Penalties 5.7
+- **Over/Under Total Goals**: Over 2.5 1.85 | Under 2.5 1.8
+- **Double Chance**: Nimes Olympique or Draw 1.4 | Nimes Olympique or AS Cannes 1.3 | AS Cannes or Draw 1.44
+- **Over/Under Corners**: Over 9.5 1.93 | Under 9.5 1.82
+- **First-Half Result**: Nimes Olympique 3.1 | Draw 2.02 | AS Cannes 3.2
+- **Over/Under First Half Goals**: Over 0.5 1.38 | Under 0.5 2.45
+- **Over/Under 1st Half Corners**: Over 4.5 1.95 | Under 4.5 1.8
+- **Draw No Bet**: Nimes Olympique 1.78 | AS Cannes 1.87
+- **Halftime/Full Time**: Nimes Olympique / Nimes Olympique 4.1 | Nimes Olympique / Draw 13.5 | Nimes Olympique / AS Cannes 30 | Draw / Nimes Olympique 5.7 | Draw / Draw 4.75 | Draw / AS Cannes 5.9 | AS Cannes / Nimes Olympique 27 | AS Cannes / Draw 12.5 | AS Cannes / AS Cannes 4.35
+- **Correct Score**: 1 - 0 6.4 | 2 - 0 9 | 2 - 1 7.1 | 3 - 0 16.5 | 3 - 1 13.5 | 3 - 2 17 | 4 - 0 32 | 4 - 1 28 | 4 - 2 32 | 4 - 3 45 | 5 - 0 55 | 5 - 1 50 | 5 - 2 55 | 5 - 3 65 | 6 - 1 70 | 0 - 0 9.75 | 1 - 1 5 | 2 - 2 9.25 | 3 - 3 26 | 4 - 4 60 | 0 - 1 7 | 0 - 2 9.75 | 1 - 2 7.2 | 0 - 3 18 | 1 - 3 13.5 | 2 - 3 16.5 | 0 - 4 35 | 1 - 4 27 | 2 - 4 32 | 3 - 4 45 | 0 - 5 55 | 1 - 5 50 | 2 - 5 55 | 3 - 5 65 | 1 - 6 70
+- **Next Team to Score (Goal 1)**: Nimes Olympique 2 | No Score 9.75 | AS Cannes 1.95
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.78
+- **Corners 3-Way**: Over 9 1.93 | Exactly 9 5.8 | Under 9 2.27
+- **First Half Corners 3-Way**: Over 4 1.95 | Exactly 4 3.65 | Under 4 2.4
+- **Halftime Double Chance**: Nimes Olympique or Draw 1.3 | Nimes Olympique or AS Cannes 1.62 | AS Cannes or Draw 1.31
+- **Correct Score in the First Half**: 1 - 0 3.45 | 2 - 0 8.75 | 2 - 1 13 | 3 - 0 30 | 3 - 1 45 | 3 - 2 110 | 4 - 0 150 | 4 - 1 200 | 0 - 0 2.45 | 1 - 1 4.9 | 2 - 2 30 | 0 - 1 3.5 | 0 - 2 9 | 1 - 2 12.5 | 0 - 3 30 | 1 - 3 40 | 2 - 3 100 | 0 - 4 120 | 1 - 4 175
+- **Halftime Draw No Bet**: Nimes Olympique 1.78 | AS Cannes 1.8
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.95 | Tie 3.2
+- **Second-Half Result**: Nimes Olympique 2.72 | Draw 2.42 | AS Cannes 2.87
+- **Asian Handicap (Current Score 0 - 0)**: Nimes Olympique 0.0 1.75 | AS Cannes 0.0 1.85
+- **Asian (Over/Under) Goals**: Over 2.5 1.85 | Under 2.5 1.8
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Nimes Olympique 0.0 1.75 | AS Cannes 0.0 1.78
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.8 | Under 1.0 1.75
+- **Second-Half Draw No Bet**: Nimes Olympique 1.75 | AS Cannes 1.83
 
 ### Stade Reims - FC Rouen · 18/12 14:00
 - **Match Result**: 1 1.67 | X 3.4 | 2 4.65
+- **To Qualify**: Stade Reims 1.39 | FC Rouen 2.87
+- **Method Of Qualification**: Stade Reims in Regular Time 1.67 | FC Rouen in Regular Time 4.65 | Stade Reims on Penalties 6.1 | FC Rouen on Penalties 6.1
+- **Over/Under Total Goals**: Over 2.5 1.85 | Under 2.5 1.8
+- **Double Chance**: Stade Reims or Draw 1.17 | Stade Reims or FC Rouen 1.26 | FC Rouen or Draw 1.98
+- **Over/Under Corners**: Over 8.5 1.75 | Under 8.5 2.02
+- **First-Half Result**: Stade Reims 2.25 | Draw 2.07 | FC Rouen 4.9
+- **Over/Under First Half Goals**: Over 0.5 1.38 | Under 0.5 2.45
+- **Over/Under 1st Half Corners**: Over 4.5 2.12 | Under 4.5 1.67
+- **Draw No Bet**: Stade Reims 1.26 | FC Rouen 3.25
+- **Halftime/Full Time**: Stade Reims / Stade Reims 2.6 | Stade Reims / Draw 14.5 | Stade Reims / FC Rouen 50 | Draw / Stade Reims 4.1 | Draw / Draw 5 | Draw / FC Rouen 9.5 | FC Rouen / Stade Reims 23 | FC Rouen / Draw 15 | FC Rouen / FC Rouen 8.25
+- **Correct Score**: 1 - 0 5.3 | 2 - 0 6.1 | 2 - 1 6.2 | 3 - 0 9.25 | 3 - 1 9.5 | 3 - 2 16 | 4 - 0 17 | 4 - 1 17.5 | 4 - 2 27 | 4 - 3 45 | 5 - 0 32 | 5 - 1 32 | 5 - 2 45 | 5 - 3 60 | 6 - 0 50 | 6 - 1 55 | 6 - 2 65 | 7 - 0 70 | 7 - 1 70 | 0 - 0 9.5 | 1 - 1 5.4 | 2 - 2 10.75 | 3 - 3 32 | 4 - 4 65 | 0 - 1 9 | 0 - 2 16.5 | 1 - 2 10.5 | 0 - 3 35 | 1 - 3 24 | 2 - 3 25 | 0 - 4 60 | 1 - 4 50 | 2 - 4 50 | 3 - 4 55
+- **Next Team to Score (Goal 1)**: Stade Reims 1.53 | No Score 9.5 | FC Rouen 2.77
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.78
+- **Corners 3-Way**: Over 9 2.18 | Exactly 9 5.7 | Under 9 2.02
+- **First Half Corners 3-Way**: Over 4 2.12 | Exactly 4 3.6 | Under 4 2.18
+- **Halftime Double Chance**: Stade Reims or Draw 1.16 | Stade Reims or FC Rouen 1.6 | FC Rouen or Draw 1.5
+- **Correct Score in the First Half**: 1 - 0 2.8 | 2 - 0 5.8 | 2 - 1 10.75 | 3 - 0 16 | 3 - 1 30 | 3 - 2 90 | 4 - 0 55 | 4 - 1 100 | 5 - 0 200 | 0 - 0 2.45 | 1 - 1 5.3 | 2 - 2 35 | 0 - 1 4.6 | 0 - 2 15.5 | 1 - 2 18 | 0 - 3 70 | 1 - 3 80 | 2 - 3 150
+- **Halftime Draw No Bet**: Stade Reims 1.33 | FC Rouen 2.75
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.95 | Tie 3.2
+- **Second-Half Result**: Stade Reims 1.98 | Draw 2.5 | FC Rouen 4.4
+- **Asian Handicap (Current Score 0 - 0)**: Stade Reims -0.5 1.62 | FC Rouen +0.5 2.02
+- **Asian (Over/Under) Goals**: Over 2.5 1.85 | Under 2.5 1.8
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Stade Reims -0.5 2.12 | FC Rouen +0.5 1.52
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.82 | Under 1.0 1.72
+- **Second-Half Draw No Bet**: Stade Reims 1.32 | FC Rouen 2.77
 
 ### Clermont Foot - Red Star Paris · 18/12 16:45
-- **Match Result**: 1 3.15 | X 3.25 | 2 2.25
+- **Match Result**: 1 3.1 | X 3.3 | 2 2.25
+- **To Qualify**: Clermont Foot 2.07 | Red Star Paris 1.7
+- **Method Of Qualification**: Clermont Foot in Regular Time 3.1 | Red Star Paris in Regular Time 2.25 | Clermont Foot on Penalties 5.9 | Red Star Paris on Penalties 5.9
+- **Over/Under Total Goals**: Over 0.5 1.07 | Under 0.5 7.4 | Over 1.5 1.33 | Under 1.5 3.15 | Over 2.5 1.98 | Under 2.5 1.78 | Over 3.5 3.3 | Under 3.5 1.3 | Over 4.5 5.9 | Under 4.5 1.11 | Over 5.5 9.5 | Under 5.5 1.04 | Over 6.5 12.5 | Under 6.5 1.01
+- **Double Chance**: Clermont Foot or Draw 1.65 | Clermont Foot or Red Star Paris 1.32 | Red Star Paris or Draw 1.39
+- **Both Teams to Score**: Yes 1.75 | No 1.98
+- **Over/Under Corners**: Over 6.5 1.22 | Under 6.5 4 | Over 7.5 1.42 | Under 7.5 2.75 | Over 8.5 1.75 | Under 8.5 2.02 | Over 9.5 2.25 | Under 9.5 1.6 | Over 10.5 3.05 | Under 10.5 1.35
+- **Score Anytime**: Damien Durand: Damien Durand (Red Star Paris) 0 2.55 | Damien Durand: Damien Durand (Red Star Paris) 0 5.3 | Damien Durand: Damien Durand (Red Star Paris) 0 5.3 | Florian Bianchini: Florian Bianchini (Clermont Foot) 0 2.85 | Florian Bianchini: Florian Bianchini (Clermont Foot) 0 6 | Florian Bianchini: Florian Bianchini (Clermont Foot) 0 6 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 0 2.92 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 0 6.2 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 0 6.2 | Luis Semedo: Luis Semedo (Clermont Foot) 0 3.85 | Luis Semedo: Luis Semedo (Clermont Foot) 0 8.5 | Luis Semedo: Luis Semedo (Clermont Foot) 0 8.75 | Enzo Cantero: Enzo Cantero (Clermont Foot) 0 3.85 | Enzo Cantero: Enzo Cantero (Clermont Foot) 0 8.5 | Enzo Cantero: Enzo Cantero (Clermont Foot) 0 8.75 | Noam Strotz: Noam Strotz (Clermont Foot) 0 4.65 | Noam Strotz: Noam Strotz (Clermont Foot) 0 10.5 | Noam Strotz: Noam Strotz (Clermont Foot) 0 10.5 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 0 5 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 0 11.5 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 0 11.5 | Marouane Admar: Marouane Admar (Clermont Foot) 0 6.4 | Marouane Admar: Marouane Admar (Clermont Foot) 0 15 | Marouane Admar: Marouane Admar (Clermont Foot) 0 15.5 | Junior Sambia: Junior Sambia (Clermont Foot) 0 7.5 | Junior Sambia: Junior Sambia (Clermont Foot) 0 17.5 | Junior Sambia: Junior Sambia (Clermont Foot) 0 18 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 0 8.5 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 0 20 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 0 21 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 0 8.5 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 0 21 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 0 21 | Jean Grillot: Jean Grillot (Clermont Foot) 0 9 | Jean Grillot: Jean Grillot (Clermont Foot) 0 22 | Jean Grillot: Jean Grillot (Clermont Foot) 0 22 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 0 11 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 0 27 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 0 28 | El Hadj Kone: El Hadj Kone (Clermont Foot) 0 11 | El Hadj Kone: El Hadj Kone (Clermont Foot) 0 27 | El Hadj Kone: El Hadj Kone (Clermont Foot) 0 28 | No Score 0 7.4 | No Score 0 7.4
+- **First-Half Result**: Clermont Foot 3.6 | Draw 2.05 | Red Star Paris 2.87
+- **Over/Under First Half Goals**: Over 0.5 1.44 | Under 0.5 2.67 | Over 1.5 2.87 | Under 1.5 1.39 | Over 2.5 6.5 | Under 2.5 1.09 | Over 3.5 11.25 | Under 3.5 1.02
+- **Over/Under 1st Half Corners**: Over 3.5 1.53 | Under 3.5 2.4 | Over 4.5 2.15 | Under 4.5 1.65 | Over 5.5 3.35 | Under 5.5 1.29
+- **Clermont Foot - Over/Under Total Goals**: Over 0.5 1.39 | Under 0.5 2.82 | Over 1.5 2.75 | Under 1.5 1.42 | Over 2.5 6.2 | Under 2.5 1.1 | Over 3.5 11 | Under 3.5 1.02
+- **Red Star Paris - Over/Under Total Goals**: Over 0.5 1.27 | Under 0.5 3.55 | Over 1.5 2.22 | Under 1.5 1.62 | Over 2.5 4.7 | Under 2.5 1.17 | Over 3.5 9.25 | Under 3.5 1.04
+- **Both Teams to Score or Over 2.5**: Yes 1.57 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.32
+- **Draw No Bet**: Clermont Foot 2.2 | Red Star Paris 1.62
+- **Handicap Match Result**: Clermont Foot -2 0 17.5 | Draw -2 0 8.75 | Red Star Paris +2 0 1.11 | Clermont Foot -1 0 7.2 | Draw -1 0 4.8 | Red Star Paris +1 0 1.39 | Clermont Foot +1 0 1.65 | Draw +1 0 4 | Red Star Paris -1 0 4.6 | Clermont Foot +2 0 1.21 | Draw +2 0 6.5 | Red Star Paris -2 0 10.75 | Clermont Foot +3 0 1.06 | Draw +3 0 11.75 | Red Star Paris -3 0 24
+- **Halftime/Full Time**: Clermont Foot / Clermont Foot 5.3 | Clermont Foot / Draw 14 | Clermont Foot / Red Star Paris 29 | Draw / Clermont Foot 6.9 | Draw / Draw 4.85 | Draw / Red Star Paris 5.4 | Red Star Paris / Clermont Foot 37 | Red Star Paris / Draw 14.5 | Red Star Paris / Red Star Paris 3.7
+- **Correct Score**: 1 - 0 10 | 2 - 0 17.5 | 2 - 1 11.5 | 3 - 0 45 | 3 - 1 29 | 3 - 2 37 | 4 - 0 150 | 4 - 1 90 | 4 - 2 120 | 4 - 3 250 | 5 - 0 600 | 5 - 1 400 | 5 - 2 500 | 5 - 3 900 | 0 - 0 7.4 | 1 - 1 6.6 | 2 - 2 15 | 3 - 3 70 | 4 - 4 600 | 0 - 1 8 | 0 - 2 11.5 | 1 - 2 9.5 | 0 - 3 24 | 1 - 3 20 | 2 - 3 32 | 0 - 4 65 | 1 - 4 55 | 2 - 4 90 | 3 - 4 200 | 0 - 5 250 | 1 - 5 200 | 2 - 5 300 | 3 - 5 700 | 0 - 6 900 | 1 - 6 800
+- **Next Team to Score (Goal 1)**: Clermont Foot 2.15 | No Score 7.4 | Red Star Paris 1.85
+- **Over/Under First Half Goals Clermont Foot**: Over 0.5 2.3 | Under 0.5 1.57 | Over 1.5 7 | Under 1.5 1.08
+- **Over/Under First Half Goals Red Star Paris**: Over 0.5 2.02 | Under 0.5 1.75 | Over 1.5 5.8 | Under 1.5 1.11 | Over 2.5 11.75 | Under 2.5 1.015
+- **Over/Under Second Half Goals**: Over 1.5 2.15 | Under 1.5 1.67
+- **Goals**: 0-2 1.78 | 0-3 1.3 | 0-4 1.11 | 1-2 1.93 | 1-3 1.4 | 1-4 1.2 | 1-5 1.12 | 2-4 1.5 | 2-5 1.37 | 2-6 1.32 | 3-4 2.32 | 3-5 2 | 3-6 1.88 | 5-6 6.4
+- **Goals (extra)**: 0-1 3.15 | 2-3 1.95 | 4-6 3.5 | 7+ 12.5
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.82
+- **First Team to Score 2 Goals**: Clermont Foot 2 3.45 | Neither 2 2.25 | Red Star Paris 2 2.65 | Clermont Foot 3 7.3 | Neither 3 1.29 | Red Star Paris 3 5.1
+- **Clermont Foot Goals**: 0 2.82 | 0 3.55 | 1 0 2.47 | 1 0 2.57 | 2 0 4.05 | 2 0 3.55 | 3 0 9.5 | 3 0 7.2 | 4+ 11 | 4+ 9.25
+- **To score 2+ Goals**: Damien Durand: Damien Durand (Red Star Paris) 10 | Florian Bianchini: Florian Bianchini (Clermont Foot) 12.5 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 13 | Luis Semedo: Luis Semedo (Clermont Foot) 22 | Enzo Cantero: Enzo Cantero (Clermont Foot) 22 | Noam Strotz: Noam Strotz (Clermont Foot) 29 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 32 | Marouane Admar: Marouane Admar (Clermont Foot) 45 | Junior Sambia: Junior Sambia (Clermont Foot) 55 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 60 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 60 | Jean Grillot: Jean Grillot (Clermont Foot) 65 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 75 | El Hadj Kone: El Hadj Kone (Clermont Foot) 75
+- **Player Hat-Trick**: Damien Durand: Damien Durand (Red Star Paris) 40 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 50 | Florian Bianchini: Florian Bianchini (Clermont Foot) 50 | Luis Semedo: Luis Semedo (Clermont Foot) 75 | Enzo Cantero: Enzo Cantero (Clermont Foot) 75 | Noam Strotz: Noam Strotz (Clermont Foot) 80 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 90 | Marouane Admar: Marouane Admar (Clermont Foot) 90 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 100 | Junior Sambia: Junior Sambia (Clermont Foot) 100 | Jean Grillot: Jean Grillot (Clermont Foot) 100 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 100 | El Hadj Kone: El Hadj Kone (Clermont Foot) 100 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 100
+- **To Score From outside the box**: Damien Durand: Damien Durand (Red Star Paris) 10.2 | Florian Bianchini: Florian Bianchini (Clermont Foot) 11.6 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 12.2 | Luis Semedo: Luis Semedo (Clermont Foot) 15.6 | Enzo Cantero: Enzo Cantero (Clermont Foot) 15.6 | Noam Strotz: Noam Strotz (Clermont Foot) 18.6 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 20 | Marouane Admar: Marouane Admar (Clermont Foot) 26 | Junior Sambia: Junior Sambia (Clermont Foot) 30 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 34 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 34 | Jean Grillot: Jean Grillot (Clermont Foot) 37 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 44 | El Hadj Kone: El Hadj Kone (Clermont Foot) 44
+- **Score Anytime - First Half**: Damien Durand: Damien Durand (Red Star Paris) 3.9 | Florian Bianchini: Florian Bianchini (Clermont Foot) 4.25 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 4.35 | Luis Semedo: Luis Semedo (Clermont Foot) 5.5 | Enzo Cantero: Enzo Cantero (Clermont Foot) 5.5 | Noam Strotz: Noam Strotz (Clermont Foot) 6.4 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 6.8 | Marouane Admar: Marouane Admar (Clermont Foot) 8.5 | Junior Sambia: Junior Sambia (Clermont Foot) 9.5 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 10.5 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 10.75 | Jean Grillot: Jean Grillot (Clermont Foot) 11.25 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 13.5 | El Hadj Kone: El Hadj Kone (Clermont Foot) 13.5
+- **Player to Score in Both Halves**: Damien Durand: Damien Durand (Red Star Paris) 17 | Florian Bianchini: Florian Bianchini (Clermont Foot) 21 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 23 | Luis Semedo: Luis Semedo (Clermont Foot) 40 | Enzo Cantero: Enzo Cantero (Clermont Foot) 40 | Noam Strotz: Noam Strotz (Clermont Foot) 65 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 80 | Marouane Admar: Marouane Admar (Clermont Foot) 150 | Junior Sambia: Junior Sambia (Clermont Foot) 300 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 500 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 500
+- **First Home Team Goalscorer**: No Score 2.82 | Florian Bianchini: Florian Bianchini (Clermont Foot) 3.85 | Jean Nyindong Tsamouna: Jean Nyindong Tsamouna (Clermont Foot) 4 | Luis Semedo: Luis Semedo (Clermont Foot) 5.5 | Enzo Cantero: Enzo Cantero (Clermont Foot) 5.5 | Noam Strotz: Noam Strotz (Clermont Foot) 6.8 | Abdelah Baallal: Abdelah Baallal (Clermont Foot) 7.4 | Marouane Admar: Marouane Admar (Clermont Foot) 9.75 | Junior Sambia: Junior Sambia (Clermont Foot) 11.5 | Ivan M'Bahia: Ivan M'Bahia (Clermont Foot) 13 | Jean Grillot: Jean Grillot (Clermont Foot) 14 | Ethan Kena Kabeya: Ethan Kena Kabeya (Clermont Foot) 17.5 | El Hadj Kone: El Hadj Kone (Clermont Foot) 17.5
+- **First Away Team Goalscorer**: No Score 3.55 | Damien Durand: Damien Durand (Red Star Paris) 3.65 | Mahamadou Diawara: Mahamadou Diawara (Red Star Paris) 14.5
+- **Over/Under 2nd Half Corners**: Over 3.5 1.38 | Under 3.5 2.9 | Over 4.5 1.83 | Under 4.5 1.91 | Over 5.5 2.67 | Under 5.5 1.44
+- **Corners 3-Way**: Over 7 1.42 | Exactly 7 6.3 | Under 7 4 | Over 8 1.75 | Exactly 8 5.8 | Under 8 2.75 | Over 9 2.25 | Exactly 9 5.9 | Under 9 2.02 | Over 10 3.05 | Exactly 10 6.5 | Under 10 1.6 | Over 11 4.2 | Exactly 11 7.5 | Under 11 1.35
+- **First Half Corners 3-Way**: Over 3 1.53 | Exactly 3 3.9 | Under 3 3.65 | Over 4 2.15 | Exactly 4 3.7 | Under 4 2.4 | Over 5 3.35 | Exactly 5 4.15 | Under 5 1.65
+- **Half With Most Corners**: First Half 2.45 | Tie 5.9 | Second Half 1.91
+- **Total Corners**: 0-5 7 | 6-8 2.52 | 9-11 2.52 | 12-14 5.4 | 15+ 17
+- **Woodwork Hit**: Over 0.5 2.1 | Under 0.5 1.7 | Over 1.5 4.75 | Under 1.5 1.1
+- **Halftime Double Chance**: Clermont Foot or Draw 1.4 | Clermont Foot or Red Star Paris 1.67 | Red Star Paris or Draw 1.28
+- **Handicap First Half**: Clermont Foot -1 0 14 | Draw -1 0 4.4 | Red Star Paris +1 0 1.28 | Clermont Foot +1 0 1.4 | Draw +1 0 3.8 | Red Star Paris -1 0 10 | Clermont Foot +2 0 1.07 | Draw +2 0 9 | Red Star Paris -2 0 30
+- **Win Either Half**: Clermont Foot 1.91 | Red Star Paris 1.6
+- **Half- or Full-Time Result**: Clermont Foot 2.3 | Draw 1.65 | Red Star Paris 1.83
+- **Halftime/Full Time - Double Chance**: Clermont Foot or Draw / Clermont Foot or Draw 1.87 | Clermont Foot or Draw / Clermont Foot or Red Star Paris 2.05 | Clermont Foot or Draw / Red Star Paris or Draw 2.3 | Clermont Foot or Red Star Paris / Clermont Foot or Draw 3.2 | Clermont Foot or Red Star Paris / Clermont Foot or Red Star Paris 2.15 | Clermont Foot or Red Star Paris / Red Star Paris or Draw 2.52 | Red Star Paris or Draw / Clermont Foot or Draw 2.57 | Red Star Paris or Draw / Clermont Foot or Red Star Paris 1.8 | Red Star Paris or Draw / Red Star Paris or Draw 1.55
+- **Next Team to Score First Half (Goal 1)**: Clermont Foot 3 | No Score 2.67 | Red Star Paris 2.55
+- **Both Teams to Score in First Half**: Yes 4.25 | No 1.2
+- **Correct Score in the First Half**: 1 - 0 5 | 2 - 0 17 | 2 - 1 24 | 3 - 0 80 | 3 - 1 120 | 3 - 2 300 | 0 - 0 2.67 | 1 - 1 7.1 | 2 - 2 65 | 0 - 1 4.15 | 0 - 2 12 | 1 - 2 21 | 0 - 3 50 | 1 - 3 90 | 2 - 3 300 | 0 - 4 250 | 1 - 4 500
+- **Halftime Draw No Bet**: Clermont Foot 2.07 | Red Star Paris 1.67
+- **Goal Scored in both Halves**: Yes 1.82 | No 1.9
+- **Half With Most Goals**: First Half 3.1 | Second Half 2.02 | Tie 3.25
+- **Clermont Foot to Win Both Halves**: Yes 7 | No 1.04
+- **Red Star Paris to Win Both Halves**: Yes 5.5 | No 1.09
+- **Second-Half Result**: Clermont Foot 3.35 | Draw 2.45 | Red Star Paris 2.57
+- **Second-Half Double Chance**: Clermont Foot or Draw 1.47 | Clermont Foot or Red Star Paris 1.5 | Red Star Paris or Draw 1.31
+- **Both Teams to Score in Second Half**: Yes 3.15 | No 1.33
+- **First Half Clermont Foot Exact Total Goals**: 0 1.57 | 1 2.72 | 2+ 7
+- **First Half Red Star Paris Exact Total Goals**: 0 1.75 | 1 2.55 | 2+ 5.8
+- **Second Half - Over/Under Total Goals Clermont Foot**: Over 0.5 1.93 | Under 0.5 1.82 | Over 1.5 5.2 | Under 1.5 1.14 | Over 2.5 11 | Under 2.5 1.02
+- **Second Half - Over/Under Total Goals Red Star Paris**: Over 0.5 1.7 | Under 0.5 2.07 | Over 1.5 4.2 | Under 1.5 1.2 | Over 2.5 9.5 | Under 2.5 1.04
+- **First Half Total Goals**: 0 2.67 | 1 2.52 | 2 4.15 | 3 10.25 | 4+ 11.25
+- **Total Goals Range First Half**: 0-1 1.39 | 0-2 1.09 | 1-2 1.6 | 2-3 2.8
+- **Halftime/Full Time and Over/Under Goals**: Clermont Foot / Clermont Foot and Over 1.5 6.8 | Clermont Foot / Clermont Foot and Under 1.5 21 | Clermont Foot / Draw and Over 1.5 15 | Draw / Clermont Foot and Over 1.5 11.75 | Draw / Clermont Foot and Under 1.5 15 | Draw / Draw and Over 1.5 9 | Draw / Draw and Under 1.5 7.4 | Draw / Red Star Paris and Over 1.5 8.75 | Draw / Red Star Paris and Under 1.5 12.5 | Red Star Paris / Draw and Over 1.5 15.5 | Red Star Paris / Red Star Paris and Over 1.5 4.6 | Red Star Paris / Red Star Paris and Under 1.5 16
+- **Halftime/Full Time and Over/Under Goals**: Clermont Foot / Clermont Foot and Over 2.5 8.75 | Clermont Foot / Clermont Foot and Under 2.5 12.5 | Clermont Foot / Draw and Over 2.5 35 | Clermont Foot / Draw and Under 2.5 24 | Draw / Clermont Foot and Over 2.5 15 | Draw / Clermont Foot and Under 2.5 12.5 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 5.9 | Draw / Red Star Paris and Over 2.5 11.75 | Draw / Red Star Paris and Under 2.5 9.75 | Red Star Paris / Draw and Over 2.5 37 | Red Star Paris / Draw and Under 2.5 25 | Red Star Paris / Red Star Paris and Over 2.5 6.1 | Red Star Paris / Red Star Paris and Under 2.5 8.75
+- **Halftime/Full Time and Over/Under Goals**: Clermont Foot / Clermont Foot and Over 3.5 16.5 | Clermont Foot / Clermont Foot and Under 3.5 7.5 | Clermont Foot / Draw and Over 3.5 35 | Clermont Foot / Draw and Under 3.5 24 | Draw / Clermont Foot and Over 3.5 37 | Draw / Clermont Foot and Under 3.5 8.5 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 5.9 | Draw / Red Star Paris and Over 3.5 27 | Draw / Red Star Paris and Under 3.5 6.8 | Red Star Paris / Draw and Over 3.5 37 | Red Star Paris / Draw and Under 3.5 25 | Red Star Paris / Red Star Paris and Over 3.5 11.25 | Red Star Paris / Red Star Paris and Under 3.5 5.3
+- **Halftime/Full Time and Over/Under Goals**: Clermont Foot / Clermont Foot and Over 4.5 29 | Clermont Foot / Clermont Foot and Under 4.5 6.3 | Clermont Foot / Draw and Over 4.5 150 | Clermont Foot / Draw and Under 4.5 15.5 | Draw / Clermont Foot and Over 4.5 60 | Draw / Clermont Foot and Under 4.5 7.8 | Draw / Draw and Over 4.5 175 | Draw / Draw and Under 4.5 5.1 | Draw / Red Star Paris and Over 4.5 45 | Draw / Red Star Paris and Under 4.5 6.1 | Red Star Paris / Draw and Over 4.5 175 | Red Star Paris / Draw and Under 4.5 16.5 | Red Star Paris / Red Star Paris and Over 4.5 20 | Red Star Paris / Red Star Paris and Under 4.5 4.4
+- **Halftime/Full Time and Over/Under Goals**: Clermont Foot / Clermont Foot and Over 5.5 75 | Clermont Foot / Clermont Foot and Under 5.5 5.6 | Clermont Foot / Draw and Over 5.5 150 | Clermont Foot / Draw and Under 5.5 15.5 | Draw / Clermont Foot and Over 5.5 200 | Draw / Clermont Foot and Under 5.5 7.2 | Draw / Draw and Over 5.5 175 | Draw / Draw and Under 5.5 5.1 | Draw / Red Star Paris and Over 5.5 150 | Draw / Red Star Paris and Under 5.5 5.6 | Red Star Paris / Draw and Over 5.5 175 | Red Star Paris / Draw and Under 5.5 16 | Red Star Paris / Red Star Paris and Over 5.5 50 | Red Star Paris / Red Star Paris and Under 5.5 3.95
+- **Match Result with Over/Under (2.5)**: Clermont Foot and Over 2.5 5 | Clermont Foot and Under 2.5 6.3 | Red Star Paris and Over 2.5 3.65 | Red Star Paris and Under 2.5 4.65 | Draw and Over 2.5 11.5 | Draw and Under 2.5 4.05
+- **Match Result with Over/Under (3.5)**: Clermont Foot and Over 3.5 10.25 | Clermont Foot and Under 3.5 3.85 | Red Star Paris and Over 3.5 7 | Red Star Paris and Under 3.5 2.92 | Draw and Over 3.5 11.25 | Draw and Under 3.5 4.05
+- **Double Chance with Over/Under (1.5)**: Clermont Foot or Red Star Paris and Over 1.5 1.8 | Clermont Foot or Red Star Paris and Under 1.5 4.55 | Clermont Foot or Draw and Over 1.5 2.25 | Clermont Foot or Draw and Under 1.5 5.2 | Red Star Paris or Draw and Over 1.5 1.85 | Red Star Paris or Draw and Under 1.5 4.6
+- **Double Chance with Over/Under (2.5)**: Clermont Foot or Red Star Paris and Over 2.5 2.3 | Clermont Foot or Red Star Paris and Under 2.5 2.92 | Clermont Foot or Draw and Over 2.5 3.8 | Clermont Foot or Draw and Under 2.5 2.67 | Red Star Paris or Draw and Over 2.5 3 | Red Star Paris or Draw and Under 2.5 2.35
+- **Double Chance with Over/Under (3.5)**: Clermont Foot or Red Star Paris and Over 3.5 4.55 | Clermont Foot or Red Star Paris and Under 3.5 1.8 | Clermont Foot or Draw and Over 3.5 5.9 | Clermont Foot or Draw and Under 3.5 2.15 | Red Star Paris or Draw and Over 3.5 4.75 | Red Star Paris or Draw and Under 3.5 1.82
+- **Double Chance with Over/Under (4.5)**: Clermont Foot or Red Star Paris and Over 4.5 7.4 | Clermont Foot or Red Star Paris and Under 4.5 1.55 | Clermont Foot or Draw and Over 4.5 13.5 | Clermont Foot or Draw and Under 4.5 1.78 | Red Star Paris or Draw and Over 4.5 10.25 | Red Star Paris or Draw and Under 4.5 1.52
+- **Double Chance with Over/Under (5.5)**: Clermont Foot or Red Star Paris and Over 5.5 18 | Clermont Foot or Red Star Paris and Under 5.5 1.39 | Clermont Foot or Draw and Over 5.5 24 | Clermont Foot or Draw and Under 5.5 1.67 | Red Star Paris or Draw and Over 5.5 19.5 | Red Star Paris or Draw and Under 5.5 1.42
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.27 | No and Over 2.5 10.5 | Yes and Under 2.5 6.6 | No and Under 2.5 2.3
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.65 | No and Over 3.5 30 | Yes and Under 3.5 2.95 | No and Under 3.5 2.07
+- **Match Result / Both Teams to Score**: Clermont Foot / Yes 5.8 | Clermont Foot / No 5.4 | Draw / Yes 4.3 | Draw / No 7.4 | Red Star Paris / Yes 4.5 | Red Star Paris / No 3.8
+- **Double Chance / Both Teams to Score**: Clermont Foot or Red Star Paris and Yes 2.77 | Clermont Foot or Red Star Paris and No 2.42 | Clermont Foot or Draw and Yes 2.7 | Clermont Foot or Draw and No 3.8 | Red Star Paris or Draw and Yes 2.4 | Red Star Paris or Draw and No 2.95
+- **Penalty Awarded**: Yes 3.2 | No 1.32
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.05 | Under 27:59 minutes 2 | No Score 7.4
+- **Clermont Foot to Score in Both Halves**: Yes 4.2 | No 1.2
+- **Red Star Paris to Score in Both Halves**: Yes 3.4 | No 1.29
+- **Own Goal**: Yes 11 | No 1.02
+- **Winning Margin**: Clermont Foot to win by exactly 1 goal 4.8 | Clermont Foot to win by exactly 2 goals 8.75 | Clermont Foot to win by 3 or more goals 17.5 | Draw 3.3 | Red Star Paris to win by exactly 1 goal 4 | Red Star Paris to win by exactly 2 goals 6.5 | Red Star Paris to win by 3 or more goals 10.75
+- **Penalty Awarded First Half**: Yes 5.6 | No 1.12
+- **Team to Score a Penalty**: Clermont Foot 7.6 | Red Star Paris 6.8
+- **Team to Miss a Penalty**: Clermont Foot 22 | Red Star Paris 19.5
+- **Two Penalties Awarded**: Yes 10
+- **Both teams to win a penalty**: Yes 22
+- **Run of Play**: Clermont Foot to score first and win 3.5 | Clermont Foot to score first and draw 7.9 | Clermont Foot to score first and lose 13 | Red Star Paris to score first and win 2.55 | Red Star Paris to score first and draw 8.25 | Red Star Paris to score first and lose 18 | No Score 7.4
+- **Clermont Foot Wins From Behind**: Yes 7.6 | No 1.03
+- **Red Star Paris Wins From Behind**: Yes 7 | No 1.05
+- **Match Result or Both Teams to Score**: Clermont Foot or GG 1.32 | Clermont Foot or NG 1.44 | Draw or GG 1.44 | Draw or NG 1.35 | Red Star Paris or GG 1.22 | Red Star Paris or NG 1.36
+- **Match Result or Over/Under Total Goals 2.5**: Red Star Paris or Under 2.5 1.23 | Clermont Foot or Under 2.5 1.32 | Draw or Over 2.5 1.33 | Red Star Paris or Over 2.5 1.38 | Clermont Foot or Over 2.5 1.47 | Draw or Under 2.5 1.5
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 5.7 | (0-1) (0-2) or (0-3) 4.05 | (4-0) (5-0) or (6-0) 100 | (0-4) (0-5) or (0-6) 45 | (2-1) (3-1) or (4-1) 7.6 | (1-2) (1-3) or (1-4) 5.9 | (3-2) (4-2) (4-3) or (5-1) 23 | (2-3) (2-4) (3-4) or (1-5) 19 | Clermont Foot to win by any other score 200 | Red Star Paris to win by any other score 120 | Score Draw 4.3 | No Score 7.4
+- **Anytime Correct Score**: 1 - 0 2.15 | 2 - 0 5.4 | 2 - 1 4.8 | 3 - 0 16.5 | 3 - 1 13 | 3 - 2 18.5 | 4 - 0 60 | 4 - 1 45 | 4 - 2 60 | 4 - 3 120 | 5 - 0 250 | 5 - 1 200 | 5 - 2 300 | 1 - 1 2.35 | 2 - 2 7.3 | 3 - 3 37 | 4 - 4 350 | 0 - 1 1.85 | 0 - 2 3.85 | 1 - 2 4.1 | 0 - 3 9.75 | 1 - 3 9.5 | 2 - 3 16 | 0 - 4 30 | 1 - 4 28 | 2 - 4 45 | 3 - 4 120 | 0 - 5 120 | 1 - 5 110 | 2 - 5 200
+- **Goal In Injury Time Of First Half**: Yes 9.5 | No 1.04
+- **Asian Handicap (Current Score 0 - 0)**: Clermont Foot 0.0 2.22 | Red Star Paris 0.0 1.65 | Clermont Foot +0.5 1.65 | Red Star Paris -0.5 2.22
+- **Asian (Over/Under) Goals**: Over 2.0 1.52 | Under 2.0 2.5 | Over 2.5 1.98 | Under 2.5 1.8 | Over 3.0 2.75 | Under 3.0 1.44
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Clermont Foot -0.5 3.6 | Red Star Paris +0.5 1.28 | Clermont Foot 0.0 2.12 | Red Star Paris 0.0 1.7 | Clermont Foot +0.5 1.4 | Red Star Paris -0.5 2.9
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.45 | Under 0.5 2.7 | Over 1.0 1.95 | Under 1.0 1.82 | Over 1.5 2.92 | Under 1.5 1.39
+- **First Goal Before 31:00**: Goal Before Minute 31 1.85 | No Goal Before Minute 31 1.88
+- **Goal Scored After Minute 71:00**: Goal After Minute 71 1.82 | No Goal After Minute 71 1.85
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4.3 | No Goal Before Minute 10:00 1.19 | Goal Before Minute 20:00 2.55 | No Goal Before Minute 20:00 1.47 | Goal Before Minute 30:00 1.9 | No Goal Before Minute 30:00 1.85 | Goal Before Minute 40:00 1.57 | No Goal Before Minute 40:00 2.3 | Goal Before Minute 50:00 1.37 | No Goal Before Minute 50:00 2.95 | Goal Before Minute 60:00 1.25 | No Goal Before Minute 60:00 3.75 | Goal Before Minute 70:00 1.17 | No Goal Before Minute 70:00 4.65 | Goal Before Minute 80:00 1.12 | No Goal Before Minute 80:00 5.7
+- **Clermont Foot Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.4 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.2 | No Goal Before Minute 30 30:00 1.32 | Goal Before Minute 40 40:00 2.57 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.15 | No Goal Before Minute 50 50:00 1.65 | Goal Before Minute 60 60:00 1.87 | No Goal Before Minute 60 60:00 1.87 | Goal Before Minute 70 70:00 1.67 | No Goal Before Minute 70 70:00 2.12 | Goal Before Minute 80 80:00 1.53 | No Goal Before Minute 80 80:00 2.4
+- **Red Star Paris Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.3 | No Goal Before Minute 10 10:00 1.1 | Goal Before Minute 20 20:00 3.85 | No Goal Before Minute 20 20:00 1.23 | Goal Before Minute 30 30:00 2.82 | No Goal Before Minute 30 30:00 1.4 | Goal Before Minute 40 40:00 2.27 | No Goal Before Minute 40 40:00 1.6 | Goal Before Minute 50 50:00 1.88 | No Goal Before Minute 50 50:00 1.85 | Goal Before Minute 60 60:00 1.65 | No Goal Before Minute 60 60:00 2.15 | Goal Before Minute 70 70:00 1.5 | No Goal Before Minute 70 70:00 2.5 | Goal Before Minute 80 80:00 1.38 | No Goal Before Minute 80 80:00 2.9
+- **Result By Minute 00:00 - 09:59**: Clermont Foot 9.75 | Draw 1.18 | Red Star Paris 8.25
+- **Result By Minute 00:00 - 19:59**: Clermont Foot 6 | Draw 1.42 | Red Star Paris 5
+- **Result By Minute 00:00 - 29:59**: Clermont Foot 4.7 | Draw 1.67 | Red Star Paris 3.85
+- **Result By Minute 00:00 - 39:59**: Clermont Foot 4.05 | Draw 1.93 | Red Star Paris 3.25
+- **Result By Minute 00:00 - 49:59**: Clermont Foot 3.65 | Draw 2.22 | Red Star Paris 2.87
+- **Result By Minute 00:00 - 59:59**: Clermont Foot 3.45 | Draw 2.5 | Red Star Paris 2.65
+- **Result By Minute 00:00 - 69:59**: Clermont Foot 3.3 | Draw 2.75 | Red Star Paris 2.5
+- **Result By Minute 00:00 - 79:59**: Clermont Foot 3.2 | Draw 3 | Red Star Paris 2.37
+- **Result per Minute Range (00:00 - 14:59)**: Clermont Foot 7.2 | Draw 1.3 | Red Star Paris 6.1
+- **Result per Minute Range (15:00 - 29:59)**: Clermont Foot 6.7 | Draw 1.35 | Red Star Paris 5.6
+- **Result per Minute Range (30:00 - 45:00)**: Clermont Foot 6.1 | Draw 1.4 | Red Star Paris 5.1
+- **Result per Minute Range (45:00 - 59:59)**: Clermont Foot 6.2 | Draw 1.4 | Red Star Paris 5.2
+- **Result per Minute Range (60:00 - 74:59)**: Clermont Foot 5.9 | Draw 1.44 | Red Star Paris 4.9
+- **Result per Minute Range (75:00 - 90:00)**: Clermont Foot 5.1 | Draw 1.57 | Red Star Paris 4.2
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 3.15 | Under 0.5 1.33
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.9 | Under 0.5 1.38
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.62 | Under 0.5 1.45
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.67 | Under 0.5 1.44
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 2.55 | Under 0.5 1.47
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.3 | 10:00 - 19:59 5.3 | 20:00 - 29:59 6.3 | 30:00 - 39:59 7.6 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11.5 | 60:00 - 69:59 15 | 70:00 - 79:59 19 | 80:00 - 90+ 19 | No Score 7.4
+- **Time of Next Goal Clermont Foot (Goal 1)**: 00:00 - 09:59 7 | 10:00 - 19:59 9.25 | 20:00 - 29:59 9.75 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10.25 | 50:00 - 59:59 12 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.82
+- **Time of Next Goal Red Star Paris (Goal 1)**: 00:00 - 09:59 6.3 | 10:00 - 19:59 7.9 | 20:00 - 29:59 8.5 | 30:00 - 39:59 9.25 | 40:00 - 49:59 9.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12.5 | No Score 3.55
+- **Exact Total Goals**: 0 7.4 | 1 4.5 | 2 3.5 | 3 4.05 | 4 6 | 5 11 | 6 24 | 7+ 12.5
+- **Win Rest of Match [0 - 0]**: Clermont Foot 3.15 | Draw 3.35 | Red Star Paris 2.3
+- **Second-Half Draw No Bet**: Clermont Foot 2.15 | Red Star Paris 1.65
+- **Score Draw**: Yes 4.3 | No 1.22
 
 ### Versailles 78 - FC Nantes · 18/12 16:45
 - **Match Result**: 1 3.05 | X 3.1 | 2 2.27
-
-### Stade Bordelais - FC Lorient · 18/12 16:45
-- **Match Result**: 1 16 | X 7.2 | 2 1.13
-
-### Aviron Bayonnais FC - Angers SCO · 18/12 16:45
-- **Match Result**: 1 5 | X 3.8 | 2 1.6
-
-### Oberlauterbach - RC Strasbourg · 18/12 16:45
-- **Match Result**: 1 32 | X 13.5 | 2 1.015
-
-### Pontarlier - AS Saint Etienne · 18/12 17:00
-- **Match Result**: 1 9 | X 4.6 | 2 1.31
+- **To Qualify**: Versailles 78 2.07 | FC Nantes 1.7
+- **Method Of Qualification**: Versailles 78 in Regular Time 3.05 | FC Nantes in Regular Time 2.27 | Versailles 78 on Penalties 5.5 | FC Nantes on Penalties 5.5
+- **Over/Under Total Goals**: Over 0.5 1.07 | Under 0.5 6.5 | Over 1.5 1.32 | Under 1.5 3.05 | Over 2.5 1.93 | Under 2.5 1.75 | Over 3.5 3.15 | Under 3.5 1.29 | Over 4.5 5.4 | Under 4.5 1.11
+- **Double Chance**: Versailles 78 or Draw 1.6 | Versailles 78 or FC Nantes 1.31 | FC Nantes or Draw 1.32
+- **Both Teams to Score**: Yes 1.72 | No 1.98
+- **Over/Under Corners**: Over 8.5 1.7 | Under 8.5 2.07
+- **First-Half Result**: Versailles 78 3.6 | Draw 2 | FC Nantes 2.92
+- **Over/Under First Half Goals**: Over 0.5 1.42 | Under 0.5 2.42 | Over 1.5 2.67 | Under 1.5 1.34 | Over 2.5 5.2 | Under 2.5 1.08
+- **Over/Under 1st Half Corners**: Over 4.5 2.12 | Under 4.5 1.67
+- **Versailles 78 - Over/Under Total Goals**: Over 1.5 2.67 | Under 1.5 1.42
+- **FC Nantes - Over/Under Total Goals**: Over 1.5 2.22 | Under 1.5 1.6
+- **Draw No Bet**: Versailles 78 2.15 | FC Nantes 1.6
+- **Handicap Match Result**: Versailles 78 +1 0 1.6 | Draw +1 0 3.75 | FC Nantes -1 0 4.5
+- **Halftime/Full Time**: Versailles 78 / Versailles 78 5.2 | Versailles 78 / Draw 13 | Versailles 78 / FC Nantes 26 | Draw / Versailles 78 6.5 | Draw / Draw 4.55 | Draw / FC Nantes 5.1 | FC Nantes / Versailles 78 35 | FC Nantes / Draw 13.5 | FC Nantes / FC Nantes 3.7
+- **Correct Score**: 1 - 0 7.1 | 2 - 0 11.25 | 2 - 1 7.8 | 3 - 0 22 | 3 - 1 16 | 3 - 2 18.5 | 4 - 0 40 | 4 - 1 32 | 4 - 2 37 | 4 - 3 50 | 5 - 0 65 | 5 - 1 55 | 5 - 2 60 | 5 - 3 65 | 0 - 0 6.5 | 1 - 1 4.85 | 2 - 2 9.25 | 3 - 3 28 | 4 - 4 60 | 0 - 1 5.9 | 0 - 2 8 | 1 - 2 6.8 | 0 - 3 14.5 | 1 - 3 12.5 | 2 - 3 17 | 0 - 4 28 | 1 - 4 25 | 2 - 4 32 | 3 - 4 45 | 0 - 5 50 | 1 - 5 45 | 2 - 5 55 | 3 - 5 65 | 0 - 6 70 | 1 - 6 65
+- **Next Team to Score (Goal 1)**: Versailles 78 2.15 | No Score 6.5 | FC Nantes 1.87
+- **Over/Under First Half Goals Versailles 78**: Over 0.5 2.3 | Under 0.5 1.55
+- **Over/Under First Half Goals FC Nantes**: Over 0.5 2.02 | Under 0.5 1.7
+- **Over/Under Second Half Goals**: Over 1.5 2.07 | Under 1.5 1.65
+- **Goals**: 0-1 3.05 | 2-3 1.91 | 4-6 3.35 | 7+ 35
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.8
+- **Versailles 78 Goals**: 0 2.82 | 0 3.75 | 1 0 2.5 | 1 0 2.57 | 2 0 4.1 | 2 0 3.6 | 3 0 9.75 | 3 0 7.5 | 4+ 25 | 4+ 16
+- **Corners 3-Way**: Over 9 2.1 | Exactly 9 5.6 | Under 9 2.07
+- **First Half Corners 3-Way**: Over 4 2.12 | Exactly 4 3.6 | Under 4 2.2
+- **Halftime Double Chance**: Versailles 78 or Draw 1.38 | Versailles 78 or FC Nantes 1.65 | FC Nantes or Draw 1.25
+- **Handicap First Half**: Versailles 78 +1 0 1.38 | Draw +1 0 3.75 | FC Nantes -1 0 10.25
+- **Correct Score in the First Half**: 1 - 0 4.9 | 2 - 0 17 | 2 - 1 24 | 3 - 0 80 | 3 - 1 120 | 3 - 2 300 | 4 - 0 500 | 0 - 0 2.42 | 1 - 1 6.9 | 2 - 2 65 | 0 - 1 4.15 | 0 - 2 12.5 | 1 - 2 21 | 0 - 3 50 | 1 - 3 90 | 2 - 3 300 | 0 - 4 300 | 1 - 4 500
+- **Halftime Draw No Bet**: Versailles 78 2 | FC Nantes 1.65
+- **Goal Scored in both Halves**: Yes 1.83 | No 1.87
+- **Half With Most Goals**: First Half 3.15 | Second Half 1.98 | Tie 3.25
+- **Second-Half Result**: Versailles 78 3.25 | Draw 2.4 | FC Nantes 2.55
+- **First Half Versailles 78 Exact Total Goals**: 0 1.55 | 1 2.72 | 2+ 7.8
+- **First Half FC Nantes Exact Total Goals**: 0 1.7 | 1 2.55 | 2+ 6.3
+- **Asian Handicap (Current Score 0 - 0)**: Versailles 78 0.0 2.15 | FC Nantes 0.0 1.62
+- **Asian (Over/Under) Goals**: Over 2.5 1.95 | Under 2.5 1.75
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Versailles 78 0.0 2.05 | FC Nantes 0.0 1.67
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.93 | Under 1.0 1.75
+- **Second-Half Draw No Bet**: Versailles 78 2.05 | FC Nantes 1.62
