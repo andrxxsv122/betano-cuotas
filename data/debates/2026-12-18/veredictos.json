@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-18 17:05 (Chile)",
+ "props": {
+  "Washington Wizards - New York Knicks|Landry Shamet|triples|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 51
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 57
+    }
+   },
+   "bots": {
+    "pre": "La justa de referencia es 58,6% contra 53,2% implícito de Betano: 5,5 puntos con seis casas con ambos lados. Hasta el extremo bajo queda positivo (1,8). Betano en este mercado no está caro (n=916). Hay precio, apuesto a favor.",
+    "rac": "Solo 1 de 5 en los últimos cinco y 5 de 10 en los diez: el menos de 2,5 no lo viene cumpliendo. Los últimos valores (4, 5, 1, 4, 3) apuntan al over. La forma reciente no respalda este lado, voto en contra.",
+    "reg": "El promedio de los últimos 10 (2,7) está casi sobre la línea y la temporada marca 15/27 (55,6%). No hay racha extrema que corregir. Es un caso neutro, la regresión no da señal clara. Paso.",
+    "min": "31,6 minutos promedio, sin lesión en el reporte y sin bajas nuevas de titulares. Los minutos son altos y estables, así que no hay un freno de oportunidad que favorezca el under. Sin ventaja de rol, paso.",
+    "riv": "Contra WSH hizo 3 triples en el cruce reciente, sobre la línea. Contra rivales recientes alternó mucho (4, 5, 1, 4, 3). Una sola muestra de cruce es débil, pero apunta al over. Voto en contra.",
+    "var": "Jugador disperso: piso 1, techo 5 en diez partidos, promedio 2,7 sobre la línea de 2,5. Cuatro partidos de diez quedaron en 3 o más con cola larga. La línea está pegada al promedio, riesgo alto de ruido. Paso.",
+    "cal": "27 partidos de temporada, seis casas con ambos lados, línea mas/menos estándar y sin alarmas. La base es suficiente para decidir. Reconozco que la muestra de 27 es moderada, pero alcanza. Voto a favor.",
+    "dia": "Falla probable: promedio de 10 partidos en 2,7 sobre la línea, 1/5 en los últimos cinco, 3 contra WSH y minutos altos (31,6). El extremo bajo da solo 1,8 puntos y Betano no tiene ROI positivo en este mercado (-0,2%). Es un margen fino.",
+    "mod": "Mi modelo Poisson da 56,8% contra 53,2% implícito: 3,6 puntos a favor del menos de 2,5. Está en prueba y no usa otras casas, pero coincide en dirección con el mercado. A favor.",
+    "agr": "EV positivo: con 56-58% y cuota 1,88 el retorno esperado ronda +5% a +9%. La racha reciente no acompaña, pero seis casas coinciden en el precio. Acepto el riesgo, voto a favor."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 56,
+    "stake_u": 0.2,
+    "texto": "Probabilidad estimada 54-59%. Ventaja contra la cuota: +5,5 puntos con el promedio (Buena, 2 a 6) y +1,8 con el extremo bajo, sin alarmas y con seis casas con ambos lados. A favor: precio justo de referencia 58,6% y modelo propio 56,8%, ambos sobre el 53,2% implícito. En contra: solo 1 de 5 en L5 y promedio de 10 partidos en 2,7 sobre la línea; además hizo 3 contra WSH. Stake: p=0,54; Kelly=(0,54×1,88−1)/0,88=0,0173; /4=0,0043; /0,02=0,22 u, redondeado a 0,20 u (tope 0,5). Solo simple. Revisar: confirmación de minutos y titularidad antes del salto, y que la cuota siga en 1,88 o más."
+   }
+  },
+  "Brooklyn Nets - Orlando Magic|Kevin Porter Jr.|reb|3.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 45
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 42
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 47
+    }
+   },
+   "bots": {
+    "pre": "El precio justo de referencia es 46,3% contra 44,1% implícito: 2,3 puntos con el promedio, pero el extremo bajo es 0 y el historial de Betano en este mercado es caro (ROI -18,9%, n 6034). Ventaja mínima, sin colchón. No me mueve la aguja.",
+    "rac": "Cumplió 4 de 5 en L5 y 5 de 6 en el resto. Los últimos seis: 4, 5, 1, 5, 4, 5, o sea cinco veces sobre 3,5. La forma acompaña claramente. Ojo: la muestra es corta, pero si la racha sigue, esta línea se cumple.",
+    "reg": "Promedio L10 de 4,0 contra línea de 3,5 y 83% de aciertos en temporada: ese porcentaje es alto para un jugador de 19 minutos y debería bajar hacia el mercado (46%). La racha no es extrema en valores, pero la tasa de acierto sí. Sin lado claro.",
+    "min": "Promedia 19 minutos en L5, no figura en el reporte de lesiones, 2 días de descanso y sin bajas nuevas de titulares. El rol parece estable. Pero 19 minutos dejan poco margen: el 1 del piso muestra que una noche floja es posible. Leve a favor.",
+    "riv": "No hay ningún dato contra Brooklyn y los seis partidos son contra CLE, PHI, CHI y DAL. Sin cruce, el promedio no mira al rival de hoy. No puedo defender ningún lado con evidencia del rival.",
+    "var": "Línea 3,5, promedio 4,0, piso 1. Dos de seis partidos cayeron en 4, justo un rebote sobre la línea, y hubo un 1. Margen muy corto y dispersión alta para una línea tan baja. Riesgo mayor del que sugiere el 5 de 6.",
+    "cal": "Solo 6 partidos en temporada, línea tipo escalera, 6 casas con 5 de dos lados y sin alarmas. El mercado de referencia es sólido, pero la muestra del jugador es débil y el extremo bajo da 0. Base insuficiente para ir con confianza: PASAR.",
+    "dia": "Por qué pierde: n de 6 infla el 83%; dos partidos en 4 son colgados; hubo un 1 en los últimos seis; cero datos contra BKN; extremo bajo en 0; Betano es históricamente caro aquí (32,1% real contra 36,8% implícito). Basta una noche de pocos minutos.",
+    "mod": "No hay modelo propio con número para este caso (sin modelo). No tengo cómo comparar contra el 44,1% implícito de Betano, así que no tomo lado.",
+    "agr": "Con 46,3% justo y cuota 2,27, el valor esperado es de unos +5%. Es positivo aunque pequeño, y la racha acompaña (5 de 6). Acepto el riesgo, pero con stake chico; el extremo bajo en 0 me frena de ir fuerte."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 45,
+    "stake_u": 0,
+    "texto": "Cae técnicamente en rango Buena (2,3 puntos con el promedio, 5 casas con dos lados, sin alarmas), pero el extremo bajo es 0 y eso pesa. Mi probabilidad: 41 a 47%. Ventaja con el promedio: +2,3 puntos; con el extremo bajo: 0. A favor: 5 de 6 en la línea y promedio L10 de 4,0; rol estable sin lesiones ni bajas. En contra: solo 6 partidos con dos resultados justo en 4 y un piso de 1; historial caro de Betano aquí (ROI -18,9%, n 6034) y cero datos contra BKN. Stake: p = 0,41; Kelly = (0,41 × 2,27 - 1) / 1,27 = -0,054, negativo, así que (Kelly/4)/0,02 = 0 u. Con p = 0,44 también daría negativo. Revisar: minutos esperados, estado de la lista de lesiones antes del partido y si la cuota sube de 2,27."
+   }
+  },
+  "Brooklyn Nets - Orlando Magic|Tristan da Silva|reb|4.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 66
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "var": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "dia": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 61
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 58,4 % justo contra 56,2 % implícito de Betano: son 2,2 puntos a favor con 5 casas con los dos lados. Es una ventaja pequeña pero real. El extremo bajo (-0,2) es plano, así que no es Valor. Cuota 1,78 pagable, sin ser un regalo.",
+    "rac": "Viene cumpliendo el Menos de 4,5 en 4 de los últimos 5, 8 de 10 y 10 de 15, y en la temporada 17 de 23 (74 %). La racha es clara y sostenida, no un par de partidos sueltos. Respalda seguir en este lado, aunque el 8 de hace unos partidos avisa que puede pasar.",
+    "reg": "El promedio de los últimos 10 es 3,5, un rebote por debajo de la línea de 4,5, y la temporada (17/23) apunta al mismo lado. No hay una racha extrema que corregir: lo reciente está alineado con lo habitual. La regresión no empuja hacia el Más. Favorece el Menos con moderación.",
+    "min": "Juega 29,6 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares que le suban el uso. Descansó 2 días. El rol es estable, así que no hay un motivo de oportunidad para esperar más rebotes. Contexto neutral a favor del Menos.",
+    "riv": "Contra BKN solo hay un dato: 1 rebote, muestra mínima. Contra rivales recientes: 1, 5, 3, 1, 3, 8, 4, 4, 3, 3. Solo 2 de 10 superaron 4,5, sin patrón por rival (el 8 fue contra DAL y el 5 contra PHI). Nada del cruce contradice el Menos, pero tampoco lo refuerza mucho.",
+    "var": "La línea (4,5) está 1 rebote sobre el promedio (3,5). Solo 2 de 10 pasaron la línea (5 y 8), pero hay 3 partidos en 4 o 5, cerca del límite, y el techo de 8 muestra cola alta. Con piso 1 y valores bajos, la dispersión es moderada. Riesgo aceptable, no de sobra.",
+    "cal": "23 partidos en la temporada, 6 casas de referencia y 5 con los dos lados, línea mas/menos y sin alarmas. La base alcanza para decidir. La muestra de temporada es modesta, pero no hay un motivo de calidad de datos para pasar.",
+    "dia": "Por qué pierde: el extremo bajo es -0,2, o sea que la casa más pesimista no ve ventaja. El historial de Betano en este mercado tiene ROI -2,7 % en 1033 apuestas. Hay un 8 reciente y dos partidos en 4 y 5 cerca de la línea. Contra BKN solo 1 dato. Ventaja de 2,2 puntos es fina para tanta incertidumbre. Paso.",
+    "mod": "No hay modelo propio para este jugador (sin modelo, en prueba y sin validar), así que no tengo probabilidad que comparar con la implícita de Betano de 56,2 %. Sin número no voy a inventar un lado. Paso.",
+    "agr": "El valor esperado es positivo: 0,584 × 1,78 = 1,04. Sumado a 8 de 10 y 17 de 23 en este lado, acepto el riesgo del 8 aislado y de que el extremo bajo sea -0,2. Voy a favor, con stake pequeño porque la ventaja es fina."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 62,
+    "stake_u": 0.5,
+    "texto": "Categoría Buena: 2,2 puntos con el promedio, 6 casas con 5 con los dos lados, sin alarmas, solo simple. Mi rango de probabilidad es 58 a 66 %. Ventaja vs Betano (56,2 %): con promedio +2,2 puntos; con extremo bajo -0,2 (dato en contra que pesa). A favor: 8 de 10 y 17 de 23 en el Menos; promedio L10 3,5 contra línea 4,5 con rol estable (29,6 min, sin lesión ni bajas). En contra: extremo bajo negativo y ROI de Betano en este mercado de -2,7 % (n=1033); un 8 reciente, 5 y 4 cerca de la línea, y solo 1 dato contra BKN. Stake: p = 0,58; Kelly = (0,58 × 1,78 - 1) / 0,78 = 0,0415; (0,0415 / 4) / 0,02 = 0,52 u, redondeado 0,50 u, igual al tope de Buena. Revisar: minutos esperados del partido, reporte de lesiones antes del salto y que la cuota no baje de 1,70."
+   }
+  },
+  "Brooklyn Nets - Orlando Magic|Jalen Suggs|reb|4.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 49
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 46
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 46
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 50
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 50
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa es 49,3 % contra 47,6 % implícita de Betano: 1,7 puntos de ventaja, pero solo 0,2 con la casa más pesimista. Hay ventaja, aunque mínima. Con 7 casas con ambos lados el precio es creíble. Voto a favor con poca convicción. Ojo: el historial de Betano en este mercado es caro (ROI -18,9 %).",
+    "rac": "Cumple 4 de 5, 6 de 10, 10 de 15 y 11 de 17 en la temporada. La forma reciente es mejor que la de toda la temporada (65 % contra 60 % aprox.). Sigue la racha: voto a favor, aunque los últimos 10 son muy irregulares (3, 10, 5, 6, 5, 3, 8, 8, 3, 4).",
+    "reg": "El promedio de 5,5 está inflado por tres partidos de 8 a 10. La mediana de los últimos 10 es 5, casi pegada a la línea. El 4 de 5 reciente tiende a corregirse hacia el 11 de 17 de la temporada (65 %), que ya es modesto. No veo margen para apostar a que siga. Voto en contra.",
+    "min": "Promedia 26,4 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol parece estable, pero no hay un cambio de oportunidad que sume rebotes. Con 3 de piso, el rol no explica por sí solo la línea. Neutral: paso.",
+    "riv": "Solo hay un dato contra Brooklyn (6 rebotes), y una muestra de un partido no dice nada. Contra los últimos rivales osciló de 3 a 10 sin patrón claro por equipo (3 contra DET y 8 contra DET). No hay un cruce que respalde ni que castigue la apuesta. Paso por falta de información del rival.",
+    "var": "Muy disperso: rango de 3 a 10 en los últimos 10. El piso (3) queda 1,5 bajo la línea y en 3 de 10 partidos hizo exactamente 3. Solo 2 partidos quedaron en 5 (justo sobre la línea). Aciertos 6 de 10, sin colchón. Riesgo alto para una cuota de 2,10. Voto en contra.",
+    "cal": "Muestra de 17 partidos, aceptable aunque corta. 8 casas de referencia y 7 con los dos lados: base sólida. Línea en escalera, sin alarmas y con 2 días de descanso. Los datos alcanzan para decidir. No hay motivo para pasar, aunque la ventaja es mínima.",
+    "dia": "Falla clara: el extremo bajo da solo 0,2 puntos, es decir, casi cero ventaja. Betano está marcado como caro en este mercado (ROI -18,9 % en 6.034 apuestas). El promedio de 5,5 depende de 10, 8 y 8; sin ellos queda cerca de 4,6. Un piso de 3 y 4 de los últimos 10 en 4 o menos. Un solo dato contra BKN. Pierde con facilidad.",
+    "mod": "Sin modelo: el modelo propio no tiene número para este caso, así que no puedo comparar contra el 47,6 % de Betano. No hay base para elegir un lado. Paso.",
+    "agr": "El valor esperado es levemente positivo con el promedio (1,7 puntos) y la forma acompaña (4 de 5). El extremo bajo casi cero me frena, pero el stake pequeño lo justifica. Voto a favor, sin entusiasmo."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 49,
+    "stake_u": 0.05,
+    "texto": "Cumple Limpia: 1,7 puntos con el promedio (0 a 2), 7 casas con ambos lados y sin alarmas. Probabilidad estimada 47,8 % a 51 %. Ventaja contra la cuota 2,10: +1,7 con el promedio y +0,2 con el extremo bajo. A favor: justa 49,3 % sobre 47,6 % implícita; 11 de 17 y 4 de 5 recientes. En contra: piso 3, promedio inflado por 10 y 8, y Betano caro en este mercado (ROI -18,9 %). Stake: p = 0,478; Kelly = (0,478 × 2,1 - 1)/1,1 = 0,0035; /4 = 0,0009; /0,02 = 0,04 u, redondeado a 0,05 u (tope 0,25). Solo simple. Revisar la cuota al cierre, minutos y reporte de lesiones antes del partido."
+   }
+  }
+ }
+}

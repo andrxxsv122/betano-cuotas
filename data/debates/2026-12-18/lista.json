@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Washington Wizards - New York Knicks|Landry Shamet|triples|2.5|menos",
+  "jugador": "Landry Shamet",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.88,
+  "puntos": 5.5,
+  "partido": "Washington Wizards - New York Knicks"
+ },
+ {
+  "n": 2,
+  "clave": "Brooklyn Nets - Orlando Magic|Kevin Porter Jr.|reb|3.5|mas",
+  "jugador": "Kevin Porter Jr.",
+  "stat": "reb",
+  "linea": 3.5,
+  "lado": "mas",
+  "cuota": 2.27,
+  "puntos": 2.3,
+  "partido": "Brooklyn Nets - Orlando Magic"
+ },
+ {
+  "n": 3,
+  "clave": "Brooklyn Nets - Orlando Magic|Tristan da Silva|reb|4.5|menos",
+  "jugador": "Tristan da Silva",
+  "stat": "reb",
+  "linea": 4.5,
+  "lado": "menos",
+  "cuota": 1.78,
+  "puntos": 2.2,
+  "partido": "Brooklyn Nets - Orlando Magic"
+ },
+ {
+  "n": 4,
+  "clave": "Brooklyn Nets - Orlando Magic|Jalen Suggs|reb|4.5|mas",
+  "jugador": "Jalen Suggs",
+  "stat": "reb",
+  "linea": 4.5,
+  "lado": "mas",
+  "cuota": 2.1,
+  "puntos": 1.7,
+  "partido": "Brooklyn Nets - Orlando Magic"
+ }
+]
