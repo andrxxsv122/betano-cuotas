@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Charlotte Hornets - Portland Trail Blazers|Grant Williams|pts|7.5|menos",
+  "jugador": "Grant Williams",
+  "stat": "pts",
+  "linea": 7.5,
+  "lado": "menos",
+  "cuota": 1.78,
+  "puntos": 2.0,
+  "partido": "Charlotte Hornets - Portland Trail Blazers"
+ },
+ {
+  "n": 2,
+  "clave": "Charlotte Hornets - Portland Trail Blazers|Sidy Cissoko|triples|1.5|menos",
+  "jugador": "Sidy Cissoko",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.62,
+  "puntos": 1.2,
+  "partido": "Charlotte Hornets - Portland Trail Blazers"
+ },
+ {
+  "n": 3,
+  "clave": "Charlotte Hornets - Portland Trail Blazers|Grayson Allen|reb|2.5|mas",
+  "jugador": "Grayson Allen",
+  "stat": "reb",
+  "linea": 2.5,
+  "lado": "mas",
+  "cuota": 1.62,
+  "puntos": 1.0,
+  "partido": "Charlotte Hornets - Portland Trail Blazers"
+ },
+ {
+  "n": 4,
+  "clave": "Charlotte Hornets - Portland Trail Blazers|Grayson Allen|triples|2.5|menos",
+  "jugador": "Grayson Allen",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.93,
+  "puntos": 0.2,
+  "partido": "Charlotte Hornets - Portland Trail Blazers"
+ }
+]

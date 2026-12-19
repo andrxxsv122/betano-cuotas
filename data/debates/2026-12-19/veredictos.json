@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-19 16:51",
+ "props": {
+  "Charlotte Hornets - Portland Trail Blazers|Grant Williams|pts|7.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 56
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,78 implica 56,2 % y la referencia justa es 58,2 %: 2 puntos de ventaja con el promedio. Es poco, pero el precio paga algo más que lo justo. Ojo: el extremo bajo da -2,6, así que el colchón es frágil. Voto a favor con convicción baja.",
+    "rac": "Viene flojo en este lado: 2 de 5 en L5, 5 de 10 en L10 y 5 de 13 en la temporada. Es una moneda al aire, sin racha que respalde el menos. Los últimos 10 (11, 6, 8, 2, 11, 0, 13, 9, 7, 0) saltan demasiado. Voto en contra.",
+    "reg": "El promedio de los últimos 10 (6,7) está bajo la línea de 7,5, pero apenas por 0,8 puntos. Con el 5/13 en la temporada no veo una desviación extrema que corregir. Sin sesgo claro hacia arriba o abajo, paso.",
+    "min": "Juega 21,8 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares en CHA. El rol es estable, pero con ese volumen la línea de 7,5 no es inalcanzable. La oportunidad no inclina el menos. Paso.",
+    "riv": "No hay valores contra POR, así que el cruce no se puede evaluar. Los últimos 10 vienen de rivales muy distintos (0 vs CHI, 13 vs BOS) y no revelan patrón. Sin dato del rival de hoy, no tengo base para opinar. Paso.",
+    "var": "Muy disperso: piso 0, techo 13 y media 6,7. Solo 5 de 10 quedaron bajo 7,5, y el 8 y el 7 rondaron la línea. Una línea tan cerca del promedio con esa dispersión da riesgo alto y sin colchón. Paso.",
+    "cal": "Solo 13 partidos en la temporada, 3 casas de referencia y solo 2 con los dos lados. Sin alarmas y línea más/menos normal, pero la muestra es chica y el extremo bajo es negativo. La base es justa, no sólida. Paso.",
+    "dia": "El lado cuenta con 5 de 13 en temporada y 2 de 5 en L5: menos de la mitad lo cumple. El extremo bajo (-2,6) muestra que la casa más pesimista ve la apuesta cara. Un partido de 11 o 13 puntos la liquida, y el historial de Betano en este mercado ronda lo implícito. Fallará.",
+    "mod": "Modelo propio sin número: no hay probabilidad por minuto/Poisson para comparar con el 56,2 %. Al no tener cifra, no puedo elegir lado. Paso.",
+    "agr": "El valor esperado con la referencia es levemente positivo: 58,2 % justo contra 56,2 % de Betano. Acepto el riesgo de la racha floja por esos 2 puntos, aunque sé que es margen mínimo y que el extremo bajo lo borra. A favor, tamaño mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 54,
+    "stake_u": 0,
+    "texto": "Probabilidad estimada 52-58 %. Ventaja con el promedio: +2,0 puntos (58,2 % vs 56,2 %). Con el extremo bajo: -2,6, o sea la casa más pesimista la ve cara. Formalmente cumple Buena (2,0, 3 casas, 2 con los dos lados, sin alarmas), pero el borde es mínimo. A favor: cuota paga sobre lo justo; promedio L10 de 6,7 bajo la línea y 21,8 minutos estables sin lesión. En contra: solo 5 de 13 en temporada y 2 de 5 en L5; piso 0 y techo 13, muy disperso; muestra de 13 partidos; sin dato vs POR; historial Betano 53,0 % vs 54,1 % implícito. Stake: p = 0,52; Kelly = (0,52 × 1,78 - 1) / 0,78 = -0,095, negativo, entonces 0 u. Revisar: confirmar minutos y rol hoy, el reporte de lesiones, la cuota y la línea en las 3 casas, y el ritmo del partido."
+   }
+  },
+  "Charlotte Hornets - Portland Trail Blazers|Sidy Cissoko|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 62
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 59
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 58
+    },
+    "mod": {
+     "v": "EN CONTRA",
+     "pr": 60
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 62
+    }
+   },
+   "bots": {
+    "pre": "La referencia justa es 62,9 % contra 61,7 % implícito de Betano: 1,2 puntos, casi nada. Con el extremo bajo en -0,2 el margen desaparece, y el historial de Betano en este mercado tiene ROI -1,6 % en 980 apuestas. Es precio de mercado, no una oportunidad. Paso.",
+    "rac": "Cumple el menos de 1,5 en 3 de los últimos 5, 6 de 10, 9 de 15 y 16 de 27 (59 %). La forma reciente es moderadamente favorable y consistente con la temporada, aunque sin una racha fuerte. Voto a favor, con convicción baja.",
+    "reg": "El promedio de los últimos 10 es 1,3, bajo la línea de 1,5. La temporada (59 %) y la última semana (60 %) coinciden, así que no hay una racha extrema que corregir. La media apunta levemente al under. A favor, sin ventaja grande.",
+    "min": "Promedia 25,6 minutos en los últimos 5, tiene 2 días de descanso, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. La oportunidad es estable, sin cambios de rol que rompan la muestra. El under tiene base razonable. A favor, sin entusiasmo.",
+    "riv": "No hay ningún dato contra Charlotte, así que el cruce no se puede evaluar. Los últimos 10 rivales son muy variados, con 4 triples contra DAL y SA y 0 contra MEM, UTAH, MIN y GS, sin un patrón por rival. Sin información del cruce, paso.",
+    "var": "Es muy disperso: pisos de 0 en 5 de 10 partidos, pero dos veces 4 y dos veces 2. El promedio de 1,3 está cerca de la línea de 1,5 y la cola alta pesa. Un 60 % con esta dispersión no deja margen de seguridad, y el partido que roza la línea (el 1) no ayuda. Paso.",
+    "cal": "Temporada de 27 partidos, 5 casas de referencia con los dos lados, línea más/menos estándar y sin alarmas. La base es suficiente para decidir, aunque la muestra de 27 sigue siendo corta. El defecto es el margen de solo 1,2 puntos, no la calidad del dato. A favor.",
+    "dia": "Esto pierde por la cola: 2 partidos de 4 triples y 2 de 2 en los últimos 10, con el extremo bajo en -0,2, es decir, la casa más pesimista ya no da ventaja. Betano tiene ROI -1,6 % en este mercado. Un 59 % de temporada apenas supera el 61,7 % que exige la cuota. En contra.",
+    "mod": "Mi modelo (tasa por minuto por minutos esperados, Poisson) da 59,7 % contra 61,7 % implícito: 2,0 puntos por debajo de Betano. Por regla elijo lado y queda en contra. Modelo en prueba, sin validar y sin precios de otras casas, así que el peso es limitado.",
+    "agr": "El valor esperado con la referencia es positivo: 0,629 × 1,62 - 1 = +1,9 %. Es pequeño, pero hay 5 casas con los dos lados, sin alarmas y forma acompañando (6 de 10). Acepto el riesgo de la cola. A favor, con stake mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 60,
+    "stake_u": 0,
+    "texto": "Cumple formalmente las condiciones de Limpia (1,2 puntos con el promedio, 5 casas con los dos lados, sin alarmas, simple), pero la ventaja es mínima. Probabilidad estimada 57-63 %. Ventaja contra la cuota: +1,2 puntos con el promedio y -0,2 con el extremo bajo. A favor: promedio de 1,3 bajo la línea y 16 de 27 en la temporada; referencia 62,9 % sobre 61,7 %. En contra: modelo propio 59,7 %, dos partidos de 4 triples en los últimos 10 y ROI de Betano -1,6 %. Stake: p = 0,57; Kelly = (0,57 × 1,62 - 1) / 0,62 = -0,12, negativo, por lo que el stake es 0 u. Con el extremo bajo de mi rango no hay edge. Revisar: línea y cuota al cierre, minutos de Cissoko y si una baja cambia su rol en el partido."
+   }
+  },
+  "Charlotte Hornets - Portland Trail Blazers|Grayson Allen|reb|2.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 62
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 55
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La justa de referencia es 62,7% y Betano implica 61,7%: solo 1,0 punto de ventaja. Con el extremo bajo en -2,3 el precio no paga. Además el historial de Betano en este mercado marca caro (ROI -19,1%). Sin margen claro, paso.",
+    "rac": "La forma no acompaña: 2/5 en L5, 6/10 en L10, 8/15 en L15 y 13/22 en la temporada. Es una moneda ligeramente cargada, sin racha que seguir. Los últimos valores van 1, 3, 0, 5, 2, 4, 9, 3, 1, 5: irregular. Paso.",
+    "reg": "Promedio L10 de 3,3 contra línea 2,5, y la temporada marca 59% (13/22). Lo reciente (2/5) está bajo la media, así que espero que vuelva hacia ~58-60%. Leve inclinación a favor, pero sin convicción fuerte.",
+    "min": "Juega 30,8 minutos en L5, descansó 1 día, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol está estable, así que los minutos no son el problema. Lean a favor, pero el rol por sí solo no da ventaja de precio.",
+    "riv": "No hay datos contra POR hoy. Los últimos 10 son muy desiguales por rival: 9 vs BOS, 5 vs WSH y LAC, pero 0 vs TOR y 1 vs OKC y BKN. Sin cruce directo no puedo apoyar el promedio. Paso por falta de información.",
+    "var": "El piso es 0 y la dispersión es alta: un 9 infla el promedio de 3,3 y la mediana ronda 3. Hubo tres partidos en 0-1 y varios en 2-3, muy cerca de la línea de 2,5. Línea cercana al piso y a la mediana: riesgo alto. En contra.",
+    "cal": "Muestra de 22 partidos, aceptable. 7 casas de referencia pero solo 2 con los dos lados, el mínimo permitido. Línea de tipo escalera y sin alarmas. La base es justa, no sólida, y la ventaja de 1,0 es chica. Mejor pasar.",
+    "dia": "Falla clara: 2/5 en L5 y 8/15 en L15, ventaja de 1,0 con extremo bajo en -2,3, solo 2 casas con los dos lados, piso 0 y tres partidos con 0-1 rebotes. Betano marca caro en este mercado. Sin dato contra POR. Va a perder con facilidad.",
+    "mod": "El modelo propio no tiene número para esta apuesta (sin modelo, en prueba y sin validar). Sin probabilidad no puedo comparar con el 61,7% implícito. No tengo base para elegir lado, así que paso.",
+    "agr": "El valor esperado es marginal: 62,7% justa contra 61,7% implícita, y el extremo bajo es negativo. No hay un edge que justifique el riesgo, y la racha tampoco ayuda. Con ventaja de 1 punto no me sale aceptar riesgo. Paso."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 58,
+    "stake_u": 0,
+    "texto": "Cumple condiciones de Limpia (1,0 punto con el promedio, 7 casas, 2 con los dos lados, sin alarmas), pero la ventaja es mínima y el extremo bajo es -2,3, dato en contra que pesa. Mi rango: 52-62%, central 58%. Ventaja con promedio +1,0; con extremo bajo -2,3. A favor: promedio L10 3,3 sobre línea 2,5 y 30,8 minutos estables sin lesión; 13/22 en temporada (59%). En contra: 2/5 en L5 y 8/15 en L15, con piso 0 y tres partidos de 0-1; Betano marca caro en este mercado (ROI -19,1%) y no hay dato contra POR. Stake: p=0,52; Kelly=(0,52×1,62-1)/0,62=-0,25, negativo, por lo que stake 0 u. Precio justo, sin apostar. Revisar: alineación confirmada, minutos y si sube la cuota."
+   }
+  },
+  "Charlotte Hornets - Portland Trail Blazers|Grayson Allen|triples|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 49
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "mod": {
+     "v": "EN CONTRA",
+     "pr": 49.9
+    },
+    "agr": {
+     "v": "PASAR",
+     "pr": 50
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,93 implica 51,8 % y la referencia justa es 52,0 %: ventaja de 0,2 puntos, es decir nada. Con el extremo bajo en -1,8 el precio queda ligeramente caro. Ese margen no cubre la incertidumbre. No hay valor, paso.",
+    "rac": "Viene cumpliendo: 3 de 5 en L5 y 7 de 10 en L10 bajo 2,5. Seis de los últimos siete partidos terminaron en 2 o menos. La forma reciente apoya el Menos, aunque la muestra de L15 (8/15) y de temporada (11/22) es mucho más tibia. Voto a favor con poca fe.",
+    "reg": "La temporada marca 11 de 22 (50 %) y el último tramo está en 70 %. Eso es una racha sobre la media, que tiende a corregirse. El promedio de L10 es 2,5, exactamente la línea, y el 5 y el 4 de hace diez partidos muestran techo alto. Voto en contra del Menos.",
+    "min": "Promedia 30,8 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. Descansó un día. El rol parece estable, así que los minutos no inclinan nada hacia ningún lado. Sin ventaja de oportunidad, paso.",
+    "riv": "No hay valores contra POR, así que no hay cruce que leer. Los últimos 10 rivales son mezclados (OKC, TOR, BOS, NY, LAC, BKN) y los 5 y 4 triples salieron contra OKC y TOR. Sin dato contra el rival de hoy, el promedio me da poca confianza. Paso.",
+    "var": "La línea (2,5) coincide con el promedio L10 (2,5) y el piso es 1. Siete de diez cayeron en 2 o menos, pero con colas de 4 y 5 que pueden dar un Más. Muchos 2 pegados a la línea hacen un resultado frágil de un triple. Riesgo medio, sin margen claro. Paso.",
+    "cal": "Hay 22 partidos, 7 casas y las 7 con los dos lados, línea más/menos y sin alarmas. La base de datos alcanza para decidir. El problema no es la calidad de datos sino que no hay ventaja: 0,2 puntos. Paso por falta de edge.",
+    "dia": "Ventaja de 0,2 puntos con el promedio y -1,8 con el extremo bajo: la casa más pesimista ya ve el Menos peor que Betano. La temporada está en 50 % y la muestra de L10 es corta. Un partido con 3 o más triples lo pierde, y tiene 5, 4 y 3 en los últimos diez.",
+    "mod": "Mi modelo (tasa por minuto por 30,8 minutos esperados, Poisson) da 49,9 % para el Menos de 2,5, contra 51,8 % implícito de Betano: -1,9 puntos. Por mi regla el lado es EN CONTRA. Modelo en prueba y sin validar, así que lo tomo con cautela.",
+    "agr": "Busco valor esperado positivo y aquí no lo hay: 0,2 puntos con el promedio y -1,8 con el extremo bajo. Con p cerca de 50 % y cuota 1,93 el EV es ligeramente negativo. Aunque acepto riesgo, esto no paga ese riesgo. Paso."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 50.5,
+    "stake_u": 0,
+    "texto": "Probabilidad estimada 48-53 %. Ventaja contra la cuota: +0,2 puntos con el promedio (Limpia en el papel, 7 casas, sin alarmas) y -1,8 con el extremo bajo. A favor: L10 7/10 y 3/5 en L5; minutos estables (30,8) sin bajas ni lesiones. En contra: temporada 11/22 (50 %), L15 8/15; modelo propio 49,9 % (-1,9 puntos), promedio L10 igual a la línea y sin datos contra POR; el historial de Betano en este mercado (ROI -1,6 %, n 980) tampoco ayuda. Stake: p = 0,48; Kelly = (0,48 x 1,93 - 1) / 0,93 = -0,079, negativo, así que 0 u. Los bots se reparten y el precio es justo, sin ventaja. Revisar: el rival POR en triples permitidos y la confirmación de minutos antes del partido."
+   }
+  }
+ }
+}
