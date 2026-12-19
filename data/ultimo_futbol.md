@@ -1,165 +1,492 @@
-# Cuotas Betano Chile — futbol — 17/12/2026 23:38 (hora Chile)
-Modo: completo · Eventos: 4
+# Cuotas Betano Chile — futbol — 19/12/2026 01:38 (hora Chile)
+Modo: completo · Eventos: 1
 
-## Coupe de France
-### Stade Bordelais - FC Lorient · 18/12 16:45
-- **Match Result**: 1 16 | X 7.2 | 2 1.13
-- **To Qualify**: Stade Bordelais 7.3 | FC Lorient 1.07
-- **Method Of Qualification**: Stade Bordelais in Regular Time 16 | FC Lorient in Regular Time 1.13 | Stade Bordelais on Penalties 10.75 | FC Lorient on Penalties 10.75
-- **Over/Under Total Goals**: Over 1.5 1.11 | Under 1.5 5.3 | Over 2.5 1.36 | Under 2.5 2.82 | Over 3.5 1.88 | Under 3.5 1.78 | Over 4.5 2.87 | Under 4.5 1.35 | Over 5.5 4.6 | Under 5.5 1.15
-- **Double Chance**: Stade Bordelais or Draw 3.75 | Stade Bordelais or FC Lorient 1.07 | FC Lorient or Draw 1.025
-- **Both Teams to Score**: Yes 2.25 | No 1.55
-- **Over/Under Corners**: Over 9.5 2 | Under 9.5 1.75
-- **First-Half Result**: Stade Bordelais 11 | Draw 3.1 | FC Lorient 1.42
-- **Over/Under First Half Goals**: Over 0.5 1.19 | Under 0.5 3.6 | Over 1.5 1.85 | Under 1.5 1.72 | Over 2.5 3.35 | Under 2.5 1.22
-- **Over/Under 1st Half Corners**: Over 4.5 2.05 | Under 4.5 1.72
-- **Stade Bordelais - Over/Under Total Goals**: Over 0.5 2.18 | Under 0.5 1.62
-- **FC Lorient - Over/Under Total Goals**: Over 2.5 1.6 | Under 2.5 2.22
-- **Draw No Bet**: Stade Bordelais 8.5 | FC Lorient 1.03
-- **Handicap Match Result**: Stade Bordelais +2 0 2.9 | Draw +2 0 4 | FC Lorient -2 0 1.95
-- **Halftime/Full Time**: Stade Bordelais / Stade Bordelais 28 | Stade Bordelais / Draw 28 | Stade Bordelais / FC Lorient 21 | Draw / Stade Bordelais 30 | Draw / Draw 10.5 | Draw / FC Lorient 3.8 | FC Lorient / Stade Bordelais 120 | FC Lorient / Draw 27 | FC Lorient / FC Lorient 1.44
-- **Correct Score**: 1 - 0 24 | 2 - 0 45 | 2 - 1 27 | 3 - 0 70 | 3 - 1 55 | 3 - 2 45 | 0 - 0 19.5 | 1 - 1 11.25 | 2 - 2 20 | 3 - 3 45 | 0 - 1 7.2 | 0 - 2 5.1 | 1 - 2 8.25 | 0 - 3 5.1 | 1 - 3 8 | 2 - 3 20 | 0 - 4 6.2 | 1 - 4 9.75 | 2 - 4 24 | 3 - 4 50 | 0 - 5 9 | 1 - 5 14 | 2 - 5 32 | 3 - 5 60 | 0 - 6 14.5 | 1 - 6 22 | 2 - 6 40 | 3 - 6 65 | 0 - 7 25 | 1 - 7 35 | 2 - 7 55 | 0 - 8 40 | 1 - 8 50 | 2 - 8 65 | 0 - 9 55 | 1 - 9 65 | 0 - 10 70
-- **Next Team to Score (Goal 1)**: Stade Bordelais 4.9 | No Score 19.5 | FC Lorient 1.17
-- **Over/Under First Half Goals Stade Bordelais**: Over 0.5 3.75 | Under 0.5 1.23
-- **Over/Under First Half Goals FC Lorient**: Over 1.5 2.25 | Under 1.5 1.57
-- **Over/Under Second Half Goals**: Over 1.5 1.57 | Under 1.5 2.2
-- **Goals**: 0-1 5.3 | 2-3 2.25 | 4-6 2.15 | 7+ 7
-- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
-- **Stade Bordelais Goals**: 0 1.62 | 0 17 | 1 0 2.77 | 1 0 6 | 2 0 8.75 | 2 0 4 | 3 0 40 | 3 0 3.9 | 4+ 200 | 4+ 2.42
-- **Corners 3-Way**: Over 9 2 | Exactly 9 5.9 | Under 9 2.15
-- **First Half Corners 3-Way**: Over 4 2.05 | Exactly 4 3.6 | Under 4 2.27
-- **Halftime Double Chance**: Stade Bordelais or Draw 2.75 | Stade Bordelais or FC Lorient 1.28 | FC Lorient or Draw 1.05
-- **Handicap First Half**: Stade Bordelais +1 0 2.75 | Draw +1 0 2.85 | FC Lorient -1 0 2.67
-- **Correct Score in the First Half**: 1 - 0 14.5 | 2 - 0 90 | 2 - 1 70 | 0 - 0 3.6 | 1 - 1 10.75 | 2 - 2 90 | 0 - 1 3.1 | 0 - 2 4.3 | 1 - 2 15 | 0 - 3 8.5 | 1 - 3 30 | 2 - 3 200 | 0 - 4 22 | 1 - 4 75 | 0 - 5 70 | 1 - 5 250 | 0 - 6 250
-- **Halftime Draw No Bet**: Stade Bordelais 5.8 | FC Lorient 1.07
-- **Goal Scored in both Halves**: Yes 1.38 | No 2.82
-- **Half With Most Goals**: First Half 2.8 | Second Half 1.95 | Tie 3.85
-- **Second-Half Result**: Stade Bordelais 10.75 | Draw 3.75 | FC Lorient 1.32
-- **First Half Stade Bordelais Exact Total Goals**: 0 1.23 | 1 3.7 | 2+ 18.5
-- **First Half FC Lorient Exact Total Goals**: 0 3.35 | 1 2.5 | 2+ 2.25
-- **Asian Handicap (Current Score 0 - 0)**: Stade Bordelais +2.5 1.78 | FC Lorient -2.5 1.93
-- **Asian (Over/Under) Goals**: Over 3.5 1.9 | Under 3.5 1.8
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Stade Bordelais +1.0 1.87 | FC Lorient -1.0 1.8
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 1.9 | Under 1.5 1.78
-- **Second-Half Draw No Bet**: Stade Bordelais 6.1 | FC Lorient 1.06
-
-### Aviron Bayonnais FC - Angers SCO · 18/12 16:45
-- **Match Result**: 1 5 | X 3.8 | 2 1.6
-- **To Qualify**: Aviron Bayonnais FC 3.05 | Angers SCO 1.34
-- **Method Of Qualification**: Aviron Bayonnais FC in Regular Time 5 | Angers SCO in Regular Time 1.6 | Aviron Bayonnais FC on Penalties 6.5 | Angers SCO on Penalties 6.5
-- **Over/Under Total Goals**: Over 0.5 1.06 | Under 0.5 7 | Over 1.5 1.29 | Under 1.5 3.2 | Over 2.5 1.85 | Under 2.5 1.82 | Over 3.5 3 | Under 3.5 1.32 | Over 4.5 5.1 | Under 4.5 1.12
-- **Double Chance**: Aviron Bayonnais FC or Draw 2.3 | Aviron Bayonnais FC or Angers SCO 1.22 | Angers SCO or Draw 1.15
-- **Both Teams to Score**: Yes 1.9 | No 1.78
-- **Over/Under Corners**: Over 9.5 2.02 | Under 9.5 1.75
-- **First-Half Result**: Aviron Bayonnais FC 5.2 | Draw 2.2 | Angers SCO 2.12
-- **Over/Under First Half Goals**: Over 0.5 1.36 | Under 0.5 2.62 | Over 1.5 2.5 | Under 1.5 1.39 | Over 2.5 4.85 | Under 2.5 1.09
-- **Over/Under 1st Half Corners**: Over 4.5 2.02 | Under 4.5 1.75
-- **Aviron Bayonnais FC - Over/Under Total Goals**: Over 0.5 1.65 | Under 0.5 2.12
-- **Angers SCO - Over/Under Total Goals**: Over 1.5 1.72 | Under 1.5 2
-- **Draw No Bet**: Aviron Bayonnais FC 3.6 | Angers SCO 1.23
-- **Handicap Match Result**: Aviron Bayonnais FC +1 0 2.3 | Draw +1 0 3.45 | Angers SCO -1 0 2.6
-- **Halftime/Full Time**: Aviron Bayonnais FC / Aviron Bayonnais FC 8.5 | Aviron Bayonnais FC / Draw 16.5 | Aviron Bayonnais FC / Angers SCO 24 | Draw / Aviron Bayonnais FC 10.5 | Draw / Draw 5.4 | Draw / Angers SCO 4.15 | Angers SCO / Aviron Bayonnais FC 55 | Angers SCO / Draw 15.5 | Angers SCO / Angers SCO 2.37
-- **Correct Score**: 1 - 0 9.25 | 2 - 0 17 | 2 - 1 11.25 | 3 - 0 35 | 3 - 1 26 | 3 - 2 27 | 4 - 0 60 | 4 - 1 50 | 4 - 2 55 | 4 - 3 60 | 0 - 0 7 | 1 - 1 5.8 | 2 - 2 11.75 | 3 - 3 35 | 4 - 4 70 | 0 - 1 5.2 | 0 - 2 5.6 | 1 - 2 6.3 | 0 - 3 8.25 | 1 - 3 9.25 | 2 - 3 16.5 | 0 - 4 14.5 | 1 - 4 16 | 2 - 4 27 | 3 - 4 50 | 0 - 5 28 | 1 - 5 30 | 2 - 5 45 | 3 - 5 60 | 0 - 6 45 | 1 - 6 50 | 2 - 6 60 | 0 - 7 65 | 1 - 7 65
-- **Next Team to Score (Goal 1)**: Aviron Bayonnais FC 2.95 | No Score 7 | Angers SCO 1.47
-- **Over/Under First Half Goals Aviron Bayonnais FC**: Over 0.5 2.8 | Under 0.5 1.39
-- **Over/Under First Half Goals Angers SCO**: Over 0.5 1.7 | Under 0.5 2.05
-- **Over/Under Second Half Goals**: Over 1.5 2.05 | Under 1.5 1.65
-- **Goals**: 0-1 3.2 | 2-3 1.91 | 4-6 3.2 | 7+ 30
-- **Total Goals Odd/Even**: Odd 1.87 | Even 1.83
-- **Aviron Bayonnais FC Goals**: 0 2.12 | 0 5.3 | 1 0 2.47 | 1 0 3.05 | 2 0 5.4 | 2 0 3.35 | 3 0 17.5 | 3 0 5.4 | 4+ 60 | 4+ 7.7
-- **Corners 3-Way**: Over 9 2.02 | Exactly 9 5.9 | Under 9 2.15
-- **First Half Corners 3-Way**: Over 4 2.02 | Exactly 4 3.65 | Under 4 2.32
-- **Halftime Double Chance**: Aviron Bayonnais FC or Draw 1.67 | Aviron Bayonnais FC or Angers SCO 1.55 | Angers SCO or Draw 1.15
-- **Handicap First Half**: Aviron Bayonnais FC +1 0 1.67 | Draw +1 0 3.1 | Angers SCO -1 0 5.8
-- **Correct Score in the First Half**: 1 - 0 6.6 | 2 - 0 29 | 2 - 1 35 | 3 - 0 175 | 3 - 1 200 | 3 - 2 500 | 0 - 0 2.62 | 1 - 1 7.8 | 2 - 2 75 | 0 - 1 3.35 | 0 - 2 7.5 | 1 - 2 17.5 | 0 - 3 24 | 1 - 3 55 | 2 - 3 250 | 0 - 4 100 | 1 - 4 250 | 0 - 5 500
-- **Halftime Draw No Bet**: Aviron Bayonnais FC 2.95 | Angers SCO 1.29
-- **Goal Scored in both Halves**: Yes 1.75 | No 1.98
-- **Half With Most Goals**: First Half 2.95 | Second Half 2.05 | Tie 3.3
-- **Second-Half Result**: Aviron Bayonnais FC 4.85 | Draw 2.55 | Angers SCO 1.93
-- **First Half Aviron Bayonnais FC Exact Total Goals**: 0 1.39 | 1 3.05 | 2+ 11.25
-- **First Half Angers SCO Exact Total Goals**: 0 2.05 | 1 2.42 | 2+ 4.2
-- **Asian Handicap (Current Score 0 - 0)**: Aviron Bayonnais FC +1.0 1.75 | Angers SCO -1.0 1.98
-- **Asian (Over/Under) Goals**: Over 2.5 1.87 | Under 2.5 1.83
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Aviron Bayonnais FC +0.5 1.65 | Angers SCO -0.5 2.07
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.78 | Under 1.0 1.88
-- **Second-Half Draw No Bet**: Aviron Bayonnais FC 3 | Angers SCO 1.28
-
-### Oberlauterbach - RC Strasbourg · 18/12 16:45
-- **Match Result**: 1 32 | X 13.5 | 2 1.015
-- **To Qualify**: Oberlauterbach 12.5 | RC Strasbourg 1.009
-- **Method Of Qualification**: Oberlauterbach in Regular Time 32 | RC Strasbourg in Regular Time 1.015 | Oberlauterbach on Penalties 15.5 | RC Strasbourg on Penalties 15.5
-- **Over/Under Total Goals**: Over 3.5 1.22 | Under 3.5 3.7 | Over 4.5 1.5 | Under 4.5 2.37 | Over 5.5 2 | Under 5.5 1.7 | Over 6.5 2.85 | Under 6.5 1.35 | Over 7.5 4.2 | Under 7.5 1.17
-- **Both Teams to Score**: Yes 2.57 | No 1.42
-- **Over/Under Corners**: Over 9.5 2 | Under 9.5 1.75
-- **First-Half Result**: Oberlauterbach 21 | Draw 5 | RC Strasbourg 1.15
-- **Over/Under First Half Goals**: Over 1.5 1.36 | Under 1.5 2.6 | Over 2.5 2.05 | Under 2.5 1.57 | Over 3.5 3.4 | Under 3.5 1.21
-- **Over/Under 1st Half Corners**: Over 4.5 2.07 | Under 4.5 1.7
-- **Oberlauterbach - Over/Under Total Goals**: Over 0.5 2.6 | Under 0.5 1.44
-- **RC Strasbourg - Over/Under Total Goals**: Over 4.5 1.67 | Under 4.5 2.07
-- **Handicap Match Result**: Oberlauterbach +4 0 2.65 | Draw +4 0 4.8 | RC Strasbourg -4 0 1.91
-- **Halftime/Full Time**: Oberlauterbach / Oberlauterbach 75 | Oberlauterbach / Draw 55 | Oberlauterbach / RC Strasbourg 21 | Draw / Oberlauterbach 80 | Draw / Draw 26 | Draw / RC Strasbourg 4.65 | RC Strasbourg / Oberlauterbach 150 | RC Strasbourg / Draw 55 | RC Strasbourg / RC Strasbourg 1.14
-- **Correct Score**: 1 - 0 55 | 2 - 1 55 | 3 - 2 65 | 0 - 0 55 | 1 - 1 30 | 2 - 2 40 | 3 - 3 60 | 0 - 1 18.5 | 0 - 2 9.75 | 1 - 2 17.5 | 0 - 3 6.6 | 1 - 3 12.5 | 2 - 3 32 | 0 - 4 5.5 | 1 - 4 10.75 | 2 - 4 29 | 3 - 4 60 | 0 - 5 5.5 | 1 - 5 10.75 | 2 - 5 29 | 3 - 5 60 | 0 - 6 6.4 | 1 - 6 12 | 2 - 6 32 | 3 - 6 60 | 0 - 7 8.25 | 1 - 7 15.5 | 2 - 7 37 | 3 - 7 65 | 0 - 8 11.75 | 1 - 8 21 | 2 - 8 45 | 0 - 9 17.5 | 1 - 9 30 | 2 - 9 55 | 0 - 10 27 | 1 - 10 40 | 2 - 10 65 | 0 - 11 40 | 1 - 11 55 | 0 - 12 55 | 1 - 12 65 | 0 - 13 65
-- **Next Team to Score (Goal 1)**: Oberlauterbach 6.6 | No Score 55 | RC Strasbourg 1.06
-- **Over/Under First Half Goals Oberlauterbach**: Over 0.5 4.5 | Under 0.5 1.17
-- **Over/Under First Half Goals RC Strasbourg**: Over 2.5 2.37 | Under 2.5 1.52
-- **Over/Under Second Half Goals**: Over 2.5 1.6 | Under 2.5 2.15
-- **Goals**: 0-1 21 | 2-3 4.25 | 4-6 1.83 | 7+ 2.85
-- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
-- **Oberlauterbach Goals**: 0 1.44 | 0 80 | 1 0 3.05 | 1 0 19 | 2 0 11.75 | 2 0 8.5 | 3 0 65 | 3 0 5.5 | 4+ 1.31
-- **Corners 3-Way**: Over 9 2 | Exactly 9 5.9 | Under 9 2.22
-- **First Half Corners 3-Way**: Over 4 2.07 | Exactly 4 3.6 | Under 4 2.25
-- **Halftime Double Chance**: Oberlauterbach or Draw 3.8 | Oberlauterbach or RC Strasbourg 1.11 | RC Strasbourg or Draw 1.015
-- **Handicap First Half**: Oberlauterbach +2 0 2.3 | Draw +2 0 3.5 | RC Strasbourg -2 0 2.72
-- **Correct Score in the First Half**: 1 - 0 37 | 2 - 1 150 | 0 - 0 8.25 | 1 - 1 18.5 | 2 - 2 150 | 0 - 1 4.05 | 0 - 2 3.75 | 1 - 2 17 | 0 - 3 5 | 1 - 3 22 | 2 - 3 200 | 0 - 4 8.5 | 1 - 4 40 | 0 - 5 18 | 1 - 5 80 | 0 - 6 45 | 1 - 6 200 | 0 - 7 120
-- **Halftime Draw No Bet**: Oberlauterbach 8 | RC Strasbourg 1.015
-- **Goal Scored in both Halves**: Yes 1.13 | No 5.2
-- **Half With Most Goals**: First Half 2.9 | Second Half 1.75 | Tie 4.75
-- **Second-Half Result**: Oberlauterbach 16 | Draw 6.5 | RC Strasbourg 1.11
-- **First Half Oberlauterbach Exact Total Goals**: 0 1.17 | 1 4.2 | 2+ 25
-- **First Half RC Strasbourg Exact Total Goals**: 0 6.4 | 1 3.25 | 2+ 1.47
-- **Asian Handicap (Current Score 0 - 0)**: Oberlauterbach +4.5 1.8 | RC Strasbourg -4.5 1.9
-- **Asian (Over/Under) Goals**: Over 5.5 2.02 | Under 5.5 1.72
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Oberlauterbach +2.0 1.7 | RC Strasbourg -2.0 2
-- **Asian (Over/Under) - First Half Total Goals**: Over 2.0 1.62 | Under 2.0 2.1
-- **Second-Half Draw No Bet**: Oberlauterbach 8.5 | RC Strasbourg 1.01
-
-### Pontarlier - AS Saint Etienne · 18/12 17:00
-- **Match Result**: 1 9 | X 4.6 | 2 1.31
-- **To Qualify**: Pontarlier 4.5 | AS Saint Etienne 1.18
-- **Method Of Qualification**: Pontarlier in Regular Time 9 | AS Saint Etienne in Regular Time 1.31 | Pontarlier on Penalties 7.6 | AS Saint Etienne on Penalties 7.6
-- **Over/Under Total Goals**: Over 0.5 1.05 | Under 0.5 7.1 | Over 1.5 1.28 | Under 1.5 3.25 | Over 2.5 1.83 | Under 2.5 1.85 | Over 3.5 2.95 | Under 3.5 1.33 | Over 4.5 5 | Under 4.5 1.12
-- **Double Chance**: Pontarlier or Draw 3.3 | Pontarlier or AS Saint Etienne 1.16 | AS Saint Etienne or Draw 1.07
-- **Both Teams to Score**: Yes 2.3 | No 1.52
-- **Over/Under Corners**: Over 9.5 1.93 | Under 9.5 1.82
-- **First-Half Result**: Pontarlier 7.9 | Draw 2.3 | AS Saint Etienne 1.8
-- **Over/Under First Half Goals**: Over 0.5 1.37 | Under 0.5 2.57 | Over 1.5 2.55 | Under 1.5 1.37 | Over 2.5 5 | Under 2.5 1.09
-- **Over/Under 1st Half Corners**: Over 4.5 1.95 | Under 4.5 1.78
-- **Pontarlier - Over/Under Total Goals**: Over 0.5 2.1 | Under 0.5 1.65
-- **AS Saint Etienne - Over/Under Total Goals**: Over 1.5 1.52 | Under 1.5 2.37
-- **Draw No Bet**: Pontarlier 5.9 | AS Saint Etienne 1.09
-- **Handicap Match Result**: Pontarlier +1 0 3.3 | Draw +1 0 3.45 | AS Saint Etienne -1 0 1.93
-- **Halftime/Full Time**: Pontarlier / Pontarlier 16 | Pontarlier / Draw 21 | Pontarlier / AS Saint Etienne 24 | Draw / Pontarlier 16.5 | Draw / Draw 6.1 | Draw / AS Saint Etienne 3.5 | AS Saint Etienne / Pontarlier 100 | AS Saint Etienne / Draw 21 | AS Saint Etienne / AS Saint Etienne 1.88
-- **Correct Score**: 1 - 0 13 | 2 - 0 28 | 2 - 1 18 | 3 - 0 55 | 3 - 1 45 | 3 - 2 40 | 4 - 1 70 | 4 - 2 70 | 0 - 0 7.1 | 1 - 1 7.2 | 2 - 2 17 | 3 - 3 45 | 0 - 1 4.7 | 0 - 2 4.5 | 1 - 2 6.9 | 0 - 3 5.9 | 1 - 3 9 | 2 - 3 21 | 0 - 4 9.5 | 1 - 4 14 | 2 - 4 30 | 3 - 4 55 | 0 - 5 17.5 | 1 - 5 25 | 2 - 5 45 | 3 - 5 65 | 0 - 6 32 | 1 - 6 40 | 2 - 6 60 | 0 - 7 50 | 1 - 7 60 | 0 - 8 70
-- **Next Team to Score (Goal 1)**: Pontarlier 4.1 | No Score 7.1 | AS Saint Etienne 1.3
-- **Over/Under First Half Goals Pontarlier**: Over 0.5 3.75 | Under 0.5 1.23
-- **Over/Under First Half Goals AS Saint Etienne**: Over 0.5 1.57 | Under 0.5 2.25
-- **Over/Under Second Half Goals**: Over 1.5 2 | Under 1.5 1.7
-- **Goals**: 0-1 3.25 | 2-3 1.91 | 4-6 3.15 | 7+ 29
-- **Total Goals Odd/Even**: Odd 1.87 | Even 1.85
-- **Pontarlier Goals**: 0 1.65 | 0 7.1 | 1 0 2.7 | 1 0 3.5 | 2 0 8.25 | 2 0 3.35 | 3 0 37 | 3 0 4.6 | 4+ 175 | 4+ 5.3
-- **Corners 3-Way**: Over 9 1.93 | Exactly 9 5.8 | Under 9 2.27
-- **First Half Corners 3-Way**: Over 4 1.95 | Exactly 4 3.65 | Under 4 2.4
-- **Halftime Double Chance**: Pontarlier or Draw 1.93 | Pontarlier or AS Saint Etienne 1.5 | AS Saint Etienne or Draw 1.08
-- **Handicap First Half**: Pontarlier +1 0 1.93 | Draw +1 0 2.85 | AS Saint Etienne -1 0 4.5
-- **Correct Score in the First Half**: 1 - 0 9.25 | 2 - 0 55 | 2 - 1 60 | 3 - 0 500 | 3 - 1 500 | 0 - 0 2.57 | 1 - 1 9.75 | 2 - 2 120 | 0 - 1 2.92 | 0 - 2 5.8 | 1 - 2 19.5 | 0 - 3 16.5 | 1 - 3 55 | 2 - 3 350 | 0 - 4 60 | 1 - 4 200 | 0 - 5 250
-- **Halftime Draw No Bet**: Pontarlier 4.25 | AS Saint Etienne 1.14
-- **Goal Scored in both Halves**: Yes 1.72 | No 2
-- **Half With Most Goals**: First Half 3.05 | Second Half 1.98 | Tie 3.35
-- **Second-Half Result**: Pontarlier 7.7 | Draw 2.8 | AS Saint Etienne 1.57
-- **First Half Pontarlier Exact Total Goals**: 0 1.23 | 1 3.7 | 2+ 18.5
-- **First Half AS Saint Etienne Exact Total Goals**: 0 2.25 | 1 2.4 | 2+ 3.55
-- **Asian Handicap (Current Score 0 - 0)**: Pontarlier +1.5 1.8 | AS Saint Etienne -1.5 1.91
-- **Asian (Over/Under) Goals**: Over 2.5 1.85 | Under 2.5 1.87
-- **Asian Handicap - First Half  (Current Score 0 - 0)**: Pontarlier +0.5 1.88 | AS Saint Etienne -0.5 1.8
-- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.82 | Under 1.0 1.85
-- **Second-Half Draw No Bet**: Pontarlier 4.5 | AS Saint Etienne 1.13
+## Bundesliga
+### FC Augsburg - SC Paderborn 07 · 19/12 11:30
+- **Match Result SuperOdds**: 1 1.6 | X 4.9 | 2 5.2
+- **Match Result**: 1 1.57 | X 4.7 | 2 5
+- **Over/Under Total Goals**: Over 0.5 1.02 | Under 0.5 14.5 | Over 1.5 1.12 | Under 1.5 6.4 | Over 2.5 1.37 | Under 2.5 3.1 | Over 3.5 1.9 | Under 3.5 1.91 | Over 4.5 2.95 | Under 4.5 1.4 | Over 5.5 5 | Under 5.5 1.18 | Over 6.5 8.5 | Under 6.5 1.07 | Over 7.5 13 | Under 7.5 1.025
+- **Double Chance**: FC Augsburg or Draw 1.2 | FC Augsburg or SC Paderborn 07 1.19 | SC Paderborn 07 or Draw 2.45
+- **Both Teams to Score**: Yes 1.44 | No 2.65
+- **Over/Under Corners**: Over 4.5 1.015 | Under 4.5 11.75 | Over 5.5 1.04 | Under 5.5 9 | Over 6.5 1.09 | Under 6.5 6.4 | Over 7.5 1.19 | Under 7.5 4.3 | Over 8.5 1.36 | Under 8.5 3 | Over 9.5 1.6 | Under 9.5 2.25 | Over 10.5 2.02 | Under 10.5 1.75 | Over 11.5 2.62 | Under 11.5 1.45 | Over 12.5 3.55 | Under 12.5 1.27 | Over 13.5 4.9 | Under 13.5 1.16 | Over 14.5 6.5 | Under 14.5 1.09 | Over 15.5 8.5 | Under 15.5 1.05 | Over 16.5 10.5 | Under 16.5 1.025 | Over 17.5 12.5 | Under 17.5 1.01 | Over 18.5 14 | Under 18.5 1.006
+- **FC Augsburg Over/Under Corners**: Over 2.5 1.06 | Under 2.5 8 | Over 3.5 1.16 | Under 3.5 4.75 | Over 4.5 1.37 | Under 4.5 2.95 | Over 5.5 1.75 | Under 5.5 2.02 | Over 6.5 2.37 | Under 6.5 1.55 | Over 7.5 3.4 | Under 7.5 1.29 | Over 8.5 5 | Under 8.5 1.15 | Over 9.5 7.2 | Under 9.5 1.07 | Over 10.5 9.75 | Under 10.5 1.03
+- **SC Paderborn 07 Over/Under Corners**: Over 1.5 1.06 | Under 1.5 8 | Over 2.5 1.2 | Under 2.5 4.25 | Over 3.5 1.5 | Under 3.5 2.5 | Over 4.5 2.07 | Under 4.5 1.7 | Over 5.5 3.05 | Under 5.5 1.35 | Over 6.5 4.75 | Under 6.5 1.16 | Over 7.5 7.4 | Under 7.5 1.07 | Over 8.5 10.25 | Under 8.5 1.03 | Over 9.5 12.5 | Under 9.5 1.009
+- **Total Cards Over/Under**: Over 0.5 1.03 | Under 0.5 10.25 | Over 1.5 1.14 | Under 1.5 5.2 | Over 2.5 1.38 | Under 2.5 2.87 | Over 3.5 1.83 | Under 3.5 1.9 | Over 4.5 2.62 | Under 4.5 1.45 | Over 5.5 3.95 | Under 5.5 1.23 | Over 6.5 5.9 | Under 6.5 1.11 | Over 7.5 8.5 | Under 7.5 1.05 | Over 8.5 11 | Under 8.5 1.02
+- **Both teams to receive a card**: Yes 1.31 | No 3.3
+- **Shots On Target**: Anton Kade: 1+ 1.21 | Anton Kade: 2+ 2.02 | Anton Kade: 3+ 4.15 | Anton Kade: 4+ 9 | Anton Kade: 5+ 16.5 | Michael Gregoritsch: 1+ 1.27 | Michael Gregoritsch: 2+ 2.25 | Michael Gregoritsch: 3+ 5 | Michael Gregoritsch: 4+ 11 | Michael Gregoritsch: 5+ 19 | Rodrigo Ribeiro: 1+ 1.28 | Rodrigo Ribeiro: 2+ 2.3 | Rodrigo Ribeiro: 3+ 5.1 | Rodrigo Ribeiro: 4+ 11.25 | Rodrigo Ribeiro: 5+ 19 | Arijon Ibrahimović: 1+ 1.29 | Arijon Ibrahimović: 2+ 2.35 | Arijon Ibrahimović: 3+ 5.3 | Arijon Ibrahimović: 4+ 11.75 | Arijon Ibrahimović: 5+ 19.5 | Mert Kömür: 1+ 1.31 | Mert Kömür: 2+ 2.4 | Mert Kömür: 3+ 5.5 | Mert Kömür: 4+ 12 | Mert Kömür: 5+ 20 | Uchenna Ogundu: 1+ 1.32 | Uchenna Ogundu: 2+ 2.5 | Uchenna Ogundu: 3+ 5.7 | Uchenna Ogundu: 4+ 12.5 | Uchenna Ogundu: 5+ 20 | Alexis Claude-Maurice: 1+ 1.34 | Alexis Claude-Maurice: 2+ 2.57 | Alexis Claude-Maurice: 3+ 6.1 | Alexis Claude-Maurice: 4+ 13.5 | Alexis Claude-Maurice: 5+ 21 | Deniz Zeitler: 1+ 1.47 | Deniz Zeitler: 2+ 3 | Deniz Zeitler: 3+ 7.7 | Deniz Zeitler: 4+ 16 | Deniz Zeitler: 5+ 22 | Oliver Batista Meier: 1+ 1.52 | Oliver Batista Meier: 2+ 3.35 | Oliver Batista Meier: 3+ 8.5 | Oliver Batista Meier: 4+ 17 | Oliver Batista Meier: 5+ 23 | Stefano Marino: 1+ 1.6 | Stefano Marino: 2+ 3.7 | Stefano Marino: 3+ 9.75 | Stefano Marino: 4+ 18.5 | Stefano Marino: 5+ 24 | Rayan Philippe: 1+ 1.65 | Rayan Philippe: 2+ 4.05 | Rayan Philippe: 3+ 10.75 | Rayan Philippe: 4+ 19.5 | Rayan Philippe: 5+ 24 | Steffen Tigges: 1+ 1.8 | Steffen Tigges: 2+ 4.85 | Steffen Tigges: 3+ 13 | Steffen Tigges: 4+ 21 | Marvin Pieringer: 1+ 1.87 | Marvin Pieringer: 2+ 5.3 | Marvin Pieringer: 3+ 14 | Marvin Pieringer: 4+ 22 | Ruben Muller: 1+ 1.91 | Ruben Muller: 2+ 5.5 | Ruben Muller: 3+ 14.5 | Ruben Muller: 4+ 22 | Robin Fellhauer: 1+ 1.95 | Robin Fellhauer: 2+ 5.7 | Robin Fellhauer: 3+ 15 | Robin Fellhauer: 4+ 23 | Fabian Rieder: 1+ 2.02 | Fabian Rieder: 2+ 6.1 | Fabian Rieder: 3+ 16 | Fabian Rieder: 4+ 23 | Marius Wolf: 1+ 2.22 | Marius Wolf: 2+ 7.3 | Marius Wolf: 3+ 18 | Marius Wolf: 4+ 24 | Santiago Castaneda: 1+ 2.5 | Santiago Castaneda: 2+ 9 | Santiago Castaneda: 3+ 20 | Santiago Castaneda: 4+ 24 | Laurin Ulrich: 1+ 2.6 | Laurin Ulrich: 2+ 9.5 | Laurin Ulrich: 3+ 21 | Tim Schnitzer: 1+ 2.6 | Tim Schnitzer: 2+ 9.5 | Tim Schnitzer: 3+ 21 | Hennes Behrens: 1+ 2.67 | Hennes Behrens: 2+ 10 | Hennes Behrens: 3+ 21 | Yannik Keitel: 1+ 2.67 | Yannik Keitel: 2+ 10 | Yannik Keitel: 3+ 21 | Raphael Obermair: 1+ 2.82 | Raphael Obermair: 2+ 10.75 | Raphael Obermair: 3+ 22 | Han-Noah Massengo: 1+ 3 | Han-Noah Massengo: 2+ 11.75 | Han-Noah Massengo: 3+ 22 | Young-woo Seol: 1+ 3 | Young-woo Seol: 2+ 11.75 | Young-woo Seol: 3+ 22 | Calvin Brackelmann: 1+ 3.05 | Calvin Brackelmann: 2+ 12 | Calvin Brackelmann: 3+ 22 | Clemens Lippmann: 1+ 3.05 | Clemens Lippmann: 2+ 12 | Clemens Lippmann: 3+ 22 | Niklas Mohr: 1+ 3.15 | Niklas Mohr: 2+ 12.5 | Niklas Mohr: 3+ 23 | Tom Baack: 1+ 3.2 | Tom Baack: 2+ 12.5 | Tom Baack: 3+ 23 | Jonah Sticker: 1+ 3.5 | Jonah Sticker: 2+ 14.5 | Jonah Sticker: 3+ 23 | Jano ter Horst: 1+ 3.55 | Jano ter Horst: 2+ 14.5 | Jano ter Horst: 3+ 24 | Abdulai Juma Bah: 1+ 4.25 | Abdulai Juma Bah: 2+ 17.5 | Abdulai Juma Bah: 3+ 24 | Felix Gotze: 1+ 5.2 | Felix Gotze: 2+ 20 | Tjark Scheller: 1+ 5.4 | Tjark Scheller: 2+ 21
+- **Score Anytime**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 0 2.15 | Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 0 5.5 | Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 0 5.5 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 0 2.22 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 0 5.8 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 0 5.8 | Anton Kade: Anton Kade (FC Augsburg) 0 2.32 | Anton Kade: Anton Kade (FC Augsburg) 0 6.1 | Anton Kade: Anton Kade (FC Augsburg) 0 6.1 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 0 2.47 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 0 6.6 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 0 6.6 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 0 2.77 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 0 7.6 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 0 7.6 | Stefano Marino: Stefano Marino (SC Paderborn 07) 2.85 | Stefano Marino: Stefano Marino (SC Paderborn 07) 8.25 | Stefano Marino: Stefano Marino (SC Paderborn 07) 8.25 | Mert Kömür: Mert Kömür (FC Augsburg) 0 3.1 | Mert Kömür: Mert Kömür (FC Augsburg) 0 8.5 | Mert Kömür: Mert Kömür (FC Augsburg) 0 8.75 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 3.15 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 9.25 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 9.25 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 3.25 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 9.75 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 9.75 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 0 3.3 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 0 9.25 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 0 9.25 | Fabian Rieder: Fabian Rieder (FC Augsburg) 0 3.4 | Fabian Rieder: Fabian Rieder (FC Augsburg) 0 9.75 | Fabian Rieder: Fabian Rieder (FC Augsburg) 0 9.75 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 3.4 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 10 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 10.25 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 3.6 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 10.75 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 11 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 0 3.85 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 0 11.25 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 0 11.25 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 3.9 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 11.75 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 12 | Ruben Muller: Ruben Muller (SC Paderborn 07) 4.75 | Ruben Muller: Ruben Muller (SC Paderborn 07) 15 | Ruben Muller: Ruben Muller (SC Paderborn 07) 15 | Marius Wolf: Marius Wolf (FC Augsburg) 0 5.6 | Marius Wolf: Marius Wolf (FC Augsburg) 0 16.5 | Marius Wolf: Marius Wolf (FC Augsburg) 0 17 | Hennes Behrens: Hennes Behrens (FC Augsburg) 0 6.1 | Hennes Behrens: Hennes Behrens (FC Augsburg) 0 18.5 | Hennes Behrens: Hennes Behrens (FC Augsburg) 0 19 | Young-woo Seol: Young-woo Seol (FC Augsburg) 0 6.3 | Young-woo Seol: Young-woo Seol (FC Augsburg) 0 19 | Young-woo Seol: Young-woo Seol (FC Augsburg) 0 19.5 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 0 6.4 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 0 19.5 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 0 20 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 7 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 22 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 23 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 7.1 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 23 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 24 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 7.5 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 24 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 25 | Yannik Keitel: Yannik Keitel (FC Augsburg) 0 7.7 | Yannik Keitel: Yannik Keitel (FC Augsburg) 0 24 | Yannik Keitel: Yannik Keitel (FC Augsburg) 0 24 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 8 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 26 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 27 | Tom Baack: Tom Baack (SC Paderborn 07) 8.25 | Tom Baack: Tom Baack (SC Paderborn 07) 27 | Tom Baack: Tom Baack (SC Paderborn 07) 28 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 8.25 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 27 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 28 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 0 8.5 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 0 26 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 0 27 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 0 8.75 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 0 27 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 0 28 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 0 10 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 0 32 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 0 32 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 10 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 32 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 35 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 10.25 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 32 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 35 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 10.25 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 35 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 35 | Felix Gotze: Felix Gotze (SC Paderborn 07) 11.5 | Felix Gotze: Felix Gotze (SC Paderborn 07) 37 | Felix Gotze: Felix Gotze (SC Paderborn 07) 40 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 12 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 40 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 45 | No Score 0 14.5 | No Score 0 14.5
+- **Total shots**: Rodrigo Ribeiro: 3+ 1.29 | Rodrigo Ribeiro: 4+ 1.75 | Rodrigo Ribeiro: 5+ 2.65 | Rodrigo Ribeiro: 6+ 4.4 | Rodrigo Ribeiro: 7+ 7.5 | Rodrigo Ribeiro: 8+ 12.5 | Rodrigo Ribeiro: 9+ 17.5 | Rodrigo Ribeiro: 10+ 22 | Anton Kade: 3+ 1.4 | Anton Kade: 4+ 2.02 | Anton Kade: 5+ 3.25 | Anton Kade: 6+ 5.7 | Anton Kade: 7+ 9.75 | Anton Kade: 8+ 15.5 | Anton Kade: 9+ 20 | Michael Gregoritsch: 3+ 1.44 | Michael Gregoritsch: 4+ 2.07 | Michael Gregoritsch: 5+ 3.4 | Michael Gregoritsch: 6+ 6 | Michael Gregoritsch: 7+ 10.25 | Michael Gregoritsch: 8+ 16 | Michael Gregoritsch: 9+ 21 | Alexis Claude-Maurice: 3+ 1.47 | Alexis Claude-Maurice: 4+ 2.2 | Alexis Claude-Maurice: 5+ 3.7 | Alexis Claude-Maurice: 6+ 6.5 | Alexis Claude-Maurice: 7+ 11.25 | Alexis Claude-Maurice: 8+ 17 | Alexis Claude-Maurice: 9+ 22 | Uchenna Ogundu: 3+ 1.5 | Uchenna Ogundu: 4+ 2.2 | Uchenna Ogundu: 5+ 3.7 | Uchenna Ogundu: 6+ 6.6 | Uchenna Ogundu: 7+ 11.25 | Uchenna Ogundu: 8+ 17 | Uchenna Ogundu: 9+ 22 | Mert Kömür: 2+ 1.16 | Mert Kömür: 3+ 1.57 | Mert Kömür: 4+ 2.35 | Mert Kömür: 5+ 4.05 | Mert Kömür: 6+ 7.3 | Mert Kömür: 7+ 12.5 | Mert Kömür: 8+ 18 | Mert Kömür: 9+ 22 | Arijon Ibrahimović: 2+ 1.23 | Arijon Ibrahimović: 3+ 1.72 | Arijon Ibrahimović: 4+ 2.8 | Arijon Ibrahimović: 5+ 5.1 | Arijon Ibrahimović: 6+ 9.25 | Arijon Ibrahimović: 7+ 15 | Arijon Ibrahimović: 8+ 21 | Deniz Zeitler: 2+ 1.3 | Deniz Zeitler: 3+ 1.93 | Deniz Zeitler: 4+ 3.3 | Deniz Zeitler: 5+ 6.2 | Deniz Zeitler: 6+ 11.25 | Deniz Zeitler: 7+ 17.5 | Deniz Zeitler: 8+ 22 | Oliver Batista Meier: 2+ 1.33 | Oliver Batista Meier: 3+ 2 | Oliver Batista Meier: 4+ 3.55 | Oliver Batista Meier: 5+ 6.7 | Oliver Batista Meier: 6+ 12 | Oliver Batista Meier: 7+ 18.5 | Oliver Batista Meier: 8+ 23 | Rayan Philippe: 2+ 1.35 | Rayan Philippe: 3+ 2.07 | Rayan Philippe: 4+ 3.7 | Rayan Philippe: 5+ 7.1 | Rayan Philippe: 6+ 12.5 | Rayan Philippe: 7+ 19 | Rayan Philippe: 8+ 23 | Stefano Marino: 2+ 1.36 | Stefano Marino: 3+ 2.07 | Stefano Marino: 4+ 3.75 | Stefano Marino: 5+ 7.2 | Stefano Marino: 6+ 13 | Stefano Marino: 7+ 19 | Stefano Marino: 8+ 23 | Steffen Tigges: 2+ 1.36 | Steffen Tigges: 3+ 2.1 | Steffen Tigges: 4+ 3.8 | Steffen Tigges: 5+ 7.2 | Steffen Tigges: 6+ 13 | Steffen Tigges: 7+ 19 | Steffen Tigges: 8+ 23 | Marvin Pieringer: 1+ 1.1 | Marvin Pieringer: 2+ 1.57 | Marvin Pieringer: 3+ 2.75 | Marvin Pieringer: 4+ 5.4 | Marvin Pieringer: 5+ 10.75 | Marvin Pieringer: 6+ 17.5 | Marvin Pieringer: 7+ 22 | Ruben Muller: 1+ 1.11 | Ruben Muller: 2+ 1.6 | Ruben Muller: 3+ 2.77 | Ruben Muller: 4+ 5.5 | Ruben Muller: 5+ 11 | Ruben Muller: 6+ 18 | Ruben Muller: 7+ 23 | Fabian Rieder: 1+ 1.15 | Fabian Rieder: 2+ 1.78 | Fabian Rieder: 3+ 3.35 | Fabian Rieder: 4+ 7 | Fabian Rieder: 5+ 13.5 | Fabian Rieder: 6+ 20 | Robin Fellhauer: 1+ 1.15 | Robin Fellhauer: 2+ 1.78 | Robin Fellhauer: 3+ 3.35 | Robin Fellhauer: 4+ 7 | Robin Fellhauer: 5+ 13.5 | Robin Fellhauer: 6+ 20 | Laurin Ulrich: 1+ 1.23 | Laurin Ulrich: 2+ 2.1 | Laurin Ulrich: 3+ 4.5 | Laurin Ulrich: 4+ 9.75 | Laurin Ulrich: 5+ 17.5 | Laurin Ulrich: 6+ 23 | Marius Wolf: 1+ 1.25 | Marius Wolf: 2+ 2.18 | Marius Wolf: 3+ 4.75 | Marius Wolf: 4+ 10.5 | Marius Wolf: 5+ 18 | Marius Wolf: 6+ 23 | Santiago Castaneda: 1+ 1.25 | Santiago Castaneda: 2+ 2.18 | Santiago Castaneda: 3+ 4.7 | Santiago Castaneda: 4+ 10.25 | Santiago Castaneda: 5+ 18 | Santiago Castaneda: 6+ 23 | Tim Schnitzer: 1+ 1.34 | Tim Schnitzer: 2+ 2.55 | Tim Schnitzer: 3+ 6 | Tim Schnitzer: 4+ 13 | Tim Schnitzer: 5+ 21 | Niklas Mohr: 1+ 1.35 | Niklas Mohr: 2+ 2.57 | Niklas Mohr: 3+ 6.2 | Niklas Mohr: 4+ 13.5 | Niklas Mohr: 5+ 21 | Raphael Obermair: 1+ 1.37 | Raphael Obermair: 2+ 2.67 | Raphael Obermair: 3+ 6.5 | Raphael Obermair: 4+ 14 | Raphael Obermair: 5+ 21 | Clemens Lippmann: 1+ 1.4 | Clemens Lippmann: 2+ 2.77 | Clemens Lippmann: 3+ 6.8 | Clemens Lippmann: 4+ 14.5 | Clemens Lippmann: 5+ 22 | Hennes Behrens: 1+ 1.52 | Hennes Behrens: 2+ 3.4 | Hennes Behrens: 3+ 8.75 | Hennes Behrens: 4+ 17.5 | Hennes Behrens: 5+ 23 | Han-Noah Massengo: 1+ 1.53 | Han-Noah Massengo: 2+ 3.5 | Han-Noah Massengo: 3+ 9 | Han-Noah Massengo: 4+ 18 | Han-Noah Massengo: 5+ 23 | Tom Baack: 1+ 1.53 | Tom Baack: 2+ 3.45 | Tom Baack: 3+ 8.75 | Tom Baack: 4+ 17.5 | Tom Baack: 5+ 23 | Yannik Keitel: 1+ 1.65 | Yannik Keitel: 2+ 4 | Yannik Keitel: 3+ 10.5 | Yannik Keitel: 4+ 19.5 | Yannik Keitel: 5+ 24 | Young-woo Seol: 1+ 1.67 | Young-woo Seol: 2+ 4.2 | Young-woo Seol: 3+ 11 | Young-woo Seol: 4+ 20 | Jano ter Horst: 1+ 1.7 | Jano ter Horst: 2+ 4.25 | Jano ter Horst: 3+ 11.25 | Jano ter Horst: 4+ 20 | Jonah Sticker: 1+ 1.7 | Jonah Sticker: 2+ 4.25 | Jonah Sticker: 3+ 11.25 | Jonah Sticker: 4+ 20 | Calvin Brackelmann: 1+ 1.72 | Calvin Brackelmann: 2+ 4.5 | Calvin Brackelmann: 3+ 12 | Calvin Brackelmann: 4+ 21 | Abdulai Juma Bah: 1+ 1.91 | Abdulai Juma Bah: 2+ 5.5 | Abdulai Juma Bah: 3+ 14.5 | Abdulai Juma Bah: 4+ 22 | Felix Gotze: 1+ 2.25 | Felix Gotze: 2+ 7.4 | Felix Gotze: 3+ 18 | Felix Gotze: 4+ 24 | Tjark Scheller: 1+ 2.3 | Tjark Scheller: 2+ 7.8 | Tjark Scheller: 3+ 18.5 | Tjark Scheller: 4+ 24
+- **Goalkeeper Saves**: Nahuel Noll: 4+ 1.5 | Nahuel Noll: 5+ 2.07 | Nahuel Noll: 6+ 3.2 | Nahuel Noll: 7+ 5.2 | Nahuel Noll: 8+ 8.75 | Finn Dahmen: 2+ 1.19 | Finn Dahmen: 3+ 1.65 | Finn Dahmen: 4+ 2.57 | Finn Dahmen: 5+ 4.55 | Finn Dahmen: 6+ 8.25
+- **First-Half Result**: FC Augsburg 2.02 | Draw 2.62 | SC Paderborn 07 4.7
+- **Over/Under First Half Goals**: Over 0.5 1.23 | Under 0.5 4 | Over 1.5 2.02 | Under 1.5 1.78 | Over 2.5 4 | Under 2.5 1.23 | Over 3.5 8.25 | Under 3.5 1.07 | Over 4.5 13.5 | Under 4.5 1.015
+- **Over/Under 1st Half Corners**: Over 1.5 1.03 | Under 1.5 10.25 | Over 2.5 1.11 | Under 2.5 5.8 | Over 3.5 1.3 | Under 3.5 3.3 | Over 4.5 1.67 | Under 4.5 2.1 | Over 5.5 2.37 | Under 5.5 1.55 | Over 6.5 3.6 | Under 6.5 1.26 | Over 7.5 5.6 | Under 7.5 1.12 | Over 8.5 8.25 | Under 8.5 1.05 | Over 9.5 11 | Under 9.5 1.02
+- **Total Cards (Over/Under) First Half**: Over 0.5 1.38 | Under 0.5 2.87 | Over 1.5 2.32 | Under 1.5 1.57
+- **FC Augsburg - Over/Under Total Goals**: Over 0.5 1.08 | Under 0.5 7 | Over 1.5 1.39 | Under 1.5 2.85 | Over 2.5 2.15 | Under 2.5 1.65 | Over 3.5 3.75 | Under 3.5 1.24 | Over 4.5 6.8 | Under 4.5 1.08 | Over 5.5 10.5 | Under 5.5 1.025 | Over 6.5 13.5 | Under 6.5 1.007
+- **SC Paderborn 07 - Over/Under Total Goals**: Over 0.5 1.32 | Under 0.5 3.2 | Over 1.5 2.47 | Under 1.5 1.5 | Over 2.5 5.5 | Under 2.5 1.13 | Over 3.5 10.25 | Under 3.5 1.03 | Over 4.5 14 | Under 4.5 1.005
+- **Both Teams to Score or Over 2.5**: Yes 1.23 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 3.9
+- **Draw No Bet**: FC Augsburg 1.26 | SC Paderborn 07 3.65
+- **Handicap Match Result**: FC Augsburg -4 0 14.5 | Draw -4 0 10.25 | SC Paderborn 07 +4 1.09 | FC Augsburg -3 0 7.7 | Draw -3 0 6.8 | SC Paderborn 07 +3 1.25 | FC Augsburg -2 0 4.05 | Draw -2 0 4.8 | SC Paderborn 07 +2 1.6 | FC Augsburg -1 0 2.32 | Draw -1 0 4.1 | SC Paderborn 07 +1 2.45 | FC Augsburg +1 0 1.2 | Draw +1 0 6.8 | SC Paderborn 07 -1 10.5
+- **Halftime/Full Time**: FC Augsburg / FC Augsburg 2.3 | FC Augsburg / Draw 15 | FC Augsburg / SC Paderborn 07 37 | Draw / FC Augsburg 4.65 | Draw / Draw 7.9 | Draw / SC Paderborn 07 11.5 | SC Paderborn 07 / FC Augsburg 18 | SC Paderborn 07 / Draw 16 | SC Paderborn 07 / SC Paderborn 07 8.25
+- **Correct Score**: 1 - 0 11.75 | 2 - 0 12 | 2 - 1 9.25 | 3 - 0 15 | 3 - 1 11.5 | 3 - 2 17 | 4 - 0 25 | 4 - 1 18.5 | 4 - 2 28 | 4 - 3 60 | 5 - 0 50 | 5 - 1 37 | 5 - 2 55 | 5 - 3 120 | 5 - 4 350 | 6 - 0 120 | 6 - 1 90 | 6 - 2 150 | 6 - 3 300 | 6 - 4 900 | 7 - 0 350 | 7 - 1 250 | 7 - 2 350 | 7 - 3 800 | 8 - 0 1000 | 8 - 1 800 | 8 - 2 1250 | 0 - 0 14.5 | 1 - 1 10.75 | 2 - 2 13.5 | 3 - 3 37 | 4 - 4 175 | 0 - 1 20 | 0 - 2 40 | 1 - 2 17 | 0 - 3 90 | 1 - 3 40 | 2 - 3 32 | 0 - 4 300 | 1 - 4 150 | 2 - 4 100 | 3 - 4 120 | 0 - 5 1000 | 1 - 5 500 | 2 - 5 400 | 3 - 5 500 | 4 - 5 700
+- **Next Team to Score (Goal 1)**: FC Augsburg 1.47 | No Score 14.5 | SC Paderborn 07 2.7
+- **Over/Under First Half Goals FC Augsburg**: Over 0.5 1.47 | Under 0.5 2.55 | Over 1.5 3.15 | Under 1.5 1.33 | Over 2.5 7.2 | Under 2.5 1.07 | Over 3.5 12 | Under 3.5 1.015
+- **Over/Under First Half Goals SC Paderborn 07**: Over 0.5 2.2 | Under 0.5 1.62 | Over 1.5 6.5 | Under 1.5 1.09 | Over 2.5 12.5 | Under 2.5 1.01
+- **Over/Under Second Half Goals**: Over 0.5 1.12 | Under 0.5 6.1 | Over 1.5 1.53 | Under 1.5 2.45 | Over 2.5 2.57 | Under 2.5 1.5
+- **Goals**: 0-2 3.1 | 0-3 1.91 | 0-4 1.4 | 1-2 2.95 | 1-3 1.83 | 1-4 1.39 | 1-5 1.19 | 2-4 1.57 | 2-5 1.31 | 2-6 1.2 | 3-4 2.1 | 3-5 1.65 | 3-6 1.45 | 5-6 3.3
+- **Goals (extra)**: 0-1 6.4 | 2-3 2.37 | 4-6 2.15 | 7+ 8.5
+- **Method of Goal Score (Goal 1)**: Shot 1.4 | Header 5.4 | Penalty 6.6 | Own Goal 29 | Free Kick 14 | No Score 14.5
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.88
+- **First Team to Score 2 Goals**: FC Augsburg 2 1.6 | Neither 2 4.2 | SC Paderborn 07 2 4.05 | FC Augsburg 3 2.22 | Neither 3 1.87 | SC Paderborn 07 3 8
+- **FC Augsburg Goals**: 0 7 | 0 3.2 | 1 0 4 | 1 0 2.5 | 2 0 3.4 | 2 0 3.75 | 3 0 4.15 | 3 0 8.25 | 4+ 3.75 | 4+ 10.25
+- **Total Red Cards**: Over 0.5 5.6 | Under 0.5 1.12
+- **Both teams to receive 2+ cards**: Yes 2.47 | No 1.5
+- **Shots On Target**: Over 7.5 1.14 | Under 7.5 5.2 | Over 8.5 1.26 | Under 8.5 3.6 | Over 9.5 1.45 | Under 9.5 2.62 | Over 10.5 1.75 | Under 10.5 2.02 | Over 11.5 2.15 | Under 11.5 1.65 | Over 12.5 2.82 | Under 12.5 1.39 | Over 13.5 3.8 | Under 13.5 1.24 | Over 14.5 5.1 | Under 14.5 1.14 | Over 15.5 6.9 | Under 15.5 1.08
+- **FC Augsburg Shots On Target**: Over 3.5 1.09 | Under 3.5 6.7 | Over 4.5 1.21 | Under 4.5 4.1 | Over 5.5 1.44 | Under 5.5 2.67 | Over 6.5 1.83 | Under 6.5 1.91 | Over 7.5 2.47 | Under 7.5 1.5 | Over 8.5 3.55 | Under 8.5 1.27 | Over 9.5 5.1 | Under 9.5 1.14
+- **SC Paderborn 07 Shots On Target**: Over 1.5 1.06 | Under 1.5 7.7 | Over 2.5 1.22 | Under 2.5 4 | Over 3.5 1.55 | Under 3.5 2.35 | Over 4.5 2.2 | Under 4.5 1.62 | Over 5.5 3.35 | Under 5.5 1.3 | Over 6.5 5.3 | Under 6.5 1.13 | Over 7.5 8 | Under 7.5 1.06
+- **Total Shots**: Over 27.5 1.28 | Under 27.5 3.45 | Over 28.5 1.39 | Under 28.5 2.87 | Over 29.5 1.52 | Under 29.5 2.42 | Over 30.5 1.7 | Under 30.5 2.07 | Over 31.5 1.93 | Under 31.5 1.82 | Over 32.5 2.2 | Under 32.5 1.62 | Over 33.5 2.57 | Under 33.5 1.47 | Over 34.5 3.05 | Under 34.5 1.35 | Over 35.5 3.6 | Under 35.5 1.26
+- **To score 2+ Goals**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 7.1 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 7.7 | Anton Kade: Anton Kade (FC Augsburg) 8.25 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 9.5 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 11.75 | Stefano Marino: Stefano Marino (SC Paderborn 07) 12.5 | Mert Kömür: Mert Kömür (FC Augsburg) 14.5 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 15.5 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 16 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 16 | Fabian Rieder: Fabian Rieder (FC Augsburg) 17.5 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 17.5 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 19.5 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 21 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 22 | Ruben Muller: Ruben Muller (SC Paderborn 07) 30 | Marius Wolf: Marius Wolf (FC Augsburg) 37 | Hennes Behrens: Hennes Behrens (FC Augsburg) 40 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 45 | Young-woo Seol: Young-woo Seol (FC Augsburg) 45 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 50 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 50 | Yannik Keitel: Yannik Keitel (FC Augsburg) 55 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 55 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 55 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 60 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 60 | Tom Baack: Tom Baack (SC Paderborn 07) 60 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 60 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 70 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 70 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 70 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 70 | Felix Gotze: Felix Gotze (SC Paderborn 07) 75 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 75
+- **Player Hat-Trick**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 27 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 30 | Anton Kade: Anton Kade (FC Augsburg) 32 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 37 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 45 | Stefano Marino: Stefano Marino (SC Paderborn 07) 50 | Mert Kömür: Mert Kömür (FC Augsburg) 55 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 60 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 60 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 60 | Fabian Rieder: Fabian Rieder (FC Augsburg) 65 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 65 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 70 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 75 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 75 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 90 | Hennes Behrens: Hennes Behrens (FC Augsburg) 90 | Marius Wolf: Marius Wolf (FC Augsburg) 90 | Young-woo Seol: Young-woo Seol (FC Augsburg) 90 | Ruben Muller: Ruben Muller (SC Paderborn 07) 90 | Yannik Keitel: Yannik Keitel (FC Augsburg) 100 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 100 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 100 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 100 | Tom Baack: Tom Baack (SC Paderborn 07) 100 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 100 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 100 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 100 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 100 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 100 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 100 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 100 | Felix Gotze: Felix Gotze (SC Paderborn 07) 100 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 100 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 100
+- **Player to Score or Give an Assist**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 1.78 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 1.98 | Anton Kade: Anton Kade (FC Augsburg) 1.8 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 1.98 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 1.82 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 2.15 | Mert Kömür: Mert Kömür (FC Augsburg) 2.1 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 3.55 | Fabian Rieder: Fabian Rieder (FC Augsburg) 2.27 | Hennes Behrens: Hennes Behrens (FC Augsburg) 2.4 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 2.62 | Marius Wolf: Marius Wolf (FC Augsburg) 2.9 | Young-woo Seol: Young-woo Seol (FC Augsburg) 2.95 | Stefano Marino: Stefano Marino (SC Paderborn 07) 2.12 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 2.32 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 2.42 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 2.2 | Tom Baack: Tom Baack (SC Paderborn 07) 3.95 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 2.32 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 4.05 | Ruben Muller: Ruben Muller (SC Paderborn 07) 2.55 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 3.55 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 4.2 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 3.65 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 4.35 | Felix Gotze: Felix Gotze (SC Paderborn 07) 6.1 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 3.55 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 2.32
+- **Michael Gregoritsch Total Assists**: Michael Gregoritsch: 1+ 4.3 | Michael Gregoritsch: 2+ 17.5 | Michael Gregoritsch: 3+ 24
+- **Arijon Ibrahimović Total Assists**: Arijon Ibrahimović: 1+ 3.7 | Arijon Ibrahimović: 2+ 15 | Arijon Ibrahimović: 3+ 24
+- **Anton Kade Total Assists**: Anton Kade: 1+ 3.9 | Anton Kade: 2+ 16 | Anton Kade: 3+ 24
+- **Uchenna Ogundu Total Assists**: Uchenna Ogundu: 1+ 4.5 | Uchenna Ogundu: 2+ 18
+- **Rodrigo Ribeiro Total Assists**: Rodrigo Ribeiro: 1+ 4.25 | Rodrigo Ribeiro: 2+ 17.5 | Rodrigo Ribeiro: 3+ 24
+- **Alexis Claude-Maurice Total Assists**: Alexis Claude-Maurice: 1+ 3.7 | Alexis Claude-Maurice: 2+ 15 | Alexis Claude-Maurice: 3+ 24
+- **Mert Kömür Total Assists**: Mert Kömür: 1+ 3.8 | Mert Kömür: 2+ 15.5 | Mert Kömür: 3+ 24
+- **Han-Noah Massengo Total Assists**: Han-Noah Massengo: 1+ 5.2 | Han-Noah Massengo: 2+ 20
+- **Fabian Rieder Total Assists**: Fabian Rieder: 1+ 3.95 | Fabian Rieder: 2+ 16.5 | Fabian Rieder: 3+ 24
+- **Hennes Behrens Total Assists**: Hennes Behrens: 1+ 3 | Hennes Behrens: 2+ 11.75 | Hennes Behrens: 3+ 22
+- **Robin Fellhauer Total Assists**: Robin Fellhauer: 1+ 4.75 | Robin Fellhauer: 2+ 19
+- **Marius Wolf Total Assists**: Marius Wolf: 1+ 4.15 | Marius Wolf: 2+ 17 | Marius Wolf: 3+ 24
+- **Young-woo Seol Total Assists**: Young-woo Seol: 1+ 4 | Young-woo Seol: 2+ 16.5 | Young-woo Seol: 3+ 24
+- **Stefano Marino Total Assists**: Stefano Marino: 1+ 4.35 | Stefano Marino: 2+ 18 | Stefano Marino: 3+ 24
+- **Rayan Philippe Total Assists**: Rayan Philippe: 1+ 4.5 | Rayan Philippe: 2+ 18
+- **Marvin Pieringer Total Assists**: Marvin Pieringer: 1+ 4.8 | Marvin Pieringer: 2+ 19
+- **Steffen Tigges Total Assists**: Steffen Tigges: 1+ 4.1 | Steffen Tigges: 2+ 17 | Steffen Tigges: 3+ 24
+- **Tom Baack Total Assists**: Tom Baack: 1+ 5.2 | Tom Baack: 2+ 20
+- **Oliver Batista Meier Total Assists**: Oliver Batista Meier: 1+ 3.7 | Oliver Batista Meier: 2+ 15 | Oliver Batista Meier: 3+ 24
+- **Santiago Castaneda Total Assists**: Santiago Castaneda: 1+ 5.3 | Santiago Castaneda: 2+ 20
+- **Ruben Muller Total Assists**: Ruben Muller: 1+ 3.7 | Ruben Muller: 2+ 15 | Ruben Muller: 3+ 24
+- **Laurin Ulrich Total Assists**: Laurin Ulrich: 1+ 4.85 | Laurin Ulrich: 2+ 19.5
+- **Niklas Mohr Total Assists**: Niklas Mohr: 1+ 5.7 | Niklas Mohr: 2+ 21
+- **Raphael Obermair Total Assists**: Raphael Obermair: 1+ 4.85 | Raphael Obermair: 2+ 19.5
+- **Jonah Sticker Total Assists**: Jonah Sticker: 1+ 5.2 | Jonah Sticker: 2+ 20
+- **Clemens Lippmann Total Assists**: Clemens Lippmann: 1+ 4.85 | Clemens Lippmann: 2+ 19.5
+- **Deniz Zeitler Total Assists**: Deniz Zeitler: 1+ 3.95 | Deniz Zeitler: 2+ 16 | Deniz Zeitler: 3+ 24
+- **Felix Gotze Total Assists**: Felix Gotze: 1+ 7.1 | Felix Gotze: 2+ 23
+- **To Get a Card**: Fabian Rieder: Fabian Rieder (FC Augsburg) 3.3 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 3.45 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 3.5 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 3.65 | Yannik Keitel: Yannik Keitel (FC Augsburg) 3.7 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 3.75 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 3.85 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 3.9 | Tom Baack: Tom Baack (SC Paderborn 07) 3.95 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 4.05 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 4.15 | Hennes Behrens: Hennes Behrens (FC Augsburg) 4.2 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 4.2 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 4.35 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 4.35 | Marius Wolf: Marius Wolf (FC Augsburg) 4.4 | Young-woo Seol: Young-woo Seol (FC Augsburg) 4.45 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 4.45 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 4.5 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 4.7 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 4.7 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 4.75 | Felix Gotze: Felix Gotze (SC Paderborn 07) 4.8 | Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 4.9 | Anton Kade: Anton Kade (FC Augsburg) 5 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 5 | Stefano Marino: Stefano Marino (SC Paderborn 07) 5 | Mert Kömür: Mert Kömür (FC Augsburg) 5.3 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 5.3 | Ruben Muller: Ruben Muller (SC Paderborn 07) 5.3 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 5.5 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 5.7 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 5.8 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 6.2 | Finn Dahmen: Finn Dahmen (FC Augsburg) 8.25 | Nahuel Noll: Nahuel Noll (SC Paderborn 07) 9
+- **To Get a Red Card**: Fabian Rieder: Fabian Rieder (FC Augsburg) 25 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 25 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 26 | Yannik Keitel: Yannik Keitel (FC Augsburg) 27 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 27 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 28 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 28 | Tom Baack: Tom Baack (SC Paderborn 07) 28 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 29 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 29 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 29 | Hennes Behrens: Hennes Behrens (FC Augsburg) 30 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 30 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 30 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 32 | Marius Wolf: Marius Wolf (FC Augsburg) 32 | Young-woo Seol: Young-woo Seol (FC Augsburg) 32 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 32 | Felix Gotze: Felix Gotze (SC Paderborn 07) 32 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 32 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 32 | Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 35 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 35 | Anton Kade: Anton Kade (FC Augsburg) 35 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 35 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 35 | Stefano Marino: Stefano Marino (SC Paderborn 07) 35 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 37 | Mert Kömür: Mert Kömür (FC Augsburg) 37 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 37 | Ruben Muller: Ruben Muller (SC Paderborn 07) 37 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 40 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 40 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 40 | Finn Dahmen: Finn Dahmen (FC Augsburg) 55 | Nahuel Noll: Nahuel Noll (SC Paderborn 07) 55
+- **Player to Receive First Booking**: Fabian Rieder: Fabian Rieder (FC Augsburg) 11.5 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 12 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 12 | Yannik Keitel: Yannik Keitel (FC Augsburg) 13 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 13 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 13 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 13.5 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 13.5 | Tom Baack: Tom Baack (SC Paderborn 07) 13.5 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 14 | Hennes Behrens: Hennes Behrens (FC Augsburg) 14.5 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 14.5 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 14.5 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 15 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 15 | Marius Wolf: Marius Wolf (FC Augsburg) 15.5 | Young-woo Seol: Young-woo Seol (FC Augsburg) 15.5 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 15.5 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 16 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 16.5 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 16.5 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 16.5 | Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 17 | Felix Gotze: Felix Gotze (SC Paderborn 07) 17 | Anton Kade: Anton Kade (FC Augsburg) 17.5 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 17.5 | Stefano Marino: Stefano Marino (SC Paderborn 07) 17.5 | Mert Kömür: Mert Kömür (FC Augsburg) 18.5 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 18.5 | Ruben Muller: Ruben Muller (SC Paderborn 07) 18.5 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 19 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 20 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 20 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 22 | Finn Dahmen: Finn Dahmen (FC Augsburg) 29 | Nahuel Noll: Nahuel Noll (SC Paderborn 07) 32
+- **Michael Gregoritsch Total Passes**: Michael Gregoritsch: 24+ 1.65 | Michael Gregoritsch: 26+ 1.82 | Michael Gregoritsch: 28+ 2 | Michael Gregoritsch: 30+ 2.22 | Michael Gregoritsch: 32+ 2.5 | Michael Gregoritsch: 34+ 2.8 | Michael Gregoritsch: 36+ 3.15
+- **Arijon Ibrahimović Total Passes**: Arijon Ibrahimović: 40+ 1.7 | Arijon Ibrahimović: 43+ 1.88 | Arijon Ibrahimović: 46+ 2.1 | Arijon Ibrahimović: 49+ 2.35 | Arijon Ibrahimović: 52+ 2.65 | Arijon Ibrahimović: 55+ 3 | Arijon Ibrahimović: 58+ 3.45
+- **Anton Kade Total Passes**: Anton Kade: 38+ 1.7 | Anton Kade: 41+ 1.88 | Anton Kade: 44+ 2.1 | Anton Kade: 47+ 2.37 | Anton Kade: 50+ 2.7 | Anton Kade: 53+ 3.1 | Anton Kade: 56+ 3.55
+- **Uchenna Ogundu Total Passes**: Uchenna Ogundu: 23+ 1.67 | Uchenna Ogundu: 25+ 1.85 | Uchenna Ogundu: 27+ 2.07 | Uchenna Ogundu: 29+ 2.32 | Uchenna Ogundu: 31+ 2.62 | Uchenna Ogundu: 33+ 2.95 | Uchenna Ogundu: 35+ 3.35
+- **Rodrigo Ribeiro Total Passes**: Rodrigo Ribeiro: 22+ 1.62 | Rodrigo Ribeiro: 24+ 1.8 | Rodrigo Ribeiro: 26+ 2.02 | Rodrigo Ribeiro: 28+ 2.25 | Rodrigo Ribeiro: 30+ 2.55 | Rodrigo Ribeiro: 32+ 2.9 | Rodrigo Ribeiro: 34+ 3.3
+- **Alexis Claude-Maurice Total Passes**: Alexis Claude-Maurice: 35+ 1.67 | Alexis Claude-Maurice: 38+ 1.87 | Alexis Claude-Maurice: 41+ 2.1 | Alexis Claude-Maurice: 44+ 2.4 | Alexis Claude-Maurice: 47+ 2.75 | Alexis Claude-Maurice: 50+ 3.15 | Alexis Claude-Maurice: 53+ 3.7
+- **Yannik Keitel Total Passes**: Yannik Keitel: 62+ 1.67 | Yannik Keitel: 67+ 1.87 | Yannik Keitel: 72+ 2.1 | Yannik Keitel: 77+ 2.37 | Yannik Keitel: 82+ 2.72 | Yannik Keitel: 87+ 3.1 | Yannik Keitel: 92+ 3.6
+- **Mert Kömür Total Passes**: Mert Kömür: 32+ 1.62 | Mert Kömür: 35+ 1.83 | Mert Kömür: 38+ 2.1 | Mert Kömür: 41+ 2.4 | Mert Kömür: 44+ 2.8 | Mert Kömür: 47+ 3.25 | Mert Kömür: 50+ 3.85
+- **Han-Noah Massengo Total Passes**: Han-Noah Massengo: 44+ 1.67 | Han-Noah Massengo: 47+ 1.83 | Han-Noah Massengo: 50+ 2.02 | Han-Noah Massengo: 53+ 2.22 | Han-Noah Massengo: 56+ 2.47 | Han-Noah Massengo: 59+ 2.77 | Han-Noah Massengo: 62+ 3.1
+- **Fabian Rieder Total Passes**: Fabian Rieder: 54+ 1.67 | Fabian Rieder: 58+ 1.87 | Fabian Rieder: 62+ 2.07 | Fabian Rieder: 66+ 2.32 | Fabian Rieder: 70+ 2.62 | Fabian Rieder: 74+ 2.95 | Fabian Rieder: 78+ 3.4
+- **Tim Schnitzer Total Passes**: Tim Schnitzer: 69+ 1.65 | Tim Schnitzer: 74+ 1.83 | Tim Schnitzer: 79+ 2.07 | Tim Schnitzer: 84+ 2.32 | Tim Schnitzer: 89+ 2.65 | Tim Schnitzer: 94+ 3.05 | Tim Schnitzer: 99+ 3.5
+- **Hennes Behrens Total Passes**: Hennes Behrens: 42+ 1.7 | Hennes Behrens: 45+ 1.88 | Hennes Behrens: 48+ 2.07 | Hennes Behrens: 51+ 2.32 | Hennes Behrens: 54+ 2.6 | Hennes Behrens: 57+ 2.95 | Hennes Behrens: 60+ 3.35
+- **Calvin Brackelmann Total Passes**: Calvin Brackelmann: 58+ 1.65 | Calvin Brackelmann: 63+ 1.85 | Calvin Brackelmann: 68+ 2.07 | Calvin Brackelmann: 73+ 2.37 | Calvin Brackelmann: 78+ 2.72 | Calvin Brackelmann: 83+ 3.15 | Calvin Brackelmann: 88+ 3.7
+- **Robin Fellhauer Total Passes**: Robin Fellhauer: 46+ 1.67 | Robin Fellhauer: 49+ 1.83 | Robin Fellhauer: 52+ 2.02 | Robin Fellhauer: 55+ 2.22 | Robin Fellhauer: 58+ 2.47 | Robin Fellhauer: 61+ 2.75 | Robin Fellhauer: 64+ 3.05
+- **Marius Wolf Total Passes**: Marius Wolf: 53+ 1.67 | Marius Wolf: 57+ 1.87 | Marius Wolf: 61+ 2.07 | Marius Wolf: 65+ 2.35 | Marius Wolf: 69+ 2.65 | Marius Wolf: 73+ 3 | Marius Wolf: 77+ 3.45
+- **Abdulai Juma Bah Total Passes**: Abdulai Juma Bah: 69+ 1.67 | Abdulai Juma Bah: 74+ 1.85 | Abdulai Juma Bah: 79+ 2.07 | Abdulai Juma Bah: 84+ 2.35 | Abdulai Juma Bah: 89+ 2.67 | Abdulai Juma Bah: 94+ 3.1 | Abdulai Juma Bah: 99+ 3.55
+- **Young-woo Seol Total Passes**: Young-woo Seol: 42+ 1.67 | Young-woo Seol: 45+ 1.83 | Young-woo Seol: 48+ 2.02 | Young-woo Seol: 51+ 2.25 | Young-woo Seol: 54+ 2.52 | Young-woo Seol: 57+ 2.82 | Young-woo Seol: 60+ 3.2
+- **Finn Dahmen Total Passes**: Finn Dahmen: 35+ 1.67 | Finn Dahmen: 38+ 1.87 | Finn Dahmen: 41+ 2.1 | Finn Dahmen: 44+ 2.4 | Finn Dahmen: 47+ 2.75 | Finn Dahmen: 50+ 3.2 | Finn Dahmen: 53+ 3.7
+- **Stefano Marino Total Passes**: Stefano Marino: 24+ 1.7 | Stefano Marino: 26+ 1.87 | Stefano Marino: 28+ 2.07 | Stefano Marino: 30+ 2.3 | Stefano Marino: 32+ 2.57 | Stefano Marino: 34+ 2.92 | Stefano Marino: 36+ 3.3
+- **Rayan Philippe Total Passes**: Rayan Philippe: 24+ 1.65 | Rayan Philippe: 26+ 1.8 | Rayan Philippe: 28+ 2 | Rayan Philippe: 30+ 2.22 | Rayan Philippe: 32+ 2.47 | Rayan Philippe: 34+ 2.8 | Rayan Philippe: 36+ 3.15
+- **Marvin Pieringer Total Passes**: Marvin Pieringer: 24+ 1.67 | Marvin Pieringer: 26+ 1.85 | Marvin Pieringer: 28+ 2.05 | Marvin Pieringer: 30+ 2.27 | Marvin Pieringer: 32+ 2.55 | Marvin Pieringer: 34+ 2.87 | Marvin Pieringer: 36+ 3.25
+- **Steffen Tigges Total Passes**: Steffen Tigges: 24+ 1.72 | Steffen Tigges: 26+ 1.9 | Steffen Tigges: 28+ 2.1 | Steffen Tigges: 30+ 2.35 | Steffen Tigges: 32+ 2.65 | Steffen Tigges: 34+ 3 | Steffen Tigges: 36+ 3.4
+- **Tom Baack Total Passes**: Tom Baack: 43+ 1.7 | Tom Baack: 46+ 1.85 | Tom Baack: 49+ 2.05 | Tom Baack: 52+ 2.27 | Tom Baack: 55+ 2.55 | Tom Baack: 58+ 2.85 | Tom Baack: 61+ 3.2
+- **Oliver Batista Meier Total Passes**: Oliver Batista Meier: 33+ 1.65 | Oliver Batista Meier: 36+ 1.85 | Oliver Batista Meier: 39+ 2.1 | Oliver Batista Meier: 42+ 2.42 | Oliver Batista Meier: 45+ 2.8 | Oliver Batista Meier: 48+ 3.25 | Oliver Batista Meier: 51+ 3.8
+- **Santiago Castaneda Total Passes**: Santiago Castaneda: 45+ 1.7 | Santiago Castaneda: 48+ 1.85 | Santiago Castaneda: 51+ 2.05 | Santiago Castaneda: 54+ 2.27 | Santiago Castaneda: 57+ 2.52 | Santiago Castaneda: 60+ 2.82 | Santiago Castaneda: 63+ 3.15
+- **Ruben Muller Total Passes**: Ruben Muller: 34+ 1.67 | Ruben Muller: 37+ 1.88 | Ruben Muller: 40+ 2.15 | Ruben Muller: 43+ 2.45 | Ruben Muller: 46+ 2.82 | Ruben Muller: 49+ 3.3 | Ruben Muller: 52+ 3.85
+- **Laurin Ulrich Total Passes**: Laurin Ulrich: 37+ 1.67 | Laurin Ulrich: 40+ 1.85 | Laurin Ulrich: 43+ 2.1 | Laurin Ulrich: 46+ 2.35 | Laurin Ulrich: 49+ 2.7 | Laurin Ulrich: 52+ 3.1 | Laurin Ulrich: 55+ 3.55
+- **Niklas Mohr Total Passes**: Niklas Mohr: 50+ 1.67 | Niklas Mohr: 54+ 1.85 | Niklas Mohr: 58+ 2.07 | Niklas Mohr: 62+ 2.35 | Niklas Mohr: 66+ 2.67 | Niklas Mohr: 70+ 3.05 | Niklas Mohr: 74+ 3.55
+- **Raphael Obermair Total Passes**: Raphael Obermair: 39+ 1.67 | Raphael Obermair: 42+ 1.87 | Raphael Obermair: 45+ 2.07 | Raphael Obermair: 48+ 2.32 | Raphael Obermair: 51+ 2.65 | Raphael Obermair: 54+ 3 | Raphael Obermair: 57+ 3.45
+- **Jonah Sticker Total Passes**: Jonah Sticker: 56+ 1.62 | Jonah Sticker: 61+ 1.83 | Jonah Sticker: 66+ 2.07 | Jonah Sticker: 71+ 2.37 | Jonah Sticker: 76+ 2.75 | Jonah Sticker: 81+ 3.2 | Jonah Sticker: 86+ 3.75
+- **Jano ter Horst Total Passes**: Jano ter Horst: 55+ 1.67 | Jano ter Horst: 59+ 1.85 | Jano ter Horst: 63+ 2.05 | Jano ter Horst: 67+ 2.3 | Jano ter Horst: 71+ 2.57 | Jano ter Horst: 75+ 2.92 | Jano ter Horst: 79+ 3.3
+- **Felix Gotze Total Passes**: Felix Gotze: 58+ 1.65 | Felix Gotze: 63+ 1.83 | Felix Gotze: 68+ 2.07 | Felix Gotze: 73+ 2.37 | Felix Gotze: 78+ 2.72 | Felix Gotze: 83+ 3.15 | Felix Gotze: 88+ 3.7
+- **Clemens Lippmann Total Passes**: Clemens Lippmann: 32+ 1.62 | Clemens Lippmann: 35+ 1.82 | Clemens Lippmann: 38+ 2.07 | Clemens Lippmann: 41+ 2.37 | Clemens Lippmann: 44+ 2.75 | Clemens Lippmann: 47+ 3.2 | Clemens Lippmann: 50+ 3.8
+- **Tjark Scheller Total Passes**: Tjark Scheller: 57+ 1.65 | Tjark Scheller: 62+ 1.85 | Tjark Scheller: 67+ 2.1 | Tjark Scheller: 72+ 2.4 | Tjark Scheller: 77+ 2.77 | Tjark Scheller: 82+ 3.2 | Tjark Scheller: 87+ 3.75
+- **Deniz Zeitler Total Passes**: Deniz Zeitler: 31+ 1.65 | Deniz Zeitler: 34+ 1.87 | Deniz Zeitler: 37+ 2.15 | Deniz Zeitler: 40+ 2.47 | Deniz Zeitler: 43+ 2.9 | Deniz Zeitler: 46+ 3.4 | Deniz Zeitler: 49+ 4.05
+- **Nahuel Noll Total Passes**: Nahuel Noll: 46+ 1.7 | Nahuel Noll: 49+ 1.87 | Nahuel Noll: 52+ 2.05 | Nahuel Noll: 55+ 2.27 | Nahuel Noll: 58+ 2.52 | Nahuel Noll: 61+ 2.8 | Nahuel Noll: 64+ 3.15
+- **Michael Gregoritsch Total Tackles**: Michael Gregoritsch: 1+ 1.67 | Michael Gregoritsch: 2+ 4.1 | Michael Gregoritsch: 3+ 10.5 | Michael Gregoritsch: 4+ 19.5
+- **Arijon Ibrahimović Total Tackles**: Arijon Ibrahimović: 1+ 1.27 | Arijon Ibrahimović: 2+ 2.2 | Arijon Ibrahimović: 3+ 4.8 | Arijon Ibrahimović: 4+ 10.25 | Arijon Ibrahimović: 5+ 18
+- **Anton Kade Total Tackles**: Anton Kade: 1+ 1.19 | Anton Kade: 2+ 1.9 | Anton Kade: 3+ 3.7 | Anton Kade: 4+ 7.8 | Anton Kade: 5+ 14.5
+- **Uchenna Ogundu Total Tackles**: Uchenna Ogundu: 1+ 1.67 | Uchenna Ogundu: 2+ 4.1 | Uchenna Ogundu: 3+ 10.75 | Uchenna Ogundu: 4+ 19.5
+- **Rodrigo Ribeiro Total Tackles**: Rodrigo Ribeiro: 1+ 1.62 | Rodrigo Ribeiro: 2+ 3.8 | Rodrigo Ribeiro: 3+ 9.75 | Rodrigo Ribeiro: 4+ 18.5
+- **Alexis Claude-Maurice Total Tackles**: Alexis Claude-Maurice: 1+ 1.14 | Alexis Claude-Maurice: 2+ 1.72 | Alexis Claude-Maurice: 3+ 3.1 | Alexis Claude-Maurice: 4+ 6.3 | Alexis Claude-Maurice: 5+ 12
+- **Yannik Keitel Total Tackles**: Yannik Keitel: 1+ 1.11 | Yannik Keitel: 2+ 1.6 | Yannik Keitel: 3+ 2.72 | Yannik Keitel: 4+ 5.3 | Yannik Keitel: 5+ 10.25
+- **Mert Kömür Total Tackles**: Mert Kömür: 1+ 1.36 | Mert Kömür: 2+ 2.47 | Mert Kömür: 3+ 5.8 | Mert Kömür: 4+ 12.5 | Mert Kömür: 5+ 20
+- **Han-Noah Massengo Total Tackles**: Han-Noah Massengo: 1+ 1.12 | Han-Noah Massengo: 2+ 1.62 | Han-Noah Massengo: 3+ 2.8 | Han-Noah Massengo: 4+ 5.5 | Han-Noah Massengo: 5+ 10.75
+- **Fabian Rieder Total Tackles**: Fabian Rieder: 1+ 1.09 | Fabian Rieder: 2+ 1.5 | Fabian Rieder: 3+ 2.37 | Fabian Rieder: 4+ 4.6 | Fabian Rieder: 5+ 8.75
+- **Tim Schnitzer Total Tackles**: Tim Schnitzer: 2+ 1.36 | Tim Schnitzer: 3+ 2.07 | Tim Schnitzer: 4+ 3.65 | Tim Schnitzer: 5+ 6.9 | Tim Schnitzer: 6+ 12.5
+- **Hennes Behrens Total Tackles**: Hennes Behrens: 2+ 1.35 | Hennes Behrens: 3+ 2.05 | Hennes Behrens: 4+ 3.6 | Hennes Behrens: 5+ 6.7 | Hennes Behrens: 6+ 12
+- **Calvin Brackelmann Total Tackles**: Calvin Brackelmann: 1+ 1.07 | Calvin Brackelmann: 2+ 1.45 | Calvin Brackelmann: 3+ 2.25 | Calvin Brackelmann: 4+ 4.2 | Calvin Brackelmann: 5+ 8
+- **Robin Fellhauer Total Tackles**: Robin Fellhauer: 1+ 1.11 | Robin Fellhauer: 2+ 1.57 | Robin Fellhauer: 3+ 2.67 | Robin Fellhauer: 4+ 5.2 | Robin Fellhauer: 5+ 10
+- **Marius Wolf Total Tackles**: Marius Wolf: 1+ 1.13 | Marius Wolf: 2+ 1.67 | Marius Wolf: 3+ 3 | Marius Wolf: 4+ 6 | Marius Wolf: 5+ 11.75
+- **Abdulai Juma Bah Total Tackles**: Abdulai Juma Bah: 2+ 1.35 | Abdulai Juma Bah: 3+ 2.02 | Abdulai Juma Bah: 4+ 3.55 | Abdulai Juma Bah: 5+ 6.7 | Abdulai Juma Bah: 6+ 12
+- **Young-woo Seol Total Tackles**: Young-woo Seol: 1+ 1.14 | Young-woo Seol: 2+ 1.7 | Young-woo Seol: 3+ 3.1 | Young-woo Seol: 4+ 6.2 | Young-woo Seol: 5+ 12
+- **Stefano Marino Total Tackles**: Stefano Marino: 1+ 1.67 | Stefano Marino: 2+ 4.15 | Stefano Marino: 3+ 10.75 | Stefano Marino: 4+ 19.5
+- **Rayan Philippe Total Tackles**: Rayan Philippe: 1+ 1.57 | Rayan Philippe: 2+ 3.55 | Rayan Philippe: 3+ 9 | Rayan Philippe: 4+ 17.5 | Rayan Philippe: 5+ 23
+- **Marvin Pieringer Total Tackles**: Marvin Pieringer: 1+ 1.6 | Marvin Pieringer: 2+ 3.75 | Marvin Pieringer: 3+ 9.5 | Marvin Pieringer: 4+ 18.5
+- **Steffen Tigges Total Tackles**: Steffen Tigges: 1+ 1.55 | Steffen Tigges: 2+ 3.5 | Steffen Tigges: 3+ 8.75 | Steffen Tigges: 4+ 17.5 | Steffen Tigges: 5+ 23
+- **Tom Baack Total Tackles**: Tom Baack: 1+ 1.1 | Tom Baack: 2+ 1.55 | Tom Baack: 3+ 2.62 | Tom Baack: 4+ 5 | Tom Baack: 5+ 9.75
+- **Oliver Batista Meier Total Tackles**: Oliver Batista Meier: 1+ 1.2 | Oliver Batista Meier: 2+ 1.95 | Oliver Batista Meier: 3+ 3.9 | Oliver Batista Meier: 4+ 8.25 | Oliver Batista Meier: 5+ 15
+- **Santiago Castaneda Total Tackles**: Santiago Castaneda: 1+ 1.11 | Santiago Castaneda: 2+ 1.57 | Santiago Castaneda: 3+ 2.67 | Santiago Castaneda: 4+ 5.2 | Santiago Castaneda: 5+ 10
+- **Ruben Muller Total Tackles**: Ruben Muller: 1+ 1.28 | Ruben Muller: 2+ 2.25 | Ruben Muller: 3+ 4.9 | Ruben Muller: 4+ 10.75 | Ruben Muller: 5+ 18.5
+- **Laurin Ulrich Total Tackles**: Laurin Ulrich: 1+ 1.1 | Laurin Ulrich: 2+ 1.55 | Laurin Ulrich: 3+ 2.6 | Laurin Ulrich: 4+ 5 | Laurin Ulrich: 5+ 9.75
+- **Niklas Mohr Total Tackles**: Niklas Mohr: 1+ 1.08 | Niklas Mohr: 2+ 1.47 | Niklas Mohr: 3+ 2.3 | Niklas Mohr: 4+ 4.3 | Niklas Mohr: 5+ 8.25
+- **Raphael Obermair Total Tackles**: Raphael Obermair: 1+ 1.07 | Raphael Obermair: 2+ 1.44 | Raphael Obermair: 3+ 2.22 | Raphael Obermair: 4+ 4.15 | Raphael Obermair: 5+ 7.9
+- **Jonah Sticker Total Tackles**: Jonah Sticker: 1+ 1.13 | Jonah Sticker: 2+ 1.67 | Jonah Sticker: 3+ 3 | Jonah Sticker: 4+ 6 | Jonah Sticker: 5+ 11.75
+- **Jano ter Horst Total Tackles**: Jano ter Horst: 1+ 1.12 | Jano ter Horst: 2+ 1.6 | Jano ter Horst: 3+ 2.8 | Jano ter Horst: 4+ 5.5 | Jano ter Horst: 5+ 10.5
+- **Felix Gotze Total Tackles**: Felix Gotze: 1+ 1.1 | Felix Gotze: 2+ 1.55 | Felix Gotze: 3+ 2.6 | Felix Gotze: 4+ 5 | Felix Gotze: 5+ 9.5
+- **Clemens Lippmann Total Tackles**: Clemens Lippmann: 2+ 1.21 | Clemens Lippmann: 3+ 1.67 | Clemens Lippmann: 4+ 2.62 | Clemens Lippmann: 5+ 4.55 | Clemens Lippmann: 6+ 8.25
+- **Tjark Scheller Total Tackles**: Tjark Scheller: 1+ 1.13 | Tjark Scheller: 2+ 1.65 | Tjark Scheller: 3+ 2.95 | Tjark Scheller: 4+ 5.8 | Tjark Scheller: 5+ 11.25
+- **Deniz Zeitler Total Tackles**: Deniz Zeitler: 1+ 1.27 | Deniz Zeitler: 2+ 2.18 | Deniz Zeitler: 3+ 4.7 | Deniz Zeitler: 4+ 10.25 | Deniz Zeitler: 5+ 17.5
+- **Michael Gregoritsch First Half Shots on target**: Michael Gregoritsch: 1+ 1.95 | Michael Gregoritsch: 2+ 5.8 | Michael Gregoritsch: 3+ 15 | Michael Gregoritsch: 4+ 23
+- **Arijon Ibrahimović First Half Shots on target**: Arijon Ibrahimović: 1+ 2 | Arijon Ibrahimović: 2+ 6 | Arijon Ibrahimović: 3+ 15.5 | Arijon Ibrahimović: 4+ 23
+- **Anton Kade First Half Shots on target**: Anton Kade: 1+ 1.82 | Anton Kade: 2+ 5 | Anton Kade: 3+ 13 | Anton Kade: 4+ 22
+- **Uchenna Ogundu First Half Shots on target**: Uchenna Ogundu: 1+ 2.07 | Uchenna Ogundu: 2+ 6.4 | Uchenna Ogundu: 3+ 16 | Uchenna Ogundu: 4+ 23
+- **Rodrigo Ribeiro First Half Shots on target**: Rodrigo Ribeiro: 1+ 1.98 | Rodrigo Ribeiro: 2+ 5.9 | Rodrigo Ribeiro: 3+ 15 | Rodrigo Ribeiro: 4+ 23
+- **Alexis Claude-Maurice First Half Shots on target**: Alexis Claude-Maurice: 1+ 2.12 | Alexis Claude-Maurice: 2+ 6.7 | Alexis Claude-Maurice: 3+ 17 | Alexis Claude-Maurice: 4+ 23
+- **Yannik Keitel First Half Shots on target**: Yannik Keitel: 1+ 4.5 | Yannik Keitel: 2+ 18 | Yannik Keitel: 3+ 24
+- **Mert Kömür First Half Shots on target**: Mert Kömür: 1+ 2.02 | Mert Kömür: 2+ 6.2 | Mert Kömür: 3+ 16 | Mert Kömür: 4+ 23
+- **Han-Noah Massengo First Half Shots on target**: Han-Noah Massengo: 1+ 5 | Han-Noah Massengo: 2+ 19.5 | Han-Noah Massengo: 3+ 25
+- **Fabian Rieder First Half Shots on target**: Fabian Rieder: 1+ 3.4 | Fabian Rieder: 2+ 14 | Fabian Rieder: 3+ 23
+- **Tim Schnitzer First Half Shots on target**: Tim Schnitzer: 1+ 4.35 | Tim Schnitzer: 2+ 18 | Tim Schnitzer: 3+ 24
+- **Hennes Behrens First Half Shots on target**: Hennes Behrens: 1+ 4.5 | Hennes Behrens: 2+ 18.5 | Hennes Behrens: 3+ 24
+- **Calvin Brackelmann First Half Shots on target**: Calvin Brackelmann: 1+ 5.1 | Calvin Brackelmann: 2+ 20 | Calvin Brackelmann: 3+ 25
+- **Robin Fellhauer First Half Shots on target**: Robin Fellhauer: 1+ 3.25 | Robin Fellhauer: 2+ 13 | Robin Fellhauer: 3+ 23
+- **Marius Wolf First Half Shots on target**: Marius Wolf: 1+ 3.75 | Marius Wolf: 2+ 15.5 | Marius Wolf: 3+ 24
+- **Abdulai Juma Bah First Half Shots on target**: Abdulai Juma Bah: 1+ 6.7 | Abdulai Juma Bah: 2+ 23
+- **Young-woo Seol First Half Shots on target**: Young-woo Seol: 1+ 5 | Young-woo Seol: 2+ 19.5 | Young-woo Seol: 3+ 25
+- **Stefano Marino First Half Shots on target**: Stefano Marino: 1+ 2.57 | Stefano Marino: 2+ 9.5 | Stefano Marino: 3+ 20
+- **Rayan Philippe First Half Shots on target**: Rayan Philippe: 1+ 2.7 | Rayan Philippe: 2+ 10 | Rayan Philippe: 3+ 21
+- **Marvin Pieringer First Half Shots on target**: Marvin Pieringer: 1+ 3.1 | Marvin Pieringer: 2+ 12.5 | Marvin Pieringer: 3+ 23
+- **Steffen Tigges First Half Shots on target**: Steffen Tigges: 1+ 3 | Steffen Tigges: 2+ 11.75 | Steffen Tigges: 3+ 22
+- **Tom Baack First Half Shots on target**: Tom Baack: 1+ 5.3 | Tom Baack: 2+ 20
+- **Oliver Batista Meier First Half Shots on target**: Oliver Batista Meier: 1+ 2.42 | Oliver Batista Meier: 2+ 8.5 | Oliver Batista Meier: 3+ 19.5 | Oliver Batista Meier: 4+ 24
+- **Santiago Castaneda First Half Shots on target**: Santiago Castaneda: 1+ 4.2 | Santiago Castaneda: 2+ 17.5 | Santiago Castaneda: 3+ 24
+- **Ruben Muller First Half Shots on target**: Ruben Muller: 1+ 3.2 | Ruben Muller: 2+ 13 | Ruben Muller: 3+ 23
+- **Laurin Ulrich First Half Shots on target**: Laurin Ulrich: 1+ 4.35 | Laurin Ulrich: 2+ 18 | Laurin Ulrich: 3+ 24
+- **Niklas Mohr First Half Shots on target**: Niklas Mohr: 1+ 5.2 | Niklas Mohr: 2+ 20
+- **Raphael Obermair First Half Shots on target**: Raphael Obermair: 1+ 4.7 | Raphael Obermair: 2+ 19 | Raphael Obermair: 3+ 25
+- **Jonah Sticker First Half Shots on target**: Jonah Sticker: 1+ 5.7 | Jonah Sticker: 2+ 21
+- **Jano ter Horst First Half Shots on target**: Jano ter Horst: 1+ 5.8 | Jano ter Horst: 2+ 21
+- **Felix Gotze First Half Shots on target**: Felix Gotze: 1+ 7.7 | Felix Gotze: 2+ 24
+- **Clemens Lippmann First Half Shots on target**: Clemens Lippmann: 1+ 5.1 | Clemens Lippmann: 2+ 20 | Clemens Lippmann: 3+ 25
+- **Tjark Scheller First Half Shots on target**: Tjark Scheller: 1+ 8 | Tjark Scheller: 2+ 24
+- **Deniz Zeitler First Half Shots on target**: Deniz Zeitler: 1+ 2.32 | Deniz Zeitler: 2+ 7.9 | Deniz Zeitler: 3+ 18.5 | Deniz Zeitler: 4+ 24
+- **Michael Gregoritsch First Half Total shots**: Michael Gregoritsch: 1+ 1.2 | Michael Gregoritsch: 2+ 1.98 | Michael Gregoritsch: 3+ 4.05 | Michael Gregoritsch: 4+ 8.75 | Michael Gregoritsch: 5+ 16 | Michael Gregoritsch: 6+ 22
+- **Arijon Ibrahimović First Half Total shots**: Arijon Ibrahimović: 1+ 1.3 | Arijon Ibrahimović: 2+ 2.37 | Arijon Ibrahimović: 3+ 5.4 | Arijon Ibrahimović: 4+ 12 | Arijon Ibrahimović: 5+ 19.5 | Arijon Ibrahimović: 6+ 24
+- **Anton Kade First Half Total shots**: Anton Kade: 1+ 1.19 | Anton Kade: 2+ 1.93 | Anton Kade: 3+ 3.9 | Anton Kade: 4+ 8.5 | Anton Kade: 5+ 15.5 | Anton Kade: 6+ 22
+- **Uchenna Ogundu First Half Total shots**: Uchenna Ogundu: 1+ 1.22 | Uchenna Ogundu: 2+ 2.07 | Uchenna Ogundu: 3+ 4.3 | Uchenna Ogundu: 4+ 9.5 | Uchenna Ogundu: 5+ 17 | Uchenna Ogundu: 6+ 22
+- **Rodrigo Ribeiro First Half Total shots**: Rodrigo Ribeiro: 1+ 1.15 | Rodrigo Ribeiro: 2+ 1.78 | Rodrigo Ribeiro: 3+ 3.35 | Rodrigo Ribeiro: 4+ 7 | Rodrigo Ribeiro: 5+ 13.5 | Rodrigo Ribeiro: 6+ 20
+- **Alexis Claude-Maurice First Half Total shots**: Alexis Claude-Maurice: 1+ 1.22 | Alexis Claude-Maurice: 2+ 2.05 | Alexis Claude-Maurice: 3+ 4.3 | Alexis Claude-Maurice: 4+ 9.25 | Alexis Claude-Maurice: 5+ 17 | Alexis Claude-Maurice: 6+ 22
+- **Yannik Keitel First Half Total shots**: Yannik Keitel: 1+ 2.67 | Yannik Keitel: 2+ 10 | Yannik Keitel: 3+ 21
+- **Mert Kömür First Half Total shots**: Mert Kömür: 1+ 1.24 | Mert Kömür: 2+ 2.15 | Mert Kömür: 3+ 4.6 | Mert Kömür: 4+ 10 | Mert Kömür: 5+ 18 | Mert Kömür: 6+ 23
+- **Han-Noah Massengo First Half Total shots**: Han-Noah Massengo: 1+ 2.5 | Han-Noah Massengo: 2+ 8.75 | Han-Noah Massengo: 3+ 20 | Han-Noah Massengo: 4+ 24
+- **Fabian Rieder First Half Total shots**: Fabian Rieder: 1+ 1.67 | Fabian Rieder: 2+ 4.25 | Fabian Rieder: 3+ 11.25 | Fabian Rieder: 4+ 20
+- **Tim Schnitzer First Half Total shots**: Tim Schnitzer: 1+ 2.1 | Tim Schnitzer: 2+ 6.7 | Tim Schnitzer: 3+ 16.5 | Tim Schnitzer: 4+ 23
+- **Hennes Behrens First Half Total shots**: Hennes Behrens: 1+ 2.42 | Hennes Behrens: 2+ 8.75 | Hennes Behrens: 3+ 19.5 | Hennes Behrens: 4+ 24
+- **Calvin Brackelmann First Half Total shots**: Calvin Brackelmann: 1+ 2.85 | Calvin Brackelmann: 2+ 11 | Calvin Brackelmann: 3+ 22
+- **Robin Fellhauer First Half Total shots**: Robin Fellhauer: 1+ 1.67 | Robin Fellhauer: 2+ 4.2 | Robin Fellhauer: 3+ 11.25 | Robin Fellhauer: 4+ 20
+- **Marius Wolf First Half Total shots**: Marius Wolf: 1+ 1.91 | Marius Wolf: 2+ 5.5 | Marius Wolf: 3+ 14.5 | Marius Wolf: 4+ 22
+- **Abdulai Juma Bah First Half Total shots**: Abdulai Juma Bah: 1+ 3.2 | Abdulai Juma Bah: 2+ 13 | Abdulai Juma Bah: 3+ 23
+- **Young-woo Seol First Half Total shots**: Young-woo Seol: 1+ 2.75 | Young-woo Seol: 2+ 10.5 | Young-woo Seol: 3+ 21
+- **Stefano Marino First Half Total shots**: Stefano Marino: 1+ 1.42 | Stefano Marino: 2+ 2.8 | Stefano Marino: 3+ 6.9 | Stefano Marino: 4+ 15 | Stefano Marino: 5+ 22
+- **Rayan Philippe First Half Total shots**: Rayan Philippe: 1+ 1.4 | Rayan Philippe: 2+ 2.77 | Rayan Philippe: 3+ 6.9 | Rayan Philippe: 4+ 14.5 | Rayan Philippe: 5+ 22
+- **Marvin Pieringer First Half Total shots**: Marvin Pieringer: 1+ 1.57 | Marvin Pieringer: 2+ 3.6 | Marvin Pieringer: 3+ 9.25 | Marvin Pieringer: 4+ 18 | Marvin Pieringer: 5+ 23
+- **Steffen Tigges First Half Total shots**: Steffen Tigges: 1+ 1.42 | Steffen Tigges: 2+ 2.87 | Steffen Tigges: 3+ 7 | Steffen Tigges: 4+ 15 | Steffen Tigges: 5+ 22
+- **Tom Baack First Half Total shots**: Tom Baack: 1+ 2.5 | Tom Baack: 2+ 8.75 | Tom Baack: 3+ 20 | Tom Baack: 4+ 24
+- **Oliver Batista Meier First Half Total shots**: Oliver Batista Meier: 1+ 1.39 | Oliver Batista Meier: 2+ 2.72 | Oliver Batista Meier: 3+ 6.6 | Oliver Batista Meier: 4+ 14.5 | Oliver Batista Meier: 5+ 21
+- **Santiago Castaneda First Half Total shots**: Santiago Castaneda: 1+ 1.91 | Santiago Castaneda: 2+ 5.5 | Santiago Castaneda: 3+ 14.5 | Santiago Castaneda: 4+ 22
+- **Ruben Muller First Half Total shots**: Ruben Muller: 1+ 1.57 | Ruben Muller: 2+ 3.65 | Ruben Muller: 3+ 9.5 | Ruben Muller: 4+ 18.5 | Ruben Muller: 5+ 23
+- **Laurin Ulrich First Half Total shots**: Laurin Ulrich: 1+ 1.88 | Laurin Ulrich: 2+ 5.3 | Laurin Ulrich: 3+ 14 | Laurin Ulrich: 4+ 22
+- **Niklas Mohr First Half Total shots**: Niklas Mohr: 1+ 2.12 | Niklas Mohr: 2+ 6.7 | Niklas Mohr: 3+ 17 | Niklas Mohr: 4+ 23
+- **Raphael Obermair First Half Total shots**: Raphael Obermair: 1+ 2.18 | Raphael Obermair: 2+ 7 | Raphael Obermair: 3+ 17.5 | Raphael Obermair: 4+ 24
+- **Jonah Sticker First Half Total shots**: Jonah Sticker: 1+ 2.77 | Jonah Sticker: 2+ 10.5 | Jonah Sticker: 3+ 21
+- **Jano ter Horst First Half Total shots**: Jano ter Horst: 1+ 2.77 | Jano ter Horst: 2+ 10.5 | Jano ter Horst: 3+ 21
+- **Felix Gotze First Half Total shots**: Felix Gotze: 1+ 3.75 | Felix Gotze: 2+ 15.5 | Felix Gotze: 3+ 24
+- **Clemens Lippmann First Half Total shots**: Clemens Lippmann: 1+ 2.22 | Clemens Lippmann: 2+ 7.3 | Clemens Lippmann: 3+ 18 | Clemens Lippmann: 4+ 24
+- **Tjark Scheller First Half Total shots**: Tjark Scheller: 1+ 3.9 | Tjark Scheller: 2+ 16 | Tjark Scheller: 3+ 24
+- **Deniz Zeitler First Half Total shots**: Deniz Zeitler: 1+ 1.36 | Deniz Zeitler: 2+ 2.62 | Deniz Zeitler: 3+ 6.3 | Deniz Zeitler: 4+ 13.5 | Deniz Zeitler: 5+ 21
+- **Michael Gregoritsch Offsides**: Michael Gregoritsch: 1+ 3.3 | Michael Gregoritsch: 2+ 13.5 | Michael Gregoritsch: 3+ 23
+- **Arijon Ibrahimović Offsides**: Arijon Ibrahimović: 1+ 4.1 | Arijon Ibrahimović: 2+ 17 | Arijon Ibrahimović: 3+ 24
+- **Anton Kade Offsides**: Anton Kade: 1+ 4.55 | Anton Kade: 2+ 18.5 | Anton Kade: 3+ 25
+- **Uchenna Ogundu Offsides**: Uchenna Ogundu: 1+ 3.3 | Uchenna Ogundu: 2+ 13.5 | Uchenna Ogundu: 3+ 23
+- **Rodrigo Ribeiro Offsides**: Rodrigo Ribeiro: 1+ 1.62 | Rodrigo Ribeiro: 2+ 3.9 | Rodrigo Ribeiro: 3+ 10.25
+- **Fabian Rieder Offsides**: Fabian Rieder: 1+ 5.1 | Fabian Rieder: 2+ 20 | Fabian Rieder: 3+ 25
+- **Robin Fellhauer Offsides**: Robin Fellhauer: 1+ 5.8 | Robin Fellhauer: 2+ 21
+- **Marius Wolf Offsides**: Marius Wolf: 1+ 4.15 | Marius Wolf: 2+ 17 | Marius Wolf: 3+ 24
+- **Abdulai Juma Bah Offsides**: Abdulai Juma Bah: 1+ 5.8 | Abdulai Juma Bah: 2+ 22
+- **Stefano Marino Offsides**: Stefano Marino: 1+ 2.5 | Stefano Marino: 2+ 9 | Stefano Marino: 3+ 20
+- **Rayan Philippe Offsides**: Rayan Philippe: 1+ 2.85 | Rayan Philippe: 2+ 11 | Rayan Philippe: 3+ 22
+- **Marvin Pieringer Offsides**: Marvin Pieringer: 1+ 1.75 | Marvin Pieringer: 2+ 4.65 | Marvin Pieringer: 3+ 12.5
+- **Steffen Tigges Offsides**: Steffen Tigges: 1+ 1.93 | Steffen Tigges: 2+ 5.6 | Steffen Tigges: 3+ 14.5
+- **Tom Baack Offsides**: Tom Baack: 1+ 5 | Tom Baack: 2+ 19.5 | Tom Baack: 3+ 25
+- **Oliver Batista Meier Offsides**: Oliver Batista Meier: 1+ 3.15 | Oliver Batista Meier: 2+ 12.5 | Oliver Batista Meier: 3+ 23
+- **Santiago Castaneda Offsides**: Santiago Castaneda: 1+ 2.75 | Santiago Castaneda: 2+ 10.25 | Santiago Castaneda: 3+ 21
+- **Ruben Muller Offsides**: Ruben Muller: 1+ 2.92 | Ruben Muller: 2+ 11.25 | Ruben Muller: 3+ 22
+- **Laurin Ulrich Offsides**: Laurin Ulrich: 1+ 4.85 | Laurin Ulrich: 2+ 19.5 | Laurin Ulrich: 3+ 25
+- **Niklas Mohr Offsides**: Niklas Mohr: 1+ 3.15 | Niklas Mohr: 2+ 12.5 | Niklas Mohr: 3+ 23
+- **Raphael Obermair Offsides**: Raphael Obermair: 1+ 3.15 | Raphael Obermair: 2+ 12.5 | Raphael Obermair: 3+ 23
+- **Jonah Sticker Offsides**: Jonah Sticker: 1+ 3.15 | Jonah Sticker: 2+ 12.5 | Jonah Sticker: 3+ 23
+- **Jano ter Horst Offsides**: Jano ter Horst: 1+ 6 | Jano ter Horst: 2+ 22
+- **Clemens Lippmann Offsides**: Clemens Lippmann: 1+ 2.8 | Clemens Lippmann: 2+ 10.75 | Clemens Lippmann: 3+ 22
+- **Deniz Zeitler Offsides**: Deniz Zeitler: 1+ 2.42 | Deniz Zeitler: 2+ 8.75 | Deniz Zeitler: 3+ 19.5
+- **To Score From outside the box**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 6.88 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 7.8 | Anton Kade: Anton Kade (FC Augsburg) 9.6 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 9.6 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 10 | Mert Kömür: Mert Kömür (FC Augsburg) 10.8 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 11.48 | Stefano Marino: Stefano Marino (SC Paderborn 07) 11.48 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 12.2 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 12.4 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 12.8 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 13.4 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 14 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 14 | Ruben Muller: Ruben Muller (SC Paderborn 07) 14.6 | Fabian Rieder: Fabian Rieder (FC Augsburg) 15.6 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 18.6 | Marius Wolf: Marius Wolf (FC Augsburg) 18.6 | Hennes Behrens: Hennes Behrens (FC Augsburg) 20 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 21.6 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 23.2 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 23.2 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 23.2 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 24.4 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 26 | Yannik Keitel: Yannik Keitel (FC Augsburg) 30 | Young-woo Seol: Young-woo Seol (FC Augsburg) 30 | Tom Baack: Tom Baack (SC Paderborn 07) 30 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 30 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 34 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 34 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 34 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 39 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 44 | Felix Gotze: Felix Gotze (SC Paderborn 07) 48
+- **Score Anytime - First Half**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 3.4 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 3.5 | Anton Kade: Anton Kade (FC Augsburg) 3.6 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 3.8 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 4.15 | Stefano Marino: Stefano Marino (SC Paderborn 07) 4.25 | Mert Kömür: Mert Kömür (FC Augsburg) 4.55 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 4.65 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 4.75 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 4.8 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 4.9 | Fabian Rieder: Fabian Rieder (FC Augsburg) 5 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 5.2 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 5.5 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 5.5 | Ruben Muller: Ruben Muller (SC Paderborn 07) 6.5 | Marius Wolf: Marius Wolf (FC Augsburg) 7.4 | Hennes Behrens: Hennes Behrens (FC Augsburg) 8 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 8.25 | Young-woo Seol: Young-woo Seol (FC Augsburg) 8.25 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 9 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 9.25 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 9.5 | Yannik Keitel: Yannik Keitel (FC Augsburg) 9.75 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 10 | Tom Baack: Tom Baack (SC Paderborn 07) 10.25 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 10.5 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 10.5 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 11 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 12 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 12.5 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 12.5 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 12.5 | Felix Gotze: Felix Gotze (SC Paderborn 07) 14 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 14.5
+- **Michael Gregoritsch Fouls Committed**: Michael Gregoritsch: 1+ 1.55 | Michael Gregoritsch: 2+ 3.55 | Michael Gregoritsch: 3+ 9 | Michael Gregoritsch: 4+ 18 | Michael Gregoritsch: 5+ 23
+- **Arijon Ibrahimović Fouls Committed**: Arijon Ibrahimović: 1+ 1.65 | Arijon Ibrahimović: 2+ 4 | Arijon Ibrahimović: 3+ 10.5 | Arijon Ibrahimović: 4+ 19.5 | Arijon Ibrahimović: 5+ 24
+- **Anton Kade Fouls Committed**: Anton Kade: 1+ 1.6 | Anton Kade: 2+ 3.8 | Anton Kade: 3+ 9.75 | Anton Kade: 4+ 19 | Anton Kade: 5+ 24
+- **Uchenna Ogundu Fouls Committed**: Uchenna Ogundu: 1+ 1.33 | Uchenna Ogundu: 2+ 2.5 | Uchenna Ogundu: 3+ 5.8 | Uchenna Ogundu: 4+ 13 | Uchenna Ogundu: 5+ 20
+- **Rodrigo Ribeiro Fouls Committed**: Rodrigo Ribeiro: 1+ 1.25 | Rodrigo Ribeiro: 2+ 2.15 | Rodrigo Ribeiro: 3+ 4.65 | Rodrigo Ribeiro: 4+ 10.25 | Rodrigo Ribeiro: 5+ 18 | Rodrigo Ribeiro: 6+ 23
+- **Alexis Claude-Maurice Fouls Committed**: Alexis Claude-Maurice: 1+ 1.42 | Alexis Claude-Maurice: 2+ 2.85 | Alexis Claude-Maurice: 3+ 7.1 | Alexis Claude-Maurice: 4+ 15 | Alexis Claude-Maurice: 5+ 22
+- **Yannik Keitel Fouls Committed**: Yannik Keitel: 1+ 1.23 | Yannik Keitel: 2+ 2.07 | Yannik Keitel: 3+ 4.4 | Yannik Keitel: 4+ 9.75 | Yannik Keitel: 5+ 17.5 | Yannik Keitel: 6+ 23
+- **Mert Kömür Fouls Committed**: Mert Kömür: 1+ 1.36 | Mert Kömür: 2+ 2.62 | Mert Kömür: 3+ 6.3 | Mert Kömür: 4+ 13.5 | Mert Kömür: 5+ 21
+- **Han-Noah Massengo Fouls Committed**: Han-Noah Massengo: 1+ 1.37 | Han-Noah Massengo: 2+ 2.67 | Han-Noah Massengo: 3+ 6.5 | Han-Noah Massengo: 4+ 14 | Han-Noah Massengo: 5+ 21
+- **Fabian Rieder Fouls Committed**: Fabian Rieder: 1+ 1.19 | Fabian Rieder: 2+ 1.93 | Fabian Rieder: 3+ 3.85 | Fabian Rieder: 4+ 8.25 | Fabian Rieder: 5+ 15.5 | Fabian Rieder: 6+ 22
+- **Tim Schnitzer Fouls Committed**: Tim Schnitzer: 1+ 1.62 | Tim Schnitzer: 2+ 3.9 | Tim Schnitzer: 3+ 10.25 | Tim Schnitzer: 4+ 19 | Tim Schnitzer: 5+ 24
+- **Hennes Behrens Fouls Committed**: Hennes Behrens: 1+ 1.75 | Hennes Behrens: 2+ 4.55 | Hennes Behrens: 3+ 12 | Hennes Behrens: 4+ 21
+- **Calvin Brackelmann Fouls Committed**: Calvin Brackelmann: 1+ 1.33 | Calvin Brackelmann: 2+ 2.5 | Calvin Brackelmann: 3+ 5.8 | Calvin Brackelmann: 4+ 13 | Calvin Brackelmann: 5+ 20
+- **Robin Fellhauer Fouls Committed**: Robin Fellhauer: 1+ 1.26 | Robin Fellhauer: 2+ 2.2 | Robin Fellhauer: 3+ 4.75 | Robin Fellhauer: 4+ 10.5 | Robin Fellhauer: 5+ 18.5 | Robin Fellhauer: 6+ 23
+- **Marius Wolf Fouls Committed**: Marius Wolf: 1+ 1.57 | Marius Wolf: 2+ 3.7 | Marius Wolf: 3+ 9.5 | Marius Wolf: 4+ 18.5 | Marius Wolf: 5+ 24
+- **Abdulai Juma Bah Fouls Committed**: Abdulai Juma Bah: 1+ 1.36 | Abdulai Juma Bah: 2+ 2.62 | Abdulai Juma Bah: 3+ 6.3 | Abdulai Juma Bah: 4+ 13.5 | Abdulai Juma Bah: 5+ 21
+- **Young-woo Seol Fouls Committed**: Young-woo Seol: 1+ 1.6 | Young-woo Seol: 2+ 3.8 | Young-woo Seol: 3+ 10 | Young-woo Seol: 4+ 19 | Young-woo Seol: 5+ 24
+- **Stefano Marino Fouls Committed**: Stefano Marino: 1+ 1.27 | Stefano Marino: 2+ 2.25 | Stefano Marino: 3+ 5 | Stefano Marino: 4+ 11 | Stefano Marino: 5+ 19 | Stefano Marino: 6+ 23
+- **Rayan Philippe Fouls Committed**: Rayan Philippe: 1+ 1.27 | Rayan Philippe: 2+ 2.25 | Rayan Philippe: 3+ 5 | Rayan Philippe: 4+ 11 | Rayan Philippe: 5+ 19 | Rayan Philippe: 6+ 23
+- **Marvin Pieringer Fouls Committed**: Marvin Pieringer: 1+ 1.13 | Marvin Pieringer: 2+ 1.7 | Marvin Pieringer: 3+ 3.1 | Marvin Pieringer: 4+ 6.4 | Marvin Pieringer: 5+ 12.5 | Marvin Pieringer: 6+ 19.5 | Marvin Pieringer: 7+ 23
+- **Steffen Tigges Fouls Committed**: Steffen Tigges: 1+ 1.35 | Steffen Tigges: 2+ 2.57 | Steffen Tigges: 3+ 6.1 | Steffen Tigges: 4+ 13.5 | Steffen Tigges: 5+ 21
+- **Tom Baack Fouls Committed**: Tom Baack: 1+ 1.22 | Tom Baack: 2+ 2.02 | Tom Baack: 3+ 4.2 | Tom Baack: 4+ 9.25 | Tom Baack: 5+ 16.5 | Tom Baack: 6+ 22
+- **Oliver Batista Meier Fouls Committed**: Oliver Batista Meier: 1+ 1.38 | Oliver Batista Meier: 2+ 2.72 | Oliver Batista Meier: 3+ 6.7 | Oliver Batista Meier: 4+ 14.5 | Oliver Batista Meier: 5+ 21
+- **Santiago Castaneda Fouls Committed**: Santiago Castaneda: 1+ 1.32 | Santiago Castaneda: 2+ 2.5 | Santiago Castaneda: 3+ 5.7 | Santiago Castaneda: 4+ 12.5 | Santiago Castaneda: 5+ 20
+- **Ruben Muller Fouls Committed**: Ruben Muller: 1+ 1.45 | Ruben Muller: 2+ 2.95 | Ruben Muller: 3+ 7.5 | Ruben Muller: 4+ 16 | Ruben Muller: 5+ 22
+- **Laurin Ulrich Fouls Committed**: Laurin Ulrich: 1+ 1.38 | Laurin Ulrich: 2+ 2.72 | Laurin Ulrich: 3+ 6.6 | Laurin Ulrich: 4+ 14.5 | Laurin Ulrich: 5+ 21
+- **Niklas Mohr Fouls Committed**: Niklas Mohr: 1+ 1.28 | Niklas Mohr: 2+ 2.3 | Niklas Mohr: 3+ 5.1 | Niklas Mohr: 4+ 11.25 | Niklas Mohr: 5+ 19 | Niklas Mohr: 6+ 23
+- **Raphael Obermair Fouls Committed**: Raphael Obermair: 1+ 1.6 | Raphael Obermair: 2+ 3.75 | Raphael Obermair: 3+ 9.75 | Raphael Obermair: 4+ 18.5 | Raphael Obermair: 5+ 24
+- **Jonah Sticker Fouls Committed**: Jonah Sticker: 1+ 1.52 | Jonah Sticker: 2+ 3.4 | Jonah Sticker: 3+ 8.75 | Jonah Sticker: 4+ 17.5 | Jonah Sticker: 5+ 23
+- **Jano ter Horst Fouls Committed**: Jano ter Horst: 1+ 1.35 | Jano ter Horst: 2+ 2.6 | Jano ter Horst: 3+ 6.2 | Jano ter Horst: 4+ 13.5 | Jano ter Horst: 5+ 21
+- **Felix Gotze Fouls Committed**: Felix Gotze: 1+ 1.57 | Felix Gotze: 2+ 3.7 | Felix Gotze: 3+ 9.5 | Felix Gotze: 4+ 18.5 | Felix Gotze: 5+ 24
+- **Clemens Lippmann Fouls Committed**: Clemens Lippmann: 1+ 1.34 | Clemens Lippmann: 2+ 2.55 | Clemens Lippmann: 3+ 6.1 | Clemens Lippmann: 4+ 13.5 | Clemens Lippmann: 5+ 21
+- **Tjark Scheller Fouls Committed**: Tjark Scheller: 1+ 1.53 | Tjark Scheller: 2+ 3.45 | Tjark Scheller: 3+ 8.75 | Tjark Scheller: 4+ 17.5 | Tjark Scheller: 5+ 23
+- **Deniz Zeitler Fouls Committed**: Deniz Zeitler: 1+ 1.53 | Deniz Zeitler: 2+ 3.45 | Deniz Zeitler: 3+ 8.75 | Deniz Zeitler: 4+ 17.5 | Deniz Zeitler: 5+ 23
+- **Michael Gregoritsch Fouls Won**: Michael Gregoritsch: 1+ 1.33 | Michael Gregoritsch: 2+ 2.52 | Michael Gregoritsch: 3+ 5.9 | Michael Gregoritsch: 4+ 13 | Michael Gregoritsch: 5+ 21
+- **Arijon Ibrahimović Fouls Won**: Arijon Ibrahimović: 1+ 1.27 | Arijon Ibrahimović: 2+ 2.25 | Arijon Ibrahimović: 3+ 5 | Arijon Ibrahimović: 4+ 11 | Arijon Ibrahimović: 5+ 19 | Arijon Ibrahimović: 6+ 23
+- **Anton Kade Fouls Won**: Anton Kade: 1+ 1.37 | Anton Kade: 2+ 2.67 | Anton Kade: 3+ 6.5 | Anton Kade: 4+ 14 | Anton Kade: 5+ 21
+- **Uchenna Ogundu Fouls Won**: Uchenna Ogundu: 1+ 1.35 | Uchenna Ogundu: 2+ 2.6 | Uchenna Ogundu: 3+ 6.2 | Uchenna Ogundu: 4+ 13.5 | Uchenna Ogundu: 5+ 21
+- **Rodrigo Ribeiro Fouls Won**: Rodrigo Ribeiro: 1+ 1.55 | Rodrigo Ribeiro: 2+ 3.5 | Rodrigo Ribeiro: 3+ 9 | Rodrigo Ribeiro: 4+ 18 | Rodrigo Ribeiro: 5+ 23
+- **Alexis Claude-Maurice Fouls Won**: Alexis Claude-Maurice: 1+ 1.11 | Alexis Claude-Maurice: 2+ 1.62 | Alexis Claude-Maurice: 3+ 2.85 | Alexis Claude-Maurice: 4+ 5.7 | Alexis Claude-Maurice: 5+ 11.25 | Alexis Claude-Maurice: 6+ 18 | Alexis Claude-Maurice: 7+ 23
+- **Yannik Keitel Fouls Won**: Yannik Keitel: 1+ 1.93 | Yannik Keitel: 2+ 5.7 | Yannik Keitel: 3+ 15 | Yannik Keitel: 4+ 23
+- **Mert Kömür Fouls Won**: Mert Kömür: 1+ 1.18 | Mert Kömür: 2+ 1.9 | Mert Kömür: 3+ 3.8 | Mert Kömür: 4+ 8.25 | Mert Kömür: 5+ 15.5 | Mert Kömür: 6+ 21
+- **Han-Noah Massengo Fouls Won**: Han-Noah Massengo: 1+ 1.27 | Han-Noah Massengo: 2+ 2.27 | Han-Noah Massengo: 3+ 5 | Han-Noah Massengo: 4+ 11 | Han-Noah Massengo: 5+ 19 | Han-Noah Massengo: 6+ 23
+- **Fabian Rieder Fouls Won**: Fabian Rieder: 1+ 1.23 | Fabian Rieder: 2+ 2.07 | Fabian Rieder: 3+ 4.35 | Fabian Rieder: 4+ 9.5 | Fabian Rieder: 5+ 17 | Fabian Rieder: 6+ 23
+- **Tim Schnitzer Fouls Won**: Tim Schnitzer: 1+ 1.67 | Tim Schnitzer: 2+ 4.15 | Tim Schnitzer: 3+ 11 | Tim Schnitzer: 4+ 20 | Tim Schnitzer: 5+ 24
+- **Hennes Behrens Fouls Won**: Hennes Behrens: 1+ 1.15 | Hennes Behrens: 2+ 1.75 | Hennes Behrens: 3+ 3.25 | Hennes Behrens: 4+ 6.8 | Hennes Behrens: 5+ 13 | Hennes Behrens: 6+ 20 | Hennes Behrens: 7+ 24
+- **Calvin Brackelmann Fouls Won**: Calvin Brackelmann: 1+ 1.78 | Calvin Brackelmann: 2+ 4.75 | Calvin Brackelmann: 3+ 12.5 | Calvin Brackelmann: 4+ 21
+- **Robin Fellhauer Fouls Won**: Robin Fellhauer: 1+ 1.3 | Robin Fellhauer: 2+ 2.37 | Robin Fellhauer: 3+ 5.4 | Robin Fellhauer: 4+ 12 | Robin Fellhauer: 5+ 19.5 | Robin Fellhauer: 6+ 24
+- **Marius Wolf Fouls Won**: Marius Wolf: 1+ 1.53 | Marius Wolf: 2+ 3.45 | Marius Wolf: 3+ 9 | Marius Wolf: 4+ 17.5 | Marius Wolf: 5+ 23
+- **Abdulai Juma Bah Fouls Won**: Abdulai Juma Bah: 1+ 1.93 | Abdulai Juma Bah: 2+ 5.7 | Abdulai Juma Bah: 3+ 15 | Abdulai Juma Bah: 4+ 23
+- **Young-woo Seol Fouls Won**: Young-woo Seol: 1+ 1.36 | Young-woo Seol: 2+ 2.62 | Young-woo Seol: 3+ 6.3 | Young-woo Seol: 4+ 13.5 | Young-woo Seol: 5+ 21
+- **Stefano Marino Fouls Won**: Stefano Marino: 1+ 1.25 | Stefano Marino: 2+ 2.18 | Stefano Marino: 3+ 4.75 | Stefano Marino: 4+ 10.5 | Stefano Marino: 5+ 18 | Stefano Marino: 6+ 23
+- **Rayan Philippe Fouls Won**: Rayan Philippe: 1+ 1.67 | Rayan Philippe: 2+ 4.2 | Rayan Philippe: 3+ 11.25 | Rayan Philippe: 4+ 20
+- **Marvin Pieringer Fouls Won**: Marvin Pieringer: 1+ 1.2 | Marvin Pieringer: 2+ 1.95 | Marvin Pieringer: 3+ 3.95 | Marvin Pieringer: 4+ 8.5 | Marvin Pieringer: 5+ 16 | Marvin Pieringer: 6+ 22
+- **Steffen Tigges Fouls Won**: Steffen Tigges: 1+ 1.47 | Steffen Tigges: 2+ 3.1 | Steffen Tigges: 3+ 7.9 | Steffen Tigges: 4+ 16.5 | Steffen Tigges: 5+ 23
+- **Tom Baack Fouls Won**: Tom Baack: 1+ 1.55 | Tom Baack: 2+ 3.55 | Tom Baack: 3+ 9.25 | Tom Baack: 4+ 18 | Tom Baack: 5+ 23
+- **Oliver Batista Meier Fouls Won**: Oliver Batista Meier: 1+ 1.42 | Oliver Batista Meier: 2+ 2.85 | Oliver Batista Meier: 3+ 7.1 | Oliver Batista Meier: 4+ 15 | Oliver Batista Meier: 5+ 22
+- **Santiago Castaneda Fouls Won**: Santiago Castaneda: 1+ 1.23 | Santiago Castaneda: 2+ 2.1 | Santiago Castaneda: 3+ 4.5 | Santiago Castaneda: 4+ 9.75 | Santiago Castaneda: 5+ 17.5 | Santiago Castaneda: 6+ 23
+- **Ruben Muller Fouls Won**: Ruben Muller: 1+ 1.34 | Ruben Muller: 2+ 2.55 | Ruben Muller: 3+ 6.1 | Ruben Muller: 4+ 13 | Ruben Muller: 5+ 21
+- **Laurin Ulrich Fouls Won**: Laurin Ulrich: 1+ 1.15 | Laurin Ulrich: 2+ 1.75 | Laurin Ulrich: 3+ 3.3 | Laurin Ulrich: 4+ 6.9 | Laurin Ulrich: 5+ 13.5 | Laurin Ulrich: 6+ 20
+- **Niklas Mohr Fouls Won**: Niklas Mohr: 1+ 1.5 | Niklas Mohr: 2+ 3.1 | Niklas Mohr: 3+ 8 | Niklas Mohr: 4+ 16.5 | Niklas Mohr: 5+ 23
+- **Raphael Obermair Fouls Won**: Raphael Obermair: 1+ 1.87 | Raphael Obermair: 2+ 5.3 | Raphael Obermair: 3+ 14 | Raphael Obermair: 4+ 22
+- **Jonah Sticker Fouls Won**: Jonah Sticker: 1+ 1.15 | Jonah Sticker: 2+ 1.78 | Jonah Sticker: 3+ 3.4 | Jonah Sticker: 4+ 7.1 | Jonah Sticker: 5+ 13.5 | Jonah Sticker: 6+ 20
+- **Jano ter Horst Fouls Won**: Jano ter Horst: 1+ 1.93 | Jano ter Horst: 2+ 5.6 | Jano ter Horst: 3+ 14.5 | Jano ter Horst: 4+ 22
+- **Felix Gotze Fouls Won**: Felix Gotze: 1+ 1.65 | Felix Gotze: 2+ 4.1 | Felix Gotze: 3+ 10.75 | Felix Gotze: 4+ 19.5 | Felix Gotze: 5+ 24
+- **Clemens Lippmann Fouls Won**: Clemens Lippmann: 1+ 1.82 | Clemens Lippmann: 2+ 5 | Clemens Lippmann: 3+ 13 | Clemens Lippmann: 4+ 22
+- **Tjark Scheller Fouls Won**: Tjark Scheller: 1+ 2.05 | Tjark Scheller: 2+ 6.3 | Tjark Scheller: 3+ 16 | Tjark Scheller: 4+ 23
+- **Deniz Zeitler Fouls Won**: Deniz Zeitler: 1+ 1.4 | Deniz Zeitler: 2+ 2.75 | Deniz Zeitler: 3+ 6.7 | Deniz Zeitler: 4+ 14.5 | Deniz Zeitler: 5+ 22
+- **Player to Score in Both Halves**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 17.5 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 18.5 | Anton Kade: Anton Kade (FC Augsburg) 24 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 24 | Stefano Marino: Stefano Marino (SC Paderborn 07) 24 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 37 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 45 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 45 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 45 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 50 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 50 | Mert Kömür: Mert Kömür (FC Augsburg) 55 | Fabian Rieder: Fabian Rieder (FC Augsburg) 65 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 75 | Ruben Muller: Ruben Muller (SC Paderborn 07) 90
+- **To Score With A Header**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 5.16 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 5.85 | Anton Kade: Anton Kade (FC Augsburg) 7.2 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 7.2 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 7.5 | Mert Kömür: Mert Kömür (FC Augsburg) 8.1 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 8.61 | Stefano Marino: Stefano Marino (SC Paderborn 07) 8.61 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 9.15 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 9.3 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 9.6 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 10.05 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 10.5 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 10.5 | Ruben Muller: Ruben Muller (SC Paderborn 07) 10.95 | Fabian Rieder: Fabian Rieder (FC Augsburg) 11.7 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 13.95 | Marius Wolf: Marius Wolf (FC Augsburg) 13.95 | Hennes Behrens: Hennes Behrens (FC Augsburg) 15 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 16.2 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 17.4 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 17.4 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 17.4 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 18.3 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 19.5 | Yannik Keitel: Yannik Keitel (FC Augsburg) 22.5 | Young-woo Seol: Young-woo Seol (FC Augsburg) 22.5 | Tom Baack: Tom Baack (SC Paderborn 07) 22.5 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 22.5 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 25.5 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 25.5 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 25.5 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 29.25 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 33 | Felix Gotze: Felix Gotze (SC Paderborn 07) 36
+- **First Home Team Goalscorer**: Michael Gregoritsch: Michael Gregoritsch (FC Augsburg) 4.05 | Rodrigo Ribeiro: Rodrigo Ribeiro (FC Augsburg) 4.25 | Anton Kade: Anton Kade (FC Augsburg) 4.45 | Uchenna Ogundu: Uchenna Ogundu (FC Augsburg) 4.9 | Arijon Ibrahimović: Arijon Ibrahimović (FC Augsburg) 5.6 | Mert Kömür: Mert Kömür (FC Augsburg) 6.3 | Alexis Claude-Maurice: Alexis Claude-Maurice (FC Augsburg) 6.8 | No Score 7 | Fabian Rieder: Fabian Rieder (FC Augsburg) 7.2 | Robin Fellhauer: Robin Fellhauer (FC Augsburg) 8.25 | Marius Wolf: Marius Wolf (FC Augsburg) 12.5 | Hennes Behrens: Hennes Behrens (FC Augsburg) 13.5 | Young-woo Seol: Young-woo Seol (FC Augsburg) 14 | Han-Noah Massengo: Han-Noah Massengo (FC Augsburg) 14.5 | Yannik Keitel: Yannik Keitel (FC Augsburg) 17.5 | Tim Schnitzer: Tim Schnitzer (FC Augsburg) 19.5 | Calvin Brackelmann: Calvin Brackelmann (FC Augsburg) 20 | Abdulai Juma Bah: Abdulai Juma Bah (FC Augsburg) 24
+- **First Away Team Goalscorer**: No Score 3.2 | Stefano Marino: Stefano Marino (SC Paderborn 07) 4 | Steffen Tigges: Steffen Tigges (SC Paderborn 07) 4.55 | Rayan Philippe: Rayan Philippe (SC Paderborn 07) 4.7 | Marvin Pieringer: Marvin Pieringer (SC Paderborn 07) 4.9 | Deniz Zeitler: Deniz Zeitler (SC Paderborn 07) 5.3 | Oliver Batista Meier: Oliver Batista Meier (SC Paderborn 07) 5.8 | Ruben Muller: Ruben Muller (SC Paderborn 07) 7.3 | Laurin Ulrich: Laurin Ulrich (SC Paderborn 07) 11 | Clemens Lippmann: Clemens Lippmann (SC Paderborn 07) 11.25 | Raphael Obermair: Raphael Obermair (SC Paderborn 07) 12 | Tom Baack: Tom Baack (SC Paderborn 07) 13 | Niklas Mohr: Niklas Mohr (SC Paderborn 07) 13 | Santiago Castaneda: Santiago Castaneda (SC Paderborn 07) 13.5 | Jano ter Horst: Jano ter Horst (SC Paderborn 07) 16 | Marcel Hoffmeier: Marcel Hoffmeier (SC Paderborn 07) 16.5 | Jonah Sticker: Jonah Sticker (SC Paderborn 07) 17 | Felix Gotze: Felix Gotze (SC Paderborn 07) 19 | Tjark Scheller: Tjark Scheller (SC Paderborn 07) 20
+- **Over/Under 2nd Half Corners**: Over 1.5 1.02 | Under 1.5 11 | Over 2.5 1.08 | Under 2.5 6.8 | Over 3.5 1.24 | Under 3.5 3.85 | Over 4.5 1.53 | Under 4.5 2.42 | Over 5.5 2.07 | Under 5.5 1.7 | Over 6.5 3 | Under 6.5 1.35 | Over 7.5 4.6 | Under 7.5 1.17 | Over 8.5 7 | Under 8.5 1.08 | Over 9.5 9.75 | Under 9.5 1.03
+- **Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.45 | Under 0.5 2.45 | Over 1.5 3 | Under 1.5 1.31
+- **FC Augsburg Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 1.93 | Under 0.5 1.72 | Over 1.5 5.1 | Under 1.5 1.11
+- **SC Paderborn 07 Timed Corners Over/Under (00:00 - 09:59)**: Over 0.5 2.55 | Under 0.5 1.42 | Over 1.5 7 | Under 1.5 1.05
+- **Corners 3-Way**: Over 4 1.015 | Exactly 4 13.5 | Under 4 15.5 | Over 5 1.04 | Exactly 5 11.75 | Under 5 11.75 | Over 6 1.09 | Exactly 6 10.75 | Under 6 9 | Over 7 1.19 | Exactly 7 8.25 | Under 7 6.4 | Over 8 1.36 | Exactly 8 7.1 | Under 8 4.3 | Over 9 1.6 | Exactly 9 6.7 | Under 9 3 | Over 10 2.02 | Exactly 10 6.2 | Under 10 2.25 | Over 11 2.62 | Exactly 11 6.5 | Under 11 1.75 | Over 12 3.55 | Exactly 12 7.3 | Under 12 1.45 | Over 13 4.9 | Exactly 13 8.75 | Under 13 1.27 | Over 14 6.5 | Exactly 14 11.25 | Under 14 1.16 | Over 15 8.5 | Exactly 15 12.5 | Under 15 1.09 | Over 16 10.5 | Exactly 16 14.5 | Under 16 1.05 | Over 17 12.5 | Exactly 17 15.5 | Under 17 1.025 | Over 18 14 | Exactly 18 17.5 | Under 18 1.01
+- **First Half Team With Most Corners**: FC Augsburg 1.6 | Tie 4.3 | SC Paderborn 07 2.95
+- **First Half FC Augsburg Over/Under Corners**: Over 0.5 1.04 | Under 0.5 9.25 | Over 1.5 1.23 | Under 1.5 3.95 | Over 2.5 1.7 | Under 2.5 2.07 | Over 3.5 2.65 | Under 3.5 1.44 | Over 4.5 4.55 | Under 4.5 1.18 | Over 5.5 7.5 | Under 5.5 1.07 | Over 6.5 10.75 | Under 6.5 1.025 | Over 7.5 13 | Under 7.5 1.007
+- **First Half SC Paderborn 07 Over/Under Corners**: Over 0.5 1.11 | Under 0.5 5.8 | Over 1.5 1.57 | Under 1.5 2.32 | Over 2.5 2.65 | Under 2.5 1.44 | Over 3.5 4.9 | Under 3.5 1.16 | Over 4.5 8.75 | Under 4.5 1.05 | Over 5.5 12 | Under 5.5 1.015
+- **First Half Corners 3-Way**: Over 1 1.03 | Exactly 1 6.4 | Under 1 16 | Over 2 1.11 | Exactly 2 5.5 | Under 2 10.25 | Over 3 1.3 | Exactly 3 4.7 | Under 3 5.8 | Over 4 1.67 | Exactly 4 4.05 | Under 4 3.3 | Over 5 2.37 | Exactly 5 4.2 | Under 5 2.1 | Over 6 3.6 | Exactly 6 4.65 | Under 6 1.55 | Over 7 5.6 | Exactly 7 5.7 | Under 7 1.26 | Over 8 8.25 | Exactly 8 7.1 | Under 8 1.12 | Over 9 11 | Exactly 9 8 | Under 9 1.05
+- **Team With Most Corners**: FC Augsburg 1.52 | Tie 6.8 | SC Paderborn 07 3.1
+- **Race to X Corners**: FC Augsburg to 3 1.47 | SC Paderborn 07 to 3 2.57 | Neither to 3 37 | FC Augsburg to 5 1.62 | SC Paderborn 07 to 5 3.3 | Neither to 5 5.4 | FC Augsburg to 7 2.52 | SC Paderborn 07 to 7 6.3 | Neither to 7 1.85 | FC Augsburg to 9 5.2 | SC Paderborn 07 to 9 16.5 | Neither to 9 1.18 | FC Augsburg to 11 10 | SC Paderborn 07 to 11 35 | Neither to 11 1.03
+- **Next Corner Team (Corner 1)**: FC Augsburg 1.57 | SC Paderborn 07 2.3
+- **Asian (Over/Under) Total Corners**: Over 10.0 1.8 | Under 10.0 2.02
+- **Asian (Over/Under) - First Half Total Corners**: Over 5.0 2.02 | Under 5.0 1.78
+- **Corners Handicap (2-Way)**: FC Augsburg -1.5 1.83 | SC Paderborn 07 +1.5 1.83
+- **Corners Handicap 3-Way**: FC Augsburg -1 1.83 | Tie -1 6.6 | SC Paderborn 07 +1 2.32
+- **Half With Most Corners**: First Half 2.3 | Tie 6.6 | Second Half 1.95
+- **Total Corners**: 0-5 9 | 6-8 3.65 | 9-11 2.47 | 12-14 3.65 | 15+ 6.5
+- **Corner Ranges**: 0 1250 | 1-3 37 | 4-6 5.7 | 7-9 2.42 | 10-12 2.15 | 13-15 3.65 | 16-18 9.25 | 19+ 14
+- **Corners Correct Score**: 5 - 4 24 | 6 - 4 24 | 5 - 5 27 | 7 - 4 27 | 6 - 3 27 | 5 - 3 28 | 4 - 4 29 | 6 - 5 29 | 7 - 3 30 | 4 - 3 30 | 7 - 5 32 | 6 - 2 35 | 5 - 6 35 | 4 - 5 35 | 8 - 4 35 | 6 - 6 37 | 8 - 3 37 | 5 - 2 37 | 3 - 4 40 | 4 - 6 40 | 7 - 6 40 | 7 - 2 45 | 8 - 5 45 | 3 - 5 45 | 4 - 2 50 | 3 - 3 50 | 8 - 2 50 | 3 - 6 55 | 9 - 3 55 | 5 - 7 55 | 6 - 7 60 | 9 - 4 60 | 4 - 7 60 | 7 - 7 65 | 3 - 7 70 | 6 - 1 70 | 3 - 2 70 | 8 - 6 70 | 9 - 5 75 | 2 - 3 80 | 7 - 1 80 | 2 - 4 80 | 2 - 5 80 | 9 - 2 80 | 10 - 3 80 | 5 - 8 90 | 4 - 1 90 | 9 - 6 90 | 4 - 8 90 | 5 - 1 90 | 10 - 5 90 | 10 - 4 90 | 2 - 6 100 | 8 - 7 100 | 8 - 1 110 | 6 - 8 110 | 7 - 8 110 | 2 - 2 120 | 10 - 2 120
+- **FC Augsburg Total Cards Over/Under**: Over 0.5 1.16 | Under 0.5 4.75 | Over 1.5 1.75 | Under 1.5 2.02 | Over 2.5 3.15 | Under 2.5 1.33 | Over 3.5 6.1 | Under 3.5 1.1 | Over 4.5 10.25 | Under 4.5 1.03
+- **SC Paderborn 07 Total Cards Over/Under**: Over 0.5 1.13 | Under 0.5 5.4 | Over 1.5 1.6 | Under 1.5 2.25 | Over 2.5 2.77 | Under 2.5 1.42 | Over 3.5 5.2 | Under 3.5 1.14 | Over 4.5 9.25 | Under 4.5 1.04
+- **Handicap - Cards**: FC Augsburg -0.5 2.67 | SC Paderborn 07 +0.5 1.44 | FC Augsburg +0.5 1.62 | SC Paderborn 07 -0.5 2.22 | FC Augsburg +1.5 1.21 | SC Paderborn 07 -1.5 4.1
+- **Team with Most Cards**: FC Augsburg 2.67 | Draw 3.6 | SC Paderborn 07 2.22
+- **FC Augsburg Red Card**: Yes 8.5 | No 1.05
+- **SC Paderborn 07 Red Card**: Yes 7.9 | No 1.06
+- **First Card Before 33:00**: Card Before Minute 33 1.85 | No Card Before Minute 33 1.82
+- **Team to Receive Next Booking 1**: FC Augsburg 1.98 | No Bookings 10.25 | SC Paderborn 07 1.83
+- **FC Augsburg First Half Total Cards Over/Under**: Over 0.5 1.93 | Under 0.5 1.82
+- **SC Paderborn 07 First Half Total Cards Over/Under**: Over 0.5 1.82 | Under 0.5 1.93
+- **Race to X Cards**: FC Augsburg to 2 2.4 | SC Paderborn 07 to 2 2.12 | Neither to 2 3.4 | FC Augsburg to 3 3.65 | SC Paderborn 07 to 3 3.15 | Neither to 3 1.7 | FC Augsburg to 4 6.1 | SC Paderborn 07 to 4 5.2 | Neither to 4 1.21 | FC Augsburg to 5 9.25 | SC Paderborn 07 to 5 7.9 | Neither to 5 1.06 | FC Augsburg to 6 11 | SC Paderborn 07 to 6 10 | Neither to 6 1.015
+- **Card shown in both halves**: Yes 1.57 | No 2.32
+- **Card/Card on both First Half/Second Half**: Yes 4.8
+- **FC Augsburg Second Half Total Cards Over/Under**: Over 1.5 2.75 | Under 1.5 1.42
+- **SC Paderborn 07 Second Half Total Cards Over/Under**: Over 1.5 2.5 | Under 1.5 1.5
+- **Asian (Over/Under) Total Cards**: Over 3.5 1.85 | Under 3.5 1.93
+- **Asian (Over/Under) - First Half Total Cards**: Over 1.0 1.7 | Under 1.0 2.12
+- **Red Card First Half**: Yes 12 | No 1.015
+- **Red Card and Penalty Awarded**: Yes 10.5 | No 1.025
+- **Red Card or Penalty Awarded**: Yes 2.4
+- **Straight Red Card**: Yes 7.6
+- **Next Team to get Red Card**: FC Augsburg 10 | No Red Cards 1.12 | SC Paderborn 07 8.75
+- **Timed Card Over/Under (00:00 - 09:59)**: Over 0.5 6.8 | Under 0.5 1.08
+- **FC Augsburg Total Cards First Half**: 0-1 1.14 | 2+ 5.2
+- **SC Paderborn 07 Total Cards First Half**: 0-1 1.17 | 2+ 4.7
+- **Last Carded Team**: FC Augsburg 1.98 | No Bookings 10.25 | SC Paderborn 07 1.83
+- **Cards Ranges**: 0 10.25 | 1-2 2.67 | 3-4 2.15 | 5-6 3.05 | 7-8 6.1 | 9-10 16 | 11+ 50
+- **Half-Time/Full-Time Cards**: FC Augsburg / FC Augsburg 5.1 | FC Augsburg / Draw 15.5 | FC Augsburg / SC Paderborn 07 27 | Draw / FC Augsburg 5.9 | Draw / Draw 5.4 | Draw / SC Paderborn 07 5 | SC Paderborn 07 / FC Augsburg 30 | SC Paderborn 07 / Draw 15.5 | SC Paderborn 07 / SC Paderborn 07 4.05
+- **Cards Correct Score**: 1 - 0 15.5 | 2 - 0 24 | 2 - 1 11 | 3 - 0 50 | 3 - 1 21 | 3 - 2 16.5 | 4 - 1 50 | 4 - 2 37 | 4 - 3 40 | 0 - 0 10.25 | 1 - 1 8.75 | 2 - 2 10.25 | 3 - 3 21 | 4 - 4 60 | 0 - 1 14 | 0 - 2 18.5 | 1 - 2 9.75 | 0 - 3 37 | 1 - 3 16.5 | 2 - 3 15 | 1 - 4 37 | 2 - 4 29 | 3 - 4 35
+- **FC Augsburg Total Shots**: Over 15.5 1.26 | Under 15.5 3.6 | Over 16.5 1.4 | Under 16.5 2.8 | Over 17.5 1.6 | Under 17.5 2.27 | Over 18.5 1.85 | Under 18.5 1.88 | Over 19.5 2.22 | Under 19.5 1.62 | Over 20.5 2.7 | Under 20.5 1.42 | Over 21.5 3.35 | Under 21.5 1.29
+- **SC Paderborn 07 Total Shots**: Over 9.5 1.19 | Under 9.5 4.35 | Over 10.5 1.33 | Under 10.5 3.15 | Over 11.5 1.53 | Under 11.5 2.4 | Over 12.5 1.85 | Under 12.5 1.9 | Over 13.5 2.3 | Under 13.5 1.57 | Over 14.5 2.92 | Under 14.5 1.37 | Over 15.5 3.85 | Under 15.5 1.23
+- **Shots on target Ranges**: 0 3500 | 1-3 50 | 4-6 6.8 | 7-9 2.67 | 10-12 2.18 | 13-15 3.05 | 16+ 6.9
+- **Total Fouls Committed**: Over 21.5 2 | Under 21.5 1.75
+- **FC Augsburg Total Fouls Committed**: Over 10.5 2 | Under 10.5 1.75
+- **SC Paderborn 07 Total Fouls Committed**: Over 10.5 1.78 | Under 10.5 1.98
+- **Total Offsides**: Over 1.5 1.16 | Under 1.5 4.85 | Over 2.5 1.5 | Under 2.5 2.5 | Over 3.5 2.2 | Under 3.5 1.62 | Over 4.5 3.55 | Under 4.5 1.27 | Over 5.5 5.9 | Under 5.5 1.11
+- **FC Augsburg Total Offsides**: Over 0.5 1.31 | Under 0.5 3.25 | Over 1.5 2.37 | Under 1.5 1.55 | Over 2.5 5.1 | Under 2.5 1.15
+- **SC Paderborn 07 Total Offsides**: Over 0.5 1.13 | Under 0.5 5.3 | Over 1.5 1.62 | Under 1.5 2.22 | Over 2.5 2.8 | Under 2.5 1.4
+- **Woodwork Hit**: Over 0.5 1.8 | Under 0.5 1.95 | Over 1.5 3.65 | Under 1.5 1.18
+- **Shots on target Handicap 2-Way**: FC Augsburg -2.5 1.88 | SC Paderborn 07 +2.5 1.85
+- **First Half Shots On Target**: Over 4.5 1.65 | Under 4.5 2.15
+- **Offsides Handicap 2-Way**: FC Augsburg +0.5 1.95 | SC Paderborn 07 -0.5 1.78
+- **First Shot on target**: FC Augsburg 1.55 | SC Paderborn 07 2.35
+- **First Offside**: FC Augsburg 2.27 | SC Paderborn 07 1.6
+- **Halftime Double Chance**: FC Augsburg or Draw 1.2 | FC Augsburg or SC Paderborn 07 1.44 | SC Paderborn 07 or Draw 1.78
+- **Handicap First Half**: FC Augsburg -2 0 12.5 | Draw -2 0 6 | SC Paderborn 07 +2 1.2 | FC Augsburg -1 0 4.7 | Draw -1 0 3.25 | SC Paderborn 07 +1 1.78 | FC Augsburg +1 0 1.2 | Draw +1 0 5.5 | SC Paderborn 07 -1 16.5
+- **Win Either Half**: FC Augsburg 1.28 | SC Paderborn 07 2.42
+- **Half- or Full-Time Result**: FC Augsburg 1.38 | Draw 2 | SC Paderborn 07 3.05
+- **Halftime/Full Time - Double Chance**: FC Augsburg or Draw / FC Augsburg or Draw 1.34 | FC Augsburg or Draw / FC Augsburg or SC Paderborn 07 1.47 | FC Augsburg or Draw / SC Paderborn 07 or Draw 3.85 | FC Augsburg or SC Paderborn 07 / FC Augsburg or Draw 1.78 | FC Augsburg or SC Paderborn 07 / FC Augsburg or SC Paderborn 07 1.72 | FC Augsburg or SC Paderborn 07 / SC Paderborn 07 or Draw 4.2 | SC Paderborn 07 or Draw / FC Augsburg or Draw 2.52 | SC Paderborn 07 or Draw / FC Augsburg or SC Paderborn 07 2.4 | SC Paderborn 07 or Draw / SC Paderborn 07 or Draw 2.95
+- **Next Team to Score First Half (Goal 1)**: FC Augsburg 1.8 | No Score 4 | SC Paderborn 07 3.4
+- **Both Teams to Score in First Half**: Yes 3.15 | No 1.33
+- **Correct Score in the First Half**: 1 - 0 4 | 2 - 0 7.3 | 2 - 1 12 | 3 - 0 19 | 3 - 1 32 | 3 - 2 100 | 4 - 0 65 | 4 - 1 110 | 4 - 2 350 | 5 - 0 250 | 5 - 1 450 | 0 - 0 4 | 1 - 1 6.6 | 2 - 2 37 | 3 - 3 450 | 0 - 1 7.1 | 0 - 2 24 | 1 - 2 22 | 0 - 3 110 | 1 - 3 110 | 2 - 3 200
+- **Halftime Draw No Bet**: FC Augsburg 1.34 | SC Paderborn 07 3
+- **Goal Scored in both Halves**: Yes 1.38 | No 2.87
+- **Both Teams to Score in First Half/Second Half**: Yes and Yes 7.5 | Yes and No 5.1 | No and Yes 3.1 | No and No 2.12
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.83 | Tie 3.95
+- **FC Augsburg to Win Both Halves**: Yes 3.4 | No 1.26
+- **SC Paderborn 07 to Win Both Halves**: Yes 8.75 | No 1.025
+- **Second-Half Result**: FC Augsburg 1.82 | Draw 3.15 | SC Paderborn 07 4.3
+- **Second-Half Double Chance**: FC Augsburg or Draw 1.21 | FC Augsburg or SC Paderborn 07 1.33 | SC Paderborn 07 or Draw 1.88
+- **Both Teams to Score in Second Half**: Yes 2.3 | No 1.57
+- **First Half FC Augsburg Exact Total Goals**: 0 2.55 | 1 2.4 | 2+ 3.15
+- **First Half SC Paderborn 07 Exact Total Goals**: 0 1.62 | 1 2.65 | 2+ 6.5
+- **Second Half - Over/Under Total Goals FC Augsburg**: Over 0.5 1.29 | Under 0.5 3.35 | Over 1.5 2.3 | Under 1.5 1.57 | Over 2.5 4.8 | Under 2.5 1.16 | Over 3.5 9.25 | Under 3.5 1.04 | Over 4.5 13 | Under 4.5 1.009
+- **Second Half - Over/Under Total Goals SC Paderborn 07**: Over 0.5 1.78 | Under 0.5 1.98 | Over 1.5 4.6 | Under 1.5 1.17 | Over 2.5 10.25 | Under 2.5 1.03
+- **First Half Total Goals**: 0 4 | 1 2.8 | 2 3.45 | 3 6.2 | 4+ 8.25
+- **Total Goals Range First Half**: 0-1 1.78 | 0-2 1.23 | 1-2 1.55 | 2-3 2.15
+- **Halftime/Full Time and Over/Under Goals**: FC Augsburg / FC Augsburg and Over 1.5 2.47 | FC Augsburg / FC Augsburg and Under 1.5 29 | FC Augsburg / Draw and Over 1.5 15.5 | Draw / FC Augsburg and Over 1.5 5.8 | Draw / FC Augsburg and Under 1.5 21 | Draw / Draw and Over 1.5 11 | Draw / Draw and Under 1.5 14.5 | Draw / SC Paderborn 07 and Over 1.5 16 | Draw / SC Paderborn 07 and Under 1.5 37 | SC Paderborn 07 / Draw and Over 1.5 17 | SC Paderborn 07 / SC Paderborn 07 and Over 1.5 9.5 | SC Paderborn 07 / SC Paderborn 07 and Under 1.5 50
+- **Halftime/Full Time and Over/Under Goals**: FC Augsburg / FC Augsburg and Over 2.5 2.8 | FC Augsburg / FC Augsburg and Under 2.5 11.5 | FC Augsburg / Draw and Over 2.5 26 | FC Augsburg / Draw and Under 2.5 37 | Draw / FC Augsburg and Over 2.5 6.9 | Draw / FC Augsburg and Under 2.5 13.5 | Draw / Draw and Over 2.5 24 | Draw / Draw and Under 2.5 12 | Draw / SC Paderborn 07 and Over 2.5 19 | Draw / SC Paderborn 07 and Under 2.5 30 | SC Paderborn 07 / Draw and Over 2.5 29 | SC Paderborn 07 / Draw and Under 2.5 37 | SC Paderborn 07 / SC Paderborn 07 and Over 2.5 11.5 | SC Paderborn 07 / SC Paderborn 07 and Under 2.5 28
+- **Halftime/Full Time and Over/Under Goals**: FC Augsburg / FC Augsburg and Over 3.5 3.8 | FC Augsburg / FC Augsburg and Under 3.5 5.5 | FC Augsburg / Draw and Over 3.5 26 | FC Augsburg / Draw and Under 3.5 37 | Draw / FC Augsburg and Over 3.5 11.25 | Draw / FC Augsburg and Under 3.5 7.9 | Draw / Draw and Over 3.5 24 | Draw / Draw and Under 3.5 12 | Draw / SC Paderborn 07 and Over 3.5 37 | Draw / SC Paderborn 07 and Under 3.5 17.5 | SC Paderborn 07 / Draw and Over 3.5 29 | SC Paderborn 07 / Draw and Under 3.5 40 | SC Paderborn 07 / SC Paderborn 07 and Over 3.5 18.5 | SC Paderborn 07 / SC Paderborn 07 and Under 3.5 14.5
+- **Match Result with Over/Under (1.5)**: FC Augsburg and Over 1.5 1.67 | FC Augsburg and Under 1.5 11.75 | SC Paderborn 07 and Over 1.5 5.2 | SC Paderborn 07 and Under 1.5 20 | Draw and Over 1.5 4.75 | Draw and Under 1.5 14.5
+- **Match Result with Over/Under (2.5)**: FC Augsburg and Over 2.5 1.88 | FC Augsburg and Under 2.5 6.1 | SC Paderborn 07 and Over 2.5 6.1 | SC Paderborn 07 and Under 2.5 14 | Draw and Over 2.5 8.75 | Draw and Under 2.5 7.3
+- **Match Result with Over/Under (3.5)**: FC Augsburg and Over 3.5 2.65 | FC Augsburg and Under 3.5 3.1 | SC Paderborn 07 and Over 3.5 10.5 | SC Paderborn 07 and Under 3.5 7.3 | Draw and Over 3.5 9 | Draw and Under 3.5 7.3
+- **Match Result with Over/Under (4.5)**: FC Augsburg and Over 4.5 3.7 | FC Augsburg and Under 4.5 2.32 | SC Paderborn 07 and Over 4.5 14 | SC Paderborn 07 and Under 4.5 6.1 | Draw and Over 4.5 26 | Draw and Under 4.5 4.85
+- **Match Result with Over/Under (5.5)**: FC Augsburg and Over 5.5 6.5 | FC Augsburg and Under 5.5 1.85 | SC Paderborn 07 and Over 5.5 30 | SC Paderborn 07 and Under 5.5 5 | Draw and Over 5.5 25 | Draw and Under 5.5 4.85
+- **Double Chance with Over/Under (1.5)**: FC Augsburg or SC Paderborn 07 and Over 1.5 1.35 | FC Augsburg or SC Paderborn 07 and Under 1.5 8.25 | FC Augsburg or Draw and Over 1.5 1.32 | FC Augsburg or Draw and Under 1.5 8.75 | SC Paderborn 07 or Draw and Over 1.5 2.75 | SC Paderborn 07 or Draw and Under 1.5 13
+- **Double Chance with Over/Under (2.5)**: FC Augsburg or SC Paderborn 07 and Over 2.5 1.55 | FC Augsburg or SC Paderborn 07 and Under 2.5 4.75 | FC Augsburg or Draw and Over 2.5 1.65 | FC Augsburg or Draw and Under 2.5 3.7 | SC Paderborn 07 or Draw and Over 2.5 4 | SC Paderborn 07 or Draw and Under 2.5 5.3
+- **Double Chance with Over/Under (3.5)**: FC Augsburg or SC Paderborn 07 and Over 3.5 2.27 | FC Augsburg or SC Paderborn 07 and Under 3.5 2.37 | FC Augsburg or Draw and Over 3.5 2.2 | FC Augsburg or Draw and Under 3.5 2.37 | SC Paderborn 07 or Draw and Over 3.5 5.4 | SC Paderborn 07 or Draw and Under 3.5 4.1
+- **Double Chance with Over/Under (4.5)**: FC Augsburg or SC Paderborn 07 and Over 4.5 3.2 | FC Augsburg or SC Paderborn 07 and Under 4.5 1.82 | FC Augsburg or Draw and Over 4.5 3.5 | FC Augsburg or Draw and Under 4.5 1.7 | SC Paderborn 07 or Draw and Over 4.5 10.25 | SC Paderborn 07 or Draw and Under 4.5 3
+- **Double Chance with Over/Under (5.5)**: FC Augsburg or SC Paderborn 07 and Over 5.5 5.8 | FC Augsburg or SC Paderborn 07 and Under 5.5 1.45 | FC Augsburg or Draw and Over 5.5 5.7 | FC Augsburg or Draw and Under 5.5 1.44 | SC Paderborn 07 or Draw and Over 5.5 15.5 | SC Paderborn 07 or Draw and Under 5.5 2.7
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.62 | No and Over 2.5 6.4 | Yes and Under 2.5 10.75 | No and Under 2.5 4.05
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.1 | No and Over 3.5 12.5 | Yes and Under 3.5 3.85 | No and Under 3.5 3.2
+- **Both Score / Over/Under (4.5)**: Yes and Over 4.5 3.1 | No and Over 4.5 27 | Yes and Under 4.5 2.37 | No and Under 4.5 2.87
+- **Both Score / Over/Under (5.5)**: Yes and Over 5.5 5.1 | No and Over 5.5 60 | Yes and Under 5.5 1.82 | No and Under 5.5 2.7
+- **Match Result / Both Teams to Score**: FC Augsburg / Yes 2.4 | FC Augsburg / No 3.5 | Draw / Yes 4.75 | Draw / No 14.5 | SC Paderborn 07 / Yes 6.7 | SC Paderborn 07 / No 11.75
+- **Double Chance / Both Teams to Score**: FC Augsburg or SC Paderborn 07 and Yes 1.91 | FC Augsburg or SC Paderborn 07 and No 2.95 | FC Augsburg or Draw and Yes 1.75 | FC Augsburg or Draw and No 3.3 | SC Paderborn 07 or Draw and Yes 3.1 | SC Paderborn 07 or Draw and No 9
+- **What Will Happen First in the Match - 1st Half**: Throw-in 1.55 | Free Kick 3.5 | Goal Kick 6.5 | Corner Kick 11 | Goal Scored 50
+- **Penalty Awarded**: Yes 3.05 | No 1.35
+- **Time Of First Goal Under/Over 28 Minutes**: Over 28:00 minutes 2.35 | Under 27:59 minutes 1.6 | No Score 14.5
+- **FC Augsburg to Score in Both Halves**: Yes 1.93 | No 1.8
+- **SC Paderborn 07 to Score in Both Halves**: Yes 3.8 | No 1.24
+- **Own Goal**: Yes 9 | No 1.04
+- **Winning Margin**: FC Augsburg to win by exactly 1 goal 4.1 | FC Augsburg to win by exactly 2 goals 4.8 | FC Augsburg to win by 3 or more goals 4.05 | Draw 4.7 | SC Paderborn 07 to win by exactly 1 goal 6.8 | SC Paderborn 07 to win by exactly 2 goals 11.25 | SC Paderborn 07 to win by 3 or more goals 21
+- **Penalty Awarded First Half**: Yes 5.4 | No 1.13
+- **Team to Score a Penalty**: FC Augsburg 5.8 | SC Paderborn 07 7.8
+- **Team to Miss a Penalty**: FC Augsburg 16.5 | SC Paderborn 07 22
+- **FC Augsburg Penalty Awarded**: Yes 4.4
+- **SC Paderborn 07 Penalty Awarded**: Yes 5.5
+- **Two Penalties Awarded**: Yes 9.5
+- **Both teams to win a penalty**: Yes 20
+- **Run of Play**: FC Augsburg to score first and win 1.82 | FC Augsburg to score first and draw 8.75 | FC Augsburg to score first and lose 18 | SC Paderborn 07 to score first and win 5.8 | SC Paderborn 07 to score first and draw 9.5 | SC Paderborn 07 to score first and lose 7.9 | No Score 14.5
+- **FC Augsburg Wins From Behind**: Yes 5.6 | No 1.11
+- **SC Paderborn 07 Wins From Behind**: Yes 9 | No 1.03
+- **Match Result or Both Teams to Score**: FC Augsburg or GG 1.07 | FC Augsburg or NG 1.3 | Draw or GG 1.32 | Draw or NG 1.67 | SC Paderborn 07 or GG 1.27 | SC Paderborn 07 or NG 1.82
+- **Match Result or Over/Under Total Goals 2.5**: FC Augsburg or Over 2.5 1.14 | FC Augsburg or Under 2.5 1.21 | Draw or Over 2.5 1.17 | Draw or Under 2.5 2.1 | SC Paderborn 07 or Over 2.5 1.23 | SC Paderborn 07 or Under 2.5 1.93
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.65 | (0-1) (0-2) or (0-3) 13 | (4-0) (5-0) or (6-0) 14 | (0-4) (0-5) or (0-6) 200 | (2-1) (3-1) or (4-1) 4.1 | (1-2) (1-3) or (1-4) 10.75 | (3-2) (4-2) (4-3) or (5-1) 7.4 | (2-3) (2-4) (3-4) or (1-5) 19.5 | FC Augsburg to win by any other score 15.5 | SC Paderborn 07 to win by any other score 120 | Score Draw 4.75 | No Score 14.5
+- **Anytime Correct Score**: 1 - 0 1.47 | 2 - 0 2.37 | 2 - 1 2.67 | 3 - 0 4.2 | 3 - 1 4.1 | 3 - 2 7 | 4 - 0 8.25 | 4 - 1 7.6 | 4 - 2 12 | 4 - 3 28 | 5 - 0 19 | 5 - 1 16.5 | 5 - 2 26 | 5 - 3 60 | 5 - 4 200 | 6 - 0 50 | 6 - 1 40 | 6 - 2 65 | 6 - 3 175 | 7 - 0 175 | 7 - 1 150 | 7 - 2 250 | 1 - 1 2.18 | 2 - 2 4.9 | 3 - 3 16.5 | 4 - 4 100 | 0 - 1 2.7 | 0 - 2 7.2 | 1 - 2 4.7 | 0 - 3 23 | 1 - 3 13 | 2 - 3 12.5 | 0 - 4 90 | 1 - 4 45 | 2 - 4 40 | 3 - 4 55 | 1 - 5 200 | 2 - 5 200 | 3 - 5 300
+- **Correct Score Halftime/Full Time**: 0 - 0 / 0 - 0 14.5 | 0 - 0 / 1 - 0 21 | 1 - 0 / 2 - 0 22 | 0 - 0 / 1 - 1 27 | 1 - 0 / 2 - 1 27 | 1 - 0 / 1 - 0 29 | 0 - 0 / 2 - 0 30 | 1 - 0 / 3 - 0 30 | 1 - 0 / 1 - 1 35 | 1 - 1 / 2 - 1 35 | 0 - 0 / 0 - 1 37 | 0 - 0 / 2 - 1 37 | 0 - 1 / 1 - 1 37 | 1 - 0 / 3 - 1 37 | 2 - 0 / 3 - 0 40 | 1 - 1 / 1 - 1 45 | 1 - 1 / 2 - 2 45 | 0 - 1 / 0 - 1 50 | 0 - 1 / 1 - 2 50 | 0 - 1 / 2 - 1 50 | 1 - 1 / 3 - 1 50 | 2 - 0 / 3 - 1 50 | 2 - 0 / 2 - 0 55 | 2 - 0 / 4 - 0 55 | 0 - 0 / 3 - 0 60 | 1 - 0 / 4 - 0 60 | 1 - 1 / 1 - 2 60 | 0 - 1 / 0 - 2 65 | 1 - 0 / 2 - 2 65 | 1 - 1 / 3 - 2 65 | 2 - 0 / 2 - 1 65 | 2 - 1 / 3 - 1 65 | 0 - 0 / 1 - 2 70 | 0 - 1 / 2 - 2 70 | 2 - 0 / 4 - 1 70 | 1 - 0 / 4 - 1 75 | 0 - 0 / 3 - 1 80 | 2 - 1 / 3 - 2 80 | 0 - 0 / 2 - 2 90 | 1 - 0 / 1 - 2 90 | 1 - 0 / 3 - 2 90 | 2 - 1 / 2 - 1 90 | 2 - 1 / 4 - 1 90 | 0 - 0 / 0 - 2 100 | 1 - 1 / 4 - 1 100 | 0 - 1 / 3 - 1 110 | 2 - 0 / 5 - 0 110 | 2 - 1 / 2 - 2 110 | 3 - 0 / 4 - 0 110 | 0 - 1 / 1 - 3 120 | 0 - 2 / 1 - 2 120 | 1 - 1 / 2 - 3 120 | 1 - 1 / 4 - 2 120 | 1 - 2 / 2 - 2 120 | 2 - 0 / 3 - 2 120 | 2 - 1 / 4 - 2 120 | 3 - 0 / 4 - 1 120 | 0 - 0 / 4 - 0 150 | 0 - 1 / 3 - 2 150 | 1 - 1 / 3 - 3 150 | 1 - 2 / 1 - 2 150 | 1 - 2 / 2 - 3 150 | 2 - 0 / 2 - 2 150 | 2 - 0 / 5 - 1 150 | 3 - 0 / 3 - 0 150 | 3 - 0 / 5 - 0 150 | 0 - 1 / 0 - 3 175 | 0 - 1 / 2 - 3 175 | 0 - 2 / 0 - 2 175 | 0 - 2 / 1 - 3 175 | 0 - 2 / 2 - 2 175 | 1 - 0 / 4 - 2 175 | 1 - 0 / 5 - 0 175 | 1 - 1 / 1 - 3 175 | 1 - 2 / 3 - 2 175 | 2 - 0 / 4 - 2 175 | 3 - 0 / 3 - 1 175 | 3 - 0 / 5 - 1 175 | 3 - 1 / 4 - 1 175 | 0 - 0 / 3 - 2 200 | 0 - 0 / 4 - 1 200 | 1 - 0 / 5 - 1 200 | 1 - 2 / 1 - 3 200 | 1 - 2 / 3 - 3 200 | 2 - 1 / 3 - 3 200 | 2 - 1 / 5 - 1 200 | 2 - 2 / 3 - 2 200 | 3 - 1 / 4 - 2 200 | 0 - 0 / 1 - 3 250 | 0 - 2 / 0 - 3 250 | 0 - 2 / 2 - 3 250 | 1 - 0 / 2 - 3 250 | 1 - 1 / 5 - 1 250 | 2 - 1 / 5 - 2 250 | 2 - 2 / 2 - 2 250 | 2 - 2 / 3 - 3 250 | 3 - 1 / 3 - 1 250 | 3 - 1 / 5 - 1 250 | 0 - 1 / 4 - 1 300 | 1 - 0 / 3 - 3 300 | 1 - 1 / 4 - 3 300 | 2 - 1 / 2 - 3 300 | 2 - 1 / 4 - 3 300 | 2 - 2 / 4 - 2 300 | 3 - 0 / 4 - 2 300 | 3 - 1 / 3 - 2 300 | 3 - 1 / 5 - 2 300 | 2 - 0 / 6 - 0 300 | 3 - 0 / 6 - 0 300 | 0 - 0 / 0 - 3 350 | 0 - 0 / 2 - 3 350 | 0 - 1 / 3 - 3 350 | 0 - 1 / 4 - 2 350 | 0 - 2 / 3 - 2 350 | 1 - 0 / 1 - 3 350 | 1 - 1 / 5 - 2 350 | 1 - 2 / 4 - 2 350 | 2 - 0 / 5 - 2 350 | 2 - 2 / 2 - 3 350 | 4 - 0 / 5 - 0 350 | 1 - 2 / 2 - 4 400 | 2 - 0 / 3 - 3 400 | 2 - 2 / 4 - 3 400 | 3 - 0 / 3 - 2 400 | 3 - 0 / 6 - 1 400 | 2 - 0 / 6 - 1 400 | 0 - 2 / 1 - 4 450 | 1 - 1 / 2 - 4 450 | 1 - 2 / 4 - 3 450 | 3 - 0 / 5 - 2 450 | 4 - 0 / 5 - 1 450 | 0 - 1 / 1 - 4 500 | 0 - 2 / 3 - 3 500 | 3 - 1 / 4 - 3 500 | 0 - 0 / 4 - 2 500 | 4 - 0 / 4 - 0 500 | 2 - 1 / 6 - 1 500 | 3 - 1 / 6 - 1 500 | 4 - 0 / 6 - 0 500 | 1 - 0 / 5 - 2 500 | 0 - 0 / 5 - 0 500
+- **Asian Handicap (Current Score 0 - 0)**: FC Augsburg -1.5 2.37 | SC Paderborn 07 +1.5 1.62 | FC Augsburg -1.0 1.87 | SC Paderborn 07 +1.0 1.98 | FC Augsburg -0.5 1.57 | SC Paderborn 07 +0.5 2.5
+- **Asian (Over/Under) Goals**: Over 3.0 1.53 | Under 3.0 2.57 | Over 3.5 1.93 | Under 3.5 1.93 | Over 4.0 2.47 | Under 4.0 1.57
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: FC Augsburg -1.0 3.45 | SC Paderborn 07 +1.0 1.32 | FC Augsburg -0.5 2.02 | SC Paderborn 07 +0.5 1.8 | FC Augsburg 0.0 1.36 | SC Paderborn 07 0.0 3.2
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.42 | Under 1.0 2.92 | Over 1.5 2.02 | Under 1.5 1.8 | Over 2.0 3.2 | Under 2.0 1.36
+- **First Goal Before 22:00**: Goal Before Minute 22 1.88 | No Goal Before Minute 22 1.85
+- **Goal Scored After Minute 79:00**: Goal After Minute 79 1.9 | No Goal After Minute 79 1.83
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.4 | No Goal Before Minute 10:00 1.29 | Goal Before Minute 20:00 2 | No Goal Before Minute 20:00 1.75 | Goal Before Minute 30:00 1.55 | No Goal Before Minute 30:00 2.37 | Goal Before Minute 40:00 1.32 | No Goal Before Minute 40:00 3.25 | Goal Before Minute 50:00 1.18 | No Goal Before Minute 50:00 4.45 | Goal Before Minute 60:00 1.11 | No Goal Before Minute 60:00 6 | Goal Before Minute 70:00 1.07 | No Goal Before Minute 70:00 7.6 | Goal Before Minute 80:00 1.04 | No Goal Before Minute 80:00 9.25
+- **FC Augsburg Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.5 | No Goal Before Minute 10 10:00 1.18 | Goal Before Minute 20 20:00 2.65 | No Goal Before Minute 20 20:00 1.44 | Goal Before Minute 30 30:00 1.98 | No Goal Before Minute 30 30:00 1.78 | Goal Before Minute 40 40:00 1.62 | No Goal Before Minute 40 40:00 2.2 | Goal Before Minute 50 50:00 1.4 | No Goal Before Minute 50 50:00 2.8 | Goal Before Minute 60 60:00 1.27 | No Goal Before Minute 60 60:00 3.5 | Goal Before Minute 70 70:00 1.19 | No Goal Before Minute 70 70:00 4.35 | Goal Before Minute 80 80:00 1.13 | No Goal Before Minute 80 80:00 5.4
+- **SC Paderborn 07 Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.8 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.2 | No Goal Before Minute 20 20:00 1.2 | Goal Before Minute 30 30:00 3.05 | No Goal Before Minute 30 30:00 1.34 | Goal Before Minute 40 40:00 2.45 | No Goal Before Minute 40 40:00 1.52 | Goal Before Minute 50 50:00 2.05 | No Goal Before Minute 50 50:00 1.72 | Goal Before Minute 60 60:00 1.78 | No Goal Before Minute 60 60:00 1.98 | Goal Before Minute 70 70:00 1.6 | No Goal Before Minute 70 70:00 2.27 | Goal Before Minute 80 80:00 1.45 | No Goal Before Minute 80 80:00 2.62
+- **Result By Minute 00:00 - 09:59**: FC Augsburg 5.4 | Draw 1.27 | SC Paderborn 07 10.25
+- **Result By Minute 00:00 - 19:59**: FC Augsburg 3.25 | Draw 1.62 | SC Paderborn 07 6.7
+- **Result By Minute 00:00 - 29:59**: FC Augsburg 2.55 | Draw 2.02 | SC Paderborn 07 5.5
+- **Result By Minute 00:00 - 39:59**: FC Augsburg 2.18 | Draw 2.42 | SC Paderborn 07 5
+- **Result By Minute 00:00 - 49:59**: FC Augsburg 1.95 | Draw 2.85 | SC Paderborn 07 4.75
+- **Result By Minute 00:00 - 59:59**: FC Augsburg 1.82 | Draw 3.25 | SC Paderborn 07 4.7
+- **Result By Minute 00:00 - 69:59**: FC Augsburg 1.72 | Draw 3.65 | SC Paderborn 07 4.65
+- **Result By Minute 00:00 - 79:59**: FC Augsburg 1.65 | Draw 4.05 | SC Paderborn 07 4.7
+- **Result per Minute Range (00:00 - 14:59)**: FC Augsburg 3.95 | Draw 1.45 | SC Paderborn 07 7.8
+- **Result per Minute Range (15:00 - 29:59)**: FC Augsburg 3.65 | Draw 1.52 | SC Paderborn 07 7.3
+- **Result per Minute Range (30:00 - 45:00)**: FC Augsburg 3.3 | Draw 1.6 | SC Paderborn 07 6.9
+- **Result per Minute Range (45:00 - 59:59)**: FC Augsburg 3.35 | Draw 1.6 | SC Paderborn 07 6.8
+- **Result per Minute Range (60:00 - 74:59)**: FC Augsburg 3.2 | Draw 1.65 | SC Paderborn 07 6.6
+- **Result per Minute Range (75:00 - 90:00)**: FC Augsburg 2.72 | Draw 1.88 | SC Paderborn 07 5.8
+- **Timed Goals Over/Under (00:00 - 14:59)**: Over 0.5 2.47 | Under 0.5 1.5
+- **Timed Goals Over/Under (15:00 - 29:59)**: Over 0.5 2.3 | Under 0.5 1.57
+- **Timed Goals Over/Under (30:00 - 45:00)**: Over 0.5 2.07 | Under 0.5 1.7
+- **Timed Goals Over/Under (45:00 - 59:59)**: Over 0.5 2.07 | Under 0.5 1.7
+- **Timed Goals Over/Under (60:00 - 74:59)**: Over 0.5 1.98 | Under 0.5 1.78
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.4 | 10:00 - 19:59 4.25 | 20:00 - 29:59 5.6 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9.25 | 50:00 - 59:59 14 | 60:00 - 69:59 20 | 70:00 - 79:59 29 | 80:00 - 90+ 32 | No Score 14.5
+- **Time of Next Goal FC Augsburg (Goal 1)**: 00:00 - 09:59 4.5 | 10:00 - 19:59 5.5 | 20:00 - 29:59 6.4 | 30:00 - 39:59 7.7 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11.25 | 60:00 - 69:59 14 | 70:00 - 79:59 18 | 80:00 - 90+ 17.5 | No Score 7
+- **Time of Next Goal SC Paderborn 07 (Goal 1)**: 00:00 - 09:59 6.8 | 10:00 - 19:59 8.5 | 20:00 - 29:59 9.25 | 30:00 - 39:59 9.75 | 40:00 - 49:59 9.75 | 50:00 - 59:59 11.25 | 60:00 - 69:59 12.5 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 3.2
+- **Exact Total Goals**: 0 14.5 | 1 8.75 | 2 5 | 3 4.2 | 4 4.5 | 5 6 | 6 9.25 | 7+ 8.5
+- **Win Rest of Match [0 - 0]**: FC Augsburg 1.57 | Draw 4.7 | SC Paderborn 07 5
+- **Corners Odd/Even**: Odd 1.87 | Even 1.88
+- **Half-Time/Full-Time Corners**: FC Augsburg / FC Augsburg 1.95 | FC Augsburg / Draw 16 | FC Augsburg / SC Paderborn 07 15.5 | Draw / FC Augsburg 9 | Draw / Draw 25 | Draw / SC Paderborn 07 13.5 | SC Paderborn 07 / FC Augsburg 12 | SC Paderborn 07 / Draw 19.5 | SC Paderborn 07 / SC Paderborn 07 4.9
+- **Second-Half Draw No Bet**: FC Augsburg 1.34 | SC Paderborn 07 3.1
+- **Over 1.5 Goals Scored in Both Halves**: Yes 3 | No 1.36
+- **Under 1.5 Goals Scored in Both Halves**: Yes 4.05 | No 1.22
+- **First Half Offsides Over/Under**: Over 1.5 1.85 | Under 1.5 1.9
+- **Next Set Piece after min (01:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.1
+- **Next Set Piece after min (02:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.1
+- **Next Set Piece after min (03:00)**: Throw In 1.88 | Free Kick 2.87 | Goal Kick 4.35 | Corner Kick 6.1
+- **What will happen at (00:00 - 00:59)**: Corner Kick 6.5 | Offside 12.5 | Booking 32 | Goal 23
+- **What will happen at (01:00 - 01:59)**: Corner Kick 6.6 | Offside 12.5 | Booking 32 | Goal 17.5
+- **What will happen at (02:00 - 02:59)**: Corner Kick 6.7 | Offside 12.5 | Booking 32 | Goal 14.5
+- **What will happen at (00:00 - 04:59)**: Corner Kick 2.15 | Offside 4 | Booking 10.75 | Goal 5.2
+- **What will happen at (05:00 - 09:59)**: Corner Kick 2 | Offside 4.1 | Booking 8.25 | Goal 4.65
+- **What will happen at (10:00 - 14:59)**: Corner Kick 2 | Offside 4.15 | Booking 6.4 | Goal 4.55
