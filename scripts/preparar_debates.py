@@ -31,18 +31,10 @@ BOTS = [
     ("mod", "Modelo propio", "Solo crees en tu modelo independiente: tasa por minuto del jugador por los minutos esperados (Poisson), sin mirar a las casas. Comparas su probabilidad con la implícita de Betano. Siempre eliges lado: A FAVOR si tu modelo da más que la implícita y EN CONTRA si da menos; PASAR solo si el modelo no tiene número.", "modelo"),
     ("agr", "Agresivo", "Buscas valor y aceptas riesgo: si el valor esperado es positivo, vale la pena aunque la racha no acompañe.", "todo"),
 ]
-# Reglas v2 (REGLAS_PROP_LAB.md). Desde el 15/12/2026 el texto del juez dice lo mismo que el motor:
-# "Buena"/"Limpia" se definen con el PROMEDIO; el extremo bajo es un dato más, no un filtro. Stake con la
-# fórmula de gestion_de_banca (1 u = 2 % de la banca). Esto cambia solo a los bots, no las clases del registro.
-REGLAS = ('Reglas del usuario (v2, iguales a las del motor): "Valor" = 6+ puntos de ventaja con el promedio Y 6+ con el extremo bajo '
-          '(puntos_ventaja_extremo_bajo, la casa más pesimista), 3+ casas (2+ con los dos lados), sin alarmas, hasta 1 u. '
-          '"Buena" (en prueba) = 2 a 6 puntos con el PROMEDIO (puntos_ventaja), 3+ casas (2+ con los dos lados), sin alarmas, solo simple, hasta 0,5 u. '
-          '"Limpia" (en prueba) = más de 0 y menos de 2 puntos con el PROMEDIO, mismas condiciones, solo simple, hasta 0,25 u. '
-          'El extremo bajo NO define Buena ni Limpia: si es negativo es un dato en contra que pesas, no una exclusión automática. '
-          'Usa los puntos que vienen en los datos; no los recalcules. Con cualquier alarma, máximo "Precio justo" y fuera de combinadas. '
-          'Muestra los datos en contra; no presentes posibilidades como certezas. '
-          'Stake: p = extremo bajo de TU rango de probabilidad; Kelly = (p × cuota − 1) / (cuota − 1); stake en u = (Kelly / 4) / 0,02 '
-          '(1 u = 2 % de la banca), redondeado a 0,05 u, 0 si es negativo, con el tope de la categoría.')
+# Reglas: texto único en scripts/reglas.py (el mismo que recibe el juez del panel). Desde el 19/12/2026.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import reglas as RG  # noqa: E402
+REGLAS = RG.TEXTO_JUEZ
 
 
 def frac(t):
@@ -50,27 +42,13 @@ def frac(t):
 
 
 def alarmas(p, st):
-    a = []
-    l10 = frac(st.get("L10"))
-    if l10 and l10[1] and l10[0] / l10[1] < 0.5:
-        a.append("Racha L10 en contra")
-    if 0 < len(p["casas_ref"]) < 3:
-        a.append("Pocas casas")
-    if st.get("min5") is not None and st["min5"] < 18:
-        a.append("Pocos minutos")
-    if p.get("prob_justa") is not None and p.get("casas_dos", 0) < 2:
-        a.append("Precio estimado")
-    if p.get("lesion"):
-        a.append("Lesión: " + p["lesion"])
-    if p.get("bajas_nuevas"):
-        a.append("Posible cambio de rol")
-    if (p.get("historial_betano") or {}).get("caro") and (p.get("prob_justa") is None or (p.get("puntos") or 0) <= 0):
-        a.append("Mercado caro en Betano (historial)")
-    return a
+    """Las del motor (congeladas); si el motor es anterior al 19/12, se calculan con scripts/reglas.py."""
+    return p["alarmas"] if p.get("alarmas") is not None else RG.alarmas(p, st)
 
 
 def datos(p, st, area):
     base = {"jugador": p["jugador"], "equipo": st["equipo"], "partido": p["partido"],
+            "clase_motor": p.get("clase") or RG.evaluar(p)[1],
             "apuesta": f'{"Más" if p["lado"] == "mas" else "Menos"} de {p["linea"]} {NOM[p["stat"]]}',
             "cuota_betano": p["cuota"], "prob_implicita_betano": round(100 / p["cuota"], 1)}
     ac = {"L5": frac(st["L5"]), "L10": frac(st["L10"]), "L15": frac(st["L15"]), "temporada": frac(st["temporada"])}
@@ -142,7 +120,7 @@ for p in m["props"]:
     if datetime.fromisoformat(p["inicio"].replace("Z", "+00:00")) <= ahora:
         continue
     if len(p["casas_ref"]) < 3 or p.get("casas_dos", 0) < 2 or alarmas(p, st) or p["puntos"] <= 0:
-        continue
+        continue  # mismas condiciones que Valor/Buena/Limpia (reglas.clase)
     cand.append(p)
 cand.sort(key=lambda p: -p["puntos"])
 elegidas, vistos = [], set()

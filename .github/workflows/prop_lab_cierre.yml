@@ -11,6 +11,12 @@ on:
 # Desde el 15/12/2026 lo dispara la tarea programada "Prop Lab NBA cierre" (20:4x y 22:4x Chile).
 # Cada corrida toma solo los partidos con Valor/Buena/Limpia que empiezan en las próximas 2,5 horas.
   workflow_dispatch:
+  # Desde el 19/12/2026. OJO: GitHub solo ejecuta "schedule" desde la rama por defecto del repo (hoy: main).
+  # Mientras la rama por defecto sea main, estas líneas NO disparan nada; el disparo real es externo
+  # (push a .github/ejecutar_cierre en prop-lab). Ver RESTAURACION_Y_OPERACION.md.
+  schedule:
+    - cron: "40 23 * * *"  # ~20:40 Chile (UTC-3)
+    - cron: "40 1 * * *"   # ~22:40 Chile (UTC-3)
 
 permissions:
   contents: write
@@ -25,10 +31,18 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: prop-lab  # el registro vive en prop-lab, aunque el disparo venga de otra rama
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: 0) ¿Hace falta cierre? (sin red ni créditos; idempotente)
+        id: chk
+        env:
+          VENTANA_MIN: "150"
+        run: python scripts/cierre_necesario.py
       - name: 1) Props de Betano (partidos de las próximas horas)
+        if: steps.chk.outputs.necesario == 'true'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           DEPORTE: nba
@@ -36,8 +50,10 @@ jobs:
           HORAS: "6"
         run: python scripts/fetch_odds.py
       - name: 2) Reporte de lesiones (ESPN)
+        if: steps.chk.outputs.necesario == 'true'
         run: python scripts/lesiones_espn.py
       - name: 3) Referencia de cierre (solo partidos con props elegidas, sin alternativas)
+        if: steps.chk.outputs.necesario == 'true'
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
@@ -45,13 +61,15 @@ jobs:
           VENTANA_MIN: "150"
         run: python scripts/referencia_odds_api.py
       - name: 4) Motor
+        if: steps.chk.outputs.necesario == 'true'
         run: python scripts/motor.py
       - name: 5) Guardar cuota y precio de cierre en el registro
+        if: steps.chk.outputs.necesario == 'true'
         env:
           VENTANA_MIN: "150"
         run: python scripts/registro.py cierre
       - name: Guardar en el repositorio
-        if: always()
+        if: always() && steps.chk.outputs.necesario == 'true'
         run: |
           git config user.name "cuotas-bot"
           git config user.email "cuotas-bot@users.noreply.github.com"

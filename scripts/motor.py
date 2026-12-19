@@ -278,6 +278,8 @@ for (jn, stat, linea, lado), p in props.items():
         p["betano_justa"] = round(a / (a + b), 3)
         p["margen_betano"] = round(a + b - 1, 3)
 
+import reglas as REGLAS_MOD  # noqa: E402  (fuente única de reglas, desde el 19/12/2026)
+HOY = REGLAS_MOD.hoy_chile()
 filas = []
 for p in props.values():
     pj, baja, casas = precio_justo(p["jugador"], p["stat"], p["linea"], p["lado"])
@@ -307,13 +309,19 @@ for p in props.values():
     p["prob_modelo"] = pm
     p["puntos_modelo"] = round((pm - 1 / p["cuota"]) * 100, 1) if pm is not None else None
     p["bajas_nuevas"] = bajas_nuevas(st["equipo"], p["jugador"]) if st else []
+    # Clase y alarmas desde la fuente única (scripts/reglas.py). El registro las vuelve a calcular con la misma
+    # función y aborta si no coinciden; el panel y los debates solo las muestran (desde el 19/12/2026).
+    al, cl = REGLAS_MOD.evaluar(p, HOY)
+    p["alarmas"], p["clase"], p["reglas"] = al, cl, REGLAS_MOD.VERSION_REGLAS
+    p["ref_tipo"] = REGLAS_MOD.ref_tipo(len(casas), p["casas_dos"])
     filas.append(p)
 
 filas.sort(key=lambda x: (x["ventaja"] is None, -(x["ventaja"] or 0)))
 ahora = datetime.now(CHILE)
 salida = {"generado": ahora.isoformat(), "betano_generado": bj.get("generado"),
           "lesiones_generado": (json.load(open(LESIONES, encoding="utf-8")).get("generado") if os.path.exists(LESIONES) else None),
-          "referencia": ref_info, "props": filas,
+          "referencia": ref_info, "props": filas, "version_reglas": REGLAS_MOD.VERSION_REGLAS,
+          "reglas_texto": REGLAS_MOD.TEXTO_JUEZ,
           "resumen": {"props": len(filas), "con_referencia": sum(1 for x in filas if x["ventaja"] is not None),
                       "con_stats": sum(1 for x in filas if x["stats"])}}
 

@@ -33,3 +33,8 @@ minutos, en reporte de lesiones, posible cambio de rol, mercado caro en Betano (
   puntos). Si el CLV medio de "Buena"/"Limpia" no es positivo, la ventaja no es real aunque se gane plata.
 - Muestra mínima para concluir: ~200 props por grupo (para ver un ROI de +5 % con seguridad hacen falta ~1.400).
 - La cuota registrada es la de la corrida de las 16:45; no se sabe si Betano la acepta al mismo precio ni con qué límite.
+
+## Medición e ingeniería desde el 19/12/2026 (las reglas de arriba NO cambian)
+- Fuente única: `scripts/reglas.py` (alarmas, clase y texto del juez). Motor, registro, panel y debates leen de ahí; el registro aborta si su clase difiere de la del motor.
+- Liquidación con estados: `pendiente`, `por_verificar` (partido en ESPN sin fila del jugador: **no se anula**), `no_jugo` (devolución), `empate` (devolución), `fallo_datos`, `liquidada`. Las filas antiguas no se reescriben: su estado se deriva en `scripts/estados.py`.
+- Reporte diario (`scripts/reporte_diario.py`): denominadores, referencia externa observada (2+ casas con los dos lados) vs estimada, neto simulado en CLP, sensibilidad al mejor día y partido, IC 95 % agrupado por partido. Son agregaciones de grupos ya existentes, no grupos nuevos para decidir.

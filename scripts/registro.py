@@ -29,9 +29,15 @@ COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "sta
         "cuota", "prob_justa", "puntos", "ev", "casas", "casas_dos", "prob_modelo", "puntos_modelo", "L10", "temporada", "min5", "alarmas", "clase",
         "linea_mercado_dif", "resultado", "valor_real", "ganancia",
         # desde el 11/12/2026 (auditoría): extremo bajo, versión del método y de las reglas, y cuota de cierre (CLV)
-        "prob_baja", "puntos_bajo", "metodo", "reglas", "cuota_cierre", "prob_cierre", "clv"]
+        "prob_baja", "puntos_bajo", "metodo", "reglas", "cuota_cierre", "prob_cierre", "clv",
+        # desde el 19/12/2026: estado de liquidación explícito (las filas antiguas quedan vacías; su estado se deriva en estados.py)
+        "estado", "motivo_estado", "liquidado_en", "version_liquidacion"]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import estados as EST  # noqa: E402  (estados de liquidación y vista derivada, desde el 19/12/2026)
+import reglas as RG  # noqa: E402  (fuente única de reglas: motor, registro, panel y juez)
+
 # Reglas congeladas (ver REGLAS_PROP_LAB.md). Solo se evalúan "fuera de muestra" las filas con esta versión.
-REGLAS = "v2-2026-12-11"
+REGLAS = RG.VERSION_REGLAS
 INICIO_V2 = "2026-12-11"
 
 
@@ -65,42 +71,12 @@ def frac(t):
 
 
 def alarmas(p, st):
-    a = []
-    l10 = frac(st.get("L10"))
-    if l10 is not None and l10 < 0.5:
-        a.append("racha L10 en contra")
-    if 0 < len(p["casas_ref"]) < 3:
-        a.append("pocas casas")
-    if p.get("prob_justa") is not None and p.get("casas_dos", 0) < 2:
-        a.append("precio estimado")
-    if p.get("lesion"):
-        a.append(f"en reporte de lesiones: {p['lesion']}")
-    if p.get("bajas_nuevas"):
-        a.append("posible cambio de rol: " + ", ".join(p["bajas_nuevas"]))
-    if (p.get("historial_betano") or {}).get("caro") and (p.get("prob_justa") is None or (p.get("puntos") or 0) <= 0):
-        a.append("mercado caro en Betano (historial)")
-    if st.get("min5") is not None and st["min5"] < 18:
-        a.append("pocos minutos")
-    try:
-        dias = (datetime.now(CHILE).date() - datetime.fromisoformat(st["ultimo_partido"]).date()).days
-        if dias > 6:
-            a.append(f"sin jugar {dias} dias")
-    except Exception:  # noqa: BLE001
-        pass
-    return a
+    """Delegado en scripts/reglas.py (misma lógica v2)."""
+    return RG.alarmas(p, st)
 
 
 def clase(p, al):
-    if p.get("puntos") is None:
-        return "sin referencia"
-    # "Valor": regla del proyecto, 6+ puntos usando el EXTREMO BAJO (casa más pesimista), desde el 11/12/2026
-    if p["puntos"] >= 6 and (p.get("puntos_bajo") or -99) >= 6 and len(p["casas_ref"]) >= 3 and not al:
-        return "valor"
-    if p["puntos"] >= 2 and len(p["casas_ref"]) >= 3 and not al:
-        return "buena"  # categoría en prueba desde el 06/12/2026
-    if p["puntos"] > 0 and len(p["casas_ref"]) >= 3 and not al:
-        return "limpia"  # categoría en prueba desde el 11/12/2026 (decisión del usuario): 0-2 pts, 3+ casas, sin alarmas
-    return "leve" if p["puntos"] > 0 else "sin ventaja"
+    return RG.clase(p, al)
 
 
 def registrar():
@@ -109,6 +85,7 @@ def registrar():
     m = json.load(open(MOTOR, encoding="utf-8"))
     ahora = datetime.now(timezone.utc)
     nuevas = 0
+    distintas = 0
     for p in m["props"]:
         st = p.get("stats")
         if not st or (p.get("prob_justa") is None and p["tipo"] != "mas/menos" and p.get("prob_modelo") is None):
@@ -121,6 +98,10 @@ def registrar():
         if k in vistos:
             continue
         al = alarmas(p, st)
+        cl = clase(p, al)
+        if p.get("clase") is not None and p["clase"] != cl:
+            distintas += 1
+            print(f"AVISO clase distinta motor/registro: {p['jugador']} {p['stat']} {p['linea']} {p['lado']}: {p['clase']} vs {cl}", file=sys.stderr)
         filas.append({
             "registrado": datetime.now(CHILE).isoformat(timespec="minutes"), "fecha_et": fecha_et,
             "partido": p["partido"], "inicio": p["inicio"], "jugador": p["jugador"], "equipo": st["equipo"],
@@ -131,7 +112,7 @@ def registrar():
             "casas": len(p["casas_ref"]), "casas_dos": p.get("casas_dos", ""),
             "prob_modelo": p.get("prob_modelo") if p.get("prob_modelo") is not None else "",
             "puntos_modelo": p.get("puntos_modelo") if p.get("puntos_modelo") is not None else "", "L10": st.get("L10"), "temporada": st.get("temporada"),
-            "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": clase(p, al),
+            "min5": st.get("min5"), "alarmas": "; ".join(al), "clase": cl,
             "linea_mercado_dif": ((abs(p["linea_mercado"]["dif"]) if p["linea_mercado"]["a_favor"] else -abs(p["linea_mercado"]["dif"])) if p.get("linea_mercado") else ""),
             "resultado": "", "valor_real": "", "ganancia": "",
             "prob_baja": p.get("prob_baja") if p.get("prob_baja") is not None else "",
@@ -142,7 +123,9 @@ def registrar():
         vistos.add(k)
         nuevas += 1
     escribir(filas)
-    print(f"Registradas {nuevas} props nuevas (total {len(filas)})")
+    print(f"Registradas {nuevas} props nuevas (total {len(filas)}); clases distintas motor/registro: {distintas}")
+    if distintas:
+        sys.exit(2)
 
 
 def valor(f, stat):
@@ -156,40 +139,28 @@ def valor(f, stat):
 
 
 def liquidar():
+    """Liquida solo con finales confirmados en ESPN (desde el 19/12/2026, estados explícitos):
+    fila faltante -> por_verificar (NO se anula); no jugó -> anulada/no_jugo; línea entera igualada -> empate;
+    estadística ausente -> fallo_datos. Las filas ya liquidadas nunca se tocan."""
     filas = leer()
-    box = defaultdict(list)  # (jugador, equipo) -> filas ESPN
-    por_nombre = defaultdict(list)  # (jugador, fecha) -> filas ESPN (para traspasos: el equipo registrado puede ser el viejo)
-    fechas_con_datos = set()
-    with open(STATS, encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            box[(norm(r["jugador"]), r["equipo"])].append(r)
-            por_nombre[(norm(r["jugador"]), r["fecha"])].append(r)
-            fechas_con_datos.add((r["fecha"], r["equipo"]))
-    hechas = 0
+    idx = EST.IndiceESPN(STATS)
+    ahora = datetime.now(CHILE).isoformat(timespec="minutes")
+    hechas, cuenta = 0, {}
     for r in filas:
         if r["resultado"]:
             continue
-        fe = r["fecha_et"]
-        partido = [x for x in box.get((norm(r["jugador"]), r["equipo"]), []) if x["fecha"] == fe]
-        if not partido and len(por_nombre.get((norm(r["jugador"]), fe), [])) == 1:
-            partido = por_nombre[(norm(r["jugador"]), fe)]  # cambió de equipo (traspaso)
-        elif (fe, r["equipo"]) not in fechas_con_datos:
-            continue  # el partido de su equipo aún no está en la base
-        if not partido or partido[0]["no_jugo"] == "1":
-            r["resultado"], r["ganancia"] = "anulada", "0"
-        else:
-            v = valor(partido[0], r["stat"])
-            if v is None:
-                continue
-            linea = float(r["linea"])
-            gano = v > linea if r["lado"] == "mas" else v < linea
-            r["valor_real"] = int(v)
-            r["resultado"] = "ganada" if gano else "perdida"
-            r["ganancia"] = round(float(r["cuota"]) - 1, 3) if gano else -1
-        hechas += 1
+        d = EST.decidir(r, idx)
+        cuenta[d["estado"]] = cuenta.get(d["estado"], 0) + 1
+        r["estado"], r["motivo_estado"] = d["estado"], d["motivo_estado"]
+        if d["resultado"]:
+            r["resultado"] = d["resultado"]
+            r["ganancia"] = d.get("ganancia", "")
+            r["valor_real"] = d.get("valor_real", "")
+            r["liquidado_en"], r["version_liquidacion"] = ahora, EST.VERSION_LIQ
+            hechas += 1
     escribir(filas)
     resumen(filas)
-    print(f"Liquidadas {hechas}")
+    print(f"Liquidadas {hechas}; estados de las filas sin resultado previo: {cuenta}")
 
 
 def clv_resumen(filas):
@@ -315,6 +286,13 @@ def resumen(filas):
         "por_dia": [{"fecha": d, **grupo(xs), **{"ventaja_pos": grupo([r for r in xs if r["puntos"] != "" and float(r["puntos"]) > 0 and int(r["casas"]) >= 3])}}
                     for d, xs in sorted(por_dia.items())],
     }
+    # Desde el 19/12/2026: estados derivados (pendiente / por_verificar / no_jugo / empate / fallo_datos / liquidada)
+    # y reporte determinista con denominadores, referencia observada vs estimada, pesos simulados y sensibilidad.
+    import reporte_diario as REP  # noqa: E402
+    rep = REP.construir(filas)
+    REP.escribir(rep)
+    salida["estados"] = rep["registro"]["estados"]
+    salida["reporte"] = rep
     with open(os.path.join(DIR, "resumen.json"), "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=1)
 
