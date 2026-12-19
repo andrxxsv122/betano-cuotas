@@ -1,5 +1,5 @@
 {
- "partidos": 77,
+ "partidos": 83,
  "fechas": [
   "2026-11-30",
   "2026-12-01",
@@ -16,485 +16,486 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ],
- "props": 57887,
+ "props": 62215,
  "todas": {
-  "n": 57887,
-  "pct": 36.4,
-  "impl": 41.1,
-  "u": -10670.3,
-  "roi": -18.4,
-  "partidos": 77,
-  "jugadores": 269
+  "n": 62215,
+  "pct": 36.5,
+  "impl": 41.2,
+  "u": -11297.5,
+  "roi": -18.2,
+  "partidos": 83,
+  "jugadores": 273
  },
  "por_mercado_lado": {
   "ast|mas": {
-   "n": 4912,
-   "pct": 35.3,
+   "n": 5289,
+   "pct": 35.6,
    "impl": 40.2,
-   "u": -927.0,
-   "roi": -18.9,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -979.2,
+   "roi": -18.5,
+   "partidos": 83,
+   "jugadores": 262
   },
   "ast|menos": {
-   "n": 1007,
-   "pct": 51.3,
-   "impl": 54.2,
-   "u": -51.7,
-   "roi": -5.1,
-   "partidos": 77,
-   "jugadores": 259
+   "n": 1082,
+   "pct": 50.6,
+   "impl": 54.1,
+   "u": -69.8,
+   "roi": -6.5,
+   "partidos": 83,
+   "jugadores": 262
   },
   "pa|mas": {
-   "n": 988,
-   "pct": 46.8,
+   "n": 1061,
+   "pct": 47.0,
    "impl": 54.0,
-   "u": -133.8,
-   "roi": -13.5,
-   "partidos": 77,
-   "jugadores": 253
+   "u": -137.8,
+   "roi": -13.0,
+   "partidos": 83,
+   "jugadores": 256
   },
   "pa|menos": {
-   "n": 988,
-   "pct": 53.2,
+   "n": 1061,
+   "pct": 53.0,
    "impl": 54.0,
-   "u": -15.3,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 253
+   "u": -21.7,
+   "roi": -2.0,
+   "partidos": 83,
+   "jugadores": 256
   },
   "pr|mas": {
-   "n": 1008,
-   "pct": 47.8,
+   "n": 1083,
+   "pct": 47.9,
    "impl": 54.0,
-   "u": -117.0,
-   "roi": -11.6,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -123.9,
+   "roi": -11.4,
+   "partidos": 83,
+   "jugadores": 263
   },
   "pr|menos": {
-   "n": 1008,
-   "pct": 52.2,
+   "n": 1083,
+   "pct": 52.1,
    "impl": 54.0,
-   "u": -35.7,
-   "roi": -3.5,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -40.3,
+   "roi": -3.7,
+   "partidos": 83,
+   "jugadores": 263
   },
   "pra|mas": {
-   "n": 8646,
-   "pct": 36.0,
-   "impl": 41.2,
-   "u": -1509.3,
-   "roi": -17.5,
-   "partidos": 77,
-   "jugadores": 252
+   "n": 9298,
+   "pct": 36.5,
+   "impl": 41.3,
+   "u": -1518.8,
+   "roi": -16.3,
+   "partidos": 83,
+   "jugadores": 255
   },
   "pra|menos": {
-   "n": 985,
-   "pct": 51.9,
+   "n": 1058,
+   "pct": 51.8,
    "impl": 54.0,
-   "u": -39.6,
-   "roi": -4.0,
-   "partidos": 77,
-   "jugadores": 252
+   "u": -44.2,
+   "roi": -4.2,
+   "partidos": 83,
+   "jugadores": 255
   },
   "pts|mas": {
-   "n": 8455,
-   "pct": 35.9,
+   "n": 9087,
+   "pct": 36.1,
    "impl": 41.6,
-   "u": -1477.3,
-   "roi": -17.5,
-   "partidos": 77,
-   "jugadores": 261
+   "u": -1513.1,
+   "roi": -16.7,
+   "partidos": 83,
+   "jugadores": 265
   },
   "pts|menos": {
-   "n": 1016,
-   "pct": 53.1,
+   "n": 1091,
+   "pct": 53.0,
    "impl": 54.1,
-   "u": -15.1,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 261
+   "u": -19.4,
+   "roi": -1.8,
+   "partidos": 83,
+   "jugadores": 265
   },
   "ra|mas": {
-   "n": 7274,
-   "pct": 30.1,
-   "impl": 35.1,
-   "u": -1417.9,
-   "roi": -19.5,
-   "partidos": 77,
-   "jugadores": 258
+   "n": 7833,
+   "pct": 30.3,
+   "impl": 35.2,
+   "u": -1520.4,
+   "roi": -19.4,
+   "partidos": 83,
+   "jugadores": 261
   },
   "ra|menos": {
-   "n": 1005,
-   "pct": 53.1,
+   "n": 1080,
+   "pct": 52.6,
    "impl": 54.1,
-   "u": -15.4,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 258
+   "u": -26.9,
+   "roi": -2.5,
+   "partidos": 83,
+   "jugadores": 261
   },
   "reb|mas": {
-   "n": 6153,
-   "pct": 32.5,
-   "impl": 37.2,
-   "u": -1156.3,
-   "roi": -18.8,
-   "partidos": 77,
-   "jugadores": 267
+   "n": 6610,
+   "pct": 32.4,
+   "impl": 37.3,
+   "u": -1255.3,
+   "roi": -19.0,
+   "partidos": 83,
+   "jugadores": 271
   },
   "reb|menos": {
-   "n": 1033,
-   "pct": 53.1,
+   "n": 1110,
+   "pct": 53.2,
    "impl": 54.7,
-   "u": -28.2,
+   "u": -30.4,
    "roi": -2.7,
-   "partidos": 77,
-   "jugadores": 267
+   "partidos": 83,
+   "jugadores": 271
   },
   "rob|mas": {
-   "n": 3815,
-   "pct": 23.2,
+   "n": 4097,
+   "pct": 23.1,
    "impl": 30.5,
-   "u": -1499.0,
-   "roi": -39.3,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -1649.5,
+   "roi": -40.3,
+   "partidos": 83,
+   "jugadores": 262
   },
   "rob|menos": {
-   "n": 994,
+   "n": 1066,
    "pct": 54.1,
    "impl": 52.7,
-   "u": 30.3,
+   "u": 32.2,
    "roi": 3.0,
-   "partidos": 77,
-   "jugadores": 259
+   "partidos": 83,
+   "jugadores": 262
   },
   "tap|mas": {
-   "n": 3138,
+   "n": 3370,
    "pct": 16.6,
-   "impl": 24.2,
-   "u": -1563.3,
-   "roi": -49.8,
-   "partidos": 77,
-   "jugadores": 259
+   "impl": 24.1,
+   "u": -1640.2,
+   "roi": -48.7,
+   "partidos": 83,
+   "jugadores": 262
   },
   "tap|menos": {
-   "n": 985,
-   "pct": 65.4,
+   "n": 1056,
+   "pct": 65.9,
    "impl": 62.5,
-   "u": 37.1,
-   "roi": 3.8,
-   "partidos": 77,
-   "jugadores": 259
+   "u": 51.2,
+   "roi": 4.9,
+   "partidos": 83,
+   "jugadores": 262
   },
   "triples|mas": {
-   "n": 3561,
-   "pct": 35.3,
+   "n": 3820,
+   "pct": 35.7,
    "impl": 41.0,
-   "u": -734.1,
-   "roi": -20.6,
-   "partidos": 77,
-   "jugadores": 236
+   "u": -774.7,
+   "roi": -20.3,
+   "partidos": 83,
+   "jugadores": 241
   },
   "triples|menos": {
-   "n": 916,
-   "pct": 55.5,
-   "impl": 55.7,
-   "u": -1.8,
-   "roi": -0.2,
-   "partidos": 77,
-   "jugadores": 236
+   "n": 980,
+   "pct": 54.8,
+   "impl": 55.6,
+   "u": -15.4,
+   "roi": -1.6,
+   "partidos": 83,
+   "jugadores": 241
   }
  },
  "por_mercado_lado_tipo": {
   "ast|mas|ou": {
-   "n": 192,
-   "pct": 58.9,
-   "impl": 61.3,
-   "u": -8.2,
-   "roi": -4.3,
-   "partidos": 71,
-   "jugadores": 126
+   "n": 208,
+   "pct": 59.1,
+   "impl": 61.4,
+   "u": -8.1,
+   "roi": -3.9,
+   "partidos": 77,
+   "jugadores": 130
   },
   "ast|mas|escalera": {
-   "n": 4720,
-   "pct": 34.3,
-   "impl": 39.4,
-   "u": -918.8,
-   "roi": -19.5,
-   "partidos": 76,
-   "jugadores": 258
+   "n": 5081,
+   "pct": 34.6,
+   "impl": 39.3,
+   "u": -971.1,
+   "roi": -19.1,
+   "partidos": 82,
+   "jugadores": 261
   },
   "ast|menos|ou": {
-   "n": 1007,
-   "pct": 51.3,
-   "impl": 54.2,
-   "u": -51.7,
-   "roi": -5.1,
-   "partidos": 77,
-   "jugadores": 259
+   "n": 1082,
+   "pct": 50.6,
+   "impl": 54.1,
+   "u": -69.8,
+   "roi": -6.5,
+   "partidos": 83,
+   "jugadores": 262
   },
   "ast|menos|escalera": {
    "n": 0
   },
   "pa|mas|ou": {
-   "n": 988,
-   "pct": 46.8,
+   "n": 1061,
+   "pct": 47.0,
    "impl": 54.0,
-   "u": -133.8,
-   "roi": -13.5,
-   "partidos": 77,
-   "jugadores": 253
+   "u": -137.8,
+   "roi": -13.0,
+   "partidos": 83,
+   "jugadores": 256
   },
   "pa|mas|escalera": {
    "n": 0
   },
   "pa|menos|ou": {
-   "n": 988,
-   "pct": 53.2,
+   "n": 1061,
+   "pct": 53.0,
    "impl": 54.0,
-   "u": -15.3,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 253
+   "u": -21.7,
+   "roi": -2.0,
+   "partidos": 83,
+   "jugadores": 256
   },
   "pa|menos|escalera": {
    "n": 0
   },
   "pr|mas|ou": {
-   "n": 1008,
-   "pct": 47.8,
+   "n": 1083,
+   "pct": 47.9,
    "impl": 54.0,
-   "u": -117.0,
-   "roi": -11.6,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -123.9,
+   "roi": -11.4,
+   "partidos": 83,
+   "jugadores": 263
   },
   "pr|mas|escalera": {
    "n": 0
   },
   "pr|menos|ou": {
-   "n": 1008,
-   "pct": 52.2,
+   "n": 1083,
+   "pct": 52.1,
    "impl": 54.0,
-   "u": -35.7,
-   "roi": -3.5,
-   "partidos": 77,
-   "jugadores": 259
+   "u": -40.3,
+   "roi": -3.7,
+   "partidos": 83,
+   "jugadores": 263
   },
   "pr|menos|escalera": {
    "n": 0
   },
   "pra|mas|ou": {
-   "n": 78,
-   "pct": 51.3,
-   "impl": 55.0,
-   "u": -5.4,
-   "roi": -6.9,
-   "partidos": 45,
-   "jugadores": 69
+   "n": 84,
+   "pct": 52.4,
+   "impl": 54.9,
+   "u": -4.1,
+   "roi": -4.9,
+   "partidos": 50,
+   "jugadores": 73
   },
   "pra|mas|escalera": {
-   "n": 8568,
-   "pct": 35.8,
-   "impl": 41.0,
-   "u": -1503.9,
-   "roi": -17.6,
-   "partidos": 76,
-   "jugadores": 251
+   "n": 9214,
+   "pct": 36.3,
+   "impl": 41.2,
+   "u": -1514.7,
+   "roi": -16.4,
+   "partidos": 82,
+   "jugadores": 254
   },
   "pra|menos|ou": {
-   "n": 985,
-   "pct": 51.9,
+   "n": 1058,
+   "pct": 51.8,
    "impl": 54.0,
-   "u": -39.6,
-   "roi": -4.0,
-   "partidos": 77,
-   "jugadores": 252
+   "u": -44.2,
+   "roi": -4.2,
+   "partidos": 83,
+   "jugadores": 255
   },
   "pra|menos|escalera": {
    "n": 0
   },
   "pts|mas|ou": {
-   "n": 69,
-   "pct": 43.5,
-   "impl": 55.1,
-   "u": -14.3,
-   "roi": -20.7,
-   "partidos": 39,
-   "jugadores": 62
+   "n": 74,
+   "pct": 44.6,
+   "impl": 55.2,
+   "u": -14.0,
+   "roi": -18.9,
+   "partidos": 44,
+   "jugadores": 67
   },
   "pts|mas|escalera": {
-   "n": 8386,
-   "pct": 35.8,
+   "n": 9013,
+   "pct": 36.0,
    "impl": 41.5,
-   "u": -1463.0,
-   "roi": -17.4,
-   "partidos": 76,
-   "jugadores": 260
+   "u": -1499.1,
+   "roi": -16.6,
+   "partidos": 82,
+   "jugadores": 264
   },
   "pts|menos|ou": {
-   "n": 1016,
-   "pct": 53.1,
+   "n": 1091,
+   "pct": 53.0,
    "impl": 54.1,
-   "u": -15.1,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 261
+   "u": -19.4,
+   "roi": -1.8,
+   "partidos": 83,
+   "jugadores": 265
   },
   "pts|menos|escalera": {
    "n": 0
   },
   "ra|mas|ou": {
-   "n": 116,
-   "pct": 41.4,
-   "impl": 57.1,
-   "u": -32.4,
-   "roi": -27.9,
-   "partidos": 59,
-   "jugadores": 97
+   "n": 122,
+   "pct": 42.6,
+   "impl": 57.2,
+   "u": -31.5,
+   "roi": -25.8,
+   "partidos": 63,
+   "jugadores": 99
   },
   "ra|mas|escalera": {
-   "n": 7158,
-   "pct": 29.9,
+   "n": 7711,
+   "pct": 30.2,
    "impl": 34.8,
-   "u": -1385.5,
-   "roi": -19.4,
-   "partidos": 76,
-   "jugadores": 257
+   "u": -1488.9,
+   "roi": -19.3,
+   "partidos": 82,
+   "jugadores": 260
   },
   "ra|menos|ou": {
-   "n": 1005,
-   "pct": 53.1,
+   "n": 1080,
+   "pct": 52.6,
    "impl": 54.1,
-   "u": -15.4,
-   "roi": -1.5,
-   "partidos": 77,
-   "jugadores": 258
+   "u": -26.9,
+   "roi": -2.5,
+   "partidos": 83,
+   "jugadores": 261
   },
   "ra|menos|escalera": {
    "n": 0
   },
   "reb|mas|ou": {
-   "n": 119,
-   "pct": 50.4,
+   "n": 122,
+   "pct": 50.8,
    "impl": 57.9,
-   "u": -16.1,
-   "roi": -13.5,
-   "partidos": 58,
-   "jugadores": 96
+   "u": -15.7,
+   "roi": -12.8,
+   "partidos": 60,
+   "jugadores": 97
   },
   "reb|mas|escalera": {
-   "n": 6034,
+   "n": 6488,
    "pct": 32.1,
-   "impl": 36.8,
-   "u": -1140.2,
-   "roi": -18.9,
-   "partidos": 76,
-   "jugadores": 266
+   "impl": 37.0,
+   "u": -1239.7,
+   "roi": -19.1,
+   "partidos": 82,
+   "jugadores": 270
   },
   "reb|menos|ou": {
-   "n": 1033,
-   "pct": 53.1,
+   "n": 1110,
+   "pct": 53.2,
    "impl": 54.7,
-   "u": -28.2,
+   "u": -30.4,
    "roi": -2.7,
-   "partidos": 77,
-   "jugadores": 267
+   "partidos": 83,
+   "jugadores": 271
   },
   "reb|menos|escalera": {
    "n": 0
   },
   "rob|mas|ou": {
-   "n": 357,
-   "pct": 54.9,
-   "impl": 65.3,
-   "u": -57.4,
-   "roi": -16.1,
-   "partidos": 77,
-   "jugadores": 159
+   "n": 379,
+   "pct": 55.7,
+   "impl": 65.4,
+   "u": -56.8,
+   "roi": -15.0,
+   "partidos": 83,
+   "jugadores": 161
   },
   "rob|mas|escalera": {
-   "n": 3458,
-   "pct": 19.9,
+   "n": 3718,
+   "pct": 19.8,
    "impl": 26.9,
-   "u": -1441.6,
-   "roi": -41.7,
-   "partidos": 76,
-   "jugadores": 258
+   "u": -1592.7,
+   "roi": -42.8,
+   "partidos": 82,
+   "jugadores": 261
   },
   "rob|menos|ou": {
-   "n": 994,
+   "n": 1066,
    "pct": 54.1,
    "impl": 52.7,
-   "u": 30.3,
+   "u": 32.2,
    "roi": 3.0,
-   "partidos": 77,
-   "jugadores": 259
+   "partidos": 83,
+   "jugadores": 262
   },
   "rob|menos|escalera": {
    "n": 0
   },
   "tap|mas|ou": {
-   "n": 175,
-   "pct": 49.7,
-   "impl": 59.9,
-   "u": -31.0,
-   "roi": -17.7,
-   "partidos": 69,
-   "jugadores": 95
+   "n": 185,
+   "pct": 49.2,
+   "impl": 60.2,
+   "u": -34.7,
+   "roi": -18.8,
+   "partidos": 74,
+   "jugadores": 97
   },
   "tap|mas|escalera": {
-   "n": 2963,
+   "n": 3185,
    "pct": 14.7,
    "impl": 22.0,
-   "u": -1532.3,
-   "roi": -51.7,
-   "partidos": 76,
-   "jugadores": 258
+   "u": -1605.5,
+   "roi": -50.4,
+   "partidos": 82,
+   "jugadores": 261
   },
   "tap|menos|ou": {
-   "n": 985,
-   "pct": 65.4,
+   "n": 1056,
+   "pct": 65.9,
    "impl": 62.5,
-   "u": 37.1,
-   "roi": 3.8,
-   "partidos": 77,
-   "jugadores": 259
+   "u": 51.2,
+   "roi": 4.9,
+   "partidos": 83,
+   "jugadores": 262
   },
   "tap|menos|escalera": {
    "n": 0
   },
   "triples|mas|ou": {
-   "n": 194,
-   "pct": 54.6,
+   "n": 206,
+   "pct": 55.8,
    "impl": 62.0,
-   "u": -22.5,
-   "roi": -11.6,
-   "partidos": 71,
-   "jugadores": 109
+   "u": -20.1,
+   "roi": -9.7,
+   "partidos": 77,
+   "jugadores": 116
   },
   "triples|mas|escalera": {
-   "n": 3367,
-   "pct": 34.2,
+   "n": 3614,
+   "pct": 34.6,
    "impl": 39.8,
-   "u": -711.6,
-   "roi": -21.1,
-   "partidos": 76,
-   "jugadores": 235
+   "u": -754.6,
+   "roi": -20.9,
+   "partidos": 82,
+   "jugadores": 240
   },
   "triples|menos|ou": {
-   "n": 916,
-   "pct": 55.5,
-   "impl": 55.7,
-   "u": -1.8,
-   "roi": -0.2,
-   "partidos": 77,
-   "jugadores": 236
+   "n": 980,
+   "pct": 54.8,
+   "impl": 55.6,
+   "u": -15.4,
+   "roi": -1.6,
+   "partidos": 83,
+   "jugadores": 241
   },
   "triples|menos|escalera": {
    "n": 0
@@ -502,280 +503,280 @@
  },
  "linea_0.5": {
   "rob|mas": {
-   "n": 982,
-   "pct": 56.8,
+   "n": 1054,
+   "pct": 57.1,
    "impl": 66.0,
-   "u": -139.1,
-   "roi": -14.2,
-   "partidos": 77,
-   "jugadores": 258
+   "u": -146.9,
+   "roi": -13.9,
+   "partidos": 83,
+   "jugadores": 261
   },
   "rob|menos": {
-   "n": 679,
-   "pct": 48.0,
-   "impl": 46.9,
-   "u": 18.9,
-   "roi": 2.8,
-   "partidos": 77,
-   "jugadores": 215
+   "n": 727,
+   "pct": 48.1,
+   "impl": 46.8,
+   "u": 22.2,
+   "roi": 3.1,
+   "partidos": 83,
+   "jugadores": 219
   },
   "tap|mas": {
-   "n": 972,
-   "pct": 38.3,
+   "n": 1043,
+   "pct": 37.6,
    "impl": 47.8,
-   "u": -221.8,
-   "roi": -22.8,
-   "partidos": 77,
-   "jugadores": 258
+   "u": -252.4,
+   "roi": -24.2,
+   "partidos": 83,
+   "jugadores": 261
   },
   "tap|menos": {
-   "n": 892,
-   "pct": 64.5,
+   "n": 958,
+   "pct": 65.1,
    "impl": 62.4,
-   "u": 22.6,
-   "roi": 2.5,
-   "partidos": 77,
-   "jugadores": 249
+   "u": 36.9,
+   "roi": 3.9,
+   "partidos": 83,
+   "jugadores": 252
   },
   "triples|mas": {
-   "n": 669,
-   "pct": 67.0,
-   "impl": 75.7,
-   "u": -81.4,
-   "roi": -12.2,
-   "partidos": 77,
-   "jugadores": 198
+   "n": 710,
+   "pct": 67.6,
+   "impl": 75.8,
+   "u": -82.6,
+   "roi": -11.6,
+   "partidos": 83,
+   "jugadores": 203
   },
   "triples|menos": {
-   "n": 193,
-   "pct": 59.1,
+   "n": 204,
+   "pct": 58.8,
    "impl": 53.8,
-   "u": 24.1,
-   "roi": 12.5,
-   "partidos": 72,
-   "jugadores": 72
+   "u": 24.0,
+   "roi": 11.8,
+   "partidos": 77,
+   "jugadores": 77
   }
  },
  "por_cuota": {
   "1.01-1.30": {
-   "n": 1811,
-   "pct": 78.2,
+   "n": 1956,
+   "pct": 78.6,
    "impl": 83.5,
-   "u": -114.5,
-   "roi": -6.3,
-   "partidos": 77,
-   "jugadores": 257
+   "u": -114.6,
+   "roi": -5.9,
+   "partidos": 83,
+   "jugadores": 260
   },
   "1.30-1.60": {
-   "n": 6772,
-   "pct": 64.1,
+   "n": 7291,
+   "pct": 64.2,
    "impl": 68.9,
-   "u": -473.3,
-   "roi": -7.0,
-   "partidos": 77,
-   "jugadores": 267
+   "u": -504.6,
+   "roi": -6.9,
+   "partidos": 83,
+   "jugadores": 271
   },
   "1.60-2.10": {
-   "n": 17653,
+   "n": 18961,
    "pct": 50.6,
    "impl": 54.8,
-   "u": -1377.1,
-   "roi": -7.8,
-   "partidos": 77,
-   "jugadores": 269
+   "u": -1464.2,
+   "roi": -7.7,
+   "partidos": 83,
+   "jugadores": 273
   },
   "2.10-3.50": {
-   "n": 13078,
-   "pct": 32.8,
+   "n": 14108,
+   "pct": 33.1,
    "impl": 38.4,
-   "u": -1958.4,
-   "roi": -15.0,
-   "partidos": 77,
-   "jugadores": 269
+   "u": -2002.0,
+   "roi": -14.2,
+   "partidos": 83,
+   "jugadores": 273
   },
   "3.50+": {
-   "n": 18573,
+   "n": 19899,
    "pct": 11.2,
    "impl": 15.9,
-   "u": -6747.0,
-   "roi": -36.3,
-   "partidos": 77,
-   "jugadores": 269
+   "u": -7212.1,
+   "roi": -36.2,
+   "partidos": 83,
+   "jugadores": 273
   }
  },
  "rachas_l10": {
   "0-30%": {
-   "n": 20780,
-   "pct": 15.6,
-   "impl": 20.6,
-   "u": -7063.1,
-   "roi": -34.0,
-   "partidos": 77,
-   "jugadores": 264
+   "n": 22276,
+   "pct": 15.7,
+   "impl": 20.7,
+   "u": -7543.6,
+   "roi": -33.9,
+   "partidos": 83,
+   "jugadores": 270
   },
   "30-50%": {
-   "n": 14595,
-   "pct": 37.8,
-   "impl": 43.3,
-   "u": -1983.0,
-   "roi": -13.6,
-   "partidos": 77,
-   "jugadores": 263
+   "n": 15702,
+   "pct": 38.1,
+   "impl": 43.2,
+   "u": -2007.5,
+   "roi": -12.8,
+   "partidos": 83,
+   "jugadores": 269
   },
   "50-70%": {
-   "n": 13370,
+   "n": 14405,
    "pct": 50.9,
-   "impl": 55.1,
-   "u": -1083.4,
-   "roi": -8.1,
-   "partidos": 77,
-   "jugadores": 261
+   "impl": 55.0,
+   "u": -1151.5,
+   "roi": -8.0,
+   "partidos": 83,
+   "jugadores": 268
   },
   "70-90%": {
-   "n": 7077,
-   "pct": 59.1,
+   "n": 7641,
+   "pct": 59.2,
    "impl": 63.7,
-   "u": -507.6,
-   "roi": -7.2,
-   "partidos": 77,
-   "jugadores": 262
+   "u": -554.2,
+   "roi": -7.3,
+   "partidos": 83,
+   "jugadores": 268
   },
   "90-100%": {
-   "n": 1525,
-   "pct": 72.2,
+   "n": 1651,
+   "pct": 72.1,
    "impl": 74.2,
-   "u": -34.7,
-   "roi": -2.3,
-   "partidos": 77,
-   "jugadores": 234
+   "u": -42.2,
+   "roi": -2.6,
+   "partidos": 83,
+   "jugadores": 238
   }
  },
  "racha_10de10_cuota_baja": {
-  "n": 347,
-  "pct": 76.4,
-  "impl": 80.8,
-  "u": -19.5,
-  "roi": -5.6,
-  "partidos": 76,
-  "jugadores": 128
+  "n": 373,
+  "pct": 76.1,
+  "impl": 80.6,
+  "u": -21.6,
+  "roi": -5.8,
+  "partidos": 82,
+  "jugadores": 136
  },
  "modelo_propio": {
   "< -6": {
-   "n": 5714,
-   "pct": 33.4,
+   "n": 6151,
+   "pct": 33.2,
    "impl": 39.0,
-   "u": -1353.4,
-   "roi": -23.7,
-   "partidos": 77,
-   "jugadores": 258
+   "u": -1525.9,
+   "roi": -24.8,
+   "partidos": 83,
+   "jugadores": 265
   },
   "-6 a -2": {
-   "n": 4600,
-   "pct": 22.5,
+   "n": 4920,
+   "pct": 22.6,
    "impl": 28.1,
-   "u": -2048.7,
-   "roi": -44.5,
-   "partidos": 77,
-   "jugadores": 256
+   "u": -2141.1,
+   "roi": -43.5,
+   "partidos": 83,
+   "jugadores": 262
   },
   "-2 a 2": {
-   "n": 1562,
-   "pct": 44.5,
+   "n": 1674,
+   "pct": 44.8,
    "impl": 48.2,
-   "u": -227.3,
-   "roi": -14.6,
-   "partidos": 77,
-   "jugadores": 229
+   "u": -231.2,
+   "roi": -13.8,
+   "partidos": 83,
+   "jugadores": 237
   },
   "2 a 6": {
-   "n": 813,
-   "pct": 49.0,
-   "impl": 51.5,
-   "u": -68.9,
-   "roi": -8.5,
-   "partidos": 77,
-   "jugadores": 232
+   "n": 880,
+   "pct": 49.3,
+   "impl": 51.3,
+   "u": -62.3,
+   "roi": -7.1,
+   "partidos": 83,
+   "jugadores": 238
   },
   "6+": {
-   "n": 603,
-   "pct": 46.3,
-   "impl": 49.2,
-   "u": -31.4,
-   "roi": -5.2,
-   "partidos": 77,
-   "jugadores": 192
+   "n": 647,
+   "pct": 46.4,
+   "impl": 49.1,
+   "u": -34.8,
+   "roi": -5.4,
+   "partidos": 82,
+   "jugadores": 201
   }
  },
  "calibracion_modelo": [
   {
    "tramo": "0-10%",
-   "n": 4083,
+   "n": 4395,
    "modelo": 3.8,
-   "real": 4.8,
+   "real": 4.7,
    "betano": 10.1
   },
   {
    "tramo": "10-20%",
-   "n": 1517,
+   "n": 1619,
    "modelo": 14.7,
-   "real": 16.0,
+   "real": 16.1,
    "betano": 22.2
   },
   {
    "tramo": "20-30%",
-   "n": 1160,
+   "n": 1257,
    "modelo": 24.9,
-   "real": 26.2,
+   "real": 25.9,
    "betano": 32.5
   },
   {
    "tramo": "30-40%",
-   "n": 1171,
+   "n": 1255,
    "modelo": 34.9,
-   "real": 35.4,
+   "real": 35.9,
    "betano": 41.9
   },
   {
    "tramo": "40-50%",
-   "n": 1380,
+   "n": 1476,
    "modelo": 45.2,
-   "real": 45.2,
+   "real": 45.1,
    "betano": 50.3
   },
   {
    "tramo": "50-60%",
-   "n": 1452,
+   "n": 1549,
    "modelo": 54.9,
    "real": 56.0,
    "betano": 58.9
   },
   {
    "tramo": "60-70%",
-   "n": 1334,
+   "n": 1441,
    "modelo": 65.0,
-   "real": 63.5,
-   "betano": 67.3
+   "real": 63.8,
+   "betano": 67.4
   },
   {
    "tramo": "70-80%",
-   "n": 870,
+   "n": 933,
    "modelo": 74.3,
-   "real": 69.5,
-   "betano": 75.1
+   "real": 70.7,
+   "betano": 75.0
   },
   {
    "tramo": "80-90%",
-   "n": 310,
+   "n": 331,
    "modelo": 83.6,
    "real": 81.9,
    "betano": 84.7
   },
   {
    "tramo": "90-100%",
-   "n": 15,
+   "n": 16,
    "modelo": 91.0,
-   "real": 86.7,
-   "betano": 91.0
+   "real": 87.5,
+   "betano": 91.1
   }
  ],
  "por_fecha": {
@@ -922,6 +923,15 @@
    "roi": -18.0,
    "partidos": 3,
    "jugadores": 39
+  },
+  "2026-12-18": {
+   "n": 4328,
+   "pct": 38.4,
+   "impl": 41.6,
+   "u": -627.2,
+   "roi": -14.5,
+   "partidos": 6,
+   "jugadores": 77
   }
  },
  "tap_menos_0.5_por_fecha": {
@@ -1068,6 +1078,15 @@
    "roi": 12.6,
    "partidos": 3,
    "jugadores": 32
+  },
+  "2026-12-18": {
+   "n": 66,
+   "pct": 74.2,
+   "impl": 62.4,
+   "u": 14.3,
+   "roi": 21.7,
+   "partidos": 6,
+   "jugadores": 66
   }
  },
  "rob_mas_0.5_por_fecha": {
@@ -1214,6 +1233,15 @@
    "roi": -3.7,
    "partidos": 3,
    "jugadores": 35
+  },
+  "2026-12-18": {
+   "n": 72,
+   "pct": 61.1,
+   "impl": 66.6,
+   "u": -7.8,
+   "roi": -10.9,
+   "partidos": 6,
+   "jugadores": 72
   }
  }
 }
