@@ -1,4 +1,4 @@
-# Cuotas Betano Chile — futbol — 20/12/2026 01:00 (hora Chile)
+# Cuotas Betano Chile — futbol — 20/12/2026 01:11 (hora Chile)
 Modo: completo · Eventos: 1
 
 ## LaLiga
