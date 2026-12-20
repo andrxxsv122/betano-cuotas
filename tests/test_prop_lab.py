@@ -152,3 +152,15 @@ class TestCierre(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPanel(unittest.TestCase):
+    def test_cabecera_usa_estados(self):
+        """La cabecera de Registro toma pendientes/por verificar de la vista de estados y no usa ceros de respaldo."""
+        s = open(os.path.join(ROOT, "panel", "index.html"), encoding="utf-8").read()
+        i = s.index("function pintarReg(){")
+        cab = s[i:s.index("h+=bloqueCLP();", i)]
+        self.assertIn("es.pendiente", cab)
+        self.assertIn("es.por_verificar", cab)
+        self.assertNotIn("R.pendientes", cab)
+        self.assertIn("clpf(v.unidades)", cab)

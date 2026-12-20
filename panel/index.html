@@ -364,7 +364,18 @@ function pintarReg(){
   if(!R){$("grid").innerHTML=`<p class="vacio">El registro todavía no tiene datos.</p>`;return}
   const t=R.todas||{},v=R.ventaja_positiva_3casas||{};
   const kpi=(b,s)=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`;
-  let h=`<div style="grid-column:1/-1"><div class="kpis">${kpi(R.registradas,"props registradas")}${kpi(R.pendientes,"pendientes de liquidar")}${kpi(t.n?t.pct+"%":"–","ganadas (todas)")}${kpi(v.n?(v.unidades>0?"+":"")+v.unidades+" u":"–","con ventaja y 3+ casas")}</div>`;
+  // Cabecera (corregida 20/12/2026): conteos desde la vista de estados del reporte de Python; sin ceros de respaldo.
+  const rg=R.reporte&&R.reporte.registro,es=(rg&&rg.estados)||null;
+  const num=x=>(typeof x==="number"&&isFinite(x))?x.toLocaleString("es-CL"):"—";
+  const corteRes=esc(R.generado||"—"),corteRep=esc((R.reporte&&R.reporte.generado)||"—");
+  let h=`<div style="grid-column:1/-1"><div class="kpis">`+
+    kpi(num(rg?rg.filas:R.registradas),`props registradas${rg?" (reporte "+corteRep+")":" (resumen "+corteRes+")"}`)+
+    kpi(es?num(es.pendiente??0):"—","pendientes (partido aún sin datos ESPN)"+(es?"":" · sin vista de estados"))+
+    kpi(es?num(es.por_verificar??0):"—","por verificar (sin fila en ESPN; no se anulan)")+
+    kpi(es?num(es.no_jugo??0):"—","no jugó, confirmado por ESPN")+
+    kpi(t.n?t.pct+"%":"—",`ganadas · todas las liquidadas (n ${num(t.n)}, resumen ${corteRes})`)+
+    kpi(v.n?clpf(v.unidades):"—",`neto simulado a ${clpAbs(MONTO)} por fila · ventaja + y 3+ casas, todas las versiones (diseño + v2), n ${num(v.n)} liquidadas, resumen ${corteRes}. No es el grupo de 239 «una por jugador» de v2 (ver tabla en pesos)`)+
+    `</div>`;
   h+=bloqueCLP();
   h+=`<table class="tb"><caption>Grupos</caption>${CAB}${fila("Todas",R.todas)}${fila("Con precio justo",R.con_referencia)}${fila("Ventaja + y 3+ casas",R.ventaja_positiva_3casas)}${fila("Ventaja + sin alarmas",R.sin_alarmas_ventaja_positiva)}${fila("Valor (6+ pts)",R.valor)}${fila("Buena (2 a 6 pts, prueba)",R.buena)}${fila("Una por jugador, ventaja +",R.uno_por_jugador_ventaja)}${fila("Una por jugador, 2+ pts",R.uno_por_jugador_2pts)}${fila("Modelo propio 4+ pts",R.modelo_propio_4pts)}${fila("Robos/tapones lado Menos",R.robos_tapones_menos)}${fila("Robos/tapones lado Más",R.robos_tapones_mas)}${fila("Racha L10 70%+",R.racha_L10_70_mas)}${fila("Lado Más",R.por_lado?.mas)}${fila("Lado Menos",R.por_lado?.menos)}</table>`;
   h+=`<div class="scroll"><table class="tb"><caption>Por puntos de ventaja</caption>${CAB}${(R.por_puntos||[]).map(x=>fila(x.tramo,x)).join("")}</table></div>`;
