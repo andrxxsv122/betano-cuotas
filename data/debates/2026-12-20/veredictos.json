@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-20 19:08",
+ "props": {
+  "Miami Heat - Sacramento Kings|Klay Thompson|triples|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 50
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 67
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 55
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,93 implica 51,8 % y la referencia justa de 7 casas con ambos lados da 54,9 %. Hay 3,1 puntos de ventaja con el promedio. El extremo bajo deja solo 0,4, así que el margen es real pero fino. Voto a favor con cautela.",
+    "rac": "Forma mixta de este lado: L5 2 de 5, L10 6 de 10, L15 8 de 15 y temporada 14 de 26. La racha reciente no acompaña, pero el nivel de fondo (54 %) sí. Sin racha clara, me inclino levemente a favor del menos de 3,5.",
+    "reg": "Promedio de los últimos 10 de 3,3 contra una línea de 3,5, igual al nivel de temporada. Los dos 4 recientes y el 7 son picos que tienden a bajar hacia 3,3. Eso favorece levemente el Menos. Ventaja pequeña, pero la dirección es a favor.",
+    "min": "Promedio de 24,4 minutos en L5, 2 días de descanso, no figura en el reporte de lesiones y sin bajas nuevas de titulares. El rol es estable y no hay señal de más minutos que empujen los triples al alza. Condiciones neutras a favor del Menos.",
+    "riv": "Solo hay un dato contra SAC (7 triples), una muestra de un partido que no sirve para concluir. Contra los 10 rivales recientes los valores varían de 0 a 7 sin un patrón por rival. No tengo base para votar. Paso.",
+    "var": "Muy disperso: piso 0, techo 7 y promedio 3,3. Cinco de los 10 valores son 3 o 4, pegados a la línea 3,5, así que un solo triple de más pierde la apuesta. La línea queda a solo 0,2 del promedio. Riesgo alto y ventaja angosta. Paso.",
+    "cal": "Temporada de 26 partidos, 7 casas de referencia todas con los dos lados, línea más/menos estándar y sin alarmas. La base es suficiente para decidir. La muestra individual es modesta, pero el mercado la compensa. No hay motivo para pasar.",
+    "dia": "El 0,4 de ventaja con el extremo bajo casi no deja margen: con la casa más pesimista la apuesta es casi precio justo. L5 va 2 de 5 y el único cruce contra SAC fue un 7. El historial de Betano en este mercado tiene ROI -1,6 % en 1020 casos. Falla probable: un 4 o más.",
+    "mod": "Mi modelo (tasa por minuto por minutos esperados, Poisson) da 67,3 %, contra 51,8 % implícita de Betano: 15,5 puntos a favor. Está en prueba y sin validar, y no usa precios de otras casas, así que lo tomo con mucha reserva. Voto a favor.",
+    "agr": "Con p = 54,9 %, el valor esperado es 0,549 × 1,93 − 1, cerca de +6 %. Es positivo aunque la racha reciente no acompañe, y 7 casas con ambos lados respaldan el precio. Acepto el riesgo y voto a favor."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 54,
+    "stake_u": 0.05,
+    "texto": "Clase Buena (en prueba) congelada por el motor: 3,1 puntos con el promedio, 7 casas con los dos lados y sin alarmas, solo simple. Probabilidad estimada 52-57 %, central 54 %. Ventaja con el promedio +3,1 puntos y con el extremo bajo +0,4 (positiva, pero casi nula). A favor: referencia justa de 54,9 % contra 51,8 % implícita; temporada 14 de 26 y L10 6 de 10 de este lado. En contra: L5 solo 2 de 5 y promedio 3,3 pegado a la línea 3,5, con muchos 3 y 4; un único cruce contra SAC (7). El modelo propio (67,3 %) está sin validar y lo pesé poco. Stake: p = 52 % (extremo bajo de mi rango); Kelly = (0,52 × 1,93 − 1) / 0,93 = 0,0039; /4 = 0,00097; /0,02 = 0,049 u, redondeado a 0,05 u (tope 0,5). Revisar: minutos y alineación confirmados antes del partido y que la línea y la cuota sigan iguales."
+   }
+  },
+  "Miami Heat - Sacramento Kings|Klay Thompson|pts|14.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 54
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,91 implica 52,4 % y la referencia justa es 54,1 %: 1,8 puntos de ventaja con el promedio. Es poco, pero positivo y con 4 casas con los dos lados. El historial de Betano en este mercado no es caro (53,0 % vs 54,1 %). Apuesto a favor, con margen mínimo.",
+    "rac": "Viene cumpliendo el menos de 14,5 en 4 de las últimas 5, 6 de 10 y 9 de 15; en la temporada 16 de 26 (61,5 %). La forma reciente acompaña el lado. Sigo la racha, aunque L10 es más tibio que L5.",
+    "reg": "El promedio de 10 partidos es 14,0, bajo la línea de 14,5. La racha de 4 de 5 está sobre su tasa de temporada (61,5 %), así que algo se corrige, pero la base sigue sobre el 52,4 % implícito. Voto a favor con poca convicción.",
+    "min": "Promedio de 24,4 minutos en L5, 2 días de descanso, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. Pero no hay dato de minutos esperados para hoy ni de rol, y el piso de 6 puntos no explica nada. Sin base clara en oportunidad, paso.",
+    "riv": "Contra SAC hay una sola referencia: 23 puntos, muy sobre la línea. Es una muestra de un partido, pero es el único dato del cruce y va en contra del menos. Los promedios no miran al rival. Voto en contra, con baja confianza.",
+    "var": "La línea (14,5) queda a 0,5 del promedio (14,0). Tres de los últimos 10 estuvieron entre 14 y 15, pegados a la línea, y hay colas en ambos sentidos (6, 6 y 27). Dispersión alta y poco colchón: no hay ventaja de riesgo clara. Paso.",
+    "cal": "26 partidos, 7 casas de referencia, 4 con los dos lados, línea más/menos y sin alarmas. La base alcanza para decidir. Reservo que el extremo bajo es -0,6 y que la ventaja es pequeña, pero los datos son suficientes. Voto a favor, con cautela.",
+    "dia": "La ventaja es 1,8 con el promedio, pero -0,6 con el extremo bajo: la casa más pesimista ya no ve valor. Contra SAC anotó 23. Hay picos de 27, 18 y 17 en los últimos 10, y 4 de 10 cayeron sobre la línea. El historial de Betano da ROI -1,7 %. Voto en contra.",
+    "mod": "Mi modelo no tiene número para este caso (sin modelo, en prueba y sin validar), así que no puedo comparar con el 52,4 % de Betano. Dato disponible: 24,4 minutos y promedio de 14,0, sin tasa por minuto calculada. Paso.",
+    "agr": "Con la probabilidad justa de 54,1 % y cuota 1,91, el valor esperado es +3,3 % (0,541 × 1,91 − 1). Es positivo aunque modesto, y la racha lo acompaña (4 de 5). Acepto el riesgo y voto a favor."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 54,
+    "stake_u": 0,
+    "texto": "Datos: clase congelada Limpia, sin alarmas, 7 casas (4 con los dos lados). Probabilidad estimada 50-57 %, central 54 %. Ventaja con el promedio +1,8 puntos; con el extremo bajo -0,6 (dato en contra, no exclusión). A favor: 16/26 en temporada y 4/5 en L5; promedio 14,0 bajo la línea. En contra: 23 puntos vs SAC (una sola muestra) y picos de 27, 18 y 17 con 4/10 sobre la línea. Votos divididos: 5 a favor, 2 en contra, 3 pasan. Stake: p = 0,50 (extremo bajo de mi rango); Kelly = (0,50 × 1,91 − 1) / 0,91 = −0,05, negativo, así que (−0,05 / 4) / 0,02 → 0 u. Es Limpia por clase, pero con mi rango el stake es 0 u. Revisar: minutos esperados hoy, si algún precio se mueve bajo 1,91 y el cruce con SAC."
+   }
+  },
+  "Miami Heat - Sacramento Kings|Bam Adebayo|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 51
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 54
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 55,3% contra 53,5% implícito de Betano: 1,8 puntos a favor con el promedio, con 7 casas con los dos lados. Pero el extremo bajo es -2,7 y el historial de Betano en este mercado rinde -6,6%. Ventaja delgada, voto a favor con poca convicción.",
+    "rac": "Este lado se cumple 6 de 10 en L10, 9 de 15 en L15 y 15 de 27 en la temporada (55,6%). En L5 va 3 de 5. La forma es estable y levemente favorable, sin quiebre reciente. Sigo el lado Menos de 3.5.",
+    "reg": "Promedio L10 de 3,2, bajo la línea de 3,5. La temporada va 15 de 27 (55,6%) y L5 3 de 5, sin racha extrema que corregir. Todo apunta al promedio, que queda levemente bajo la línea: a favor del Menos.",
+    "min": "Minutos L5 de 32,6, 2 días de descanso, no figura en el reporte de lesiones y sin bajas nuevas de titulares. La oportunidad es estable. El piso de 0 asistencias es dato del juego, no de rol. A favor del Menos.",
+    "riv": "Contra SAC hay un solo dato (4 asistencias, sobre la línea). Con una muestra así no hay cruce que analizar y los últimos 10 rivales no muestran patrón claro. No tengo base para decidir: PASAR.",
+    "var": "Muy disperso: 0 a 9 en los últimos 10, con 9 y 6 como cola alta. Varios valores (4, 3, 5) cayen cerca de la línea. El promedio de 3,2 está a solo 0,3 de la línea. Riesgo alto para tan poco margen: PASAR.",
+    "cal": "Hay 27 partidos, 8 casas de referencia con 7 de ellas con los dos lados, línea más/menos y sin alarmas. La base alcanza para opinar, aunque la ventaja sea pequeña. Datos suficientes: voto a favor con cautela.",
+    "dia": "El extremo bajo da -2,7 puntos: la casa más pesimista dice que no hay valor. Betano en este mercado acierta 50,5% contra 54,2% implícito. Hay valores de 4, 5, 6 y 9 en L10 y un 4 contra SAC. Falla clara: la ventaja se apoya en el promedio.",
+    "mod": "El modelo propio no tiene número para esta apuesta (sin modelo), así que no puedo comparar con la implícita de 53,5%. Sin dato no invento: PASAR.",
+    "agr": "Con 55,3% justo y cuota 1,87 el valor esperado sale levemente positivo (cerca de +3%) con el promedio. El extremo bajo es negativo, pero acepto el riesgo por un EV pequeño y positivo y una racha que acompaña."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 53,
+    "stake_u": 0,
+    "texto": "Probabilidad estimada 50-56% (central 53%). La clase del motor es Limpia (congelada), pero el precio queda en justo. Ventaja con el promedio: +1,8 puntos (55,3% vs 53,5%); con el extremo bajo: -2,7 puntos. A favor: 7 casas con los dos lados y sin alarmas; el lado se cumple 15 de 27 (55,6%) y el promedio L10 es 3,2. En contra: la casa más pesimista no ve valor; Betano acierta 50,5% contra 54,2% implícito (ROI -6,6%, n=1126) y la dispersión es alta (0 a 9). Stake: p = 0,50 (extremo bajo de mi rango); Kelly = (0,50 × 1,87 - 1)/(0,87) = -0,075, negativo, así que 0 u. Sin modelo propio ni dato de rival relevante. Revisar: confirmar cuota y línea antes del inicio, minutos y alineación de MIA."
+   }
+  },
+  "Miami Heat - Sacramento Kings|Darius Acuff Jr.|pts|24.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "min": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 54
+    }
+   },
+   "bots": {
+    "pre": "La probabilidad justa de referencia es 54,7 % contra 53,2 % implícita de Betano: 1,5 puntos de ventaja con el promedio. Es un margen mínimo y el extremo bajo da -1,0. El historial de Betano en este mercado tiene ROI -1,7 % con n=1137. Inclino a favor, pero casi sin colchón.",
+    "rac": "Bajo 24,5 se cumplió 3/5 en L5, 6/10 en L10, 9/15 en L15 y 14/26 en la temporada. La forma reciente está levemente a favor, con tasa de 54 % a 60 %. No es una racha fuerte, pero sí consistente con el lado.",
+    "reg": "El promedio de los últimos 10 es 23,7, apenas bajo la línea de 24,5, y la temporada va 14/26 (54 %). No hay una desviación extrema que corregir. La regresión no empuja con fuerza: leve a favor del bajo.",
+    "min": "Promedia 37,4 minutos en L5, un volumen alto que da techo para pasar la línea. Los 36 y 32 recientes salen de ese rol. No figura en lesiones y no hay bajas nuevas de titulares. Con tantos minutos, el bajo depende de una noche floja. Me inclino en contra.",
+    "riv": "Contra MIA hay un solo dato, 32 puntos, sobre la línea. Una muestra de 1 no prueba nada, pero es lo único del cruce y va contra el bajo. Contra NO y MIN también superó 29 o más. Me inclino en contra.",
+    "var": "Muy disperso: de 10 a 36 en los últimos 10, con desviación aproximada de 8,5. La línea queda casi sobre el promedio (23,7 contra 24,5) y el piso de 10 está lejos. Con este ruido, 1,5 puntos de ventaja no se distinguen del azar. Paso.",
+    "cal": "Hay 26 partidos de temporada, 7 casas de referencia y 6 con los dos lados, línea mas/menos y sin alarmas. La base alcanza para decidir. El problema no son los datos sino el margen, que es muy estrecho. Voto levemente a favor.",
+    "dia": "El extremo bajo es -1,0: la casa más pesimista ya no ve ventaja. Contra MIA tuvo 32 y juega 37,4 minutos. En 4 de los últimos 10 pasó los 29 puntos. El ROI de Betano en este mercado es -1,7 %. La ventaja de 1,5 puntos cabe en el error de estimación.",
+    "mod": "El modelo propio no tiene número para este jugador y está en prueba, sin validar. Sin probabilidad no puedo comparar con la implícita de 53,2 %. Paso, tal como indica mi regla.",
+    "agr": "Con el promedio hay valor esperado positivo pequeño: 54,7 % justo contra 53,2 % implícito, con cuota 1,88. Acepto el riesgo aunque el extremo bajo sea -1,0 y la racha L5 sea 3/5. Voto a favor, con stake mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 53,
+    "stake_u": 0,
+    "texto": "Clase del motor: limpia (congelada). Probabilidad estimada 51 % a 56 %, central 53 %. Ventaja contra la cuota 1,88: +1,5 puntos con el promedio y -1,0 con el extremo bajo. A favor: referencia justa 54,7 % sobre 53,2 % implícito con 6 casas con los dos lados, y bajo 14/26 en la temporada, con promedio L10 de 23,7. En contra: extremo bajo negativo y ROI de Betano -1,7 % (n=1137). También hubo 32 puntos contra MIA y 37,4 minutos de rol, con desviación cercana a 8,5. Stake: p = 0,51; Kelly = (0,51 × 1,88 − 1) / 0,88 = −0,047, negativo, así que 0 u. La ventaja no supera la incertidumbre y el extremo bajo no la respalda. Revisar la línea y la cuota antes del partido, la confirmación de minutos y el cierre en las mismas casas."
+   }
+  }
+ }
+}

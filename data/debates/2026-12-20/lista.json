@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Miami Heat - Sacramento Kings|Klay Thompson|triples|3.5|menos",
+  "jugador": "Klay Thompson",
+  "stat": "triples",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.93,
+  "puntos": 3.1,
+  "partido": "Miami Heat - Sacramento Kings"
+ },
+ {
+  "n": 2,
+  "clave": "Miami Heat - Sacramento Kings|Klay Thompson|pts|14.5|menos",
+  "jugador": "Klay Thompson",
+  "stat": "pts",
+  "linea": 14.5,
+  "lado": "menos",
+  "cuota": 1.91,
+  "puntos": 1.8,
+  "partido": "Miami Heat - Sacramento Kings"
+ },
+ {
+  "n": 3,
+  "clave": "Miami Heat - Sacramento Kings|Bam Adebayo|ast|3.5|menos",
+  "jugador": "Bam Adebayo",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.87,
+  "puntos": 1.8,
+  "partido": "Miami Heat - Sacramento Kings"
+ },
+ {
+  "n": 4,
+  "clave": "Miami Heat - Sacramento Kings|Darius Acuff Jr.|pts|24.5|menos",
+  "jugador": "Darius Acuff Jr.",
+  "stat": "pts",
+  "linea": 24.5,
+  "lado": "menos",
+  "cuota": 1.88,
+  "puntos": 1.5,
+  "partido": "Miami Heat - Sacramento Kings"
+ }
+]
