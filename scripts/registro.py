@@ -31,7 +31,10 @@ COLS = ["registrado", "fecha_et", "partido", "inicio", "jugador", "equipo", "sta
         # desde el 11/12/2026 (auditoría): extremo bajo, versión del método y de las reglas, y cuota de cierre (CLV)
         "prob_baja", "puntos_bajo", "metodo", "reglas", "cuota_cierre", "prob_cierre", "clv",
         # desde el 19/12/2026: estado de liquidación explícito (las filas antiguas quedan vacías; su estado se deriva en estados.py)
-        "estado", "motivo_estado", "liquidado_en", "version_liquidacion"]
+        "estado", "motivo_estado", "liquidado_en", "version_liquidacion",
+        # desde el 21/12/2026 (cierre v2): hora real de captura y minutos antes del inicio. Vacías en filas antiguas;
+        # un cierre con cierre_metodo vacío es del método anterior (ventana de 150 min, sin hora registrada).
+        "cierre_capturado", "cierre_min_antes", "cierre_ref_min_antes", "cierre_calidad", "cierre_metodo"]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import estados as EST  # noqa: E402  (estados de liquidación y vista derivada, desde el 19/12/2026)
 import reglas as RG  # noqa: E402  (fuente única de reglas: motor, registro, panel y juez)
@@ -178,9 +181,137 @@ def clv_resumen(filas):
     return out
 
 
+METODO_CIERRE = "cierre-v2-2026-12-21"
+OBJ_MIN, OBJ_MAX, ACEPTA_MIN = 15, 30, 5  # minutos antes del inicio: objetivo 15–30; aceptable 5–30
+LOG = os.path.join(DIR, "cierres_log.csv")
+LOG_COLS = ["corrida", "simulado", "partido", "inicio", "inicio_efectivo", "betano_capturado", "min_antes_betano",
+            "ref_descargado", "min_antes_ref", "calidad", "motivo", "filas_escritas", "filas_con_clv", "filas_sin_cuota",
+            "metodo"]
+
+
+def _dt(x):
+    if not x:
+        return None
+    try:
+        d = datetime.fromisoformat(str(x).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return d if d.tzinfo else d.replace(tzinfo=CHILE)
+
+
+def evaluar_captura(ini, betano_cap, ref_desc, en_vivo=False, obj_generado=None):
+    """Decide si una captura vale como cierre. Devuelve (acepta, calidad, motivo, min_b, min_r, usar_ref).
+    Nunca acepta una cuota tomada en el inicio o después; tampoco una de más de OBJ_MAX minutos antes."""
+    if betano_cap is None:
+        return False, "", "sin_hora_de_captura_betano", None, None, False
+    if obj_generado is not None and betano_cap < obj_generado - timedelta(minutes=1):
+        return False, "", "captura_betano_anterior_a_esta_corrida", None, None, False
+    min_b = round((ini - betano_cap).total_seconds() / 60, 1)
+    min_r = round((ini - ref_desc).total_seconds() / 60, 1) if ref_desc else None
+    if en_vivo or min_b <= 0:
+        return False, "", "posterior_al_inicio", min_b, min_r, False
+    if min_b < ACEPTA_MIN:
+        return False, "", "demasiado_cerca_del_inicio", min_b, min_r, False
+    if min_b > OBJ_MAX:
+        return False, "", "demasiado_temprano", min_b, min_r, False
+    calidad = "objetivo" if min_b >= OBJ_MIN else "tardia"
+    usar_ref = (ref_desc is not None and min_r is not None and min_r > 0
+                and (obj_generado is None or ref_desc >= obj_generado - timedelta(minutes=1)))
+    motivo = "ok" if usar_ref else ("ref_ausente_o_antigua" if ref_desc is None or (obj_generado and ref_desc < obj_generado - timedelta(minutes=1))
+                                   else "ref_posterior_al_inicio")
+    return True, calidad, motivo, min_b, min_r, usar_ref
+
+
+def _evento_betano(partido, eventos):
+    pt = partido.lower()
+    for ev in eventos:
+        h, a = (ev.get("homeTeam") or "").lower(), (ev.get("awayTeam") or "").lower()
+        if h and a and h in pt and a in pt:
+            return ev
+    return None
+
+
+def cierre_v2(ruta_obj):
+    """Cierre v2 (desde el 21/12/2026): solo los partidos de la compuerta; minutos exactos antes del inicio;
+    nunca una cuota posterior al inicio; nunca sobrescribe un cierre ya guardado; deja traza en cierres_log.csv."""
+    obj = json.load(open(ruta_obj, encoding="utf-8"))
+    simulado = bool(obj.get("simulado"))
+    obj_gen = _dt(obj.get("generado"))
+    m = json.load(open(MOTOR, encoding="utf-8"))
+    betano_cap = _dt(m.get("betano_generado"))
+    ref_desc = _dt((m.get("referencia") or {}).get("descargado"))
+    bet_path = os.path.join(ROOT, "data", "ultimo_nba.json")
+    eventos = json.load(open(bet_path, encoding="utf-8")).get("partidos", []) if os.path.exists(bet_path) else []
+    idx = {}
+    for p in m.get("props", []):
+        idx[(norm(p["jugador"]), p["stat"], float(p["linea"]), p["lado"], p.get("partido"))] = p
+    filas = leer()
+    corrida = datetime.now(CHILE).isoformat(timespec="seconds")
+    log, errores_tecnicos, total = [], 0, 0
+    for o in obj.get("partidos", []):
+        ini_reg = _dt(o["inicio"])
+        ev = _evento_betano(o["partido"], eventos)
+        ini_bet = _dt(ev.get("startTime")) if ev else None
+        ini = min(x for x in (ini_reg, ini_bet) if x)  # el inicio más temprano conocido (conservador)
+        acepta, calidad, motivo, min_b, min_r, usar_ref = evaluar_captura(
+            ini, betano_cap, ref_desc, en_vivo=bool(ev and ev.get("isLive")), obj_generado=obj_gen)
+        if motivo in ("sin_hora_de_captura_betano", "captura_betano_anterior_a_esta_corrida"):
+            errores_tecnicos += 1
+        escritas = con_clv = sin_cuota = 0
+        if acepta:
+            for r in filas:
+                if r["partido"] != o["partido"] or r["inicio"] != o["inicio"] or r["resultado"] or r.get("cuota_cierre"):
+                    continue
+                p = idx.get((norm(r["jugador"]), r["stat"], float(r["linea"]), r["lado"], r["partido"]))
+                if not p:
+                    sin_cuota += 1
+                    continue
+                r["cuota_cierre"] = p["cuota"]
+                if usar_ref and p.get("prob_justa") is not None:
+                    r["prob_cierre"] = p["prob_justa"]
+                    r["clv"] = round((p["prob_justa"] - 1 / float(r["cuota"])) * 100, 1)
+                    r["cierre_ref_min_antes"] = min_r
+                    con_clv += 1
+                r["cierre_capturado"] = betano_cap.isoformat(timespec="seconds")
+                r["cierre_min_antes"] = min_b
+                r["cierre_calidad"] = calidad
+                r["cierre_metodo"] = METODO_CIERRE
+                escritas += 1
+            if escritas == 0:
+                motivo = "sin_props_coincidentes"
+        total += escritas
+        log.append({"corrida": corrida, "simulado": "1" if simulado else "", "partido": o["partido"], "inicio": o["inicio"],
+                    "inicio_efectivo": ini.isoformat(), "betano_capturado": betano_cap.isoformat() if betano_cap else "",
+                    "min_antes_betano": "" if min_b is None else min_b, "ref_descargado": ref_desc.isoformat() if ref_desc else "",
+                    "min_antes_ref": "" if min_r is None else min_r, "calidad": calidad, "motivo": motivo,
+                    "filas_escritas": escritas, "filas_con_clv": con_clv, "filas_sin_cuota": sin_cuota, "metodo": METODO_CIERRE})
+        print(f"{o['partido']} · {calidad or 'rechazada'} · {motivo} · Betano {min_b} min antes · referencia {min_r} min antes · "
+              f"filas {escritas} (con CLV {con_clv}, sin cuota {sin_cuota})")
+        if motivo not in ("ok",):
+            print(f"::warning::Cierre {o['partido']}: {motivo}")
+    if simulado:
+        print("SIMULACIÓN: no se escribe el registro ni el log.")
+    else:
+        escribir(filas)
+        resumen(filas)
+        nuevo = not os.path.exists(LOG)
+        with open(LOG, "a", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=LOG_COLS)
+            if nuevo:
+                w.writeheader()
+            w.writerows(log)
+    print(f"Cierre v2: {total} props actualizadas en {len(log)} partidos")
+    if errores_tecnicos and errores_tecnicos == len(log):
+        print("::error::La captura de Betano no es de esta corrida o no tiene hora: no se registró nada.")
+        sys.exit(1)
+
+
 def cierre():
     """Con una corrida del motor cerca del inicio, guarda la cuota de Betano y el precio justo de cierre
     de las props de hoy que aún no empiezan (la última corrida antes del inicio es la que queda)."""
+    ruta_obj = os.environ.get("CIERRE_OBJETIVO")
+    if ruta_obj and os.path.exists(ruta_obj):
+        return cierre_v2(ruta_obj)
     filas = leer()
     m = json.load(open(MOTOR, encoding="utf-8"))
     ahora = datetime.now(timezone.utc)
@@ -200,6 +331,7 @@ def cierre():
         if p.get("prob_justa") is not None:
             r["prob_cierre"] = p["prob_justa"]
             r["clv"] = round((p["prob_justa"] - 1 / float(r["cuota"])) * 100, 1)
+        r["cierre_metodo"] = "cierre-v1-ventana" + str(int(ventana.total_seconds() // 60))
         hechas += 1
     escribir(filas)
     resumen(filas)
@@ -279,6 +411,9 @@ def resumen(filas):
         },
         # --- CLV: ventaja contra el precio justo cerca del inicio (prob_cierre) ---
         "clv": clv_resumen(filas),
+        # desde el 21/12/2026: cierre v2 (15–30 min, hora real) separado del histórico (ventana 150 min)
+        "clv_v2": clv_resumen([r for r in filas if r.get("cierre_metodo") == METODO_CIERRE]),
+        "clv_v1": clv_resumen([r for r in filas if r.get("clv") not in (None, "") and r.get("cierre_metodo") != METODO_CIERRE]),
         "por_puntos": [{"tramo": n, **grupo([r for r in con_ref if a <= float(r["puntos"]) < b])} for n, a, b in tramos],
         "calibracion": calib,
         "por_stat": {s: grupo([r for r in liq if r["stat"] == s]) for s in sorted({r["stat"] for r in liq})},

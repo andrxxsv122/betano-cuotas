@@ -108,6 +108,14 @@ def metricas(xs, semilla=7):
     clv = [f(r.get("clv")) for r in liq if r.get("clv") not in (None, "")]
     out["clv"] = {"n": len(clv), "cobertura_pct": round(100 * len(clv) / n, 1),
                   "medio": round(sum(clv) / len(clv), 2) if clv else None}
+    # Desde el 21/12/2026: CLV del cierre v2 (cuota tomada 5–30 min antes del inicio, hora registrada) aparte del
+    # histórico (ventana de 150 min, sin hora). No se mezclan al juzgar.
+    v2 = [r for r in liq if r.get("cierre_metodo") == "cierre-v2-2026-12-21" and r.get("clv") not in (None, "")]
+    mins = sorted(f(r.get("cierre_min_antes")) for r in v2 if r.get("cierre_min_antes") not in (None, ""))
+    out["clv_v2"] = {"n": len(v2), "cobertura_pct": round(100 * len(v2) / n, 1),
+                     "medio": round(sum(f(r["clv"]) for r in v2) / len(v2), 2) if v2 else None,
+                     "min_antes_mediana": mins[len(mins) // 2] if mins else None,
+                     "objetivo_15_30": sum(1 for r in v2 if r.get("cierre_calidad") == "objetivo")}
     return out
 
 

@@ -1,51 +1,178 @@
-"""¿Hace falta una corrida de cierre ahora? (desde el 19/12/2026)
+"""¿Hace falta una captura de cierre ahora? Compuerta sin red ni créditos.
 
-Responde "necesario=true" solo si hay props Valor/Buena/Limpia sin resultado cuyo partido empieza dentro de
-VENTANA_MIN minutos y que todavía no tienen cuota de cierre. Si no hay nada que hacer, la corrida de cierre
-termina sin llamar a Apify ni a The Odds API (cero créditos). Así el cierre es idempotente: dos disparos
-seguidos no gastan dos veces por el mismo partido.
+Desde el 21/12/2026 ("cierre v2"):
+- La FRECUENCIA de revisión (cron cada 5 min en GitHub Actions, hora America/Santiago) es distinta de la
+  VENTANA EFECTIVA de captura. Un partido se elige solo si su inicio está entre COMPUERTA_MIN y COMPUERTA_MAX
+  minutos desde ahora (por defecto 10 a 30), para que la cuota quede tomada ~15–30 min antes del inicio aunque
+  Apify tarde unos minutos. Lo que se registre como cierre lo decide después `registro.py cierre` con la hora
+  REAL de captura (objetivo 15–30 min; aceptable 5–30; fuera de eso no se guarda como cierre).
+- Un partido se intenta UNA sola vez (data/registro/cierres_log.csv): no se gasta dos veces por el mismo partido.
+- Solo partidos con al menos una prop Valor/Buena/Limpia de hoy sin resultado y sin cierre.
+- Reserva de créditos: con el último saldo conocido de The Odds API (data/referencia/**), solo procede si
+  después de gastar ~CREDITOS_POR_PARTIDO por partido quedan al menos RESERVA (20). Sin saldo verificable, omite.
+- Interruptor: .github/cierre_automatico = "activo" o "pausado" (FORZAR=1 lo ignora; solo para pruebas manuales).
 
-Escribe en $GITHUB_OUTPUT (si existe) y siempre imprime el detalle. No usa red.
+Salidas: imprime el detalle; escribe necesario/partidos/creditos en $GITHUB_OUTPUT, un resumen en
+$GITHUB_STEP_SUMMARY y la lista de partidos objetivo en $CIERRE_OBJETIVO (JSON). SIMULAR_AHORA=<ISO> simula la hora.
 """
 import csv
+import glob
+import json
 import os
 import sys
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import reglas as RG  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV = os.path.join(ROOT, "data", "registro", "props.csv")
+LOG = os.path.join(ROOT, "data", "registro", "cierres_log.csv")
+INTERRUPTOR = os.path.join(ROOT, ".github", "cierre_automatico")
+SCL = ZoneInfo("America/Santiago")
+
+
+def _env_int(nombre, defecto):
+    try:
+        return int(os.environ.get(nombre) or defecto)
+    except ValueError:
+        return defecto
+
+
+def _ini(r):
+    try:
+        return datetime.fromisoformat(r["inicio"].replace("Z", "+00:00"))
+    except (KeyError, ValueError, AttributeError):
+        return None
 
 
 def pendientes(filas, ahora, ventana_min):
+    """(Método anterior al 21/12, se conserva por compatibilidad y pruebas.) Props recomendables sin cierre
+    cuyo partido empieza dentro de ventana_min minutos."""
     lim = ahora + timedelta(minutes=ventana_min)
     out = []
     for r in filas:
         if r.get("clase") not in RG.RECOMENDABLES or r.get("resultado") or r.get("cuota_cierre"):
             continue
-        try:
-            ini = datetime.fromisoformat(r["inicio"].replace("Z", "+00:00"))
-        except (KeyError, ValueError):
-            continue
-        if ahora < ini <= lim:
+        ini = _ini(r)
+        if ini and ahora < ini <= lim:
             out.append(r)
     return out
 
 
+def ya_intentados(log_filas):
+    return {(r["partido"], r["inicio"]) for r in log_filas}
+
+
+def objetivo(filas, ahora, desde_min, hasta_min, intentados=frozenset()):
+    """Partidos (partido, inicio) con props recomendables sin resultado ni cierre, cuyo inicio cae en
+    [ahora + desde_min, ahora + hasta_min] y que no se intentaron antes. Devuelve lista ordenada por inicio."""
+    lo, hi = ahora + timedelta(minutes=desde_min), ahora + timedelta(minutes=hasta_min)
+    out = {}
+    for r in filas:
+        if r.get("clase") not in RG.RECOMENDABLES or r.get("resultado") or r.get("cuota_cierre"):
+            continue
+        ini = _ini(r)
+        if not ini or not (lo <= ini <= hi):
+            continue
+        k = (r["partido"], r["inicio"])
+        if k in intentados:
+            continue
+        o = out.setdefault(k, {"partido": r["partido"], "inicio": r["inicio"], "props_recomendables": 0,
+                               "min_al_inicio": round((ini - ahora).total_seconds() / 60, 1)})
+        o["props_recomendables"] += 1
+    return sorted(out.values(), key=lambda x: x["inicio"])
+
+
+def saldo_creditos(root=ROOT):
+    """Último saldo conocido de The Odds API (archivo más reciente por fecha y hora en data/referencia)."""
+    mejor = None
+    for p in glob.glob(os.path.join(root, "data", "referencia", "20*", "*.json")):
+        clave = (os.path.basename(os.path.dirname(p)), os.path.basename(p)[:4])
+        try:
+            c = (json.load(open(p, encoding="utf-8")).get("credito") or {}).get("restantes")
+            c = int(c)
+        except (ValueError, TypeError, OSError, json.JSONDecodeError):
+            continue
+        if mejor is None or clave > mejor[0]:
+            mejor = (clave, c, p)
+    return (mejor[1], os.path.relpath(mejor[2], root)) if mejor else (None, None)
+
+
+def recortar_por_credito(objs, saldo, por_partido, reserva):
+    """Se queda con los primeros partidos que caben dejando la reserva. saldo None -> ninguno."""
+    if saldo is None:
+        return []
+    cabe = max(0, (saldo - reserva) // por_partido)
+    return objs[:cabe]
+
+
+def estado_interruptor(ruta=INTERRUPTOR):
+    try:
+        return open(ruta, encoding="utf-8").read().strip().split()[0].lower()
+    except (OSError, IndexError):
+        return "pausado"  # sin archivo: no se captura nada (más seguro)
+
+
+def leer_csv(ruta):
+    return list(csv.DictReader(open(ruta, encoding="utf-8"))) if os.path.exists(ruta) else []
+
+
 def main():
-    ventana = int(os.environ.get("VENTANA_MIN") or 150)
-    ahora = datetime.now(timezone.utc)
-    filas = list(csv.DictReader(open(CSV, encoding="utf-8"))) if os.path.exists(CSV) else []
-    xs = pendientes(filas, ahora, ventana)
-    partidos = sorted({r["partido"] for r in xs})
-    necesario = bool(xs)
-    print(f"Cierre necesario: {necesario} · props {len(xs)} · partidos {partidos}")
-    salida = os.environ.get("GITHUB_OUTPUT")
-    if salida:
-        with open(salida, "a") as fh:
-            fh.write(f"necesario={'true' if necesario else 'false'}\n")
+    desde = _env_int("COMPUERTA_MIN", 10)
+    hasta = _env_int("COMPUERTA_MAX", 30)
+    por_partido = _env_int("CREDITOS_POR_PARTIDO", 6)
+    reserva = _env_int("RESERVA", 20)
+    sim = os.environ.get("SIMULAR_AHORA")
+    ahora = datetime.fromisoformat(sim) if sim else datetime.now(timezone.utc)
+    if ahora.tzinfo is None:
+        ahora = ahora.replace(tzinfo=SCL)
+    if os.environ.get("VENTANA_MIN"):
+        print("(VENTANA_MIN ya no se usa desde el 21/12/2026: la compuerta es "
+              f"{desde}–{hasta} min y la ventana efectiva la valida registro.py)")
+    inter = estado_interruptor()
+    forzar = os.environ.get("FORZAR") == "1"
+    filas = leer_csv(CSV)
+    intentados = ya_intentados(leer_csv(LOG))
+    objs = objetivo(filas, ahora, desde, hasta, intentados)
+    saldo, fuente = saldo_creditos()
+    elegidos = recortar_por_credito(objs, saldo, por_partido, reserva)
+    motivo = ""
+    if inter != "activo" and not forzar:
+        elegidos, motivo = [], f"interruptor .github/cierre_automatico = {inter}"
+    elif objs and saldo is None:
+        motivo = "sin saldo de créditos verificable: se omite"
+    elif len(elegidos) < len(objs):
+        motivo = f"reserva de {reserva} créditos: solo caben {len(elegidos)} de {len(objs)} partidos"
+    necesario = bool(elegidos)
+    gasto = por_partido * len(elegidos)
+    hora_scl = ahora.astimezone(SCL).strftime("%Y-%m-%d %H:%M:%S %Z")
+    lineas = [f"Hora: {hora_scl}{' (SIMULADA)' if sim else ''} · compuerta {desde}–{hasta} min · interruptor: {inter}",
+              f"Partidos candidatos: {len(objs)} · elegidos: {len(elegidos)} · ya intentados (log): {len(intentados)}",
+              f"Saldo The Odds API: {saldo} ({fuente}) · gasto previsto: ~{gasto} · reserva: {reserva}"]
+    for o in objs:
+        ini_scl = datetime.fromisoformat(o["inicio"].replace("Z", "+00:00")).astimezone(SCL).strftime("%H:%M")
+        marca = "ELEGIDO" if o in elegidos else "omitido"
+        lineas.append(f"  - {marca}: {o['partido']} · inicio {ini_scl} Chile · faltan {o['min_al_inicio']} min · "
+                      f"{o['props_recomendables']} props recomendables")
+    if motivo:
+        lineas.append(f"Motivo: {motivo}")
+    lineas.append(f"Cierre necesario: {'true' if necesario else 'false'}")
+    print("\n".join(lineas))
+    if motivo and objs:
+        print(f"::warning::Cierre omitido o recortado: {motivo}")
+    ruta_obj = os.environ.get("CIERRE_OBJETIVO")
+    if ruta_obj:
+        with open(ruta_obj, "w", encoding="utf-8") as f:
+            json.dump({"generado": ahora.isoformat(), "simulado": bool(sim), "compuerta": [desde, hasta],
+                       "partidos": elegidos, "saldo": saldo, "gasto_previsto": gasto}, f, ensure_ascii=False, indent=1)
+    if os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+            fh.write(f"necesario={'true' if necesario else 'false'}\npartidos={len(elegidos)}\ncreditos={gasto}\n")
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
+            fh.write("### Compuerta de cierre\n\n```\n" + "\n".join(lineas) + "\n```\n")
 
 
 if __name__ == "__main__":

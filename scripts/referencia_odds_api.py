@@ -70,7 +70,25 @@ if SOLO_BETANO:
                           for t in (ev.get("homeTeam"), ev.get("awayTeam")) if t}
     proximos = [e for e in proximos if e["home_team"].lower() in equipos_betano
                 or e["away_team"].lower() in equipos_betano]
-if CIERRE:
+OBJ = os.environ.get("CIERRE_OBJETIVO")
+if CIERRE and OBJ and os.path.exists(OBJ):
+    # Desde el 21/12/2026 (cierre v2): solo los partidos elegidos por scripts/cierre_necesario.py, emparejados por
+    # equipos y por hora de inicio (±15 min), y que todavía no empiezan. Nunca se piden partidos ya empezados.
+    objetivo = json.load(open(OBJ, encoding="utf-8")).get("partidos", [])
+
+    def _coincide(e, o):
+        pt = o["partido"].lower()
+        ini = datetime.fromisoformat(o["inicio"].replace("Z", "+00:00"))
+        com = datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
+        return (e["home_team"].lower() in pt and e["away_team"].lower() in pt
+                and abs((com - ini).total_seconds()) <= 15 * 60)
+
+    proximos = [e for e in proximos if any(_coincide(e, o) for o in objetivo)]
+    sin_evento = [o["partido"] for o in objetivo if not any(_coincide(e, o) for e in proximos)]
+    print(f"Cierre v2: {len(proximos)} eventos de The Odds API para {len(objetivo)} partidos objetivo")
+    if sin_evento:
+        print(f"::warning::Sin evento en The Odds API (sin precio justo de cierre): {', '.join(sin_evento)}")
+elif CIERRE:
     import csv
     hoy_et = datetime.now(timezone(timedelta(hours=-5))).date().isoformat()
     with open(os.path.join(ROOT, "data", "registro", "props.csv"), encoding="utf-8") as f:
@@ -101,8 +119,9 @@ carpeta = os.path.join(ROOT, "data", "referencia", hoy.strftime("%Y-%m-%d"))
 os.makedirs(carpeta, exist_ok=True)
 with open(os.path.join(carpeta, hoy.strftime("%H%M") + ("_nba_props_cierre.json" if CIERRE else "_nba_props.json")), "w", encoding="utf-8") as f:
     json.dump(salida, f, ensure_ascii=False, indent=1)
-with open(os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json"), "w", encoding="utf-8") as f:
-    json.dump(salida, f, ensure_ascii=False, indent=1)
+if not (CIERRE and not credito.get("restantes")):  # un cierre sin saldo leído no pisa el último saldo conocido
+    with open(os.path.join(ROOT, "data", "referencia", "ultimo_nba_props.json"), "w", encoding="utf-8") as f:
+        json.dump(salida, f, ensure_ascii=False, indent=1)
 
 casas = sorted({b["key"] for p in salida["partidos"] for b in p.get("bookmakers", [])})
 print(f"Partidos próximos: {len(proximos)} · descargados: {len(salida['partidos'])}")

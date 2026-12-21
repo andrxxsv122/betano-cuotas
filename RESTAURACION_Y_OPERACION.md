@@ -36,3 +36,33 @@ El artefacto publicado sigue con su `index.html` anterior hasta que alguien lo r
 2. Secretos de GitHub Actions (no están en archivos): `APIFY_TOKEN`, `ODDS_API_KEY`.
 3. Verificar: `python -m unittest discover -s tests -v` y `python scripts/verificar.py HEAD`.
 4. Volver al código anterior: `git revert <commit del 19/12>`. Los datos no dependen del commit: las columnas nuevas quedan vacías en filas antiguas y el código viejo las ignora.
+
+## Cierre v2 (desde el 21/12/2026) — cambio de metodología de captura
+Autorizado por el usuario el 21/12/2026 (opción A: un único archivo de flujo en `main`). No cambia el motor, los
+bots, las reglas v2, los umbrales, la calibración ni el historial de pronósticos o resultados.
+
+**Qué cambia en la captura**
+| | Método anterior (v1, 15/12) | Cierre v2 (21/12) |
+|---|---|---|
+| Disparo | Push manual o tarea de Claude a las 20:40 y 22:40 | `main:.github/workflows/prop_lab_cierre_programado.yml`, cada 5 min de 16:02 a 02:57, hora America/Santiago (`timezone:` de GitHub) |
+| Qué partidos | Con Valor/Buena/Limpia que empiezan en ≤ 150 min | Con Valor/Buena/Limpia que empiezan en 10–30 min (compuerta, sin red) |
+| Qué se guarda como cierre | La cuota de esa corrida (podía ser 150 min antes) | Solo si la cuota de Betano se tomó **5–30 min antes** del inicio (objetivo 15–30 = `objetivo`; 5–15 = `tardia`). Nunca en el inicio o después (tampoco si Betano marca el partido en vivo). Fuera de eso se rechaza y queda en el log. |
+| Hora | No se guardaba | `cierre_capturado` (fin de la descarga de Betano), `cierre_min_antes`, `cierre_ref_min_antes`, `cierre_calidad`, `cierre_metodo = cierre-v2-2026-12-21` |
+| CLV | Con la referencia de esa corrida | Solo si la referencia es de esta misma corrida y anterior al inicio; si no, se guarda la cuota sin CLV |
+| Repetición | Podía bajar dos veces si había dos disparos | Un intento por partido (`data/registro/cierres_log.csv`), aunque falle después de gastar |
+| Archivos "último" | El cierre pisaba `data/motor/ultimo.json` y `data/ultimo_nba.json` | Se respaldan y se restauran: la foto diaria no cambia. Las copias con hora quedan en `data/AAAA-MM-DD/` y `data/motor/AAAA-MM-DD/`. |
+
+- **Histórico:** las filas del 15/12 con `cuota_cierre` y `cierre_metodo` vacío son del método v1 (ventana de 150 min, sin hora). No se tocan ni se reconstruyen. `resumen.json` separa `clv_v1` y `clv_v2`, y `reporte.json` agrega `clv_v2` por cohorte. **No se deben mezclar al juzgar.**
+- **Límite estructural:** un partido que empieza antes de que termine la corrida diaria (~16:50) no puede tener cierre, porque sus props todavía no están registradas. GitHub puede atrasar el cron 5–20 min; con revisión cada 5 min y compuerta de 10–30 min hay unas 4 oportunidades por partido. Si GitHub se atrasa más, la captura cae como `tardia` o se rechaza.
+- **Créditos:** se usa el último saldo conocido en `data/referencia/**`. Solo procede si después de ~6 créditos por partido quedan al menos 20. Sin saldo verificable, se omite con un aviso. No compra nada.
+- **Fallos:** cualquier error real (Apify, The Odds API, motor, registro, `verificar.py`, push) deja la ejecución **en rojo** en Actions. Un cierre omitido por diseño (reserva, interruptor, ventana) sale en verde con un aviso amarillo.
+
+**Operación**
+- Interruptor: `.github/cierre_automatico` en prop-lab, con `activo` o `pausado`. Lo leen el flujo programado y el respaldo manual. Si falta el archivo, se considera `pausado`.
+- Respaldo manual (misma lógica): agregar una línea a `.github/ejecutar_cierre` en prop-lab.
+- Prueba sin créditos: cualquier cambio del archivo en `main` corre las pruebas y una simulación con la hora 20/12 19:35. Un commit con `[prueba-fallo]` corre además un paso que debe fallar sin llamar a la API.
+
+**Reversión**
+1. Inmediata, sin tocar `main`: `echo pausado > .github/cierre_automatico`, commit y push a prop-lab. Desde la siguiente revisión no se captura nada.
+2. Quitar el disparo: borrar `.github/workflows/prop_lab_cierre_programado.yml` de `main` (o desactivar el flujo en la pestaña Actions).
+3. Volver al método v1: `git revert` del commit del 21/12 en prop-lab. Las columnas nuevas quedan vacías en las filas nuevas y el código anterior las ignora. Reactivar las tareas de Claude pausadas.

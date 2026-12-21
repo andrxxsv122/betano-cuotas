@@ -1,22 +1,17 @@
 name: Prop Lab NBA cierre
 
-# Corrida de cierre (desde el 11/12/2026): cerca del inicio de los partidos vuelve a bajar Betano y la
-# referencia SOLO de los partidos con props "Valor"/"Buena"/"Limpia" registradas hoy, y guarda en el registro
-# la cuota y el precio justo de cierre (CLV: ¿le ganamos al precio de cierre?).
-# Gasto: una corrida de Apify y ~6 créditos de The Odds API por partido con props elegidas.
+# Corrida de cierre (CLV). Desde el 21/12/2026 ("cierre v2") el disparo NORMAL es el flujo programado
+# `.github/workflows/prop_lab_cierre_programado.yml` de la rama main (cada 5 min, hora America/Santiago).
+# Este archivo queda como respaldo MANUAL con la misma lógica: editar `.github/ejecutar_cierre` en prop-lab.
+# - Compuerta sin red ni créditos (scripts/cierre_necesario.py): partidos con Valor/Buena/Limpia que empiezan en
+#   10–30 min, un intento por partido (data/registro/cierres_log.csv), reserva de 20 créditos, interruptor
+#   .github/cierre_automatico. El cierre solo se guarda si la cuota se tomó 5–30 min antes del inicio
+#   (objetivo 15–30), nunca después; queda la hora exacta (cierre_capturado, cierre_min_antes).
+# - Gasto: una corrida de Apify y ~6 créditos de The Odds API por partido elegido.
 on:
   push:
     branches: [prop-lab]
-    paths: [".github/ejecutar_cierre"]  # editar ese archivo dispara el cierre
-# Desde el 15/12/2026 lo dispara la tarea programada "Prop Lab NBA cierre" (20:4x y 22:4x Chile).
-# Cada corrida toma solo los partidos con Valor/Buena/Limpia que empiezan en las próximas 2,5 horas.
-  workflow_dispatch:
-  # Desde el 19/12/2026. OJO: GitHub solo ejecuta "schedule" desde la rama por defecto del repo (hoy: main).
-  # Mientras la rama por defecto sea main, estas líneas NO disparan nada; el disparo real es externo
-  # (push a .github/ejecutar_cierre en prop-lab). Ver RESTAURACION_Y_OPERACION.md.
-  schedule:
-    - cron: "40 23 * * *"  # ~20:40 Chile (UTC-3)
-    - cron: "40 1 * * *"   # ~22:40 Chile (UTC-3)
+    paths: [".github/ejecutar_cierre"]
 
 permissions:
   contents: write
@@ -28,46 +23,76 @@ concurrency:
 jobs:
   cierre:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
+    env:
+      CIERRE_OBJETIVO: ${{ github.workspace }}/../cierre_objetivo.json
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: prop-lab  # el registro vive en prop-lab, aunque el disparo venga de otra rama
+          ref: prop-lab
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 0) ¿Hace falta cierre? (sin red ni créditos; idempotente)
+      - name: 0) Compuerta (sin red ni créditos)
         id: chk
-        env:
-          VENTANA_MIN: "150"
         run: python scripts/cierre_necesario.py
-      - name: 1) Props de Betano (partidos de las próximas horas)
+      - name: Respaldo de los archivos "último" (el cierre no debe pisar la foto diaria)
+        if: steps.chk.outputs.necesario == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/respaldo"
+          for f in data/ultimo_nba.json data/ultimo_nba.md data/ultimo.json data/ultimo.md data/motor/ultimo.json data/motor/ultimo.md; do
+            [ -f "$f" ] && install -D "$f" "$RUNNER_TEMP/respaldo/$f"
+          done
+      - name: 1) Props de Betano
         if: steps.chk.outputs.necesario == 'true'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           DEPORTE: nba
           MODO: completo
-          HORAS: "6"
+          HORAS: "3"
         run: python scripts/fetch_odds.py
-      - name: 2) Reporte de lesiones (ESPN)
-        if: steps.chk.outputs.necesario == 'true'
-        run: python scripts/lesiones_espn.py
-      - name: 3) Referencia de cierre (solo partidos con props elegidas, sin alternativas)
+      - name: 2) Referencia de cierre (solo partidos objetivo, sin alternativas)
+        id: ref
         if: steps.chk.outputs.necesario == 'true'
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
           CIERRE: "1"
-          VENTANA_MIN: "150"
         run: python scripts/referencia_odds_api.py
-      - name: 4) Motor
+      - name: 3) Motor
         if: steps.chk.outputs.necesario == 'true'
         run: python scripts/motor.py
-      - name: 5) Guardar cuota y precio de cierre en el registro
+      - name: 4) Guardar cierre (hora real, 5–30 min antes, nunca después del inicio)
         if: steps.chk.outputs.necesario == 'true'
-        env:
-          VENTANA_MIN: "150"
         run: python scripts/registro.py cierre
+      - name: Marcar intento si falló después de gastar créditos (no se reintenta ese partido)
+        if: failure() && steps.ref.outcome == 'success'
+        run: |
+          python - <<'EOF'
+          import csv, json, os
+          from datetime import datetime, timedelta, timezone
+          o = json.load(open(os.environ["CIERRE_OBJETIVO"], encoding="utf-8"))
+          ruta = "data/registro/cierres_log.csv"
+          cols = ["corrida", "simulado", "partido", "inicio", "inicio_efectivo", "betano_capturado", "min_antes_betano",
+                  "ref_descargado", "min_antes_ref", "calidad", "motivo", "filas_escritas", "filas_con_clv",
+                  "filas_sin_cuota", "metodo"]
+          nuevo = not os.path.exists(ruta)
+          ahora = datetime.now(timezone(timedelta(hours=-3))).isoformat(timespec="seconds")
+          with open(ruta, "a", newline="", encoding="utf-8") as f:
+              w = csv.DictWriter(f, fieldnames=cols, restval="")
+              if nuevo:
+                  w.writeheader()
+              for p in o.get("partidos", []):
+                  w.writerow({"corrida": ahora, "partido": p["partido"], "inicio": p["inicio"],
+                              "motivo": "fallo_tras_referencia", "metodo": "cierre-v2-2026-12-21"})
+          EOF
+      - name: Restaurar archivos "último"
+        if: always() && steps.chk.outputs.necesario == 'true'
+        run: |
+          [ -d "$RUNNER_TEMP/respaldo" ] && cp -r "$RUNNER_TEMP/respaldo/." . || true
+      - name: 5) Comprobaciones (registro intacto; sin red)
+        if: steps.chk.outputs.necesario == 'true'
+        run: python scripts/verificar.py HEAD
       - name: Guardar en el repositorio
         if: always() && steps.chk.outputs.necesario == 'true'
         run: |
@@ -75,5 +100,5 @@ jobs:
           git config user.email "cuotas-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Prop Lab NBA cierre $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
-          git pull --rebase
-          git push
+          git pull --rebase origin prop-lab
+          git push origin HEAD:prop-lab
