@@ -8,7 +8,7 @@ name: Prop Lab NBA cierre programado
 #   después; queda la hora exacta y los minutos al inicio. Un intento por partido. Reserva de 20 créditos.
 # - Interruptor sin tocar main: .github/cierre_automatico en prop-lab ("activo" / "pausado").
 # - Reversión: poner "pausado" en ese archivo (efecto inmediato) o borrar este archivo de main.
-# Detalle: RESTAURACION_Y_OPERACION.md (sección "Cierre v2") en prop-lab.
+# Detalle: RESTAURACION_Y_OPERACION.md (sección "Cierre v2") en prop-lab. Versión: cierre-v2-2026-12-21.
 on:
   schedule:
     - cron: "2-57/5 16-23 * * *"
