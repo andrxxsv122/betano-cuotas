@@ -1,14 +1,21 @@
 name: Prop Lab NBA cierre
 
-# Corrida de cierre (CLV). Desde el 21/12/2026 ("cierre v2") el disparo NORMAL es el flujo programado
-# `.github/workflows/prop_lab_cierre_programado.yml` de la rama main (cada 5 min, hora America/Santiago).
-# Este archivo queda como respaldo MANUAL con la misma lógica: editar `.github/ejecutar_cierre` en prop-lab.
+# Corrida de cierre (CLV), cierre v2 desde el 21/12/2026. Disparo NORMAL: el horario de main
+# (.github/workflows/prop_lab_cierre_programado.yml, cada 5 min 16:02–02:57 Chile) llama a este flujo.
+# RESPALDO: editar .github/ejecutar_cierre en prop-lab (lo usa la tarea vigía de Claude si el horario de GitHub falla).
 # - Compuerta sin red ni créditos (scripts/cierre_necesario.py): partidos con Valor/Buena/Limpia que empiezan en
 #   10–30 min, un intento por partido (data/registro/cierres_log.csv), reserva de 20 créditos, interruptor
 #   .github/cierre_automatico. El cierre solo se guarda si la cuota se tomó 5–30 min antes del inicio
 #   (objetivo 15–30), nunca después; queda la hora exacta (cierre_capturado, cierre_min_antes).
-# - Gasto: una corrida de Apify y ~6 créditos de The Odds API por partido elegido.
+# - Reintentos: Apify hasta 3 veces dentro del paso; si falla antes de gastar créditos, el partido queda libre y
+#   la siguiente revisión (5 min) lo vuelve a intentar mientras siga en ventana. Si falla después de bajar la
+#   referencia, se marca el intento y no se repite (no se gasta dos veces).
 on:
+  workflow_call:
+    inputs:
+      simular_ahora: {type: string, required: false, default: ""}
+      forzar: {type: string, required: false, default: "false"}
+      prueba_fallo: {type: string, required: false, default: "false"}
   push:
     branches: [prop-lab]
     paths: [".github/ejecutar_cierre"]
@@ -16,16 +23,49 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: cuotas
-  cancel-in-progress: false
-
 jobs:
-  cierre:
+  compuerta:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 5
+    outputs:
+      necesario: ${{ steps.chk.outputs.necesario }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: prop-lab
+      - name: Modo
+        env:
+          EVENTO: ${{ github.event_name }}
+          IN_SIM: ${{ inputs.simular_ahora }}
+          IN_FORZAR: ${{ inputs.forzar }}
+        run: |
+          [ -n "$IN_SIM" ] && echo "SIMULAR_AHORA=$IN_SIM" >> "$GITHUB_ENV"
+          [ "$IN_FORZAR" = "true" ] && echo "FORZAR=1" >> "$GITHUB_ENV"
+          echo "Evento: $EVENTO · simular: ${IN_SIM:-no} · hora Chile: $(TZ=America/Santiago date '+%F %T %Z')"
+      - name: Pruebas sin red y prueba de fallo (solo en simulación)
+        if: inputs.simular_ahora != ''
+        env:
+          PRUEBA_FALLO: ${{ inputs.prueba_fallo }}
+        run: |
+          python3 -m unittest discover -s tests
+          if [ "$PRUEBA_FALLO" = "true" ]; then ODDS_API_KEY="" python3 scripts/referencia_odds_api.py; fi
+      - name: Compuerta (sin red ni créditos)
+        id: chk
+        env:
+          CIERRE_OBJETIVO: ${{ runner.temp }}/cierre_objetivo.json
+        run: python3 scripts/cierre_necesario.py
+
+  captura:
+    needs: compuerta
+    if: needs.compuerta.outputs.necesario == 'true' && inputs.simular_ahora == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:  # mismo grupo que la corrida diaria: nunca escriben el registro a la vez
+      group: cuotas
+      cancel-in-progress: false
     env:
       CIERRE_OBJETIVO: ${{ github.workspace }}/../cierre_objetivo.json
+      FORZAR: ${{ inputs.forzar == 'true' && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +73,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 0) Compuerta (sin red ni créditos)
+      - name: 0) Compuerta otra vez con la rama al día (evita duplicar si otra corrida ya capturó)
         id: chk
         run: python scripts/cierre_necesario.py
       - name: Respaldo de los archivos "último" (el cierre no debe pisar la foto diaria)
@@ -50,7 +90,8 @@ jobs:
           DEPORTE: nba
           MODO: completo
           HORAS: "3"
-        run: python scripts/fetch_odds.py
+        run: |
+          for i in 1 2 3; do python scripts/fetch_odds.py && exit 0; echo "::warning::Betano/Apify falló (intento $i)"; sleep 30; done; exit 1
       - name: 2) Referencia de cierre (solo partidos objetivo, sin alternativas)
         id: ref
         if: steps.chk.outputs.necesario == 'true'
@@ -100,5 +141,4 @@ jobs:
           git config user.email "cuotas-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Prop Lab NBA cierre $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
-          git pull --rebase origin prop-lab
-          git push origin HEAD:prop-lab
+          for i in 1 2 3; do git pull --rebase origin prop-lab && git push origin HEAD:prop-lab && exit 0; sleep 15; done; exit 1

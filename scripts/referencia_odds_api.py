@@ -64,6 +64,8 @@ def get(url, salir=True):
 eventos = get(f"{BASE}/events?apiKey={KEY}")  # no gasta crédito
 ahora = datetime.now(timezone.utc)
 proximos = [e for e in eventos if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) > ahora]
+# desde el 21/12/2026: cuántos partidos NBA lista la API en 12 h, antes de filtrar por Betano (control de Betano vacío)
+eventos_12h = sum(1 for e in proximos if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) <= ahora + timedelta(hours=12))
 if SOLO_BETANO:
     with open(os.path.join(ROOT, "data", "ultimo_nba.json"), encoding="utf-8") as f:
         equipos_betano = {t.lower() for ev in json.load(f).get("partidos", [])
@@ -113,6 +115,7 @@ for ev in proximos[:MAX]:
     salida["partidos"].append(res)
 salida["credito"] = credito
 salida["partidos_disponibles"] = len(proximos)
+salida["eventos_api_12h"] = eventos_12h
 
 hoy = datetime.now(CHILE)
 carpeta = os.path.join(ROOT, "data", "referencia", hoy.strftime("%Y-%m-%d"))

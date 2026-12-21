@@ -66,3 +66,32 @@ bots, las reglas v2, los umbrales, la calibración ni el historial de pronóstic
 1. Inmediata, sin tocar `main`: `echo pausado > .github/cierre_automatico`, commit y push a prop-lab. Desde la siguiente revisión no se captura nada.
 2. Quitar el disparo: borrar `.github/workflows/prop_lab_cierre_programado.yml` de `main` (o desactivar el flujo en la pestaña Actions).
 3. Volver al método v1: `git revert` del commit del 21/12 en prop-lab. Las columnas nuevas quedan vacías en las filas nuevas y el código anterior las ignora. Reactivar las tareas de Claude pausadas.
+
+## Automatización completa en GitHub Actions (desde el 21/12/2026)
+Autorizada por el usuario el 21/12/2026. No cambia el motor, los bots, los criterios de selección, los umbrales, la
+calibración ni el historial.
+
+**Respaldo previo (ramas, porque el proxy no permite etiquetas):** `respaldo-2026-12-21-prop-lab-antes` (2089b3e),
+`respaldo-2026-12-21-main-antes` (09eb92d) y `respaldo-2026-12-21-prop-lab-cierre-v2` (7e80e13). Huella del registro
+antes de los cambios: `props.csv` sha256 `cb89c7d3…a7148e` (31.762 filas).
+
+| Qué | Quién | Cuándo (America/Santiago) | Dónde |
+|---|---|---|---|
+| Datos del día: Betano, ESPN, liquidación, lesiones, referencia, backtest, motor, registro, verificación, marca | GitHub Actions | 16:45; reintentos 17:05 y 17:25 | `main:prop_lab_cierre_programado.yml` → `prop-lab:prop_lab.yml` |
+| Cierre (CLV) | GitHub Actions | Cada 5 min, 16:02–02:57 | → `prop-lab:prop_lab_cierre.yml` |
+| Debates, bots, panel, bitácora e interpretación | Tarea de Claude "Prop Lab NBA · Análisis diario" | 17:08 (espera la marca del día) | — |
+| Vigilancia y respaldo del cierre | Tarea de Claude "Prop Lab NBA · Vigía de cierre" | 19:40, 20:40 y 21:40 | — |
+
+**Protecciones**
+- **Una corrida completa por día:** `data/registro/corridas_diarias.csv`, con estado `ok`, `sin_partidos` o `incompleta`. Los reintentos y el respaldo se saltan sin consultas externas si ya hay una `ok` o `sin_partidos`. La segunda corrida pedida por el usuario se lanza con un push a `.github/ejecutar_prop_lab` cuya línea contenga "forzar".
+- **Registros incompletos:** `corrida_diaria.py cerrar` deja la ejecución en rojo si el motor o la foto de Betano no son de hoy, si Betano trae partidos y no se registró nada, si Betano viene vacío y The Odds API lista partidos, o si `resumen.json` no tiene reporte ni estados.
+- **Concurrencia:** la diaria y la captura de cierre comparten el grupo `cuotas` a nivel de job, así que nunca escriben el registro a la vez. La compuerta del cierre queda fuera del grupo.
+- **Reintentos:** Apify y ESPN, hasta 3 veces dentro del paso. The Odds API no se reintenta dentro del paso, para no gastar dos veces. La diaria se reintenta por horario (17:05 y 17:25). El cierre se reintenta en la siguiente revisión solo si falló antes de gastar créditos. El push, hasta 3 veces.
+- **Créditos:** la cobertura no se reduce para ahorrar (las alternativas siguen activas). Con saldo menor a 150, la corrida avisa en amarillo. Con menos de 20, la diaria falla en rojo antes de gastar. No se compra nada.
+- **Respaldo si GitHub Actions falla:** la tarea de análisis espera la marca hasta las 17:40. Si no hay corrida en curso, hace push a `.github/ejecutar_prop_lab` (mismo flujo y mismas protecciones) y espera otros 20 min. Si aun así falla, avisa y no publica. La vigía de cierre revisa que el horario de GitHub haya corrido en los últimos 25 min. Si no, empuja `.github/ejecutar_cierre` (misma compuerta) y avisa.
+
+**Reversión**
+1. Cierre: `echo pausado > .github/cierre_automatico` en prop-lab.
+2. Horarios de GitHub: borrar `main:.github/workflows/prop_lab_cierre_programado.yml`, o desactivarlo en Actions. Los flujos de prop-lab siguen funcionando por push.
+3. Volver a la operación con Claude: reactivar la tarea pausada "Prop Lab NBA · Seguimiento diario" (`trig_01EPQvkzJBVYuuYfXDBWUwF7`), que empuja `.github/ejecutar_prop_lab`, y pausar "Análisis diario".
+4. Código: restaurar las ramas de respaldo indicadas arriba (`git checkout respaldo-… -- .github scripts tests`). Los datos no dependen del código: las columnas y archivos nuevos (`cierres_log.csv`, `corridas_diarias.csv`, `cierre_*`) son aditivos y el código anterior los ignora.

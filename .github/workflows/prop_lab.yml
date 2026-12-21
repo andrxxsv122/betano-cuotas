@@ -1,11 +1,24 @@
 name: Prop Lab NBA
 
 # Flujo completo, en orden:
-# 1) props de Betano  2) estadísticas ESPN + liquidar registro  3) referencia  4) motor  5) registrar
+# 0) control previo  1) props de Betano  2) estadísticas ESPN + liquidar registro  3) referencia  4) motor
+# 5) registrar  5b) verificar  5c) comprobación final y marca del día
+# Desde el 21/12/2026 el disparo NORMAL es el horario de main (.github/workflows/prop_lab_cierre_programado.yml,
+# 16:45 Chile con reintentos 17:05 y 17:25), que llama a este flujo (workflow_call). El push de
+# .github/ejecutar_prop_lab queda como RESPALDO (lo usa la tarea de Claude si GitHub no corrió a tiempo).
+# Una sola corrida completa por día (data/registro/corridas_diarias.csv): las demás se saltan sin consultas
+# externas, salvo que la última línea de .github/ejecutar_prop_lab diga "forzar" (segunda corrida pedida por el usuario).
 on:
+  workflow_call:
+    inputs:
+      horas: {type: string, required: false, default: "12"}
+      alternas: {type: string, required: false, default: "1"}
+      forzar: {type: string, required: false, default: "false"}
+      simular_ahora: {type: string, required: false, default: ""}
+      prueba_fallo: {type: string, required: false, default: "false"}
   push:
     branches: [prop-lab]
-    paths: [".github/ejecutar_prop_lab"]  # editar ese archivo vuelve a correr todo
+    paths: [".github/ejecutar_prop_lab"]  # respaldo: editar ese archivo vuelve a correr todo
   workflow_dispatch:
     inputs:
       horas:
@@ -13,59 +26,102 @@ on:
         required: false
         default: "12"
       alternas:
-        description: "1 = bajar también líneas alternativas (gasta el doble de crédito)"
+        description: "1 = bajar también líneas alternativas"
         required: false
         default: "1"
 
 permissions:
   contents: write
 
-concurrency:
-  group: cuotas
-  cancel-in-progress: false
-
 jobs:
   prop-lab:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    concurrency:  # a nivel de job (funciona también cuando main llama a este flujo); mismo grupo que el cierre
+      group: cuotas
+      cancel-in-progress: false
+    env:
+      EVENTO: ${{ github.event_name }}
+      RUN_ID: ${{ github.run_id }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: prop-lab  # el registro vive en prop-lab aunque el disparo venga de main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 1) Props de Betano
+      - name: Modo (forzar / simular)
+        env:
+          IN_FORZAR: ${{ inputs.forzar }}
+          IN_SIM: ${{ inputs.simular_ahora }}
+        run: |
+          f=0
+          [ "$IN_FORZAR" = "true" ] && f=1
+          if [ "$EVENTO" = "push" ] && tail -n 1 .github/ejecutar_prop_lab | grep -qi "forzar"; then f=1; fi
+          echo "FORZAR=$f" >> "$GITHUB_ENV"
+          [ -n "$IN_SIM" ] && echo "SIMULAR_AHORA=$IN_SIM" >> "$GITHUB_ENV"
+          echo "Evento: $EVENTO · forzar: $f · simular: ${IN_SIM:-no} · hora Chile: $(TZ=America/Santiago date '+%F %T %Z')"
+      - name: 0) Control previo (sin red; una corrida completa por día; créditos)
+        id: ctl
+        run: python scripts/corrida_diaria.py chequear
+      - name: Simulación - pruebas sin red y comprobación final simulada
+        if: inputs.simular_ahora != ''
+        env:
+          PRUEBA_FALLO: ${{ inputs.prueba_fallo }}
+        run: |
+          python -m unittest discover -s tests
+          if [ "$PRUEBA_FALLO" = "true" ]; then
+            echo "Prueba de fallo: la comprobación final con una fecha que no es la del motor debe salir en rojo."
+            python scripts/corrida_diaria.py cerrar
+          fi
+          echo "Simulación terminada: no se consultó ninguna fuente externa ni se escribió nada."
+      - name: 1) Props de Betano (hasta 3 intentos ante errores temporales)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           DEPORTE: nba
           MODO: completo
           HORAS: ${{ inputs.horas || '12' }}
-        run: python scripts/fetch_odds.py
-      - name: 2) Estadisticas ESPN
-        run: python scripts/estadisticas_espn.py
+        run: |
+          for i in 1 2 3; do python scripts/fetch_odds.py && exit 0; echo "::warning::Betano/Apify falló (intento $i)"; sleep 60; done; exit 1
+      - name: 2) Estadisticas ESPN (hasta 3 intentos)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
+        run: |
+          for i in 1 2 3; do python scripts/estadisticas_espn.py && exit 0; echo "::warning::ESPN falló (intento $i)"; sleep 30; done; exit 1
       - name: 2b) Liquidar registro con los resultados
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: python scripts/registro.py liquidar
-      - name: 2c) Reporte de lesiones (ESPN)
-        run: python scripts/lesiones_espn.py
-      - name: 3) Referencia (The Odds API)
+      - name: 2c) Reporte de lesiones (ESPN, hasta 3 intentos)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
+        run: |
+          for i in 1 2 3; do python scripts/lesiones_espn.py && exit 0; echo "::warning::Lesiones ESPN falló (intento $i)"; sleep 30; done; exit 1
+      - name: 3) Referencia (The Odds API; sin reintento dentro del paso para no gastar dos veces)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
           SOLO_BETANO: "1"
           ALTERNAS: ${{ inputs.alternas || '1' }}
         run: python scripts/referencia_odds_api.py
       - name: 3b) Backtest con las cuotas guardadas (historial de Betano)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: python scripts/backtest.py > /dev/null
       - name: 4) Motor
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: python scripts/motor.py
       - name: 5) Registrar props de hoy (antes de los partidos)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: python scripts/registro.py registrar
       - name: 5b) Comprobaciones (registro intacto, clase motor = registro; sin red)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: python scripts/verificar.py HEAD
+      - name: 5c) Comprobación final y marca del día (rojo si quedó incompleta)
+        if: steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
+        run: python scripts/corrida_diaria.py cerrar
       - name: Guardar en el repositorio
-        if: always()
+        if: always() && steps.ctl.outputs.correr == 'true' && inputs.simular_ahora == ''
         run: |
           git config user.name "cuotas-bot"
           git config user.email "cuotas-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "Prop Lab NBA $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
-          git pull --rebase
-          git push
+          for i in 1 2 3; do git pull --rebase origin prop-lab && git push origin HEAD:prop-lab && exit 0; sleep 15; done; exit 1
