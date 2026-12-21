@@ -11,7 +11,7 @@ Uso:  python3 modelos/m2/correr_m2.py <id_corte>   (ver registros/cortes.csv)
 import hashlib, json, os, sys, tempfile
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(RAIZ, 'herramientas'))
-from comun import M2_DIR, Registro, leer_copia, sha256_archivo, iso, CHILE
+from comun import M2_DIR, Registro, leer_copia, sha256_archivo, iso, CHILE, ahora_utc
 sys.path.insert(0, os.path.join(M2_DIR, 'm2_nba'))
 import pandas as pd
 import m2, registro  # congelados
@@ -65,7 +65,7 @@ def correr(id_corte):
     c = corte_por_id(id_corte)
     mod, P = predecir_corte(c)
     dia = mod['fecha_corte']
-    ac, rech = registro.agregar(REG, filas_registro(mod, P, dia))
+    ac, rech = registro.agregar(REG, filas_registro(mod, P, dia), ahora_utc=ahora_utc())
     ok, msg = registro.verificar(REG)
     return dict(corte=id_corte, dia=dia, lineas=len(P), aceptadas=ac, rechazadas=len(rech),
                 motivos=sorted({m for _, m in rech}), cadena=msg, coeficientes=mod['tipos'])

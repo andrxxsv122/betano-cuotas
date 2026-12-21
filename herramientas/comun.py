@@ -54,6 +54,14 @@ def leer_copia(p):
 
 
 def ahora_utc():
+    """Reloj real. Solo las pruebas pueden simular la hora (NBAEXP_SIMULAR_AHORA), y únicamente en una copia de la
+    rama dentro de la carpeta temporal del sistema: así nunca se puede antedatar un registro real."""
+    s = os.environ.get('NBAEXP_SIMULAR_AHORA')
+    if s:
+        import tempfile
+        if not os.path.realpath(RAIZ).startswith(os.path.realpath(tempfile.gettempdir()) + os.sep):
+            raise RuntimeError('hora simulada prohibida fuera de una copia temporal de prueba')
+        return iso(s).astimezone(dt.timezone.utc)
     return dt.datetime.now(dt.timezone.utc)
 
 

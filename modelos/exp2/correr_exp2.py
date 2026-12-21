@@ -34,12 +34,14 @@ def huellas():
                 modelo_sha256=sha256_archivo(os.path.join(AQUI, 'modelo_exp2_congelado.json')))
 
 
-def box_antes_de(corte_generado):
+def box_antes_de(limite):
+    """Instantánea de box scores más reciente publicada antes de `limite` (primer inicio del corte).
+    Además, exp2 solo usa partidos con fecha anterior al día, así que nunca entra un resultado del día."""
     log = Registro(os.path.join(RAIZ, 'datos', 'espejo_log.csv'), []).leer()
     c = [r for r in log if r['ruta_origen'] == 'data/estadisticas/jugadores_partidos.csv'
-         and iso(r['commit_fecha']) < iso(corte_generado)]
+         and iso(r['commit_fecha']) < iso(limite)]
     if not c:
-        raise SystemExit('no hay instantánea de box scores anterior al corte')
+        raise SystemExit('no hay instantánea de box scores anterior al primer inicio del corte')
     return max(c, key=lambda r: iso(r['commit_fecha']))['ruta_copia']
 
 
@@ -51,7 +53,9 @@ def correr(id_corte, box_copia=None):
     c = correr_m2.corte_por_id(id_corte)
     mod_m2, P = correr_m2.predecir_corte(c)
     dia = mod_m2['fecha_corte']
-    box_copia = box_copia or box_antes_de(c['generado'])
+    if not box_copia:
+        futuros = [x for x in P.inicio.map(iso) if x > ahora_utc()]
+        box_copia = box_antes_de(min(futuros).isoformat() if futuros else c['generado'])
     b = pd.read_csv(io.BytesIO(leer_copia(os.path.join(RAIZ, box_copia))))
     Q, excl = exp2.predecir(exp2.cargar_modelo(), P, b, dia)
     ymd = dia.replace('-', ''); box_sha = hashlib.sha256(leer_copia(os.path.join(RAIZ, box_copia))).hexdigest()
