@@ -30,7 +30,7 @@ Ninguno de los tres produce recomendaciones en esta rama. M2 y NBA EXP 2 son exc
 Cada corte se registra en `registros/cortes.csv` con su huella, hora, partidos y selecciones (`herramientas/cortes.py`).
 
 ## Carpetas
-- `paquetes/`: los tres paquetes recuperados, byte a byte, con sus manifiestos (`ORIGEN.csv`, `EXCLUIDOS.csv`).
+- `paquetes/`: los cuatro paquetes recuperados, byte a byte, con sus manifiestos (`ORIGEN.csv`, `EXCLUIDOS.csv`) y la procedencia de Fase 1 (`PROCEDENCIA_FASE1.md`).
 - `datos/`: copias propias comprimidas (gzip determinista; la huella registrada es la del original) y `espejo_log.csv`.
   `datos/prop_lab/` (capturas Betano, cuotas crudas de The Odds API, box scores, tiros, lesiones) · `datos/main/` (capturas Betano de análisis).
 - `registros/`, `liquidaciones/`, `modelos/`, `herramientas/`, `tests/`.
@@ -40,6 +40,8 @@ Cada corte se registra en `registros/cortes.csv` con su huella, hora, partidos y
 pip install numpy==2.5.3 pandas==3.0.5 scipy==1.18.1 scikit-learn==1.9.1
 python3 -B herramientas/verificar.py      # paquetes, protocolos, cadenas, espejo
 python3 -B tests/test_nba_exp.py          # 16 pruebas sin red (incluye las 13 de M2)
+python3 -B tests/test_tarea.py            # 13 pruebas de la tarea diaria (origen git falso)
+python3 -B tests/test_fase1.py            # 13 pruebas: preparar2.py, procedencia de M2 heredado, fuga temporal
 ```
 Los `.pkl` de `paquetes/final_v2_2_m2/FINAL/nba_v2_2/codigo_19-12/` son parte del paquete verificado: no abrirlos con
 código que no sea el del propio paquete.

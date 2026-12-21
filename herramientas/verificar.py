@@ -34,7 +34,8 @@ def paquetes():
     excl = {(r['paquete'], r['ruta']) for r in leer(os.path.join(PAQ, 'EXCLUIDOS.csv'))}
     for carpeta, base, man in [('auditoria_2026-12-20', 'AUDITORIA_NBA_2026-12-20', 'AUDITORIA_NBA_2026-12-20/MANIFIESTO.csv'),
                                ('final_v2_2_m2', 'FINAL', 'FINAL/MANIFIESTO.csv'),
-                               ('nba_exp2_contexto', '', 'MANIFIESTO_GENERADO_2026-12-21.csv')]:
+                               ('nba_exp2_contexto', '', 'MANIFIESTO_GENERADO_2026-12-21.csv'),
+                               ('fase1_m2', '', 'MANIFIESTO_GENERADO_2026-12-21.csv')]:
         raiz = os.path.join(PAQ, carpeta, base)
         ok = ex = mal = 0
         for r in leer(os.path.join(PAQ, carpeta, man)):
