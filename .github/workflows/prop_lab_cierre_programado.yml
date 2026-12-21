@@ -8,7 +8,7 @@ name: Prop Lab NBA programado (diaria y cierre)
 #   (captura solo 5–30 min antes del inicio; interruptor prop-lab/.github/cierre_automatico)
 # - Al cambiar este archivo: pruebas sin red y simulaciones (nunca consulta fuentes ni escribe). Un commit con
 #   "[prueba-fallo]" debe terminar en rojo.
-# Reversión: RESTAURACION_Y_OPERACION.md en prop-lab. Versión: automatizacion-2026-12-21.
+# Reversión: RESTAURACION_Y_OPERACION.md en prop-lab. Versión: automatizacion-2026-12-21 (b).
 on:
   schedule:
     - cron: "45 16 * * *"        # diaria
