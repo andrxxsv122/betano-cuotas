@@ -1,4 +1,5 @@
 """Reporte de lesiones de los partidos de hoy y mañana (ESPN) -> data/lesiones/ultimo.json
+(y desde el 21/12/2026 también data/lesiones/AAAA-MM-DD/HHMM.json, historial con hora de Chile)
 
 Formato: {"generado": ..., "equipos": {"MIN": [{"jugador", "estado", "detalle"}], ...}}
 Estados típicos de ESPN: Out, Day-To-Day, Questionable, Doubtful, Probable.
@@ -54,5 +55,12 @@ for d in (hoy, hoy + timedelta(days=1)):
 os.makedirs(OUT, exist_ok=True)
 salida = {"generado": datetime.now(CHILE).isoformat(timespec="minutes"), "partidos": partidos, "equipos": equipos}
 with open(os.path.join(OUT, "ultimo.json"), "w", encoding="utf-8") as f:
+    json.dump(salida, f, ensure_ascii=False, indent=1)
+# Desde el 21/12/2026: historial (lo que se sabía a esa hora), además de ultimo.json. Hora de Chile.
+from zoneinfo import ZoneInfo  # noqa: E402
+ahora_cl = datetime.now(ZoneInfo("America/Santiago"))  # respeta el cambio de horario
+carpeta = os.path.join(OUT, ahora_cl.strftime("%Y-%m-%d"))
+os.makedirs(carpeta, exist_ok=True)
+with open(os.path.join(carpeta, ahora_cl.strftime("%H%M") + ".json"), "w", encoding="utf-8") as f:
     json.dump(salida, f, ensure_ascii=False, indent=1)
 print(f"Partidos: {len(partidos)} · equipos con reporte: {len(equipos)} · jugadores: {sum(len(v) for v in equipos.values())}")

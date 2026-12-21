@@ -28,7 +28,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCL = ZoneInfo("America/Santiago")
 MARCA = os.path.join(ROOT, "data", "registro", "corridas_diarias.csv")
 COLS = ["fecha", "hora", "estado", "evento", "run_id", "partidos_betano", "props_motor", "filas_registradas_hoy",
-        "eventos_odds_api_12h", "saldo_creditos", "detalle"]
+        "eventos_odds_api_12h", "saldo_creditos", "detalle", "alertas_cobertura"]
 COMPLETAS = ("ok", "sin_partidos")
 
 
@@ -135,10 +135,19 @@ def cerrar():
     ruta_reg = os.path.join(ROOT, "data", "registro", "props.csv")
     registro = list(csv.DictReader(open(ruta_reg, encoding="utf-8"))) if os.path.exists(ruta_reg) else []
     estado, detalle, m = evaluar_cierre(fecha, motor, betano, registro, resumen, ref)
+    # Cobertura de props por partido (desde el 21/12/2026): solo avisa; un error aquí nunca detiene la corrida.
+    n_alertas = ""
+    try:
+        import cobertura_props as COB  # noqa: E402
+        filas_cob, alertas = COB.calcular(betano, motor, registro, ref, fecha)
+        COB.guardar(filas_cob, alertas, t, escribir=not os.environ.get("SIMULAR_AHORA"))
+        n_alertas = len(alertas)
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::No se pudo calcular la cobertura de props: {e}")
     saldo, _ = CN.saldo_creditos()
     fila = {"fecha": fecha, "hora": f"{t:%H:%M:%S}", "estado": estado, "evento": os.environ.get("EVENTO", ""),
             "run_id": os.environ.get("RUN_ID", ""), "saldo_creditos": "" if saldo is None else saldo,
-            "detalle": detalle, **m}
+            "detalle": detalle, "alertas_cobertura": n_alertas, **m}
     if os.environ.get("SIMULAR_AHORA"):
         print("SIMULACIÓN: no se escribe la marca.")
     else:
