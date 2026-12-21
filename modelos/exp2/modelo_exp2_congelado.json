@@ -1,0 +1,34 @@
+{
+ "cols": [
+  "rol",
+  "cercania"
+ ],
+ "media": [
+  -0.009481198595688451,
+  0.5180173961065857
+ ],
+ "desvio": [
+  0.1727402952231141,
+  0.4996838916267842
+ ],
+ "w": [
+  0.06828756802710732,
+  -0.04759882567058648
+ ],
+ "version": "EXP2-piloto-1.0",
+ "entrenamiento_fechas": [
+  "2026-12-08",
+  "2026-12-10",
+  "2026-12-11",
+  "2026-12-13",
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "n": 28972,
+ "fuente_base_sha256": "c9ae9a399a8338d2ea9edefe8d2fa9e578806b954aa4f1b8371758b998e30ffb",
+ "fuente_box_sha256": "4ee0f5fc747e86d9abd546753c239a6ca388bab63c57c0dfb9716f911e8f22e2",
+ "nota": "Ajustado una sola vez con todas las fechas del piloto (anteriores al 19/12/2026). No se reajusta."
+}
