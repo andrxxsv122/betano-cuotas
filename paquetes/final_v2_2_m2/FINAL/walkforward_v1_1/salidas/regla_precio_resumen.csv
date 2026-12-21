@@ -1,0 +1,9 @@
+modelo,filtro,n,aciertos,tasa,p_media,equilibrio_medio,simulado_clp,neto_clp,rendimiento,mejor_fecha,n_sin_mejor,neto_sin_mejor_clp,rendimiento_sin_mejor,fechas_positivas,fechas_con_casos
+M0,sin filtro de alarmas,0,,,,,,,,,,,,,
+M0,sin alarmas reproducibles,0,,,,,,,,,,,,,
+M1,sin filtro de alarmas,126,57.0,0.4524,0.5652,0.485,1260000.0,25000.0,0.0198,2026-12-18,107.0,-56900.0,-0.0532,3.0,9.0
+M1,sin alarmas reproducibles,40,20.0,0.5,0.5546,0.4728,400000.0,50000.0,0.125,2026-12-18,33.0,-3800.0,-0.0115,6.0,9.0
+M2,sin filtro de alarmas,0,,,,,,,,,,,,,
+M2,sin alarmas reproducibles,0,,,,,,,,,,,,,
+M3,sin filtro de alarmas,0,,,,,,,,,,,,,
+M3,sin alarmas reproducibles,0,,,,,,,,,,,,,

@@ -1,0 +1,5 @@
+modelo,n,partidos,dif_media,cuota_media,equilibrio_medio,aciertos,tasa,simulado_clp,neto_clp,rendimiento,mejor_fecha,neto_sin_mejor_clp,rendimiento_sin_mejor,dias_positivos,dias,lados
+M0,43,43,-0.0061,15.012,0.0908,1,0.0233,430000,-373000,-0.8674,2026-12-11,-420000,-1.0,1,10,{'hito|Más': 43}
+M1,43,43,0.0694,2.128,0.4889,19,0.4419,430000,-29000,-0.0674,2026-12-18,-82700,-0.2297,4,10,"{'hito|Más': 4, 'ou|Menos': 39}"
+M2,43,43,-0.0054,1.766,0.5876,28,0.6512,430000,36700,0.0853,2026-12-14,12600,0.036,7,10,{'ou|Menos': 43}
+M3,43,43,0.017,1.863,0.55,20,0.4651,430000,-77000,-0.1791,2026-12-16,-103500,-0.2797,4,10,"{'hito|Más': 1, 'ou|Menos': 42}"

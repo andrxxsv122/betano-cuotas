@@ -1,0 +1,105 @@
+file,generado,start,name,home,away,fecha_us,mins_antes,nprops,box
+raw/data/2026-11-30/1638_nba_completo.json,2026-11-30T16:38:38.937748-03:00,2026-12-01T00:00:00+00:00,Detroit Pistons - Denver Nuggets,DET,DEN,2026-11-30,261.4,1352,True
+raw/data/2026-11-30/1638_nba_completo.json,2026-11-30T16:38:38.937748-03:00,2026-12-01T00:00:00+00:00,Charlotte Hornets - Washington Wizards,CHA,WSH,2026-11-30,261.4,1402,True
+raw/data/2026-11-30/1638_nba_completo.json,2026-11-30T16:38:38.937748-03:00,2026-12-01T00:30:00+00:00,Houston Rockets - Los Angeles Lakers,HOU,LAL,2026-11-30,291.4,1515,True
+raw/data/2026-11-30/1744_nba_completo.json,2026-11-30T17:44:07.839055-03:00,2026-12-01T00:30:00+00:00,Brooklyn Nets - Oklahoma City Thunder,BKN,OKC,2026-11-30,225.9,1706,True
+raw/data/2026-11-30/1639_nba_completo.json,2026-11-30T16:39:16.968193-03:00,2026-12-01T01:00:00+00:00,Milwaukee Bucks - San Antonio Spurs,MIL,SA,2026-11-30,320.7,768,True
+raw/data/2026-11-30/1639_nba_completo.json,2026-11-30T16:39:16.968193-03:00,2026-12-01T01:00:00+00:00,Dallas Mavericks - Boston Celtics,DAL,BOS,2026-11-30,320.7,812,True
+raw/data/2026-11-30/1639_nba_completo.json,2026-11-30T16:39:16.968193-03:00,2026-12-01T03:00:00+00:00,Sacramento Kings - New Orleans Pelicans,SAC,NO,2026-11-30,440.7,1179,True
+raw/data/2026-12-01/1553_nba_completo.json,2026-12-01T15:53:34.363985-03:00,2026-12-02T00:00:00+00:00,Philadelphia 76ers - Memphis Grizzlies,PHI,MEM,2026-12-01,306.4,1477,True
+raw/data/2026-12-01/1553_nba_completo.json,2026-12-01T15:53:34.363985-03:00,2026-12-02T00:00:00+00:00,Cleveland Cavaliers - Indiana Pacers,CLE,IND,2026-12-01,306.4,1695,True
+raw/data/2026-12-01/1553_nba_completo.json,2026-12-01T15:53:34.363985-03:00,2026-12-02T00:30:00+00:00,Miami Heat - Atlanta Hawks,MIA,ATL,2026-12-01,336.4,1423,True
+raw/data/2026-12-01/1553_nba_completo.json,2026-12-01T15:53:34.363985-03:00,2026-12-02T01:00:00+00:00,Chicago Bulls - New York Knicks,CHI,NY,2026-12-01,366.4,1605,True
+raw/data/2026-12-01/1554_nba_completo.json,2026-12-01T15:54:38.686174-03:00,2026-12-02T01:30:00+00:00,Houston Rockets - Toronto Raptors,HOU,TOR,2026-12-01,395.4,1359,True
+raw/data/2026-12-01/1554_nba_completo.json,2026-12-01T15:54:38.686174-03:00,2026-12-02T02:00:00+00:00,Phoenix Suns - Los Angeles Clippers,PHX,LAC,2026-12-01,425.4,1769,True
+raw/data/2026-12-01/1554_nba_completo.json,2026-12-01T15:54:38.686174-03:00,2026-12-02T03:00:00+00:00,Golden State Warriors - Utah Jazz,GS,UTAH,2026-12-01,485.4,1496,True
+raw/data/2026-12-02/0048_nba_completo.json,2026-12-02T00:48:58.185756-03:00,2026-12-02T04:00:00+00:00,Portland Trail Blazers - Minnesota Timberwolves,POR,MIN,2026-12-01,11.0,1559,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T00:00:00+00:00,Detroit Pistons - Memphis Grizzlies,DET,MEM,2026-12-02,435.1,1181,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T00:00:00+00:00,Philadelphia 76ers - Denver Nuggets,PHI,DEN,2026-12-02,435.1,1190,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T00:30:00+00:00,Boston Celtics - Charlotte Hornets,BOS,CHA,2026-12-02,465.1,1282,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T01:00:00+00:00,Dallas Mavericks - Orlando Magic,DAL,ORL,2026-12-02,495.1,1531,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T01:00:00+00:00,New Orleans Pelicans - Los Angeles Lakers,NO,LAL,2026-12-02,495.1,1594,True
+raw/data/2026-12-02/1344_nba_completo.json,2026-12-02T13:44:52.693325-03:00,2026-12-03T01:00:00+00:00,Oklahoma City Thunder - Brooklyn Nets,OKC,BKN,2026-12-02,495.1,1630,True
+raw/data/2026-12-02/1346_nba_completo.json,2026-12-02T13:46:05.823880-03:00,2026-12-03T01:00:00+00:00,Milwaukee Bucks - New York Knicks,MIL,NY,2026-12-02,493.9,1259,True
+raw/data/2026-12-02/1346_nba_completo.json,2026-12-02T13:46:05.823880-03:00,2026-12-03T01:00:00+00:00,Atlanta Hawks - Indiana Pacers,ATL,IND,2026-12-02,493.9,1323,True
+raw/data/2026-12-02/1346_nba_completo.json,2026-12-02T13:46:05.823880-03:00,2026-12-03T01:00:00+00:00,San Antonio Spurs - Toronto Raptors,SA,TOR,2026-12-02,493.9,1333,True
+raw/data/2026-12-02/1346_nba_completo.json,2026-12-02T13:46:05.823880-03:00,2026-12-03T02:00:00+00:00,Phoenix Suns - Sacramento Kings,PHX,SAC,2026-12-02,553.9,1232,True
+raw/data/2026-12-02/1346_nba_completo.json,2026-12-02T13:46:05.823880-03:00,2026-12-03T03:30:00+00:00,Los Angeles Clippers - Minnesota Timberwolves,LAC,MIN,2026-12-02,643.9,1203,True
+raw/data/2026-12-04/1828_nba_completo.json,2026-12-04T18:28:28.037483-03:00,2026-12-05T00:00:00+00:00,Atlanta Hawks - Philadelphia 76ers,ATL,PHI,2026-12-04,151.5,1483,True
+raw/data/2026-12-04/2225_nba_completo.json,2026-12-04T22:25:00.785496-03:00,2026-12-05T02:30:00+00:00,Dallas Mavericks - San Antonio Spurs,DAL,SA,2026-12-04,65.0,1607,True
+raw/data/2026-12-05/1846_nba_completo.json,2026-12-05T18:46:13.796608-03:00,2026-12-06T00:30:00+00:00,Detroit Pistons - Boston Celtics,DET,BOS,2026-12-05,163.8,1625,True
+raw/data/2026-12-05/1846_nba_completo.json,2026-12-05T18:46:13.796608-03:00,2026-12-06T03:00:00+00:00,Portland Trail Blazers - Memphis Grizzlies,POR,MEM,2026-12-05,313.8,1578,True
+raw/data/2026-12-06/1351_nba_completo.json,2026-12-06T13:51:46.756891-03:00,2026-12-06T20:30:00+00:00,Houston Rockets - Phoenix Suns,HOU,PHX,2026-12-06,218.2,1451,True
+raw/data/2026-12-06/1351_nba_completo.json,2026-12-06T13:51:46.756891-03:00,2026-12-06T22:00:00+00:00,Utah Jazz - Milwaukee Bucks,UTAH,MIL,2026-12-06,308.2,1534,True
+raw/data/2026-12-06/1957_nba_completo.json,2026-12-06T19:57:11.619588-03:00,2026-12-06T23:00:00+00:00,New York Knicks - Washington Wizards,NY,WSH,2026-12-06,2.8,1366,True
+raw/data/2026-12-06/1957_nba_completo.json,2026-12-06T19:57:11.619588-03:00,2026-12-06T23:00:00+00:00,Cleveland Cavaliers - Orlando Magic,CLE,ORL,2026-12-06,2.8,1509,True
+raw/data/2026-12-06/2034_nba_completo.json,2026-12-06T20:34:14.150568-03:00,2026-12-07T00:00:00+00:00,Oklahoma City Thunder - Los Angeles Lakers,OKC,LAL,2026-12-06,25.8,1563,True
+raw/data/2026-12-06/2034_nba_completo.json,2026-12-06T20:34:14.150568-03:00,2026-12-07T00:00:00+00:00,Minnesota Timberwolves - Los Angeles Clippers,MIN,LAC,2026-12-06,25.8,1612,True
+raw/data/2026-12-06/2034_nba_completo.json,2026-12-06T20:34:14.150568-03:00,2026-12-07T02:00:00+00:00,Denver Nuggets - Sacramento Kings,DEN,SAC,2026-12-06,145.8,1500,True
+raw/data/2026-12-07/1953_nba_completo.json,2026-12-07T19:53:46.475612-03:00,2026-12-08T00:00:00+00:00,Indiana Pacers - Miami Heat,IND,MIA,2026-12-07,66.2,1284,True
+raw/data/2026-12-07/1953_nba_completo.json,2026-12-07T19:53:46.475612-03:00,2026-12-08T00:30:00+00:00,Toronto Raptors - Charlotte Hornets,TOR,CHA,2026-12-07,96.2,220,True
+raw/data/2026-12-07/1953_nba_completo.json,2026-12-07T19:53:46.475612-03:00,2026-12-08T01:00:00+00:00,New Orleans Pelicans - Golden State Warriors,NO,GS,2026-12-07,126.2,1780,True
+raw/data/2026-12-07/1953_nba_completo.json,2026-12-07T19:53:46.475612-03:00,2026-12-08T01:00:00+00:00,Chicago Bulls - Brooklyn Nets,CHI,BKN,2026-12-07,126.2,1940,True
+raw/data/2026-12-08/2003_nba_completo.json,2026-12-08T20:03:14.979858-03:00,2026-12-09T00:00:00+00:00,Atlanta Hawks - Boston Celtics,ATL,BOS,2026-12-08,56.8,1781,True
+raw/data/2026-12-08/2003_nba_completo.json,2026-12-08T20:03:14.979858-03:00,2026-12-09T02:30:00+00:00,Memphis Grizzlies - San Antonio Spurs,MEM,SA,2026-12-08,206.8,1536,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:00:00+00:00,Washington Wizards - Indiana Pacers,WSH,IND,2026-12-10,70.5,1545,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:00:00+00:00,Charlotte Hornets - New York Knicks,CHA,NY,2026-12-10,70.5,1437,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:00:00+00:00,Orlando Magic - Chicago Bulls,ORL,CHI,2026-12-10,70.5,1716,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:00:00+00:00,Philadelphia 76ers - Detroit Pistons,PHI,DET,2026-12-10,70.5,1518,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:30:00+00:00,Miami Heat - Cleveland Cavaliers,MIA,CLE,2026-12-10,100.5,1410,True
+raw/data/2026-12-10/1949_nba_completo.json,2026-12-10T19:49:30.761124-03:00,2026-12-11T00:30:00+00:00,Brooklyn Nets - New Orleans Pelicans,BKN,NO,2026-12-10,100.5,1810,True
+raw/data/2026-12-10/2007_nba_completo.json,2026-12-10T20:07:13.871735-03:00,2026-12-11T01:00:00+00:00,Milwaukee Bucks - Toronto Raptors,MIL,TOR,2026-12-10,112.8,1383,True
+raw/data/2026-12-10/2007_nba_completo.json,2026-12-10T20:07:13.871735-03:00,2026-12-11T01:00:00+00:00,Dallas Mavericks - Portland Trail Blazers,DAL,POR,2026-12-10,112.8,1465,True
+raw/data/2026-12-10/2007_nba_completo.json,2026-12-10T20:07:13.871735-03:00,2026-12-11T02:00:00+00:00,Phoenix Suns - Oklahoma City Thunder,PHX,OKC,2026-12-10,172.8,1589,True
+raw/data/2026-12-10/2007_nba_completo.json,2026-12-10T20:07:13.871735-03:00,2026-12-11T03:00:00+00:00,Golden State Warriors - Denver Nuggets,GS,DEN,2026-12-10,232.8,1573,True
+raw/data/2026-12-10/2008_nba_completo.json,2026-12-10T20:08:08.723391-03:00,2026-12-11T03:00:00+00:00,Los Angeles Lakers - Utah Jazz,LAL,UTAH,2026-12-10,231.9,1459,True
+raw/data/2026-12-10/2008_nba_completo.json,2026-12-10T20:08:08.723391-03:00,2026-12-11T03:00:00+00:00,Sacramento Kings - Minnesota Timberwolves,SAC,MIN,2026-12-10,231.9,1342,True
+raw/data/2026-12-10/2008_nba_completo.json,2026-12-10T20:08:08.723391-03:00,2026-12-11T03:30:00+00:00,Los Angeles Clippers - Houston Rockets,LAC,HOU,2026-12-10,261.9,1785,True
+raw/data/2026-12-11/2041_nba_completo.json,2026-12-11T20:41:10.794112-03:00,2026-12-12T01:00:00+00:00,Boston Celtics - San Antonio Spurs,BOS,SA,2026-12-11,78.8,1756,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-12T22:00:00+00:00,Memphis Grizzlies - Milwaukee Bucks,MEM,MIL,2026-12-12,132.5,1694,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-13T00:00:00+00:00,Washington Wizards - Charlotte Hornets,WSH,CHA,2026-12-12,252.5,1622,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-13T00:30:00+00:00,Philadelphia 76ers - Orlando Magic,PHI,ORL,2026-12-12,282.5,1634,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-13T01:00:00+00:00,Cleveland Cavaliers - Golden State Warriors,CLE,GS,2026-12-12,312.5,1359,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-13T01:30:00+00:00,Miami Heat - New York Knicks,MIA,NY,2026-12-12,342.5,1544,True
+raw/data/2026-12-12/1647_nba_completo.json,2026-12-12T16:47:29.074235-03:00,2026-12-13T02:00:00+00:00,Phoenix Suns - Minnesota Timberwolves,PHX,MIN,2026-12-12,372.5,1485,True
+raw/data/2026-12-13/1647_nba_completo.json,2026-12-13T16:47:41.198525-03:00,2026-12-13T20:00:00+00:00,Brooklyn Nets - Boston Celtics,BKN,BOS,2026-12-13,12.3,1105,True
+raw/data/2026-12-13/1647_nba_completo.json,2026-12-13T16:47:41.198525-03:00,2026-12-13T20:30:00+00:00,Oklahoma City Thunder - Toronto Raptors,OKC,TOR,2026-12-13,42.3,1438,True
+raw/data/2026-12-13/1647_nba_completo.json,2026-12-13T16:47:41.198525-03:00,2026-12-13T22:00:00+00:00,Indiana Pacers - Detroit Pistons,IND,DET,2026-12-13,132.3,1607,True
+raw/data/2026-12-13/1852_nba_completo.json,2026-12-13T18:52:07.061668-03:00,2026-12-13T23:00:00+00:00,Chicago Bulls - Houston Rockets,CHI,HOU,2026-12-13,67.9,1842,True
+raw/data/2026-12-13/1852_nba_completo.json,2026-12-13T18:52:07.061668-03:00,2026-12-14T00:00:00+00:00,San Antonio Spurs - Los Angeles Clippers,SA,LAC,2026-12-13,127.9,1660,True
+raw/data/2026-12-13/1852_nba_completo.json,2026-12-13T18:52:07.061668-03:00,2026-12-14T02:00:00+00:00,Sacramento Kings - New Orleans Pelicans,SAC,NO,2026-12-13,247.9,1570,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T00:00:00+00:00,Orlando Magic - Philadelphia 76ers,ORL,PHI,2026-12-14,116.3,1615,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T00:00:00+00:00,Detroit Pistons - Brooklyn Nets,DET,BKN,2026-12-14,116.3,1212,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T00:00:00+00:00,Charlotte Hornets - Toronto Raptors,CHA,TOR,2026-12-14,116.3,1482,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T00:30:00+00:00,Boston Celtics - Washington Wizards,BOS,WSH,2026-12-14,146.3,1368,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T01:00:00+00:00,Memphis Grizzlies - Golden State Warriors,MEM,GS,2026-12-14,176.3,1519,True
+raw/data/2026-12-14/1903_nba_completo.json,2026-12-14T19:03:43.155310-03:00,2026-12-15T01:00:00+00:00,Chicago Bulls - Miami Heat,CHI,MIA,2026-12-14,176.3,1487,True
+raw/data/2026-12-14/1915_nba_completo.json,2026-12-14T19:15:06.345426-03:00,2026-12-15T01:00:00+00:00,Dallas Mavericks - Milwaukee Bucks,DAL,MIL,2026-12-14,164.9,1593,True
+raw/data/2026-12-14/1915_nba_completo.json,2026-12-14T19:15:06.345426-03:00,2026-12-15T01:30:00+00:00,Houston Rockets - New York Knicks,HOU,NY,2026-12-14,194.9,1388,True
+raw/data/2026-12-14/1915_nba_completo.json,2026-12-14T19:15:06.345426-03:00,2026-12-15T02:00:00+00:00,Phoenix Suns - Atlanta Hawks,PHX,ATL,2026-12-14,224.9,1478,True
+raw/data/2026-12-14/1915_nba_completo.json,2026-12-14T19:15:06.345426-03:00,2026-12-15T02:00:00+00:00,Utah Jazz - Minnesota Timberwolves,UTAH,MIN,2026-12-14,224.9,1330,True
+raw/data/2026-12-14/1916_nba_completo.json,2026-12-14T19:16:30.226856-03:00,2026-12-15T03:00:00+00:00,Los Angeles Lakers - New Orleans Pelicans,LAL,NO,2026-12-14,283.5,1650,True
+raw/data/2026-12-15/2013_nba_completo.json,2026-12-15T20:13:55.750520-03:00,2026-12-16T01:00:00+00:00,Cleveland Cavaliers - San Antonio Spurs,CLE,SA,2026-12-15,106.1,1520,True
+raw/data/2026-12-15/2013_nba_completo.json,2026-12-15T20:13:55.750520-03:00,2026-12-16T04:00:00+00:00,Portland Trail Blazers - Denver Nuggets,POR,DEN,2026-12-15,286.1,1833,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:00:00+00:00,Detroit Pistons - Phoenix Suns,DET,PHX,2026-12-16,45.5,1355,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:00:00+00:00,Orlando Magic - Cleveland Cavaliers,ORL,CLE,2026-12-16,45.5,1595,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:00:00+00:00,Boston Celtics - Washington Wizards,BOS,WSH,2026-12-16,45.5,1801,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:00:00+00:00,Indiana Pacers - Golden State Warriors,IND,GS,2026-12-16,45.5,1158,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:00:00+00:00,Charlotte Hornets - Los Angeles Clippers,CHA,LAC,2026-12-16,45.5,1822,True
+raw/data/2026-12-16/2014_nba_completo.json,2026-12-16T20:14:28.596914-03:00,2026-12-17T00:30:00+00:00,Toronto Raptors - San Antonio Spurs,TOR,SA,2026-12-16,75.5,1556,True
+raw/data/2026-12-16/2209_nba_completo.json,2026-12-16T22:09:24.076812-03:00,2026-12-17T01:30:00+00:00,Houston Rockets - Milwaukee Bucks,HOU,MIL,2026-12-16,20.6,1545,True
+raw/data/2026-12-16/2209_nba_completo.json,2026-12-16T22:09:24.076812-03:00,2026-12-17T02:30:00+00:00,Minnesota Timberwolves - Los Angeles Lakers,MIN,LAL,2026-12-16,80.6,1518,True
+raw/data/2026-12-17/1929_nba_completo.json,2026-12-17T19:29:09.202373-03:00,2026-12-18T00:00:00+00:00,Philadelphia 76ers - Dallas Mavericks,PHI,DAL,2026-12-17,90.8,1586,True
+raw/data/2026-12-17/1939_nba_completo.json,2026-12-17T19:39:44.067684-03:00,2026-12-18T00:00:00+00:00,Indiana Pacers - Portland Trail Blazers,IND,POR,2026-12-17,80.3,1548,True
+raw/data/2026-12-17/1929_nba_completo.json,2026-12-17T19:29:09.202373-03:00,2026-12-18T02:00:00+00:00,Denver Nuggets - Atlanta Hawks,DEN,ATL,2026-12-17,210.8,1339,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:00:00+00:00,Washington Wizards - New York Knicks,WSH,NY,2026-12-18,251.9,1452,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:00:00+00:00,Charlotte Hornets - Oklahoma City Thunder,CHA,OKC,2026-12-18,251.9,1710,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:00:00+00:00,Toronto Raptors - Golden State Warriors,TOR,GS,2026-12-18,251.9,1108,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:30:00+00:00,Brooklyn Nets - Orlando Magic,BKN,ORL,2026-12-18,281.9,1619,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:30:00+00:00,Detroit Pistons - Cleveland Cavaliers,DET,CLE,2026-12-18,281.9,1590,True
+raw/data/2026-12-18/1648_nba_completo.json,2026-12-18T16:48:08.612864-03:00,2026-12-19T00:30:00+00:00,Boston Celtics - Utah Jazz,BOS,UTAH,2026-12-18,281.9,1746,True
+raw/data/2026-12-18/2011_nba_completo.json,2026-12-18T20:11:35.850858-03:00,2026-12-19T01:00:00+00:00,Minnesota Timberwolves - Los Angeles Lakers,MIN,LAL,2026-12-18,108.4,1160,True
+raw/data/2026-12-18/2011_nba_completo.json,2026-12-18T20:11:35.850858-03:00,2026-12-19T01:00:00+00:00,Memphis Grizzlies - Houston Rockets,MEM,HOU,2026-12-18,108.4,1766,True
+raw/data/2026-12-18/2011_nba_completo.json,2026-12-18T20:11:35.850858-03:00,2026-12-19T01:00:00+00:00,Miami Heat - Los Angeles Clippers,MIA,LAC,2026-12-18,108.4,1086,True
+raw/data/2026-12-18/2011_nba_completo.json,2026-12-18T20:11:35.850858-03:00,2026-12-19T01:00:00+00:00,Milwaukee Bucks - Phoenix Suns,MIL,PHX,2026-12-18,108.4,1310,True
+raw/data/2026-12-18/2011_nba_completo.json,2026-12-18T20:11:35.850858-03:00,2026-12-19T01:00:00+00:00,New Orleans Pelicans - Sacramento Kings,NO,SAC,2026-12-18,108.4,1632,True

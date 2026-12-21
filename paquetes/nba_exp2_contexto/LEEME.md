@@ -1,0 +1,10 @@
+# NBA EXP 2 · piloto retrospectivo
+Ejecutar python contexto.py desde esta carpeta con numpy, scipy y pandas. base.csv contiene el cruce histórico de la fase 1, generado con preparar2.py sobre los archivos de NBA_Fase1_M2.zip. box.csv proviene de jugadores_partidos.csv de la auditoría del 20/12. Se heredan las estimaciones M2 históricas sin verificar de nuevo su entrenamiento. El archivo de prueba contiene resultados y no sirve como fuente en vivo.
+
+Se entrenó inicialmente con 8, 10, 11, 13 y 14 de diciembre de 2026. Para cada fecha del 15 al 18 se volvió a ajustar con días estrictamente anteriores. Se usa una fila por evento del lado Más. Los récords de partidos son datos finales y pueden incluir correcciones posteriores. No se dispone del instante de publicación de cada estadística.
+
+Cada variante ajusta el logit de M2 con regresión logística penalizada sin intercepto. Se comparan ocho variables por separado y en conjunto. El dúo se eligió después de ver estos resultados y se volvió a probar en las mismas fechas. Requiere validación nueva. Rol mide variación en proporción de titularidades de últimos 3 frente a últimos 10 partidos con minutos positivos, sin saber el quinteto del día. Cercanía usa el indicador del motor 1 con al menos dos resultados en el umbral o uno por debajo. Rival usa producción media concedida sin ajustar por posesiones. Descanso indica si jugó ayer.
+
+Brier menor indica menos error. resumen.csv pondera cada línea por igual en Brier y cada día por igual en cambio_por_fecha frente a M2. dias.csv y tipos.csv desglosan. ou indica líneas Más/Menos, hito indica N+. Las líneas del mismo jugador están relacionadas. No se midió beneficio. Lesiones, ritmo y riesgo de paliza no fueron incorporados como variables nuevas.
+
+Próximo control sugerido para fechas inéditas. Congelar dúo y M2 antes de iniciar, comparar las mismas líneas al mismo corte y registrar cobertura, Brier por fecha y partido, resultados por tipo y calibración por rango. Mantener el piloto fuera de producción.

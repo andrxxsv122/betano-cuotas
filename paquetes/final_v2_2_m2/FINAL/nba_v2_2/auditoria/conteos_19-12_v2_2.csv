@@ -1,0 +1,31 @@
+variante,partido,limpias,jugadores_limpios,criticas,p72,p72_limpia,p72_adv_limpia,e6,e6_limpia
+Base (alarmas originales),ATL–ORL,0,0,140,13,0,0,2,0
+Base (alarmas originales),CHA–POR,56,4,70,26,0,0,1,0
+Base (alarmas originales),DAL–CHI,0,0,113,12,0,0,8,0
+Base (alarmas originales),DEN–LAL,0,0,256,21,0,0,3,0
+Base (alarmas originales),TOTAL,56,4,579,72,0,0,14,0
++equipo n>=3,ATL–ORL,117,5,140,13,0,0,2,0
++equipo n>=3,CHA–POR,196,10,70,26,1,1,1,0
++equipo n>=3,DAL–CHI,0,0,113,12,0,0,8,0
++equipo n>=3,DEN–LAL,137,5,256,21,0,0,3,0
++equipo n>=3,TOTAL,450,20,579,72,1,1,14,0
++cercanía amplia,ATL–ORL,0,0,140,13,0,0,2,0
++cercanía amplia,CHA–POR,97,4,70,26,5,5,1,0
++cercanía amplia,DAL–CHI,0,0,113,12,0,0,8,0
++cercanía amplia,DEN–LAL,0,0,256,21,0,0,3,0
++cercanía amplia,TOTAL,97,4,579,72,5,5,14,0
++modelo nuevo,ATL–ORL,0,0,140,13,0,0,0,0
++modelo nuevo,CHA–POR,56,4,76,28,0,0,0,0
++modelo nuevo,DAL–CHI,0,0,113,12,0,0,8,0
++modelo nuevo,DEN–LAL,0,0,256,25,0,0,0,0
++modelo nuevo,TOTAL,56,4,585,78,0,0,8,0
+"Todo junto (n>=3, amplia)",ATL–ORL,170,5,140,13,6,6,0,0
+"Todo junto (n>=3, amplia)",CHA–POR,328,10,76,28,12,12,0,0
+"Todo junto (n>=3, amplia)",DAL–CHI,0,0,113,12,0,0,8,0
+"Todo junto (n>=3, amplia)",DEN–LAL,196,5,256,25,6,5,0,0
+"Todo junto (n>=3, amplia)",TOTAL,694,20,585,78,24,23,8,0
+"Estricta (n>=8, 0,5/1+)",ATL–ORL,0,0,140,13,0,0,0,0
+"Estricta (n>=8, 0,5/1+)",CHA–POR,74,4,76,28,2,2,0,0
+"Estricta (n>=8, 0,5/1+)",DAL–CHI,0,0,113,12,0,0,8,0
+"Estricta (n>=8, 0,5/1+)",DEN–LAL,0,0,256,25,0,0,0,0
+"Estricta (n>=8, 0,5/1+)",TOTAL,74,4,585,78,2,2,8,0

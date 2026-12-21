@@ -1,0 +1,19 @@
+modelo,filtro,fecha,n,neto_clp
+M1,sin filtro de alarmas,2026-12-08,2,-700
+M1,sin filtro de alarmas,2026-12-10,28,-21200
+M1,sin filtro de alarmas,2026-12-12,15,6200
+M1,sin filtro de alarmas,2026-12-13,15,40500
+M1,sin filtro de alarmas,2026-12-14,28,-57700
+M1,sin filtro de alarmas,2026-12-15,2,-3500
+M1,sin filtro de alarmas,2026-12-16,13,-300
+M1,sin filtro de alarmas,2026-12-17,4,-20200
+M1,sin filtro de alarmas,2026-12-18,19,81900
+M1,sin alarmas reproducibles,2026-12-08,1,9300
+M1,sin alarmas reproducibles,2026-12-10,9,200
+M1,sin alarmas reproducibles,2026-12-12,4,26400
+M1,sin alarmas reproducibles,2026-12-13,7,-12400
+M1,sin alarmas reproducibles,2026-12-14,7,-31300
+M1,sin alarmas reproducibles,2026-12-15,1,6500
+M1,sin alarmas reproducibles,2026-12-16,3,7500
+M1,sin alarmas reproducibles,2026-12-17,1,-10000
+M1,sin alarmas reproducibles,2026-12-18,7,53800

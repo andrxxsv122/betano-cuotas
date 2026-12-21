@@ -1,0 +1,5 @@
+OK  1. alarmas_v2_2.py sin JOKMUR ni nombres Jokic/Murray
+OK  2. código histórico (backtest/evaluar/retorno) sin exenciones por nombre
+OK  3. estados idénticos al renombrar a Jokic y Murray
+OK  4. 354 líneas DEN no críticas con alarma de equipo
+OK  5. 150 líneas de Jokic/Murray, ninguna limpia

@@ -1,0 +1,62 @@
+n 75679 partidos 83 fechas 16
+hito Más   n= 49577 real=0.320 mkt=0.333 sim=0.321 | Brier mkt=0.1738 sim=0.1812 35/65=0.1742 | ROI medio=-0.220
+ou Menos   n= 13051 real=0.542 mkt=0.508 sim=0.543 | Brier mkt=0.2437 sim=0.2548 35/65=0.2439 | ROI medio=-0.013
+ou Más     n= 13051 real=0.458 mkt=0.492 sim=0.457 | Brier mkt=0.2437 sim=0.2548 35/65=0.2439 | ROI medio=-0.142
+UN LADO por evento: Brier mkt 0.1884 sim 0.1966 mezcla 0.1887
+dif Brier mezcla-mkt por partido: media 0.00024 IC95 [-0.00075  0.00129]
+dif Brier sim-mkt: media 0.00814 IC95 [0.00514 0.01093]
+
+== calibración sim por tramo (todas las filas) ==
+                 n    sim    mkt   real
+b                                      
+(0.0, 0.1]   10638  0.048  0.113  0.080
+(0.1, 0.2]    8879  0.149  0.212  0.192
+(0.2, 0.3]    8621  0.250  0.312  0.295
+(0.3, 0.4]    9945  0.352  0.403  0.385
+(0.4, 0.5]   12013  0.451  0.467  0.464
+(0.5, 0.6]   11503  0.548  0.514  0.512
+(0.6, 0.7]    8095  0.646  0.562  0.573
+(0.7, 0.8]    4040  0.743  0.614  0.642
+(0.8, 0.9]    1480  0.839  0.671  0.695
+(0.9, 0.95]    198  0.923  0.686  0.722
+(0.95, 1.0]     92  0.984  0.681  0.772
+
+== alta probabilidad (final) vs dinero ==
+                n  final   real  cuota_media    roi
+bf                                                 
+(0.0, 0.5]  51093  0.289  0.285        4.436 -0.218
+(0.5, 0.6]  15369  0.544  0.534        1.737 -0.078
+(0.6, 0.7]   6573  0.642  0.631        1.489 -0.064
+(0.7, 0.8]   2077  0.739  0.728        1.286 -0.066
+(0.8, 0.9]    567  0.835  0.832        1.129 -0.060
+
+== regla valor: final - 1/c >= umbral ==
+umbral 0.00: n=8196 acierto=0.434 prob_media=0.473 equil_medio=0.450 ROI=-0.058 neto_u=-475.6 sin_mejor_dia=-625.5 dias+=4/16
+   por grupo: {'hito Más': {'size': 3685, 'mean': -0.101}, 'ou Menos': {'size': 3120, 'mean': -0.002}, 'ou Más': {'size': 1391, 'mean': -0.07}}
+umbral 0.03: n=2161 acierto=0.488 prob_media=0.530 equil_medio=0.479 ROI=+0.017 neto_u=+36.2 sin_mejor_dia=-36.0 dias+=7/16
+   por grupo: {'hito Más': {'size': 739, 'mean': 0.054}, 'ou Menos': {'size': 1065, 'mean': 0.007}, 'ou Más': {'size': 357, 'mean': -0.032}}
+umbral 0.06: n=545 acierto=0.484 prob_media=0.557 equil_medio=0.477 ROI=+0.055 neto_u=+30.0 sin_mejor_dia=-22.5 dias+=5/14
+   por grupo: {'hito Más': {'size': 157, 'mean': 0.369}, 'ou Menos': {'size': 310, 'mean': -0.132}, 'ou Más': {'size': 78, 'mean': 0.164}}
+umbral 0.08: n=215 acierto=0.493 prob_media=0.564 equil_medio=0.466 ROI=+0.134 neto_u=+28.8 sin_mejor_dia=+6.6 dias+=5/12
+   por grupo: {'hito Más': {'size': 61, 'mean': 0.498}, 'ou Menos': {'size': 129, 'mean': -0.082}, 'ou Más': {'size': 25, 'mean': 0.358}}
+umbral 0.10: n=81 acierto=0.469 prob_media=0.581 equil_medio=0.467 ROI=+0.035 neto_u=+2.8 sin_mejor_dia=-6.7 dias+=6/12
+   por grupo: {'hito Más': {'size': 24, 'mean': 0.127}, 'ou Menos': {'size': 50, 'mean': 0.046}, 'ou Más': {'size': 7, 'mean': -0.361}}
+
+== sim pura sim - 1/c >= 0.10 ==
+6111 0.494 -0.025 {'hito Más': {'size': 2759, 'mean': -0.047}, 'ou Menos': {'size': 2421, 'mean': 0.011}, 'ou Más': {'size': 931, 'mean': -0.058}}
+
+== ROI por grupo y tramo de cuota (todas) ==
+bc        (1.0, 1.25]  (1.25, 1.4]  ...  (2.0, 3.0]  (3.0, 100.0]
+grupo                               ...                          
+hito Más       -0.088       -0.090  ...      -0.153        -0.327
+ou Menos       -0.068        0.017  ...       0.001           NaN
+ou Más            NaN       -0.150  ...      -0.184        -0.235
+
+[3 rows x 6 columns]
+bc        (1.0, 1.25]  (1.25, 1.4]  ...  (2.0, 3.0]  (3.0, 100.0]
+grupo                               ...                          
+hito Más       1349.0       2427.0  ...     10757.0       23244.0
+ou Menos         71.0        279.0  ...      2429.0           NaN
+ou Más            NaN         28.0  ...      2920.0         208.0
+
+[3 rows x 6 columns]

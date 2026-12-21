@@ -1,0 +1,67 @@
+{
+ "version": "NBA-v1.3-rep-20261220",
+ "seed": 20261220,
+ "N": 20000,
+ "info": {
+  "Atlanta Hawks - Oklahoma City Thunder": {
+   "spread": 1.5,
+   "total": 228.5,
+   "pace": 1.0529953917050692,
+   "tot_eh": 207.8,
+   "tot_ea": 226.2
+  },
+  "Boston Celtics - Detroit Pistons": {
+   "spread": -9.5,
+   "total": 214.5,
+   "pace": 0.9819180590524148,
+   "tot_eh": 223.0,
+   "tot_ea": 213.9
+  },
+  "Cleveland Cavaliers - Utah Jazz": {
+   "spread": -8.5,
+   "total": 237.5,
+   "pace": 1.0188760188760189,
+   "tot_eh": 228.9,
+   "tot_ea": 237.3
+  },
+  "Los Angeles Clippers - Indiana Pacers": {
+   "spread": 4.5,
+   "total": 224.5,
+   "pace": 1.0149186256781193,
+   "tot_eh": 215.7,
+   "tot_ea": 226.7
+  },
+  "Miami Heat - Sacramento Kings": {
+   "spread": -14.5,
+   "total": 233.5,
+   "pace": 1.0368561278863233,
+   "tot_eh": 227.2,
+   "tot_ea": 223.2
+  },
+  "Milwaukee Bucks - Golden State Warriors": {
+   "spread": 3.5,
+   "total": 232.5,
+   "pace": 0.9972120952176712,
+   "tot_eh": 233.6,
+   "tot_ea": 232.7
+  },
+  "New Orleans Pelicans - San Antonio Spurs": {
+   "spread": 10.5,
+   "total": 225.5,
+   "pace": 1.0035603026257232,
+   "tot_eh": 228.4,
+   "tot_ea": 221.0
+  }
+ },
+ "nuevas": {
+  "LAC": "Yanic Konan Niederhauser",
+  "OKC": "Ajay Mitchell",
+  "DEN": "Aaron Gordon",
+  "SA": "Tobias Harris"
+ },
+ "dup": 0,
+ "sha": [
+  "8a8dea38bafbb40a76ed25848ba37d8ce906a67c8024da8b39c3f48b926fe21a",
+  "6c90b87e4c030b75de2f582dacd2e26b4664162121649641ea37e5bd0511c476"
+ ]
+}

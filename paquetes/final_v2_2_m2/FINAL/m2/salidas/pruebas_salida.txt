@@ -1,0 +1,14 @@
+OK    1. entrenamiento solo con fechas < corte
+OK    2. resultados futuros alterados no cambian coeficientes
+OK    3. reproduce M2 de walk-forward v1.1 (máx. diferencia 2.22e-16)
+OK    4. Menos = 1 - p(Más)
+OK    5. hito 10+ usa la p del evento O/U 9.5 y conserva su cuota
+OK    6. acepta predicción previa al inicio
+OK    7. rechaza registro después del inicio
+OK    8. rechaza corte posterior al inicio
+OK    9. rechaza ID repetido
+OK    10. rechaza columnas de resultado
+OK    11. detecta alteración de una fila
+OK    12. registro 19/12 íntegro (3513 filas) y sin columnas de resultado
+OK    13. todas las filas del 19/12 con corte < inicio y registradas antes del inicio
+13/13 pruebas OK

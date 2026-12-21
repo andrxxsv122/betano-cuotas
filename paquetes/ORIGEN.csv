@@ -1,0 +1,4 @@
+carpeta,zip,zip_bytes,zip_sha256,archivos_en_zip,recibido,manifiesto
+auditoria_2026-12-20,AUDITORIA_NBA_2026-12-20_1.zip,2676891,d4df0c49d471b0b2a164d5e524e37e8e0b0d019efd86325788558fc9ed3dff96,24,2026-12-21T05:06-03:00,AUDITORIA_NBA_2026-12-20/MANIFIESTO.csv (original)
+final_v2_2_m2,analista_deportivo_FINAL_v2_2_m2_1.zip,18792304,889ee80f3be456f2087a9bcc65b2a7a9934e7e1d57053e7b20fb9a7d4016a99e,78,2026-12-21T05:06-03:00,FINAL/MANIFIESTO.csv (original)
+nba_exp2_contexto,NBA_EXP_2_contexto.zip,2771000,33f2c2079baa8479916bdf18a957dd46d888d344b6e077c7f9f953524145772e,9,2026-12-21T05:06-03:00,MANIFIESTO_GENERADO_2026-12-21.csv (generado al recibir; el paquete no traía manifiesto)
