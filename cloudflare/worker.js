@@ -5,7 +5,7 @@
 const REPO = "andrxxsv122/betano-cuotas";
 const FLUJO = "prop_lab_cierre_programado.yml";
 
-export function horaChile(fecha) {
+function horaChile(fecha) {
   const p = Object.fromEntries(new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/Santiago", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit",
   }).formatToParts(fecha).map((x) => [x.type, x.value]));
@@ -14,11 +14,11 @@ export function horaChile(fecha) {
 
 // 16:45-02:55 cada 10 min (diaria, reintentos, cierres, auditor) y llamadas sueltas de madrugada y mañana.
 const SUELTAS = [305, 325, 545, 575, 725]; // 05:05, 05:25, 09:05, 09:35, 12:05
-export function toca(minutos) {
+function toca(minutos) {
   return minutos >= 1005 || minutos < 180 || SUELTAS.some((s) => minutos >= s && minutos < s + 10);
 }
 
-export async function llamar(env, ahora, pedir = fetch, pausa = (ms) => new Promise((r) => setTimeout(r, ms))) {
+async function llamar(env, ahora, pedir = fetch, pausa = (ms) => new Promise((r) => setTimeout(r, ms))) {
   const inputs = { tarea: "auto", reloj: "cloudflare" };
   if ((env.MODO || "simulacion") !== "activo") inputs.simular_ahora = ahora.toISOString();
   let ultimo = "";
@@ -39,6 +39,7 @@ export async function llamar(env, ahora, pedir = fetch, pausa = (ms) => new Prom
 }
 
 export default {
+  _prueba: { horaChile, toca, llamar }, // solo para las pruebas; Cloudflare lo ignora
   async scheduled(evento, env, ctx) {
     const ahora = new Date(evento.scheduledTime);
     const h = horaChile(ahora);

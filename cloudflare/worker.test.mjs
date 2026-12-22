@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import w, { horaChile, toca, llamar } from "./worker.js";
+import w from "./worker.js";
+const { horaChile, toca, llamar } = w._prueba;
 const env = { GITHUB_TOKEN: "x", MODO: "activo" }, nada = async () => {};
 test("hora de Chile en verano e invierno", () => {
   assert.equal(horaChile(new Date("2026-12-22T19:45:00Z")).minutos, 1005);
