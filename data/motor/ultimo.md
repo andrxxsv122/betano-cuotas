@@ -1,70 +1,57 @@
-# Motor Prop Lab — 20/12/2026 19:00 (Chile)
-Betano: 2026-12-20T19:00:07.708653-03:00 · Referencia: 2026-12-20T19:00:30.714938-03:00 · Props: 3869 · con referencia: 1481
+# Motor Prop Lab — 21/12/2026 22:53 (Chile)
+Betano: 2026-12-21T22:53:33.014814-03:00 · Referencia: 2026-12-21T22:53:53.381506-03:00 · Props: 1359 · con referencia: 577
 
 ## Ventaja positiva con 3 o más casas de referencia
 | Jugador | Prop | Cuota | Prob. justa · ventaja | L5 · L10 · L15 · temp. | Últ. 3 | Piso 10 | Min L5 |
 |---|---|---|---|---|---|---|---|
-| Meleek Thomas | Asistencias Menos 1.5 | 2.2 | 52% · +6.3 pts · EV +13.8% (3 casas) | 3/5 · 4/10 · 5/15 · 10/23 | [2, 0, 1] | 0 | 19.0 |
-| Klay Thompson | Asistencias Menos 2.5 | 1.72 | 66% · +8.0 pts · EV +13.7% (4 casas) | 3/5 · 6/10 · 9/15 · 16/26 | [1, 2, 3] | 0 | 24.4 |
-| Giannis Antetokounmpo | Puntos Menos 29.5 | 1.93 | 57% · +5.6 pts · EV +10.8% (6 casas) | 4/5 · 7/10 · 9/15 · 15/25 | [30, 12, 28] | 12 | 31.8 |
-| Isaiah Joe | Triples Menos 3.5 | 1.8 | 60% · +4.0 pts · EV +7.3% (6 casas) | 4/5 · 4/10 · 9/15 · 10/16 | [3, 3, 1] | 1 | 32.2 |
-| Julian Champagnie | Triples Menos 2.5 | 2.02 | 53% · +3.1 pts · EV +6.3% (7 casas) | 4/5 · 8/10 · 10/15 · 18/30 | [4, 2, 1] | 0 | 30.8 |
-| Klay Thompson | Triples Menos 3.5 | 1.93 | 55% · +3.1 pts · EV +6.0% (7 casas) | 2/5 · 6/10 · 8/15 · 14/26 | [4, 3, 4] | 0 | 24.4 |
-| Victor Wembanyama | Puntos Menos 32.5 | 1.82 | 58% · +3.2 pts · EV +5.9% (3 casas) | 3/5 · 4/10 · 7/15 · 16/28 | [28, 26, 39] | 25 | 34.0 |
-| Nickeil Alexander-Walker | Asistencias Menos 3.5 | 1.98 | 53% · +2.5 pts · EV +5.0% (8 casas) | 2/5 · 7/10 · 10/15 · 18/27 | [6, 4, 3] | 2 | 33.2 |
-| Klay Thompson | Puntos Menos 14.5 | 1.91 | 54% · +1.8 pts · EV +3.4% (7 casas) | 4/5 · 6/10 · 9/15 · 16/26 | [14, 11, 14] | 6 | 24.4 |
-| Bam Adebayo | Asistencias Menos 3.5 | 1.87 | 55% · +1.8 pts · EV +3.4% (8 casas) | 3/5 · 6/10 · 9/15 · 15/27 | [4, 1, 1] | 0 | 32.6 |
-| Darius Acuff Jr. | Puntos Menos 24.5 | 1.88 | 55% · +1.5 pts · EV +2.9% (7 casas) | 3/5 · 6/10 · 9/15 · 14/26 | [20, 10, 36] | 10 | 37.4 |
-| Michael Porter Jr. | Asistencias Menos 2.5 | 1.55 | 66% · +1.8 pts · EV +2.8% (5 casas) | 4/5 · 7/10 · 10/15 · 19/26 | [3, 1, 1] | 0 | 34.2 |
-| Onyeka Okongwu | Puntos Más 12.5 | 1.5 | 68% · +1.6 pts · EV +2.5% (3 casas) | 4/5 · 5/10 · 9/15 · 15/27 | [9, 17, 18] | 4 | 29.0 |
-| Devin Vassell | Asistencias Menos 3.5 | 1.6 | 64% · +1.4 pts · EV +2.2% (8 casas) | 5/5 · 8/10 · 12/15 · 21/28 | [2, 3, 0] | 0 | 33.6 |
-| Jarrett Allen | Rebotes Más 9.5 | 3.15 | 32% · +0.6 pts · EV +2.0% (7 casas) | 1/5 · 4/10 · 5/15 · 8/25 | [7, 7, 12] | 3 | 27.2 |
-| Carter Bryant | Triples Menos 1.5 | 1.75 | 58% · +1.1 pts · EV +1.8% (5 casas) | 4/5 · 7/10 · 11/15 · 20/29 | [1, 2, 1] | 0 | 25.4 |
-| Ausar Thompson | Asistencias Más 5.5 | 2.12 | 48% · +0.8 pts · EV +1.7% (8 casas) | 2/5 · 6/10 · 8/15 · 11/26 | [4, 5, 6] | 2 | 30.0 |
-| Michael Porter Jr. | Triples Más 2.5 | 1.83 | 55% · +0.8 pts · EV +1.4% (7 casas) | 5/5 · 10/10 · 11/15 · 20/26 | [4, 3, 3] | 3 | 34.2 |
-| Nickeil Alexander-Walker | Puntos Más 20.5 | 1.57 | 64% · +0.7 pts · EV +1.2% (3 casas) | 3/5 · 4/10 · 5/15 · 11/27 | [24, 32, 15] | 9 | 33.2 |
-| Ryan Conwell | Asistencias Menos 1.5 | 2.27 | 44% · +0.5 pts · EV +1.1% (3 casas) | 3/5 · 5/10 · 9/15 · 13/25 | [3, 1, 2] | 0 | 22.8 |
-| Jared McCain | Asistencias Menos 2.5 | 1.57 | 64% · +0.7 pts · EV +1.1% (6 casas) | 2/5 · 7/10 · 11/15 · 19/27 | [5, 1, 3] | 0 | 31.4 |
-| Jarrett Allen | Rebotes Más 6.5 | 1.47 | 69% · +0.6 pts · EV +0.9% (6 casas) | 3/5 · 7/10 · 11/15 · 19/25 | [7, 7, 12] | 3 | 27.2 |
-| Zach LaVine | Asistencias Menos 2.5 | 1.75 | 58% · +0.5 pts · EV +0.9% (7 casas) | 4/5 · 7/10 · 10/15 · 11/19 | [0, 2, 3] | 0 | 29.6 |
-| Jusuf Nurkic | Rebotes Más 10.5 | 3.7 | 27% · +0.2 pts · EV +0.8% (5 casas) | 3/5 · 4/10 · 4/10 · 4/10 | [12, 5, 9] | 4 | 23.2 |
-| Donovan Mitchell | Rebotes Más 2.5 | 1.26 | 80% · +0.5 pts · EV +0.6% (6 casas) | 5/5 · 9/10 · 14/15 · 25/27 | [3, 3, 6] | 1 | 34.2 |
-| Derik Queen | Rebotes Más 8.5 | 3.45 | 29% · +0.2 pts · EV +0.6% (5 casas) | 1/5 · 3/10 · 6/15 · 9/29 | [5, 5, 7] | 4 | 22.0 |
-| Victor Wembanyama | Asistencias Menos 2.5 | 2.2 | 46% · +0.3 pts · EV +0.6% (8 casas) | 2/5 · 5/10 · 6/15 · 12/28 | [3, 3, 1] | 1 | 34.0 |
-| Jared McCain | Puntos Más 14.5 | 1.52 | 66% · +0.4 pts · EV +0.6% (6 casas) | 5/5 · 6/10 · 10/15 · 15/27 | [23, 16, 17] | 9 | 31.4 |
-| Jared McCain | Rebotes Más 2.5 | 1.62 | 62% · +0.4 pts · EV +0.6% (7 casas) | 1/5 · 4/10 · 7/15 · 15/27 | [1, 1, 2] | 0 | 31.4 |
-| Jaxson Hayes | Puntos Más 11.5 | 4.6 | 22% · +0.1 pts · EV +0.5% (5 casas) | 2/5 · 5/10 · 7/15 · 9/25 | [1, 2, 16] | 1 | 20.0 |
-| Onyeka Okongwu | Puntos Más 11.5 | 1.37 | 73% · +0.0 pts · EV +0.1% (4 casas) | 4/5 · 5/10 · 9/15 · 15/27 | [9, 17, 18] | 4 | 29.0 |
+| Jamal Murray | Rebotes Menos 9.5 | 2.02 | 100% · +50.5 pts · EV +102.0% (6 casas) | 5/5 · 10/10 · 15/15 · 24/25 | [7, 5, 2] | 2 | 36.0 |
+| Keaton Wagler | Rebotes Menos 8.5 | 1.85 | 92% · +38.4 pts · EV +71.0% (5 casas) | 5/5 · 10/10 · 15/15 · 27/27 | [3, 4, 3] | 1 | 22.2 |
+| Cameron Johnson | Rebotes Menos 5.5 | 1.93 | 86% · +33.9 pts · EV +65.5% (5 casas) | 5/5 · 10/10 · 15/15 · 22/23 | [5, 3, 3] | 1 | 25.2 |
+| Max Strus | Rebotes Menos 7.5 | 1.9 | 86% · +33.5 pts · EV +63.6% (5 casas) | 4/5 · 9/10 · 14/15 · 20/21 | [5, 2, 3] | 2 | 25.4 |
+| Kris Dunn | Puntos Más 7.5 | 6.3 | 21% · +5.4 pts · EV +34.3% (4 casas) | 0/5 · 2/10 · 3/15 · 7/26 | [5, 0, 4] | 0 | 16.4 |
+| Brandon Ingram | Asistencias Más 4.5 | 3 | 37% · +4.1 pts · EV +12.2% (5 casas) | 2/5 · 3/10 · 3/11 · 3/11 | [2, 3, 1] | 1 | 28.2 |
+| Brandon Ingram | Puntos Más 19.5 | 2.67 | 42% · +4.5 pts · EV +12.0% (5 casas) | 2/5 · 3/10 · 3/11 · 3/11 | [22, 5, 12] | 5 | 28.2 |
+| Brandon Ingram | Puntos Más 21.5 | 3.55 | 31% · +3.0 pts · EV +10.7% (3 casas) | 2/5 · 3/10 · 3/11 · 3/11 | [22, 5, 12] | 5 | 28.2 |
+| Kris Dunn | Puntos Más 5.5 | 3.3 | 33% · +2.8 pts · EV +9.3% (5 casas) | 0/5 · 2/10 · 5/15 · 11/26 | [5, 0, 4] | 0 | 16.4 |
+| Ivica Zubac | Puntos Menos 14.5 | 1.82 | 59% · +3.6 pts · EV +6.6% (5 casas) | 2/5 · 6/10 · 10/15 · 15/23 | [16, 16, 7] | 5 | 29.8 |
+| Brandon Ingram | Rebotes Más 5.5 | 2.62 | 40% · +2.4 pts · EV +6.2% (5 casas) | 1/5 · 3/10 · 4/11 · 4/11 | [3, 4, 4] | 3 | 28.2 |
+| Pascal Siakam | Puntos Menos 22.5 | 1.88 | 56% · +3.2 pts · EV +6.1% (3 casas) | 4/5 · 7/10 · 9/15 · 15/27 | [24, 18, 14] | 11 | 30.6 |
+| Andrew Nembhard | Rebotes Menos 2.5 | 1.95 | 52% · +1.1 pts · EV +2.2% (7 casas) | 1/5 · 5/10 · 8/15 · 14/24 | [5, 5, 2] | 1 | 33.0 |
+| Austin Reaves | Asistencias Menos 5.5 | 1.8 | 57% · +1.1 pts · EV +2.0% (8 casas) | 1/5 · 4/10 · 9/15 · 13/22 | [8, 8, 4] | 1 | 36.8 |
+| Sandro Mamukelashvili | Rebotes Menos 3.5 | 2.12 | 48% · +0.9 pts · EV +1.9% (7 casas) | 4/5 · 6/10 · 9/15 · 15/28 | [6, 2, 0] | 0 | 16.8 |
+| Andrew Nembhard | Asistencias Menos 8.5 | 1.72 | 59% · +0.9 pts · EV +1.6% (6 casas) | 2/5 · 5/10 · 9/15 · 14/24 | [10, 9, 6] | 3 | 33.0 |
+| Ivica Zubac | Rebotes Menos 11.5 | 1.75 | 58% · +0.6 pts · EV +1.1% (8 casas) | 2/5 · 4/10 · 7/15 · 11/23 | [13, 10, 8] | 4 | 29.8 |
+| Brandon Ingram | Rebotes Más 4.5 | 1.85 | 54% · +0.3 pts · EV +0.6% (4 casas) | 1/5 · 5/10 · 6/11 · 6/11 | [3, 4, 4] | 3 | 28.2 |
+| Pascal Siakam | Asistencias Menos 3.5 | 1.83 | 55% · +0.2 pts · EV +0.4% (8 casas) | 5/5 · 7/10 · 11/15 · 16/27 | [3, 3, 2] | 2 | 30.6 |
+| Quentin Grimes | Triples Menos 1.5 | 2.18 | 46% · +0.2 pts · EV +0.4% (7 casas) | 0/5 · 2/10 · 4/15 · 13/26 | [2, 3, 3] | 1 | 35.8 |
+| Jamal Murray | Puntos Más 21.5 | 1.52 | 66% · +0.2 pts · EV +0.3% (3 casas) | 3/5 · 5/10 · 8/15 · 14/25 | [29, 33, 20] | 15 | 36.0 |
+| Aaron Nesmith | Rebotes Más 2.5 | 1.35 | 74% · +0.1 pts · EV +0.2% (7 casas) | 3/5 · 7/10 · 11/15 · 15/25 | [4, 2, 1] | 1 | 30.8 |
+| Brandon Ingram | Asistencias Más 3.5 | 1.9 | 53% · +0.1 pts · EV +0.2% (4 casas) | 2/5 · 6/10 · 7/11 · 7/11 | [2, 3, 1] | 1 | 28.2 |
+| Matisse Thybulle | Rebotes Más 2.5 | 2.3 | 44% · +0.0 pts · EV +0.1% (4 casas) | 3/5 · 5/10 · 8/15 · 10/27 | [0, 4, 2] | 0 | 21.8 |
 
 ## Ventaja positiva con 1-2 casas (poco confiable)
 | Jugador | Prop | Cuota | Prob. justa · ventaja | L5 · L10 · L15 · temp. | Últ. 3 | Piso 10 | Min L5 |
 |---|---|---|---|---|---|---|---|
-| Bennett Stirtz | Asistencias Menos 1.5 | 2.25 | 57% · +12.2 pts · EV +27.5% (1 casas) | 4/5 · 6/10 · 7/15 · 15/27 | [0, 4, 1] | 0 | 21.4 |
-| De'Andre Hunter | Asistencias Menos 1.5 | 2.32 | 51% · +8.3 pts · EV +19.3% (1 casas) | 3/5 · 4/10 · 4/15 · 10/24 | [3, 1, 1] | 1 | 35.4 |
-| Brice Sensabaugh | Asistencias Menos 1.5 | 2.3 | 47% · +3.2 pts · EV +7.5% (1 casas) | 3/5 · 4/10 · 6/15 · 14/29 | [3, 0, 0] | 0 | 24.4 |
-| Carter Bryant | Asistencias Más 1.5 | 2.25 | 47% · +2.9 pts · EV +6.6% (2 casas) | 3/5 · 5/10 · 6/15 · 9/29 | [2, 0, 3] | 0 | 25.4 |
-| Maxime Raynaud | Rebotes Menos 5.5 | 1.8 | 59% · +3.0 pts · EV +5.4% (2 casas) | 3/5 · 4/6 · 4/6 · 4/6 | [4, 9, 6] | 2 | 18.4 |
-| Brice Sensabaugh | Puntos Menos 12.5 | 1.78 | 59% · +2.9 pts · EV +5.2% (1 casas) | 1/5 · 4/10 · 7/15 · 18/29 | [20, 13, 6] | 6 | 24.4 |
-| Carter Bryant | Puntos Más 10.5 | 3.8 | 27% · +1.0 pts · EV +3.7% (1 casas) | 0/5 · 1/10 · 1/15 · 1/29 | [3, 10, 5] | 0 | 25.4 |
-| Baylor Scheierman | Rebotes Más 3.5 | 1.95 | 53% · +1.9 pts · EV +3.7% (1 casas) | 4/5 · 6/10 · 8/15 · 14/28 | [7, 14, 5] | 2 | 26.6 |
-| Bam Adebayo | Tapones Menos 0.5 | 2.05 | 50% · +1.7 pts · EV +3.4% (1 casas) | 2/5 · 5/10 · 8/15 · 15/27 | [1, 0, 1] | 0 | 32.6 |
-| Kenrich Williams | Asistencias Menos 2.5 | 1.57 | 66% · +2.2 pts · EV +3.4% (1 casas) | 3/5 · 8/10 · 11/15 · 21/27 | [3, 3, 2] | 0 | 27.0 |
-| Jared McCain | Triples Más 3.5 | 3.25 | 32% · +1.0 pts · EV +3.3% (1 casas) | 3/5 · 3/10 · 5/15 · 8/27 | [4, 2, 4] | 1 | 31.4 |
-| Jaren Jackson Jr. | Asistencias Menos 1.5 | 1.62 | 64% · +1.8 pts · EV +3.0% (1 casas) | 3/5 · 3/7 · 3/7 · 3/7 | [0, 1, 2] | 0 | 18.6 |
-| Giannis Antetokounmpo | Tapones Menos 1.5 | 1.52 | 68% · +1.8 pts · EV +2.8% (2 casas) | 3/5 · 7/10 · 10/15 · 17/25 | [1, 2, 1] | 0 | 31.8 |
-| Shai Gilgeous-Alexander | Triples Más 2.5 | 2.72 | 38% · +1.0 pts · EV +2.8% (2 casas) | 1/5 · 3/10 · 5/15 · 12/26 | [2, 2, 0] | 0 | 34.4 |
-| Bam Adebayo | Robos Menos 1.5 | 1.6 | 63% · +0.3 pts · EV +0.4% (2 casas) | 4/5 · 7/10 · 8/15 · 12/27 | [1, 2, 0] | 0 | 32.6 |
+| Kris Dunn | Puntos Más 4.5 | 2.82 | 40% · +4.9 pts · EV +13.8% (2 casas) | 2/5 · 5/10 · 8/15 · 17/26 | [5, 0, 4] | 0 | 16.4 |
+| Kris Dunn | Puntos Más 2.5 | 1.65 | 66% · +5.6 pts · EV +9.2% (1 casas) | 3/5 · 6/10 · 10/15 · 20/26 | [5, 0, 4] | 0 | 16.4 |
+| Ziaire Williams | Rebotes Más 3.5 | 3.75 | 29% · +2.1 pts · EV +7.9% (1 casas) | 1/5 · 4/10 · 5/15 · 7/25 | [6, 1, 3] | 1 | 20.6 |
+| Matisse Thybulle | Robos Más 1.5 | 2.3 | 47% · +3.4 pts · EV +7.9% (1 casas) | 4/5 · 8/10 · 12/15 · 21/27 | [2, 2, 4] | 0 | 21.8 |
+| Keaton Wagler | Robos Más 1.5 | 3.6 | 30% · +2.0 pts · EV +7.2% (1 casas) | 1/5 · 1/10 · 1/15 · 4/27 | [2, 1, 1] | 0 | 22.2 |
+| Ziaire Williams | Rebotes Más 2.5 | 2.15 | 50% · +3.2 pts · EV +7.0% (1 casas) | 3/5 · 7/10 · 8/15 · 12/25 | [6, 1, 3] | 1 | 20.6 |
+| Matisse Thybulle | Asistencias Más 0.5 | 1.65 | 63% · +2.6 pts · EV +4.3% (1 casas) | 3/5 · 4/10 · 7/15 · 15/27 | [0, 2, 0] | 0 | 21.8 |
+| Luka Doncic | Triples Más 3.5 | 1.42 | 71% · +0.4 pts · EV +0.6% (1 casas) | 3/5 · 4/10 · 8/15 · 15/23 | [6, 8, 3] | 1 | 36.8 |
+| Austin Reaves | Robos Más 0.5 | 1.55 | 65% · +0.1 pts · EV +0.1% (1 casas) | 3/5 · 5/10 · 7/15 · 12/22 | [2, 1, 0] | 0 | 36.8 |
 
 ## Peores precios (ventaja más negativa)
 | Jugador | Prop | Cuota | Prob. justa · ventaja | L5 · L10 · L15 · temp. | Últ. 3 | Piso 10 | Min L5 |
 |---|---|---|---|---|---|---|---|
-| Jarrett Allen | Puntos Más 24.5 | 13 | 0% · -7.7 pts · EV -100.0% (6 casas) | 0/5 · 0/10 · 0/15 · 1/25 | [12, 14, 15] | 4 | 27.2 |
-| Jarrett Allen | Puntos Más 26.5 | 15.5 | 0% · -6.5 pts · EV -100.0% (1 casas) | 0/5 · 0/10 · 0/15 · 0/25 | [12, 14, 15] | 4 | 27.2 |
-| Evan Mobley | Rebotes Más 14.5 | 11 | 0% · -9.1 pts · EV -100.0% (5 casas) | 0/5 · 0/10 · 0/15 · 0/17 | [6, 12, 8] | 2 | 32.0 |
-| James Harden | Rebotes Más 8.5 | 9.5 | 0% · -10.5 pts · EV -100.0% (3 casas) | 0/5 · 0/10 · 0/15 · 1/26 | [7, 4, 5] | 1 | 33.6 |
-| Peyton Watson | Rebotes Más 7.5 | 10.5 | 0% · -9.5 pts · EV -100.0% (4 casas) | 0/5 · 0/10 · 1/15 · 3/24 | [3, 4, 2] | 2 | 24.4 |
-| Keyonte George | Rebotes Más 7.5 | 13 | 0% · -7.7 pts · EV -100.0% (4 casas) | 0/5 · 0/10 · 0/15 · 1/28 | [1, 2, 2] | 1 | 32.2 |
-| James Harden | Asistencias Más 12.5 | 12.5 | 0% · -8.0 pts · EV -100.0% (4 casas) | 0/5 · 0/10 · 0/15 · 0/26 | [7, 7, 9] | 4 | 33.6 |
-| Keyonte George | Asistencias Más 12.5 | 16 | 0% · -6.2 pts · EV -100.0% (4 casas) | 1/5 · 1/10 · 1/15 · 1/28 | [5, 2, 8] | 2 | 32.2 |
-| Evan Mobley | Asistencias Más 7.5 | 13.5 | 0% · -7.4 pts · EV -100.0% (4 casas) | 0/5 · 0/10 · 0/15 · 0/17 | [4, 2, 4] | 1 | 32.0 |
-| Jaren Jackson Jr. | Asistencias Más 3.5 | 9 | 0% · -11.1 pts · EV -100.0% (1 casas) | 0/5 · 0/7 · 0/7 · 0/7 | [0, 1, 2] | 0 | 18.6 |
+| Aaron Nesmith | Puntos Más 28.5 | 12.5 | 0% · -8.0 pts · EV -100.0% (1 casas) | 1/5 · 1/10 · 1/15 · 1/25 | [16, 22, 13] | 6 | 30.8 |
+| Ivica Zubac | Rebotes Más 19.5 | 15 | 0% · -6.7 pts · EV -100.0% (3 casas) | 0/5 · 0/10 · 0/15 · 0/23 | [13, 10, 8] | 4 | 29.8 |
+| Luka Doncic | Rebotes Más 12.5 | 12 | 0% · -8.3 pts · EV -100.0% (5 casas) | 0/5 · 0/10 · 0/15 · 1/23 | [8, 4, 10] | 1 | 36.8 |
+| Pascal Siakam | Asistencias Más 7.5 | 12 | 0% · -8.3 pts · EV -100.0% (4 casas) | 0/5 · 0/10 · 0/15 · 1/27 | [3, 3, 2] | 2 | 30.6 |
+| Matisse Thybulle | Asistencias Más 3.5 | 16.5 | 0% · -6.1 pts · EV -100.0% (1 casas) | 0/5 · 0/10 · 0/15 · 0/27 | [0, 2, 0] | 0 | 21.8 |
+| Christian Braun | Puntos Más 23.5 | 12.5 | 0% · -8.0 pts · EV -100.0% (1 casas) | 0/5 · 0/10 · 0/15 · 1/25 | [9, 6, 9] | 6 | 31.4 |
+| Christian Braun | Puntos Más 25.5 | 15.5 | 0% · -6.5 pts · EV -100.0% (1 casas) | 0/5 · 0/10 · 0/15 · 1/25 | [9, 6, 9] | 6 | 31.4 |
+| Jamal Murray | Rebotes Más 8.5 | 1.42 | 0% · -70.4 pts · EV -100.0% (3 casas) | 0/5 · 0/10 · 0/15 · 1/25 | [7, 5, 2] | 2 | 36.0 |
+| Jamal Murray | Rebotes Más 9.5 | 1.7 | 0% · -58.8 pts · EV -100.0% (6 casas) | 0/5 · 0/10 · 0/15 · 1/25 | [7, 5, 2] | 2 | 36.0 |
+| Jamal Murray | Rebotes Más 12.5 | 3.4 | 0% · -29.4 pts · EV -100.0% (2 casas) | 0/5 · 0/10 · 0/15 · 0/25 | [7, 5, 2] | 2 | 36.0 |
