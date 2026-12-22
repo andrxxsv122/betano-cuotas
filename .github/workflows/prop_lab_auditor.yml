@@ -1,0 +1,34 @@
+name: Prop Lab NBA auditor
+# Auditor (22/12/2026): gratis. Escribe solo sus propios archivos y un único issue mientras haya errores.
+on:
+  workflow_call:
+    inputs:
+      reloj: {type: string, required: false, default: ""}
+      simular_ahora: {type: string, required: false, default: ""}
+      rama: {type: string, required: false, default: "prop-lab"}
+permissions:
+  contents: write
+  issues: write
+  actions: read
+jobs:
+  auditor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: ${{ inputs.simular_ahora != '' && format('simulacion-auditor-{0}', github.run_id) || 'auditor-prop-lab' }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.rama }}"}
+      - name: Auditar
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          RELOJ: ${{ inputs.reloj }}
+          RUN_ID: ${{ github.run_id }}
+          SIMULAR_AHORA: ${{ inputs.simular_ahora }}
+        run: python3 scripts/auditor.py
+      - name: Guardar
+        if: inputs.simular_ahora == ''
+        env: {RAMA_DATOS: "${{ inputs.rama }}"}
+        run: bash scripts/guardar.sh "Prop Lab auditoría" data/operacion data/bitacora

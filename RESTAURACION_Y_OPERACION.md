@@ -102,3 +102,30 @@ No cambian reglas, modelo, filtros, horarios, stakes ni automatizaciones. Ningú
 - **Tiros y faltas de ESPN:** en un archivo aparte, `data/estadisticas/jugadores_partidos_tiros.csv` (fgm, fga, tpm, tpa, ftm, fta, pf, no_jugo; mismo `partido_id` y `jugador_id`). `jugadores_partidos.csv`, que leen el motor, el registro y el backtest, no cambia, y `triples` sigue siendo triples anotados. Los partidos nuevos salen de la misma descarga, sin consultas extra. Los anteriores se rellenan una sola vez con consultas gratuitas a ESPN (`RELLENAR_TIROS=0` lo apaga; `RELLENO_MAX` limita cuántos por corrida). Control: `tiros_guardados.json`. El script es idempotente: un partido que ya tiene filas en el CSV no se vuelve a escribir, aunque se reintente.
 - **Cobertura de props por partido:** `scripts/cobertura_props.py`, que llama la comprobación final de la diaria. Mide por partido los mercados de jugador en Betano, los que usa el motor (el mapa se lee de `motor.py`, sin modificarlo), las props del motor, las filas registradas y las casas de The Odds API. Alertas, solo como aviso amarillo: `sin_mercados_jugador_soportados`, `mercados_jugador_bajos`, `sin_registro` y `sin_referencia`. Se guardan en `data/cobertura/AAAA-MM-DD/HHMM.json` y `data/cobertura/alertas.csv`. La marca diaria agrega `alertas_cobertura`. Caso de prueba: MIL–GSW del 20/12 (9 mercados de jugador, ninguno soportado, 0 props).
 - **Reversión:** `git checkout respaldo-2026-12-21-prop-lab-cierre-v2 -- scripts/lesiones_espn.py scripts/estadisticas_espn.py scripts/corrida_diaria.py` y borrar `scripts/cobertura_props.py`. Los archivos nuevos de datos se pueden conservar o borrar sin afectar a nada.
+
+## Operación autónoma con planes gratuitos (desde el 22/12/2026)
+Autorizada por el usuario el 22/12/2026. No cambia motor, filtros, reglas, stakes, históricos ni protocolos: `scripts/congelado.py` guarda sus huellas y bloquea la corrida si cambian.
+
+**Relojes (cualquiera basta; repetidos no duplican):** 1) Cloudflare cada 10 min (`cloudflare/`); 2) horario de GitHub, que si llega entre las 14:30 y las 16:45 espera hasta la hora; 3) guardia de cierres, que lanza la propia diaria. Todos piden `tarea=auto` y `scripts/despachador.py` decide según el estado guardado.
+
+| Tarea | Cuándo (Chile) | Costo | Si falla |
+|---|---|---|---|
+| Diaria | 16:45 | Apify y The Odds API, según cupo | Hasta 4 intentos, separados por 20 min; no vuelve a pagar lo bajado hace menos de 60 min |
+| Cierre | 10–30 min antes de cada partido con selección | 1 partido de Apify y 1 crédito por mercado con selección | La revisión siguiente lo reintenta si no gastó |
+| Liquidación | 05:00 y 09:00 | Gratis (ESPN) | 3 intentos por turno; un turno atrasado se recupera hasta las 16:40 |
+| Lesiones (historial) | 12:00 y 19:30 | Gratis | Igual; no pisan `ultimo.json` |
+| Auditor | 09:30, 17:45 y 23:30 | Gratis | `data/operacion/ESTADO.md`, `data/bitacora/` y un único issue |
+
+**Cupos (`scripts/presupuesto.py`):** lee el uso real de Apify y el saldo de The Odds API (consultas gratis) y los reparte entre las jornadas que quedan. Los 9 mercados por partido no se recortan: sin las líneas alternativas solo 39 de 83 selecciones quedaban idénticas (07–21/12). Si no alcanza, un sorteo reproducible (`sha256` de fecha y equipos), fijado antes de ver cuotas, elige qué partidos reciben referencia. Queda en `seleccion` del archivo de referencia.
+
+**Modo parcial:** sin The Odds API se registran las filas sin referencia y el cierre guarda la cuota sin CLV. Sin Apify siguen estadísticas, liquidación, lesiones y auditoría. Nunca se usa la referencia de otro día.
+
+**Contrato con NBA EXP (no romper):** nombres y columnas de `corridas_diarias.csv`; `estado` solo `ok`, `sin_partidos` o `incompleta`; `partidos_betano` igual al número de partidos de `data/ultimo_nba.json`; copia idéntica en `data/AAAA-MM-DD/HHMM_nba_completo.json`; `eventos_api_12h` en la referencia. La calidad de la cobertura va en `detalle` y en `data/operacion/cobertura_diaria.csv`.
+
+**Privacidad:** todo commit automático pasa por `scripts/guardar.sh` → `scripts/privacidad.py`, que saca del commit los archivos con correos, claves o datos de cuenta y deja la ejecución en rojo sin mostrar el valor.
+
+**Pruebas:** `python -m unittest discover -s tests`, `cd cloudflare && node --test`, `python tests/ensayo_completo.py normal|sin_odds|sin_apify`.
+
+**Reversión:** 1) borrar el Cron Trigger de Cloudflare; 2) volver `main` a `df5aeee`; 3) en prop-lab, `git revert` de la fusión. Los archivos nuevos de `data/operacion` y `data/bitacora` se pueden conservar.
+
+**Commits para revertir (22/12/2026):** antes de la fusión, prop-lab `27eb783b203be920c1e43b5aaf62052acabe0e27` y main `df5aeee2687b2e88ced3b40d1ef171b2b190cdcf`. En prop-lab: `git revert -m 1 <commit de fusión>` (conserva los datos posteriores; no usar reset). En main: `git checkout df5aeee -- .github/workflows/prop_lab_cierre_programado.yml` y commit. Primero main, después prop-lab.

@@ -1,0 +1,25 @@
+name: Prop Lab NBA guardia de cierres
+# Reloj interno (22/12/2026): duerme hasta 22 min antes de cada partido con selección y pide el cierre. Termina con el
+# último partido. No captura nada por sí misma. Solo hay una guardia a la vez.
+on:
+  workflow_call:
+    inputs:
+      simular_ahora: {type: string, required: false, default: ""}
+      rama: {type: string, required: false, default: "prop-lab"}
+permissions:
+  contents: read
+  actions: write
+jobs:
+  guardia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency:  # una simulación nunca cancela la guardia real
+      group: ${{ inputs.simular_ahora != '' && format('simulacion-guardia-{0}', github.run_id) || 'guardia-prop-lab' }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.rama }}"}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SIMULAR_AHORA: ${{ inputs.simular_ahora }}
+        run: python3 scripts/guardia.py

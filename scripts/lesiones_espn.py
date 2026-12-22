@@ -54,8 +54,11 @@ for d in (hoy, hoy + timedelta(days=1)):
 
 os.makedirs(OUT, exist_ok=True)
 salida = {"generado": datetime.now(CHILE).isoformat(timespec="minutes"), "partidos": partidos, "equipos": equipos}
-with open(os.path.join(OUT, "ultimo.json"), "w", encoding="utf-8") as f:
-    json.dump(salida, f, ensure_ascii=False, indent=1)
+if not partidos and not equipos and os.environ.get("EXIGIR_DATOS") == "1":
+    raise SystemExit("ESPN no devolvió partidos: no se guarda un reporte vacío")
+if os.environ.get("SOLO_HISTORIAL") != "1":  # las fotos extra (22/12/2026) no pisan la que usa el motor
+    with open(os.path.join(OUT, "ultimo.json"), "w", encoding="utf-8") as f:
+        json.dump(salida, f, ensure_ascii=False, indent=1)
 # Desde el 21/12/2026: historial (lo que se sabía a esa hora), además de ultimo.json. Hora de Chile.
 from zoneinfo import ZoneInfo  # noqa: E402
 ahora_cl = datetime.now(ZoneInfo("America/Santiago"))  # respeta el cambio de horario

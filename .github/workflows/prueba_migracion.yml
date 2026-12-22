@@ -1,0 +1,54 @@
+name: Prueba de la migración
+# Mismos flujos que llamará main, con hora simulada (21/12 23:35 y 16:55): no gasta créditos ni escribe datos.
+# "vivo" hace solo consultas GRATUITAS (ESPN, uso de Apify, saldo de The Odds API) y no guarda nada.
+on:
+  push:
+    branches: [migracion-autonoma]
+    paths: [".github/ejecutar_prueba"]
+permissions:
+  contents: write
+  actions: write
+  issues: write
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python -m unittest discover -s tests && python scripts/congelado.py && python scripts/verificar.py HEAD && python scripts/privacidad.py todo && (cd cloudflare && node --test) && pip install -q pyyaml && for e in normal sin_odds sin_apify; do python tests/ensayo_completo.py $e | tail -6; done
+  vivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Fuentes gratuitas en vivo (sin gastar créditos, sin guardar)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python tests/en_vivo.py
+  decidir:
+    uses: ./.github/workflows/prop_lab_decidir.yml
+    with: {rama: migracion-autonoma, reloj: prueba, simular_ahora: "2026-12-21T23:35:00-03:00"}
+  cierre:
+    needs: decidir
+    if: needs.decidir.outputs.tarea == 'cierre'
+    uses: ./.github/workflows/prop_lab_cierre.yml
+    with: {rama: migracion-autonoma, simular_ahora: "2026-12-21T23:35:00-03:00"}
+    secrets: inherit
+  diaria:
+    uses: ./.github/workflows/prop_lab.yml
+    with: {rama: migracion-autonoma, simular_ahora: "2026-12-22T16:55:00-03:00"}
+    secrets: inherit
+  guardia:
+    uses: ./.github/workflows/prop_lab_guardia.yml
+    with: {rama: migracion-autonoma, simular_ahora: "2026-12-21T22:56:00-03:00"}
+  auditor:
+    needs: decidir
+    if: needs.decidir.outputs.auditor == 'true'
+    uses: ./.github/workflows/prop_lab_auditor.yml
+    with: {rama: migracion-autonoma, simular_ahora: "2026-12-21T23:35:00-03:00"}
+    secrets: inherit

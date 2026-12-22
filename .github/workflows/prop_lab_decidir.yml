@@ -1,0 +1,28 @@
+name: Prop Lab NBA decidir
+# Despachador (22/12/2026): sin red, sin créditos y sin escribir. Dice qué toca ahora según el estado guardado.
+on:
+  workflow_call:
+    inputs:
+      reloj: {type: string, required: false, default: ""}
+      simular_ahora: {type: string, required: false, default: ""}
+      rama: {type: string, required: false, default: "prop-lab"}
+    outputs:
+      tarea: {value: "${{ jobs.decidir.outputs.tarea }}"}
+      auditor: {value: "${{ jobs.decidir.outputs.auditor }}"}
+permissions:
+  contents: read
+jobs:
+  decidir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      tarea: ${{ steps.d.outputs.tarea }}
+      auditor: ${{ steps.d.outputs.auditor }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.rama }}"}
+      - id: d
+        env:
+          RELOJ: ${{ inputs.reloj }}
+          SIMULAR_AHORA: ${{ inputs.simular_ahora }}
+        run: python3 scripts/despachador.py decidir
