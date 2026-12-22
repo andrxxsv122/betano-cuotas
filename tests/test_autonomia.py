@@ -134,13 +134,16 @@ class Cupos(unittest.TestCase):
 class Parcial(unittest.TestCase):
     """Corre referencia_odds_api.py completo en una copia, con la API simulada."""
 
-    def correr(self, saldo, falla=None, cierre=None):
+    def correr(self, saldo, falla=None, cierre=None, otro_dia=False):
         d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
         shutil.copytree(os.path.join(ROOT, "scripts"), d + "/scripts", ignore=shutil.ignore_patterns("__pycache__"))
         os.makedirs(d + "/data/operacion")
         ini = (datetime.now(timezone.utc) + timedelta(minutes=25 if cierre else 180)).strftime("%Y-%m-%dT%H:%M:%SZ")
         evs = [{"id": f"e{i}", "home_team": f"Local {i}", "away_team": f"Visita {i}", "commence_time": ini} for i in range(6)]
-        json.dump({"partidos": [{"homeTeam": e["home_team"], "awayTeam": e["away_team"]} for e in evs]}, open(d + "/data/ultimo_nba.json", "w"))
+        hoy = list(evs)
+        if otro_dia:  # Local 0 vuelve a jugar en 3 días: no debe gastar cupo hoy
+            evs.append({"id": "futuro", "home_team": "Local 0", "away_team": "Visita 9", "commence_time": (datetime.now(timezone.utc) + timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")})
+        json.dump({"partidos": [{"homeTeam": e["home_team"], "awayTeam": e["away_team"], "startTime": ini.replace("Z", ".000Z")} for e in hoy]}, open(d + "/data/ultimo_nba.json", "w"))
         dia = CAL.jornada(ini)
         json.dump({"partidos": [juego(i, ini) for i in range(6)]}, open(d + "/data/operacion/calendario.json", "w"))
         env = {**os.environ, "ODDS_API_KEY": "clave-secreta-123", "PRESUPUESTO": "" if cierre else "1", "ALTERNAS": "1", "MAX_PARTIDOS": "15", "CIERRE": "1" if cierre else "0"}
@@ -179,6 +182,11 @@ runpy.run_path({d + "/scripts/referencia_odds_api.py"!r}, run_name="__main__")
         self.assertEqual(out.count("/odds 9"), n)
         self.assertEqual(len(j["seleccion"]["sin_pedir_por_cupo"]), 6 - n)
         self.assertEqual(j["eventos_api_12h"], 6)  # lo lee NBA EXP
+
+    def test_no_paga_partidos_de_otro_dia(self):
+        out, j, _ = self.correr(5000, otro_dia=True)
+        self.assertEqual(j["seleccion"]["elegibles"], 6)
+        self.assertNotIn("futuro", out)
 
     def test_sin_cupo_o_sin_red_no_deja_referencia_vieja(self):
         for falla in ("cupo", "red"):
@@ -264,6 +272,29 @@ class Varios(unittest.TestCase):
         self.assertNotIn("persona", r.stdout + r.stderr)
         arch = g("--git-dir=r.git", "ls-tree", "-r", "--name-only", "prop-lab").stdout
         self.assertIn("data/bueno.csv", arch); self.assertNotIn("malo", arch)
+
+    def test_dos_procesos_anotan_a_la_vez(self):
+        """22/12, 12:51: la liquidación y el auditor agregaron una fila a tareas.csv a la vez y el auditor no pudo guardar."""
+        for previo in ("", "fecha,tarea\n2026-12-21,x\n"):
+            d = tempfile.mkdtemp(); self.addCleanup(shutil.rmtree, d)
+            g = lambda *a, c=d: subprocess.run(["git", *a], cwd=c, capture_output=True, text=True)  # noqa: E731
+            g("init", "--bare", "-q", "-b", "prop-lab", "r.git"); g("clone", "-q", "r.git", "w"); w = d + "/w"
+            shutil.copytree(os.path.join(ROOT, "scripts"), w + "/scripts", ignore=shutil.ignore_patterns("__pycache__"))
+            shutil.copy(os.path.join(ROOT, ".gitattributes"), w); os.makedirs(w + "/data/operacion")
+            if previo:
+                open(w + "/data/operacion/tareas.csv", "w").write(previo)
+            g("checkout", "-q", "-b", "prop-lab", c=w); g("add", ".", c=w)
+            g("-c", "user.name=a", "-c", "user.email=a@users.noreply.github.com", "commit", "-q", "-m", "x", c=w); g("push", "-q", "origin", "prop-lab", c=w)
+            g("clone", "-q", "r.git", "w2")
+            for c, fila in ((w, "2026-12-22,liquidacion"), (d + "/w2", "2026-12-22,auditor")):
+                a = c + "/data/operacion/tareas.csv"; os.makedirs(os.path.dirname(a), exist_ok=True)
+                with open(a, "a") as f:
+                    f.write(("" if previo else "fecha,tarea\n") + fila + "\n")
+                r = subprocess.run(["bash", "scripts/guardar.sh", "prueba", "data"], cwd=c, capture_output=True, text=True)
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+            final = g("--git-dir=r.git", "show", "prop-lab:data/operacion/tareas.csv").stdout.splitlines()
+            self.assertEqual(sorted(final), sorted((previo or "fecha,tarea\n").splitlines() + ["2026-12-22,liquidacion", "2026-12-22,auditor"]))
+            self.assertEqual(final[0], "fecha,tarea")
 
     def test_reutiliza_lo_pagado(self):
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as f:

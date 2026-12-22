@@ -1,0 +1,3 @@
+# Bitácoras de solo agregar: si dos procesos agregan filas a la vez, se conservan ambas (22/12/2026)
+data/operacion/tareas.csv merge=union
+data/operacion/consumo.csv merge=union

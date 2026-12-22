@@ -79,10 +79,16 @@ proximos = [e for e in eventos if datetime.fromisoformat(e["commence_time"].repl
 eventos_12h = sum(1 for e in proximos if datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")) <= ahora + timedelta(hours=12))
 if SOLO_BETANO:
     with open(os.path.join(ROOT, "data", "ultimo_nba.json"), encoding="utf-8") as f:
-        equipos_betano = {t.lower() for ev in json.load(f).get("partidos", [])
-                          for t in (ev.get("homeTeam"), ev.get("awayTeam")) if t}
-    proximos = [e for e in proximos if e["home_team"].lower() in equipos_betano
-                or e["away_team"].lower() in equipos_betano]
+        betano = [({(ev.get("homeTeam") or "").lower(), (ev.get("awayTeam") or "").lower()} - {""}, ev.get("startTime"))
+                  for ev in json.load(f).get("partidos", [])]
+
+    # desde el 22/12/2026: mismo equipo Y misma fecha (±12 h). Antes bastaba el equipo y se pagaban partidos de otros días.
+    def _en_betano(e):
+        com = datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
+        return any({e["home_team"].lower(), e["away_team"].lower()} & eq
+                   and (not ini or abs(com - datetime.fromisoformat(ini.replace("Z", "+00:00"))) <= timedelta(hours=12))
+                   for eq, ini in betano)
+    proximos = [e for e in proximos if _en_betano(e)]
 OBJ = os.environ.get("CIERRE_OBJETIVO")
 if CIERRE and OBJ and os.path.exists(OBJ):
     # Desde el 21/12/2026 (cierre v2): solo los partidos elegidos por scripts/cierre_necesario.py, emparejados por
