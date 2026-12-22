@@ -1,0 +1,39 @@
+{
+ "generado": "2026-12-22T17:41:26-03:00",
+ "partidos": [
+  {
+   "partido": "Washington Wizards - Toronto Raptors",
+   "inicio": "2026-12-23T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 184,
+   "mercados_jugador": 81,
+   "mercados_soportados": 18,
+   "props_motor": 819,
+   "registradas": 565,
+   "casas_referencia": 7
+  },
+  {
+   "partido": "Oklahoma City Thunder - Detroit Pistons",
+   "inicio": "2026-12-23T01:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 185,
+   "mercados_jugador": 82,
+   "mercados_soportados": 18,
+   "props_motor": 889,
+   "registradas": 579,
+   "casas_referencia": 7
+  },
+  {
+   "partido": "Golden State Warriors - Dallas Mavericks",
+   "inicio": "2026-12-23T03:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 154,
+   "mercados_jugador": 51,
+   "mercados_soportados": 18,
+   "props_motor": 416,
+   "registradas": 296,
+   "casas_referencia": 7
+  }
+ ],
+ "alertas": []
+}

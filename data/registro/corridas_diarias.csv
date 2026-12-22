@@ -1,2 +1,3 @@
 fecha,hora,estado,evento,run_id,partidos_betano,props_motor,filas_registradas_hoy,eventos_odds_api_12h,saldo_creditos,detalle,alertas_cobertura
 2026-12-21,22:53:59,ok,schedule,50948674229,2,1359,949,2,316,,0
+2026-12-22,17:41:26,ok,push,51164440137,3,2124,1440,3,282,"cobertura completa: cartelera 3, registrados 3, ya empezados 0, con referencia 3",0
