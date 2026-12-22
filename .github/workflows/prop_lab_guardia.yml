@@ -13,7 +13,9 @@ jobs:
   guardia:
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    concurrency: {group: guardia-prop-lab, cancel-in-progress: true}
+    concurrency:  # una simulación nunca cancela la guardia real
+      group: ${{ inputs.simular_ahora != '' && format('simulacion-guardia-{0}', github.run_id) || 'guardia-prop-lab' }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
         with: {ref: "${{ inputs.rama }}"}
