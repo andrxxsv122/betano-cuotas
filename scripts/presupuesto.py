@@ -26,8 +26,8 @@ CONSUMO_COLS = ["hora", "servicio", "tarea", "unidades", "gasto", "saldo", "limi
 COSTO_REF = 9          # créditos por partido en la corrida diaria (6 mercados + 3 alternativos)
 COSTO_CIERRE = 1       # créditos esperados de cierre por partido con referencia (solo mercados con selección)
 RESERVA_REF = 20
-COSTO_APIFY = 0.023    # US$ por partido completo, estimado con los bloqueos del 06/12 y 17/12; luego se usa lo medido
-FACTOR_CIERRE_APIFY = 1.35
+COSTO_APIFY = 0.020    # US$ por partido completo: uso real del 17 al 21/12 (US$1,19 / ~60 partidos); luego se usa lo medido
+CIERRES_DIA = 1        # partidos de cierre por jornada que se reservan en Apify
 RESERVA_APIFY = 0.30   # US$
 TOPE_EVENTOS = 15
 EVENTOS_SIN_DATO = 6   # valor histórico de config.json si no se puede leer el uso real
@@ -41,6 +41,27 @@ def dias_con_partidos(partidos, desde, hasta):
     return max(1, len(dias) if js else n)
 
 
+def cupo_hoy(total, partidos, desde, hasta, n_hoy):
+    """Reparte `total` partidos entre las jornadas que quedan: los días chicos no desperdician cupo y lo que ahorran
+    pasa a los días grandes. Busca el tope diario K más alto con suma(min(cartelera, K)) <= total."""
+    if total <= 0 or n_hoy <= 0:
+        return 0
+    n = max(1, (hasta - desde).days)
+    por_dia = {}
+    for p in partidos:
+        por_dia[CAL.jornada(p["inicio"])] = por_dia.get(CAL.jornada(p["inicio"]), 0) + 1
+    if por_dia:
+        dias = [por_dia.get((desde + timedelta(days=i)).isoformat(), 0) for i in range(1, n)]
+    else:
+        dias = [8] * (n - 1)  # sin cartelera: supuesto conservador
+    dias.append(n_hoy)
+    k = 0
+    while k < max(dias) and sum(min(g, k + 1) for g in dias) <= total:
+        k += 1
+    sobra = total - sum(min(g, k) for g in dias)
+    return min(n_hoy, max(1, k + (1 if sobra >= 1 else 0)))
+
+
 def fin_de_mes(hoy):
     return date(hoy.year + (hoy.month == 12), hoy.month % 12 + 1, 1)
 
@@ -50,9 +71,7 @@ def partidos_con_referencia(saldo, hoy, partidos, elegibles):
     if saldo is None or elegibles <= 0:
         return 0
     caben = max(0, saldo - RESERVA_REF) // (COSTO_REF + COSTO_CIERRE)
-    if caben <= 0:
-        return 0
-    return min(elegibles, max(1, caben // dias_con_partidos(partidos, hoy, fin_de_mes(hoy))))
+    return cupo_hoy(caben, partidos, hoy, fin_de_mes(hoy), elegibles)
 
 
 def sorteo(fecha, local, visita):
@@ -61,13 +80,12 @@ def sorteo(fecha, local, visita):
 
 def eventos_apify(usado, limite, fin_ciclo, hoy, partidos, n_hoy, costo):
     """Tope de partidos a pedir a Betano hoy. 0 = sin cupo."""
+    fin = max(fin_ciclo, hoy + timedelta(days=1))
     libre = limite - usado - RESERVA_APIFY
-    por_partido = costo * FACTOR_CIERRE_APIFY
     if libre < costo:
         return 0
-    dias = dias_con_partidos(partidos, hoy, max(fin_ciclo, hoy + timedelta(days=1)))
-    n = max(1, int(libre / (dias * por_partido)))
-    return min(n, TOPE_EVENTOS, n_hoy if n_hoy else TOPE_EVENTOS)
+    total = int((libre - CIERRES_DIA * costo * dias_con_partidos(partidos, hoy, fin)) / costo)
+    return min(TOPE_EVENTOS, max(1, cupo_hoy(total, partidos, hoy, fin, n_hoy or TOPE_EVENTOS)))
 
 
 def leer_consumo(ruta=CONSUMO):

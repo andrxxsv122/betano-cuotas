@@ -48,14 +48,27 @@ def convertir(j):
 
 
 def bajar(desde, hasta):
-    url = f"{SB}?dates={desde:%Y%m%d}-{hasta:%Y%m%d}&limit=900"
+    """Un día por consulta (ESPN rechaza rangos largos). Si algún día falla se devuelve None: no se guarda a medias."""
+    out = {}
+    d = desde
+    while d <= hasta:
+        dia = _bajar_dia(d)
+        if dia is None:
+            return None
+        out.update({p["id"]: p for p in dia})
+        d += timedelta(days=1)
+    return list(out.values())
+
+
+def _bajar_dia(d):
+    url = f"{SB}?dates={d:%Y%m%d}"
     for i in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 return convertir(json.loads(r.read()))
         except Exception as e:  # noqa: BLE001
-            print(f"ESPN calendario, intento {i + 1}: {type(e).__name__}", file=sys.stderr)
+            print(f"ESPN calendario, {d}, intento {i + 1}: {type(e).__name__} {getattr(e, 'code', '')}", file=sys.stderr)
             time.sleep(3 + 4 * i)
     return None
 

@@ -99,11 +99,25 @@ class Cupos(unittest.TestCase):
 
     def test_apify(self):
         ps = [juego(d, f"2026-12-{d}T23:30:00Z") for d in range(22, 32)]
-        f = lambda usado, n: PRE.eventos_apify(usado, 5.0, date(2027, 1, 1), date(2026, 12, 22), ps, n, 0.023)  # noqa: E731
-        self.assertEqual(f(0.5, 14), 13)
+        f = lambda usado, n: PRE.eventos_apify(usado, 5.0, date(2027, 1, 1), date(2026, 12, 22), ps, n, 0.02)  # noqa: E731
         self.assertEqual(f(0.5, 3), 3)
+        self.assertEqual(f(0.5, 14), 14)
         self.assertEqual(f(4.695, 5), 0)
         self.assertEqual(f(4.6, 5), 1)
+
+    def test_apify_dura_todo_el_ciclo(self):
+        g = [3, 14, 0, 5, 9, 7, 11, 4, 8, 12, 6, 7, 9, 3, 10, 5, 12, 6, 8, 4, 9, 7, 11, 5, 8, 6]  # cartelera variable
+        ps = [juego(100 * i + k, f"{date(2026, 12, 22) + timedelta(days=i)}T23:30:00Z") for i, n in enumerate(g) for k in range(n)]
+        usado, tot, minimo = 1.19, 0, 99
+        for i, n in enumerate(g):
+            if n:
+                b = PRE.eventos_apify(usado, 5.0, date(2027, 1, 17), date(2026, 12, 22) + timedelta(days=i), ps, n, 0.02)
+                usado += (b + 1) * 0.02
+                tot += b
+                minimo = min(minimo, b)
+        self.assertLess(usado, 5.0)
+        self.assertGreaterEqual(minimo, 3)
+        self.assertGreater(tot, sum(min(n, 5) for n in g))
 
     def test_sorteo_reproducible(self):
         self.assertEqual(PRE.sorteo("2026-12-22", "A", "B"), PRE.sorteo("2026-12-22", "a", "b"))

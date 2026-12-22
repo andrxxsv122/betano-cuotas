@@ -62,7 +62,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:  # mismo grupo que la corrida diaria: nunca escriben el registro a la vez
-      group: cuotas
+      group: ${{ inputs.simular_ahora != '' && format('simulacion-{0}', github.run_id) || 'cuotas' }}
       cancel-in-progress: false
     env:
       CIERRE_OBJETIVO: ${{ github.workspace }}/../cierre_objetivo.json

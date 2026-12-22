@@ -30,4 +30,4 @@ for i in range(0, 11):
     bet = PRE.eventos_apify(u["usado"], u["limite"], date.fromisoformat(u["fin"]), d, ps, n, PRE.COSTO_APIFY) if u else PRE.EVENTOS_SIN_DATO
     print(d, "cartelera", n, "· Betano", bet, "· con referencia", ref)
     saldo -= ref * (PRE.COSTO_REF + PRE.COSTO_CIERRE)
-    if u: u["usado"] += bet * PRE.COSTO_APIFY * PRE.FACTOR_CIERRE_APIFY
+    if u: u["usado"] += (bet + 1) * PRE.COSTO_APIFY

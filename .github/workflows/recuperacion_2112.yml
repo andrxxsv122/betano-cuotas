@@ -45,7 +45,7 @@ jobs:
           h=$(TZ=America/Santiago date -d "2026-12-22 03:45" +%s 2>/dev/null); s=$((h-$(date +%s))); echo "espera $s s"; [ $s -gt 0 ] && [ $s -lt 14000 ] && sleep $s || true
   pasada2:
     needs: [pasada1, espera]
-    if: ${{ !cancelled() }}
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency: {group: cuotas, cancel-in-progress: false}

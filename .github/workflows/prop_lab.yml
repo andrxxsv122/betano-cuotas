@@ -41,7 +41,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     concurrency:  # a nivel de job (funciona también cuando main llama a este flujo); mismo grupo que el cierre
-      group: cuotas
+      group: ${{ inputs.simular_ahora != '' && format('simulacion-{0}', github.run_id) || 'cuotas' }}
       cancel-in-progress: false
     env:
       EVENTO: ${{ github.event_name }}
