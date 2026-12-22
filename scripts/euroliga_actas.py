@@ -26,13 +26,13 @@ for season, top in (("E2026", 190), ("E2025", 380)):
             continue
         vacios = 0
         h = get(B % ("Header", g, season)) or {}; time.sleep(.25)
-        H.append(dict(season=season, game=g, live=d.get("Live"), **{k: v for k, v in h.items() if not isinstance(v, (dict, list))}))
+        H.append({"season": season, "game": g, "live": d.get("Live"), **{k: v for k, v in h.items() if not isinstance(v, (dict, list))}})
         for part in ("ByQuarter", "EndOfQuarter"):
-            for r in d.get(part) or []: Q.append(dict(season=season, game=g, tipo=part, **r))
+            for r in d.get(part) or []: Q.append({"season": season, "game": g, "tipo": part, **r})
         for i, t in enumerate(d["Stats"]):
-            for r in t.get("PlayersStats") or []: P.append(dict(season=season, game=g, lado=i, equipo_nombre=t.get("Team"), **r))
+            for r in t.get("PlayersStats") or []: P.append({"season": season, "game": g, "lado": i, "equipo_nombre": t.get("Team"), **r})
             for k in ("tmr", "totr"):
-                if t.get(k): P.append(dict(season=season, game=g, lado=i, equipo_nombre=t.get("Team"), Player=k, **t[k]))
+                if t.get(k): P.append({"season": season, "game": g, "lado": i, "equipo_nombre": t.get("Team"), **t[k], "Player": k})
 def w(n, rows):
     cols = []
     for r in rows:
