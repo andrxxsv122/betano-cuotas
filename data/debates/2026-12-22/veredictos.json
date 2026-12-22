@@ -1,0 +1,68 @@
+{
+ "generado": "2026-12-22 17:43",
+ "props": {
+  "Oklahoma City Thunder - Detroit Pistons|Duncan Robinson|ast|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "PASAR",
+     "pr": 61
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 57
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 62
+    }
+   },
+   "bots": {
+    "pre": "La justa es 61,3 % contra 60,6 % implícita: apenas 0,6 puntos, y con el extremo bajo quedo en -0,6. Eso es precio prácticamente exacto, no hay de dónde sacar plata. Además, el historial de Betano en este mercado marca ROI -6,0 en 1.217 casos. Paso.",
+    "rac": "Viene cumpliendo: 7 de los últimos 10, 10 de 15 y 15 de 21 en la temporada. Todo sobre el 60,6 % que pide la cuota. Lo flojo es el L5, 3 de 5, con un 4 y un 6 entre los más recientes. Igual me subo a la tendencia.",
+    "reg": "Promedia 2,5 en los últimos diez, justo la línea. El 15 de 21 bajo la línea (71 %) se ve alto para alguien con ese promedio y podría corregirse. El 6 reciente infla el promedio, así que tampoco veo un extremo claro que apostar en contra. Paso.",
+    "min": "Juega 31,4 minutos en los últimos cinco, con dos días desde el último partido, sin figurar en el reporte y sin bajas nuevas de titulares. El rol se ve estable, pero con esos minutos caben tres asistencias fácilmente. La oportunidad no me inclina hacia el menos.",
+    "riv": "No hay ningún registro contra OKC, así que el cruce de hoy queda sin medir. Ante rivales recientes quedó bajo la línea siete veces; pasó con 6 a BOS, 4 a PHX y 3 a BOS. Eso no dice cómo lo defenderá Oklahoma City. Paso.",
+    "var": "Piso 1, promedio 2,5 y línea 2,5. Cinco de diez quedaron en 2, a una sola asistencia de perder, y hubo un 3, un 4 y un 6. El margen es mínimo. Con cuota 1,65 no me pagan ese riesgo. Paso.",
+    "cal": "La base es razonable: 21 partidos, seis casas de referencia, cinco con los dos lados, línea de más/menos y sin alarmas. Alcanza para decidir. La ventaja es mínima (0,6 puntos) y negativa en el extremo bajo, así que apoyo solo como Limpia, con poca convicción.",
+    "dia": "Pierde con apenas tres asistencias. Cinco de sus últimos diez quedaron en 2, al borde. En el L5 ya falló dos veces, con 4 y 6. Juega sobre 31 minutos, no hay datos contra OKC, el extremo bajo da -0,6 y el mercado en Betano trae ROI -6,0.",
+    "mod": "Mi modelo no entrega número para Duncan Robinson en este mercado, así que no tengo probabilidad propia que comparar con el 60,6 % implícito. Los promedios y aciertos no son mi modelo y no los voy a usar para inventar uno. Paso.",
+    "agr": "El valor esperado con el promedio es positivo, aunque chico: 61,3 % contra 60,6 %. Se suman 15 de 21 en la temporada, 7 de 10 reciente, rol estable y cero alarmas. El extremo bajo en -0,6 pesa, pero voy con stake mínimo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Limpia",
+    "pr": 60,
+    "stake_u": 0,
+    "texto": "Cumple Limpia (en prueba), pero mi cálculo no justifica stake. Probabilidad: 58-63 %. Ventaja: +0,6 puntos con promedio; -0,6 con extremo bajo.\nA favor: 15 de 21 en la temporada; cinco casas con ambos lados, sin alarmas.\nEn contra: promedio reciente igual a la línea, con cinco de diez en 2; Betano registra ROI -6,0 en este mercado (dato general, no del jugador).\nStake: Kelly=(0,58×1,65−1)/0,65=−0,066; (Kelly/4)/0,02=−0,83 u, o sea 0 u.\nRevisar: cuota (bajo 1,63 se pierde la ventaja promedio), reporte de lesiones, minutos esperados y cambios de rol."
+   }
+  }
+ }
+}
