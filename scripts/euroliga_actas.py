@@ -12,6 +12,7 @@ def get(u):
         except urllib.error.HTTPError as e:
             log.append([u, e.code])
             if e.code in (401, 403, 404): return None
+            if e.code == 429: time.sleep(min(int(e.headers.get("Retry-After") or 25), 60))
         except Exception as e:
             log.append([u, repr(e)[:120]])
         time.sleep(2 + 3 * i)
@@ -19,10 +20,21 @@ from concurrent.futures import ThreadPoolExecutor
 S = os.environ.get("LIGAS") or "E2026"
 top = 185 if S == "E2026" else 380
 P, Q, H = [], [], []
-def one(g):
-    time.sleep(.2)
-    return g, get(B % ("Boxscore", g, S)), get(B % ("Header", g, S)) or {}
-with ThreadPoolExecutor(4) as ex: R = list(ex.map(one, range(1, top + 1)))
+T0 = time.time(); hechos = set(); prev = {}
+for n in ("jugadores", "cuartos", "partidos"):
+    f = f"{OUT}/{S}_{n}.csv"
+    prev[n] = list(csv.DictReader(open(f, encoding="utf-8"))) if os.path.exists(f) else []
+P, Q, H = prev["jugadores"], prev["cuartos"], prev["partidos"]
+hechos = {int(r["game"]) for r in H}; R = []; vacios = 0
+for g in range(1, top + 1):
+    if g in hechos: continue
+    if time.time() - T0 > 1500 or vacios > 8: break
+    d = get(B % ("Boxscore", g, S)); time.sleep(1.1)
+    if not d or not d.get("Stats"): vacios += 1; continue
+    vacios = 0
+    h = (get(B % ("Header", g, S)) or {}) if S == "E2026" else {}
+    if h: time.sleep(1.1)
+    R.append((g, d, h))
 for g, d, h in R:
     if not d or not d.get("Stats"): continue
     H.append({"season": S, "game": g, "live": d.get("Live"), **{k: v for k, v in h.items() if not isinstance(v, (dict, list))}})
