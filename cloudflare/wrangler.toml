@@ -1,0 +1,7 @@
+name = "prop-lab-reloj"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+[triggers]
+crons = ["5-55/10 * * * *"]
+[vars]
+MODO = "simulacion"

@@ -8,8 +8,9 @@ Desde el 21/12/2026 ("cierre v2"):
   REAL de captura (objetivo 15–30 min; aceptable 5–30; fuera de eso no se guarda como cierre).
 - Un partido se intenta UNA sola vez (data/registro/cierres_log.csv): no se gasta dos veces por el mismo partido.
 - Solo partidos con al menos una prop Valor/Buena/Limpia de hoy sin resultado y sin cierre.
-- Reserva de créditos: con el último saldo conocido de The Odds API (data/referencia/**), solo procede si
-  después de gastar ~CREDITOS_POR_PARTIDO por partido quedan al menos RESERVA (20). Sin saldo verificable, omite.
+- Reserva de créditos: con el último saldo conocido de The Odds API (data/referencia/**), solo pide referencia si
+  después quedan al menos RESERVA (20). Desde el 22/12/2026 pide solo los mercados con selección (1 crédito cada
+  uno) y, si no hay cupo, el partido igual se cierra con la cuota de Betano, sin CLV.
 - Interruptor: .github/cierre_automatico = "activo" o "pausado" (FORZAR=1 lo ignora; solo para pruebas manuales).
 
 Salidas: imprime el detalle; escribe necesario/partidos/creditos en $GITHUB_OUTPUT, un resumen en
@@ -27,6 +28,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import reglas as RG  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Mercado principal de The Odds API de cada estadística (desde el 22/12/2026 el cierre pide solo los que tienen selección)
+MERCADO = {"pts": "player_points", "reb": "player_rebounds", "ast": "player_assists", "triples": "player_threes",
+           "rob": "player_steals", "tap": "player_blocks"}
 CSV = os.path.join(ROOT, "data", "registro", "props.csv")
 LOG = os.path.join(ROOT, "data", "registro", "cierres_log.csv")
 INTERRUPTOR = os.path.join(ROOT, ".github", "cierre_automatico")
@@ -82,6 +86,8 @@ def objetivo(filas, ahora, desde_min, hasta_min, intentados=frozenset()):
         o = out.setdefault(k, {"partido": r["partido"], "inicio": r["inicio"], "props_recomendables": 0,
                                "min_al_inicio": round((ini - ahora).total_seconds() / 60, 1)})
         o["props_recomendables"] += 1
+        if r.get("stat") in MERCADO:
+            o["mercados"] = sorted(set(o.get("mercados", [])) | {MERCADO[r["stat"]]})
     return sorted(out.values(), key=lambda x: x["inicio"])
 
 
@@ -98,6 +104,18 @@ def saldo_creditos(root=ROOT):
         if mejor is None or clave > mejor[0]:
             mejor = (clave, c, p)
     return (mejor[1], os.path.relpath(mejor[2], root)) if mejor else (None, None)
+
+
+def asignar_referencia(objs, saldo, reserva):
+    """Desde el 22/12/2026: sin cupo de The Odds API el partido igual se cierra con la cuota de Betano (sin CLV).
+    Marca en cada objetivo si se pide referencia; el costo es 1 crédito por mercado con selección."""
+    libre = max(0, (saldo or 0) - reserva)
+    for o in objs:
+        costo = len(o.get("mercados") or MERCADO)
+        o["con_referencia"] = libre >= costo
+        o["creditos"] = costo if o["con_referencia"] else 0
+        libre -= o["creditos"]
+    return objs
 
 
 def recortar_por_credito(objs, saldo, por_partido, reserva):
@@ -122,7 +140,6 @@ def leer_csv(ruta):
 def main():
     desde = _env_int("COMPUERTA_MIN", 10)
     hasta = _env_int("COMPUERTA_MAX", 30)
-    por_partido = _env_int("CREDITOS_POR_PARTIDO", 6)
     reserva = _env_int("RESERVA", 20)
     sim = os.environ.get("SIMULAR_AHORA")
     ahora = datetime.fromisoformat(sim) if sim else datetime.now(timezone.utc)
@@ -137,16 +154,14 @@ def main():
     intentados = ya_intentados(leer_csv(LOG))
     objs = objetivo(filas, ahora, desde, hasta, intentados)
     saldo, fuente = saldo_creditos()
-    elegidos = recortar_por_credito(objs, saldo, por_partido, reserva)
+    elegidos = asignar_referencia(objs, saldo, reserva)
     motivo = ""
     if inter != "activo" and not forzar:
         elegidos, motivo = [], f"interruptor .github/cierre_automatico = {inter}"
-    elif objs and saldo is None:
-        motivo = "sin saldo de créditos verificable: se omite"
-    elif len(elegidos) < len(objs):
-        motivo = f"reserva de {reserva} créditos: solo caben {len(elegidos)} de {len(objs)} partidos"
+    elif any(not o["con_referencia"] for o in elegidos):
+        motivo = f"sin cupo de The Odds API (reserva {reserva}): cierre solo con Betano, sin CLV, en parte o todo"
     necesario = bool(elegidos)
-    gasto = por_partido * len(elegidos)
+    gasto = sum(o["creditos"] for o in elegidos)
     hora_scl = ahora.astimezone(SCL).strftime("%Y-%m-%d %H:%M:%S %Z")
     lineas = [f"Hora: {hora_scl}{' (SIMULADA)' if sim else ''} · compuerta {desde}–{hasta} min · interruptor: {inter}",
               f"Partidos candidatos: {len(objs)} · elegidos: {len(elegidos)} · ya intentados (log): {len(intentados)}",
@@ -155,13 +170,13 @@ def main():
         ini_scl = datetime.fromisoformat(o["inicio"].replace("Z", "+00:00")).astimezone(SCL).strftime("%H:%M")
         marca = "ELEGIDO" if o in elegidos else "omitido"
         lineas.append(f"  - {marca}: {o['partido']} · inicio {ini_scl} Chile · faltan {o['min_al_inicio']} min · "
-                      f"{o['props_recomendables']} props recomendables")
+                      f"{o['props_recomendables']} props recomendables · {o['creditos']} créditos")
     if motivo:
         lineas.append(f"Motivo: {motivo}")
     lineas.append(f"Cierre necesario: {'true' if necesario else 'false'}")
     print("\n".join(lineas))
     if motivo and objs:
-        print(f"::warning::Cierre omitido o recortado: {motivo}")
+        print(f"::warning::Cierre omitido o parcial: {motivo}")
     ruta_obj = os.environ.get("CIERRE_OBJETIVO")
     if ruta_obj:
         with open(ruta_obj, "w", encoding="utf-8") as f:
@@ -170,6 +185,9 @@ def main():
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
             fh.write(f"necesario={'true' if necesario else 'false'}\npartidos={len(elegidos)}\ncreditos={gasto}\n")
+            fh.write(f"referencia={'true' if any(o['con_referencia'] for o in elegidos) else 'false'}\n")
+            # Betano: se pide solo el partido objetivo (+1 por si la búsqueda trae un partido virtual homónimo)
+            fh.write(f"busqueda={','.join(o['partido'] for o in elegidos)}\nmax_eventos={len(elegidos) + 1}\n")
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as fh:
             fh.write("### Compuerta de cierre\n\n```\n" + "\n".join(lineas) + "\n```\n")

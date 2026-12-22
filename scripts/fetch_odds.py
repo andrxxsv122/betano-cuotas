@@ -6,6 +6,7 @@ Variables de entorno:
   MODO          "resumen" (mercados principales, barato) o "completo" (todos los mercados)
   HORAS         ventana de tiempo: 3, 12 o 24 (por defecto 24)
   BUSQUEDA      equipos/jugadores/partidos separados por coma (opcional; activa modo completo)
+  MAX_EVENTOS   tope de partidos (opcional; por defecto config.json). Lo calcula scripts/presupuesto.py
   LIGAS         ligas separadas por coma (opcional; si no, usa config.json)
 """
 import json
@@ -13,11 +14,12 @@ import os
 import sys
 import urllib.request
 import urllib.error
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ACTOR = "blackfalcondata~betano-scraper"
-CHILE = timezone(timedelta(hours=-3))
+CHILE = ZoneInfo("America/Santiago")  # respeta el cambio de hora
 ALIASES = {
     "futbol": "futbol", "fútbol": "futbol", "football": "futbol", "soccer": "futbol",
     "nba": "nba",
@@ -51,6 +53,8 @@ def build_input(cfg, sport_cfg, mode, horas, busqueda, ligas):
         "maxEvents": cfg["max_partidos_completo"] if mode == "completo" else cfg["max_partidos_resumen"],
         "markets": cfg["mercados_completo"] if mode == "completo" else ["main"],
     }
+    if (os.environ.get("MAX_EVENTOS") or "").isdigit():
+        inp["maxEvents"] = max(1, int(os.environ["MAX_EVENTOS"]))
     if busqueda:
         inp["searchQueries"] = busqueda
     elif ligas or sport_cfg["ligas"]:
@@ -63,12 +67,12 @@ def build_input(cfg, sport_cfg, mode, horas, busqueda, ligas):
 def run_actor(token, actor_input):
     url = (
         f"https://api.apify.com/v2/acts/{ACTOR}/run-sync-get-dataset-items"
-        f"?token={token}&timeout=280"
+        f"?timeout=280"
     )
     req = urllib.request.Request(
         url,
         data=json.dumps(actor_input).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {token}"},
         method="POST",
     )
     try:
@@ -77,7 +81,8 @@ def run_actor(token, actor_input):
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")[:2000]
         print(f"Error HTTP {e.code} de Apify:\n{body}", file=sys.stderr)
-        sys.exit(1)
+        # 402/403 = cupo mensual agotado o cuenta bloqueada: reintentar no sirve (código 3)
+        sys.exit(3 if e.code in (402, 403) else 1)
 
 
 def parse_time(iso):

@@ -1,0 +1,99 @@
+name: Prop Lab NBA programado (diaria y cierre)
+run-name: "Prop Lab · ${{ inputs.reloj || github.event_name }} · ${{ inputs.tarea || 'auto' }}${{ inputs.simular_ahora && ' · simulación' || '' }}"
+
+# ÚNICO archivo de Prop Lab en main. No contiene lógica: horarios y llamadas a los flujos de la rama prop-lab.
+# Relojes: 1) Cloudflare (cada 10 min, workflow_dispatch tarea=auto)  2) este horario  3) la guardia de cierres.
+# El despachador decide qué toca según el estado guardado, así que un disparo repetido o atrasado no duplica nada.
+# Reversión: volver al commit df5aeee de este archivo.
+on:
+  schedule:
+    - cron: "1-51/10 12-23 * * *"
+      timezone: "America/Santiago"
+    - cron: "1-51/10 0-2 * * *"
+      timezone: "America/Santiago"
+    - cron: "11,41 5,6,9,10 * * *"
+      timezone: "America/Santiago"
+  push:
+    branches: [main]
+    paths: [".github/workflows/prop_lab_cierre_programado.yml"]
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: "auto, diaria, cierre, liquidacion, lesiones, auditor o guardia"
+        default: "auto"
+      reloj:
+        description: "Quién llama (cloudflare, guardia, manual)"
+        default: "manual"
+      simular_ahora:
+        description: "Hora simulada (ISO). Con simulación nunca se consulta ni se escribe."
+        default: ""
+      forzar:
+        description: "true = repetir aunque ya esté hecho"
+        default: "false"
+
+permissions:
+  contents: write
+  actions: write
+  issues: write
+
+jobs:
+  espera:  # un disparo del horario entre las 14:30 y las 16:45 espera hasta la hora de la diaria
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 145
+    permissions: {contents: read}
+    concurrency: {group: espera-diaria, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: prop-lab}
+      - run: python3 scripts/despachador.py esperar
+
+  decidir:
+    needs: espera
+    if: ${{ !cancelled() && (github.event_name != 'workflow_dispatch' || inputs.tarea == 'auto') }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab_decidir.yml@prop-lab
+    with:
+      reloj: ${{ inputs.reloj || github.event.schedule || github.event_name }}
+      simular_ahora: ${{ github.event_name == 'push' && '2026-12-21T23:35:00-03:00' || inputs.simular_ahora || '' }}
+
+  cierre:
+    needs: decidir
+    if: ${{ !cancelled() && (needs.decidir.outputs.tarea == 'cierre' || inputs.tarea == 'cierre' || inputs.tarea == 'ambas') }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab_cierre.yml@prop-lab
+    with:
+      simular_ahora: ${{ github.event_name == 'push' && '2026-12-21T23:35:00-03:00' || inputs.simular_ahora || '' }}
+    secrets: inherit
+
+  diaria:
+    needs: decidir
+    if: ${{ !cancelled() && (needs.decidir.outputs.tarea == 'diaria' || inputs.tarea == 'diaria' || inputs.tarea == 'ambas') }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab.yml@prop-lab
+    with:
+      forzar: ${{ inputs.forzar || 'false' }}
+      simular_ahora: ${{ inputs.simular_ahora || '' }}
+    secrets: inherit
+
+  guardia:
+    needs: diaria
+    if: ${{ !cancelled() && (needs.diaria.result == 'success' || inputs.tarea == 'guardia') }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab_guardia.yml@prop-lab
+    with:
+      simular_ahora: ${{ inputs.simular_ahora || '' }}
+
+  ligera:
+    needs: decidir
+    if: ${{ !cancelled() && github.event_name != 'push' && !inputs.simular_ahora && (contains(fromJSON('["liquidacion","lesiones"]'), needs.decidir.outputs.tarea) || contains(fromJSON('["liquidacion","lesiones"]'), inputs.tarea)) }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab_ligera.yml@prop-lab
+    with:
+      tarea: ${{ needs.decidir.outputs.tarea || inputs.tarea }}
+      reloj: ${{ inputs.reloj || github.event.schedule || '' }}
+      forzar: ${{ inputs.forzar || 'false' }}
+
+  auditor:
+    needs: decidir
+    if: ${{ !cancelled() && (needs.decidir.outputs.auditor == 'true' || inputs.tarea == 'auditor') }}
+    uses: andrxxsv122/betano-cuotas/.github/workflows/prop_lab_auditor.yml@prop-lab
+    with:
+      reloj: ${{ inputs.reloj || github.event.schedule || '' }}
+      simular_ahora: ${{ github.event_name == 'push' && '2026-12-21T23:35:00-03:00' || inputs.simular_ahora || '' }}
+    secrets: inherit

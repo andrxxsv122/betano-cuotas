@@ -1,0 +1,76 @@
+name: Recuperación 21-12 (estadísticas y liquidación)
+# Encargo del 22/12/2026. Usa el código de PRODUCCIÓN (prop-lab) y solo ESPN. Pasada 1: partidos ya terminados.
+# Pasada 2: espera hasta las 03:45 de Chile por LAL-IND y LAC-DEN. No crea predicciones ni toca cuotas.
+on:
+  push:
+    branches: [migracion-autonoma]
+    paths: [".github/ejecutar_recuperacion"]
+permissions:
+  contents: write
+jobs:
+  pasada1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency: {group: cuotas, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: prop-lab}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Estadísticas, liquidación y verificación
+        run: |
+          antes=$(wc -l < data/registro/props.csv)
+          python scripts/estadisticas_espn.py
+          python scripts/registro.py liquidar
+          python scripts/verificar.py HEAD
+          [ "$antes" = "$(wc -l < data/registro/props.csv)" ] || { echo "::error::cambió el número de filas"; exit 1; }
+          python - <<'P'
+          import csv, collections
+          r = [x for x in csv.DictReader(open("data/registro/props.csv")) if x["fecha_et"] == "2026-12-21"]
+          print("Filas del 21/12:", len(r), dict(collections.Counter(x["estado"] or "sin_revisar" for x in r)), dict(collections.Counter(x["resultado"] or "-" for x in r)))
+          g = {(x["partido_id"], x["fecha"]) for x in csv.DictReader(open("data/estadisticas/jugadores_partidos.csv")) if x["fecha"] >= "2026-12-20"}
+          print("Partidos con estadísticas:", dict(collections.Counter(f for _, f in g)))
+          P
+      - name: Guardar
+        run: |
+          git config user.name "cuotas-bot"; git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/estadisticas data/registro
+          git diff --cached --quiet || git commit -m "Prop Lab liquidación recuperada 21-12 $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin prop-lab && git push origin HEAD:prop-lab && exit 0; sleep 10; done; exit 1
+  espera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - run: |
+          h=$(TZ=America/Santiago date -d "2026-12-22 03:45" +%s 2>/dev/null); s=$((h-$(date +%s))); echo "espera $s s"; [ $s -gt 0 ] && [ $s -lt 14000 ] && sleep $s || true
+  pasada2:
+    needs: [pasada1, espera]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency: {group: cuotas, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: prop-lab}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Estadísticas, liquidación y verificación
+        run: |
+          antes=$(wc -l < data/registro/props.csv)
+          python scripts/estadisticas_espn.py
+          python scripts/registro.py liquidar
+          python scripts/verificar.py HEAD
+          [ "$antes" = "$(wc -l < data/registro/props.csv)" ] || { echo "::error::cambió el número de filas"; exit 1; }
+          python - <<'P'
+          import csv, collections
+          r = [x for x in csv.DictReader(open("data/registro/props.csv")) if x["fecha_et"] == "2026-12-21"]
+          print("Filas del 21/12:", len(r), dict(collections.Counter(x["estado"] or "sin_revisar" for x in r)), dict(collections.Counter(x["resultado"] or "-" for x in r)))
+          g = {(x["partido_id"], x["fecha"]) for x in csv.DictReader(open("data/estadisticas/jugadores_partidos.csv")) if x["fecha"] >= "2026-12-20"}
+          print("Partidos con estadísticas:", dict(collections.Counter(f for _, f in g)))
+          P
+      - name: Guardar
+        run: |
+          git config user.name "cuotas-bot"; git config user.email "cuotas-bot@users.noreply.github.com"
+          git add data/estadisticas data/registro
+          git diff --cached --quiet || git commit -m "Prop Lab liquidación recuperada 21-12 $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do git pull --rebase origin prop-lab && git push origin HEAD:prop-lab && exit 0; sleep 10; done; exit 1

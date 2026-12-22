@@ -100,9 +100,8 @@ def main():
     with open(f"{OUT}/ultimo_resumen.json", "w") as f:
         json.dump(resumen, f, ensure_ascii=False, indent=1)
     uso = get("account/usage", {}, key)
-    if uso is not None:
-        with open(f"{OUT}/uso.json", "w") as f:
-            json.dump(uso, f, ensure_ascii=False, indent=1)
+    if uso is not None:  # solo límites: la respuesta trae datos personales de la cuenta y el repositorio es público
+        print("Límites SGO:", json.dumps((uso.get("data") or {}).get("rateLimits", {}).get("per-month", {})))
     print(f"Guardados {len(crudo)} partidos")
 
 

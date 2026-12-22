@@ -1,0 +1,49 @@
+name: Prop Lab NBA tareas gratuitas
+# Liquidación y lesiones (22/12/2026). Solo ESPN (gratis): no dependen de la captura diaria, de Apify ni de The Odds API.
+on:
+  workflow_call:
+    inputs:
+      tarea: {type: string, required: true}   # liquidacion | lesiones
+      reloj: {type: string, required: false, default: ""}
+      forzar: {type: string, required: false, default: "false"}
+      rama: {type: string, required: false, default: "prop-lab"}
+permissions:
+  contents: write
+jobs:
+  ligera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency: {group: cuotas, cancel-in-progress: false}
+    env:
+      RELOJ: ${{ inputs.reloj }}
+      RUN_ID: ${{ github.run_id }}
+      TAREA: ${{ inputs.tarea }}
+      FORZAR: ${{ inputs.forzar == 'true' && '1' || '0' }}
+      RAMA_DATOS: ${{ inputs.rama }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ inputs.rama }}"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Confirmar que sigue pendiente
+        id: c
+        run: python scripts/despachador.py confirmar "$TAREA"
+      - name: Estadísticas y liquidación
+        id: liq
+        if: steps.c.outputs.sigue == 'true' && inputs.tarea == 'liquidacion'
+        run: |
+          python scripts/calendario.py || true
+          ok=0; for i in 1 2 3; do python scripts/estadisticas_espn.py && ok=1 && break; sleep 30; done
+          [ $ok = 1 ] || exit 1
+          python scripts/registro.py liquidar
+          python scripts/verificar.py HEAD || { git checkout HEAD -- data/registro; exit 1; }
+      - name: Foto de lesiones (solo historial; no pisa la que usa el motor)
+        id: les
+        if: steps.c.outputs.sigue == 'true' && inputs.tarea == 'lesiones'
+        env: {SOLO_HISTORIAL: "1", EXIGIR_DATOS: "1"}
+        run: for i in 1 2 3; do python scripts/lesiones_espn.py && exit 0; sleep 30; done; exit 1
+      - name: Marcar y guardar
+        if: always() && steps.c.outputs.sigue == 'true'
+        run: |
+          python scripts/despachador.py marcar "$TAREA" "${{ job.status == 'success' && 'ok' || 'fallo' }}"
+          bash scripts/guardar.sh "Prop Lab $TAREA" data

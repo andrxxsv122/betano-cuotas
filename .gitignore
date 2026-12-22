@@ -1,1 +1,6 @@
 __pycache__/
+# Privacidad: respuestas de cuenta y secretos locales
+uso.json
+.env
+.env.*
+.dev.vars
