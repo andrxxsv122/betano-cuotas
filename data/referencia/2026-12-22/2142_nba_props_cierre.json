@@ -1,0 +1,1046 @@
+{
+ "descargado": "2026-12-22T21:42:19.167425-03:00",
+ "mercados": "player_points,player_rebounds,player_assists,player_threes,player_steals,player_blocks",
+ "regiones": "us",
+ "casas_pedidas": "fanduel,draftkings,betmgm,betrivers,bovada,betonlineag,mybookieag,williamhill_us,pinnacle,lowvig",
+ "cierre": true,
+ "partidos": [
+  {
+   "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
+   "sport_key": "basketball_nba",
+   "sport_title": "NBA",
+   "commence_time": "2026-12-23T01:10:00Z",
+   "home_team": "Oklahoma City Thunder",
+   "away_team": "Detroit Pistons",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:41:23Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.34,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.58,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.94,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.83,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "John Collins",
+         "price": 2.3,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "John Collins",
+         "price": 1.6,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.08,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.72,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 2.32,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 1.59,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Paul Reed Jr",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Paul Reed Jr",
+         "price": 2.14,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 1.72,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 2.08,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.77,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.02,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.8,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 1.98,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.83,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 1.94,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 1.6,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 2.3,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:41:24Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.96,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.79,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.99,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.77,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.79,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 1.96,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.71,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 2.07,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 2.32,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 1.57,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.7,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 2.09,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 1.99,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 2.26,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 1.6,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.32,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.57,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.54,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.4,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.62,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.23,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.72,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Paul Reed Jr",
+         "price": 1.74,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Paul Reed Jr",
+         "price": 2.02,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "John Collins",
+         "price": 2.3,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "John Collins",
+         "price": 1.58,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:41:50Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.74,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 2.0,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.74,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 2.0,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.1,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.67,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.95,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.8,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.0,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.74,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 1.69,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 2.05,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.61,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.25,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 2.3,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 1.57,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 1.62,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 2.2,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "bovada",
+     "title": "Bovada",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:42:14Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.61,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.25,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 2.8,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 1.41,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.5,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 2.5,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 2.0,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.77,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 2.9,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.38,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 1.43,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 2.7,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.3,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.59,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.36,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 3.05,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.8,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 1.95,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 2.6,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 1.47,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 1.42,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 2.75,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 2.25,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 1.61,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.69,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 2.1,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 2.5,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 1.5,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 2.0,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 2.85,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 1.4,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.54,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.4,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.55,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.48,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "John Collins",
+         "price": 2.3,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "John Collins",
+         "price": 1.59,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.74,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 1.54,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 2.4,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 2.3,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 1.59,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.69,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 2.1,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 2.65,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.45,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Paul Reed Jr",
+         "price": 1.74,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Paul Reed Jr",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.47,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.6,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.95,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.8,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.8,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.41,
+         "point": 6.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betrivers",
+     "title": "BetRivers",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:41:50Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.2,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.62,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.66,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 2.12,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.05,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.71,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.63,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.17,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.95,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.77,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.74,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 2.0,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Duncan Robinson",
+         "price": 2.38,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Duncan Robinson",
+         "price": 1.53,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.55,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.33,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.7,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.07,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.66,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 2.12,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Joe",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Joe",
+         "price": 2.0,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Huerter",
+         "price": 1.62,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Huerter",
+         "price": 2.18,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Paul Reed Jr",
+         "price": 1.56,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Paul Reed Jr",
+         "price": 2.28,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "pinnacle",
+     "title": "Pinnacle",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-23T00:41:52Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Ausar Thompson",
+         "price": 1.98,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Ausar Thompson",
+         "price": 1.78,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Daniss Jenkins",
+         "price": 1.78,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Daniss Jenkins",
+         "price": 1.97,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Isaiah Hartenstein",
+         "price": 1.76,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Isaiah Hartenstein",
+         "price": 1.99,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 2.14,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Shai Gilgeous-Alexander",
+         "price": 1.66,
+         "point": 5.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "credito": {
+  "usados": "219",
+  "restantes": "281",
+  "ultimo_costo": "1"
+ },
+ "partidos_disponibles": 1,
+ "eventos_api_12h": 2
+}
