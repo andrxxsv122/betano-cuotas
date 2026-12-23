@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-23 17:42 (Chile)",
+ "props": {
+  "Washington Wizards - Cleveland Cavaliers|Kyshawn George|ast|3.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 59
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 55
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 55
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 61
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1,72 (58,1 % implícita) y la referencia promedia 62,2 %: 4,0 puntos a favor. La casa más pesimista deja -0,2, así que el margen es frágil. Con el promedio apuesto, pero chico. Solo dos casas traen ambos lados.",
+    "rac": "L10 de 6/10 y L15 de 10/15 acompañan, pero en los últimos cinco va 2/5 y sus dos más recientes fueron 3 y 1. No veo una racha vigente que seguir. Paso.",
+    "reg": "Los últimos cinco (2/5) están bajo su temporada (18/30, 60 %) y el promedio de diez es 3,9, sobre la línea. Espero un retorno hacia ese 60 %, apenas sobre el 58,1 implícito. A favor, sin entusiasmo.",
+    "min": "Promedia 32,8 minutos en los últimos cinco, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. La oportunidad está. En contra: jugó hace un día y no hay dato que indique más creación para él.",
+    "riv": "Contra CLE hay un solo registro, 11 asistencias. Llama la atención, pero un partido no es tendencia. Los rivales recientes dan de todo, de 1 a 7. El cruce no me permite inclinarme.",
+    "var": "Piso de 1 y rango de 1 a 7 en los últimos diez: muy disperso. El promedio, 3,9, supera la línea por apenas 0,4. Acertó 6 de 10. Con una cuota que exige 58,1 %, el colchón no compensa el riesgo.",
+    "cal": "30 partidos, cinco casas de referencia, línea de más/menos y sin alarmas: alcanza para decidir. La debilidad es que solo dos casas tienen ambos lados y varias aparecen con asterisco. A favor, con confianza moderada.",
+    "dia": "Puede perder: 2/5 reciente, 3 y 1 en los últimos dos, y piso de 1. El extremo bajo da -0,2, o sea, una casa no ve ventaja. El 11 contra CLE es un solo partido y puede inflar expectativas.",
+    "mod": "Mi modelo no tiene número para este jugador en este mercado. Sin probabilidad propia no comparo contra el 58,1 % implícito. Los promedios de la ficha no lo reemplazan. Paso.",
+    "agr": "Con 62,2 % de referencia y cuota 1,72, el valor esperado es cercano a +7 %. Minutos altos, sin alarmas y 10/15 reciente. El 2/5 no me asusta. A favor, asumiendo que el extremo bajo queda en -0,2."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Buena",
+    "pr": 59,
+    "stake_u": 0,
+    "texto": "Buena (en prueba): 4,0 puntos con el promedio, -0,2 con el extremo bajo, sin alarmas. Probabilidad estimada: 57,9 % a 62,2 %. A favor: referencia 62,2 % contra 58,1 % implícito; 32,8 minutos y 10/15 reciente. En contra: 2/5 en los últimos cinco; piso de 1, alta dispersión. Stake: p=0,579; Kelly=(0,579×1,72−1)/0,72=-0,006; (Kelly/4)/0,02 es negativo: 0 u. La categoría permite hasta 0,5 u, pero mi cuenta no lo respalda; queda para registro. Revisar antes del partido: cuota de Betano, línea, reporte de lesiones y minutos tras jugar hace un día. Sobre 1,72 la cuenta cambia solo si supera el equilibrio."
+   }
+  },
+  "Atlanta Hawks - Detroit Pistons|Nickeil Alexander-Walker|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 64
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "var": {
+     "v": "A FAVOR",
+     "pr": 59
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "Cuota 1,83 implica 54,6 % y la referencia justa da 57,2 %: +2,5 puntos, +1,7 en el extremo bajo, con 6 casas de dos lados. Ventaja chica pero real según el mercado. El historial Betano en asistencias (ROI -5,8 %, n=1252) recuerda no inflar el stake.",
+    "rac": "El Menos 3.5 salió en 7 de los últimos 10, 10 de 15 y 19 de 28 en la temporada. En los últimos 5 baja a 3 de 5, con un 6 y un 4. La tendencia sigue a favor, aunque menos firme en lo más reciente.",
+    "reg": "Promedio de los últimos 10: 3,1, bajo la línea 3,5. Temporada: 19 de 28 bajo (68 %). Lo reciente (3 de 5) está algo por debajo de ese ritmo, sin racha extrema que corregir. Espero regresión parcial hacia el mercado, no hacia 68 %. Leve a favor.",
+    "min": "Juega 33,2 minutos en los últimos 5, no figura en el reporte y no hay bajas nuevas de titulares. El rol parece estable, pero con esos minutos 4 o más asistencias es alcanzable. La oportunidad no me da una ventaja propia. Paso.",
+    "riv": "Contra DET hay un solo registro: 1 asistencia. Favorece el Menos, pero un partido no prueba nada. Ante rivales recientes quedó bajo 3,5 en 7 de 10; los excesos fueron ORL (6), DEN (4) y BOS (4). Leve a favor.",
+    "var": "Piso 2, promedio 3,1 y línea 3,5. Siete de diez quedaron bajo, pero tres de esos fueron exactamente 3, a una asistencia de perder. Los otros cuatro fueron 2. Dispersión moderada, con un máximo de 6. A favor con margen estrecho.",
+    "cal": "28 partidos, 7 casas, 6 con ambos lados, línea más/menos estándar, sin alarmas y 3 días desde el último partido. La base alcanza para decidir. Los datos son suficientes; la ventaja, eso sí, es pequeña.",
+    "dia": "Con 33,2 minutos basta una asistencia sobre su promedio de 3,1 para perder. Tres de los últimos diez fueron exactamente 3. El 1 contra DET es un solo partido. La ventaja es apenas 1,7 a 2,5 puntos y Betano en este mercado muestra ROI -5,8 % (n=1252). Puede ser ruido.",
+    "mod": "El modelo propio no tiene número para este jugador (\"sin modelo\"). Sin probabilidad independiente no hay comparación posible con el 54,6 % implícito. Paso, sin apoyarme en precios ni en rachas.",
+    "agr": "Valor esperado positivo: 57,2 % justo contra 54,6 % implícito, y 1,7 puntos aun con la casa más pesimista. Además 19 de 28 en la temporada y sin alarmas. Lo tomo, dentro del tope de Buena: la ventaja no da para más."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 57,
+    "stake_u": 0.35,
+    "texto": "Buena (en prueba), solo simple. Probabilidad: 56–58 %. Ventaja: +2,5 puntos con el promedio, +1,7 con el extremo bajo. No llega a Valor (exige 6+ y 6+).\n\nA favor: referencia con 6 casas de dos lados; bajo 3,5 en 19 de 28.\nEn contra: tres de los últimos 10 fueron exactamente 3; historial Betano en asistencias con ROI -5,8 % (n=1252).\n\nStake: p=0,56; Kelly=(0,56×1,83−1)/0,83=0,0299; (0,0299/4)/0,02=0,37, redondeado 0,35 u (tope 0,5).\n\nRevisar antes del partido: reporte de lesiones, bajas en ATL que le den más balón, que sigan línea 3,5 y cuota 1,83. Las rachas no suman ventaja por sí solas."
+   }
+  },
+  "Atlanta Hawks - Detroit Pistons|Kevin Huerter|reb|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 61
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 56
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 61
+    }
+   },
+   "bots": {
+    "pre": "La cuota 1,70 implica 58,8 % y la referencia da 60,4 %: 1,6 puntos con el promedio y 0,5 con el extremo bajo. Es poco, pero positivo, con tres casas de dos lados. Entro como Limpia, chico. El historial del mercado en Betano (ROI -2,7 %) no invita a subir.",
+    "rac": "Cumplió este lado en los últimos 5 de 5, 7 de 10, 11 de 15 y 20 de 28 en la temporada. Los seis más recientes quedaron en 3 o menos. La forma acompaña y la cuota solo pide 58,8 %. Sigo la racha, aunque antes hubo partidos de 7, 4 y 8.",
+    "reg": "El 5 de 5 reciente es extremo y no espero que se sostenga. La temporada, 20 de 28 (71 %), es mejor guía y sigue sobre 58,8 %, pero el promedio de 3,3 queda pegado a la línea de 3,5. Con tan poco colchón, no compro la racha. Paso.",
+    "min": "Promedia 25,8 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. En ese rol venía bajo la línea. Jugó hace un día, algo a vigilar: no tengo cómo saber si le recortarán minutos. A favor, sin entusiasmo.",
+    "riv": "Contra Atlanta hay un solo dato: 3 rebotes, apenas bajo la línea. Un partido no dice nada. Los rivales recientes muestran de todo: 1 contra BKN e IND, pero 7 contra PHI y 8 contra MEM. No tengo base de cruce para decidir. Paso.",
+    "var": "Piso 1 y promedio 3,3 para una línea de 3,5: el colchón es de apenas 0,2. En 10 partidos pasó la línea tres veces, con 4, 7 y 8. Dos veces quedó en 3, a un rebote de perder. Con cuota 1,70, el margen no compensa la dispersión. Paso.",
+    "cal": "Base suficiente: 28 partidos, cinco casas de referencia, tres con los dos lados, línea de más/menos y sin alarmas. Los datos alcanzan para decidir. La ventaja es mínima (1,6 y 0,5), así que solo califica como Limpia, en prueba y simple.",
+    "dia": "La ventaja con el extremo bajo es 0,5 puntos: casi nada. Ya tuvo 7 y 8 rebotes, y un 3 más uno extra basta para perder. El 5 de 5 puede estar inflando la confianza. El mercado en Betano rinde -2,7 % en 1286 casos. Voy en contra.",
+    "mod": "Mi modelo no tiene número para esta apuesta: figura como sin modelo. No puedo comparar contra el 58,8 % implícito de Betano, y los minutos, el promedio o los aciertos por sí solos no reemplazan el cálculo. Además, el modelo sigue sin validar. Paso.",
+    "agr": "Valor esperado positivo: 60,4 % a cuota 1,70 da cerca de +2,7 %, y con el extremo bajo sigue apenas sobre cero. Sin alarmas, sin reporte de lesión y con 20 de 28 en la temporada. Lo tomo, dentro del tope de Limpia."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 60,
+    "stake_u": 0.05,
+    "texto": "Limpia (en prueba), solo simple. Probabilidad: 59-63 %. Ventaja: 1,6 puntos con el promedio; 0,5 con el extremo bajo. A favor: 20 de 28 en la temporada; referencia con 3 casas de dos lados y sin alarmas. En contra: promedio 3,3, pegado a la línea; partidos recientes de 7 y 8 rebotes. La racha 5 de 5 pesa poco y el dato contra ATL es un solo partido. Stake: Kelly = (0,59 × 1,7 − 1) / 0,7 = 0,0043; (0,0043 / 4) / 0,02 = 0,05 u (tope 0,25). Revisar antes del partido: cuota (bajo 1,70 la ventaja se achica o desaparece), línea 3,5, reporte de lesiones y minutos, considerando que jugó hace un día."
+   }
+  },
+  "Atlanta Hawks - Detroit Pistons|Kevin Huerter|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 64
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 53
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La referencia da 56,7% contra 55,6% implícito: 1,1 puntos. Hay ventaja con el promedio, pero en el extremo bajo queda en -1,0. A favor por poco, solo como Limpia y con stake mínimo o nulo. El historial de Betano en el mercado (-5,8% ROI) no me entusiasma.",
+    "rac": "El Menos salió en 7 de los últimos 10 y 20 de 28 en la temporada. En L15 va 9 de 15 y en L5 3 de 5, así que se enfrió algo, pero sigue cumpliendo más de lo que pide la cuota. Me subo, sin volverme loco.",
+    "reg": "La temporada marca 71% para el Menos; L15, 60%; L5, 60%. El promedio de los últimos 10 es 3,6, apenas sobre la línea, inflado por los 6, 6 y 5. No veo un extremo claro que corregir. La tasa de temporada podría estar alta. Paso.",
+    "min": "Promedia 25,8 minutos en L5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. El rol parece sin cambios según estos datos. Juega con un día desde el último partido. No encuentro un motivo de oportunidad para ir a un lado u otro.",
+    "riv": "Contra ATL hay un solo registro: 1 asistencia. Va a favor del Menos, pero un partido casi no dice nada. Ante los últimos diez rivales quedó bajo la línea siete veces. Inclino a favor, con poca convicción porque no tengo datos de cómo defiende Atlanta.",
+    "var": "Piso 2, promedio 3,6 y línea 3,5. Cinco de los últimos diez terminaron en 3 exacto: una asistencia más y se perdía. Además aparecen 5, 6 y 6. El 7 de 10 es frágil y a cuota 1,80 el colchón es muy chico. Paso.",
+    "cal": "Base suficiente: 28 partidos, cinco casas de referencia, cuatro con ambos lados, línea más/menos y sin alarmas. La calidad permite decidir, pero eso no agranda la ventaja, que sigue siendo chica. La marca de mybookieag* conviene verificarla, porque la ficha no la explica.",
+    "dia": "En el extremo bajo la ventaja es negativa (-1,0). Cinco de diez quedaron en 3, al filo. L5 baja a 3 de 5, con dos partidos de 6. El historial de Betano en este mercado rinde -5,8% en 1252 casos. El único cruce con ATL no sirve de respaldo.",
+    "mod": "No hay número: la ficha dice \"sin modelo\". No puedo comparar mi probabilidad con el 55,6% implícito, así que paso. Los 25,8 minutos y el promedio de 3,6 no bastan para que invente una estimación.",
+    "agr": "Valor esperado positivo con el promedio: 56,7% contra 55,6%. Acompañan 7 de 10 y 20 de 28, sin alarmas ni lesión reportada. Voy, como simple y chico. Con el extremo bajo el valor desaparece, así que no da para subir el monto."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 56,
+    "stake_u": 0,
+    "texto": "Probabilidad estimada: 54–59% (central 56%). Ventaja contra la cuota: +1,1 puntos con el promedio y -1,0 con el extremo bajo.\nA favor: Menos en 7 de los últimos 10 (20/28 en temporada); sin alarmas, con cuatro casas de dos lados.\nEn contra: cinco de diez terminaron en 3, al filo; el historial de Betano en el mercado da -5,8% (n=1252).\nStake: p=0,54; Kelly=(0,54×1,8−1)/0,8=−0,035; 0 u.\nLa clase del motor sigue siendo Limpia (congelada); mi juicio es que el margen no paga el riesgo.\nRevisar: cuota antes del inicio, minutos, reporte de lesiones y qué significa el asterisco de mybookieag."
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Washington Wizards - Cleveland Cavaliers|Kyshawn George|ast|3.5|mas",
+  "jugador": "Kyshawn George",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "mas",
+  "cuota": 1.72,
+  "puntos": 4.0,
+  "partido": "Washington Wizards - Cleveland Cavaliers"
+ },
+ {
+  "n": 2,
+  "clave": "Atlanta Hawks - Detroit Pistons|Nickeil Alexander-Walker|ast|3.5|menos",
+  "jugador": "Nickeil Alexander-Walker",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.83,
+  "puntos": 2.5,
+  "partido": "Atlanta Hawks - Detroit Pistons"
+ },
+ {
+  "n": 3,
+  "clave": "Atlanta Hawks - Detroit Pistons|Kevin Huerter|reb|3.5|menos",
+  "jugador": "Kevin Huerter",
+  "stat": "reb",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.7,
+  "puntos": 1.6,
+  "partido": "Atlanta Hawks - Detroit Pistons"
+ },
+ {
+  "n": 4,
+  "clave": "Atlanta Hawks - Detroit Pistons|Kevin Huerter|ast|3.5|menos",
+  "jugador": "Kevin Huerter",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.8,
+  "puntos": 1.1,
+  "partido": "Atlanta Hawks - Detroit Pistons"
+ }
+]

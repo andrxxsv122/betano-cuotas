@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22 17:45",
+ "generado": "2026-12-23 17:45",
  "nota": "Votos A FAVOR liquidados por bot (ronda 2 si existe; si no, ronda 1). Juez: su campo voto si existe; si no, Valor/Buena = a favor, No apostar = en contra, Precio justo = pasar. Muestra muy chica.",
  "casos": [
   [
@@ -442,6 +442,15 @@
    "menos",
    "perdida",
    "25"
+  ],
+  [
+   "202612221743-tarea-1",
+   "Duncan Robinson",
+   "ast",
+   2.5,
+   "menos",
+   "ganada",
+   "2"
   ]
  ],
  "bots": [
@@ -449,10 +458,10 @@
    "bot": "Agresivo",
    "id": "agr",
    "origen": "todos",
-   "n": 38,
-   "pct": 52.6,
-   "prob_media": 55.1,
-   "unidades": -1.0,
+   "n": 39,
+   "pct": 53.8,
+   "prob_media": 55.3,
+   "unidades": -0.35,
    "en_contra_n": 3,
    "en_contra_acierta": 0,
    "pasar": 8
@@ -461,10 +470,10 @@
    "bot": "Rachas",
    "id": "rac",
    "origen": "todos",
-   "n": 28,
-   "pct": 50.0,
-   "prob_media": 60.8,
-   "unidades": -2.67,
+   "n": 29,
+   "pct": 51.7,
+   "prob_media": 61.1,
+   "unidades": -2.02,
    "en_contra_n": 8,
    "en_contra_acierta": 2,
    "pasar": 13
@@ -479,7 +488,7 @@
    "unidades": -1.77,
    "en_contra_n": 4,
    "en_contra_acierta": 1,
-   "pasar": 18
+   "pasar": 19
   },
   {
    "bot": "Regresión",
@@ -491,16 +500,16 @@
    "unidades": 1.74,
    "en_contra_n": 12,
    "en_contra_acierta": 4,
-   "pasar": 16
+   "pasar": 17
   },
   {
    "bot": "Calidad de datos",
    "id": "cal",
    "origen": "todos",
-   "n": 20,
-   "pct": 65.0,
-   "prob_media": 55.3,
-   "unidades": 3.57,
+   "n": 21,
+   "pct": 66.7,
+   "prob_media": 55.6,
+   "unidades": 4.22,
    "en_contra_n": 0,
    "en_contra_acierta": 0,
    "pasar": 29
@@ -515,7 +524,7 @@
    "unidades": 2.84,
    "en_contra_n": 2,
    "en_contra_acierta": 0,
-   "pasar": 28
+   "pasar": 29
   },
   {
    "bot": "Juez",
@@ -527,7 +536,7 @@
    "unidades": 3.26,
    "en_contra_n": 4,
    "en_contra_acierta": 0,
-   "pasar": 32
+   "pasar": 33
   },
   {
    "bot": "Rival",
@@ -539,7 +548,7 @@
    "unidades": -4.22,
    "en_contra_n": 7,
    "en_contra_acierta": 3,
-   "pasar": 36
+   "pasar": 37
   },
   {
    "bot": "Varianza",
@@ -551,7 +560,7 @@
    "unidades": -0.94,
    "en_contra_n": 15,
    "en_contra_acierta": 6,
-   "pasar": 30
+   "pasar": 31
   },
   {
    "bot": "Modelo propio",
@@ -563,7 +572,7 @@
    "unidades": 0.6,
    "en_contra_n": 3,
    "en_contra_acierta": 1,
-   "pasar": 43
+   "pasar": 44
   },
   {
    "bot": "Abogado del diablo",
@@ -573,7 +582,7 @@
    "pct": 0.0,
    "prob_media": 66.5,
    "unidades": -2,
-   "en_contra_n": 43,
+   "en_contra_n": 44,
    "en_contra_acierta": 19,
    "pasar": 4
   },
@@ -587,7 +596,7 @@
    "unidades": 0,
    "en_contra_n": 0,
    "en_contra_acierta": 0,
-   "pasar": 49
+   "pasar": 50
   }
  ],
  "por_origen": {
@@ -864,10 +873,10 @@
     "bot": "Agresivo",
     "id": "agr",
     "origen": "tarea diaria",
-    "n": 35,
-    "pct": 54.3,
-    "prob_media": 54.4,
-    "unidades": 0.22,
+    "n": 36,
+    "pct": 55.6,
+    "prob_media": 54.6,
+    "unidades": 0.87,
     "en_contra_n": 0,
     "en_contra_acierta": 0,
     "pasar": 7
@@ -876,10 +885,10 @@
     "bot": "Rachas",
     "id": "rac",
     "origen": "tarea diaria",
-    "n": 25,
-    "pct": 52.0,
-    "prob_media": 59.4,
-    "unidades": -0.95,
+    "n": 26,
+    "pct": 53.8,
+    "prob_media": 59.7,
+    "unidades": -0.3,
     "en_contra_n": 5,
     "en_contra_acierta": 2,
     "pasar": 12
@@ -894,16 +903,16 @@
     "unidades": -0.33,
     "en_contra_n": 1,
     "en_contra_acierta": 1,
-    "pasar": 18
+    "pasar": 19
    },
    {
     "bot": "Calidad de datos",
     "id": "cal",
     "origen": "tarea diaria",
-    "n": 20,
-    "pct": 65.0,
-    "prob_media": 55.3,
-    "unidades": 3.57,
+    "n": 21,
+    "pct": 66.7,
+    "prob_media": 55.6,
+    "unidades": 4.22,
     "en_contra_n": 0,
     "en_contra_acierta": 0,
     "pasar": 22
@@ -918,7 +927,7 @@
     "unidades": 2.53,
     "en_contra_n": 11,
     "en_contra_acierta": 4,
-    "pasar": 14
+    "pasar": 15
    },
    {
     "bot": "Precio",
@@ -930,7 +939,7 @@
     "unidades": 3.91,
     "en_contra_n": 0,
     "en_contra_acierta": 0,
-    "pasar": 26
+    "pasar": 27
    },
    {
     "bot": "Juez",
@@ -942,7 +951,7 @@
     "unidades": 4.26,
     "en_contra_n": 0,
     "en_contra_acierta": 0,
-    "pasar": 30
+    "pasar": 31
    },
    {
     "bot": "Rival",
@@ -954,7 +963,7 @@
     "unidades": -3.22,
     "en_contra_n": 5,
     "en_contra_acierta": 3,
-    "pasar": 32
+    "pasar": 33
    },
    {
     "bot": "Modelo propio",
@@ -966,7 +975,7 @@
     "unidades": 0.6,
     "en_contra_n": 3,
     "en_contra_acierta": 1,
-    "pasar": 36
+    "pasar": 37
    },
    {
     "bot": "Varianza",
@@ -978,7 +987,7 @@
     "unidades": 0.78,
     "en_contra_n": 12,
     "en_contra_acierta": 6,
-    "pasar": 29
+    "pasar": 30
    },
    {
     "bot": "Abogado del diablo",
@@ -988,7 +997,7 @@
     "pct": null,
     "prob_media": null,
     "unidades": 0,
-    "en_contra_n": 39,
+    "en_contra_n": 40,
     "en_contra_acierta": 19,
     "pasar": 3
    },
@@ -1002,7 +1011,7 @@
     "unidades": 0,
     "en_contra_n": 0,
     "en_contra_acierta": 0,
-    "pasar": 42
+    "pasar": 43
    }
   ]
  }
