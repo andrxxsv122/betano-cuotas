@@ -1,38 +1,6 @@
 {
-"generado": "2026-12-22T17:40:37-03:00",
+"generado": "2026-12-23T06:26:43-03:00",
 "partidos": [
-{
-"id": "401910145",
-"inicio": "2026-12-19T23:00Z",
-"local": "Charlotte Hornets",
-"visita": "Portland Trail Blazers",
-"estado": "STATUS_FINAL",
-"terminado": true
-},
-{
-"id": "401910146",
-"inicio": "2026-12-20T00:00Z",
-"local": "Atlanta Hawks",
-"visita": "Orlando Magic",
-"estado": "STATUS_FINAL",
-"terminado": true
-},
-{
-"id": "401910147",
-"inicio": "2026-12-20T01:00Z",
-"local": "Dallas Mavericks",
-"visita": "Chicago Bulls",
-"estado": "STATUS_FINAL",
-"terminado": true
-},
-{
-"id": "401910148",
-"inicio": "2026-12-20T02:00Z",
-"local": "Denver Nuggets",
-"visita": "Los Angeles Lakers",
-"estado": "STATUS_FINAL",
-"terminado": true
-},
 {
 "id": "401910149",
 "inicio": "2026-12-20T20:00Z",
@@ -198,24 +166,24 @@
 "inicio": "2026-12-23T00:00Z",
 "local": "Washington Wizards",
 "visita": "Toronto Raptors",
-"estado": "STATUS_SCHEDULED",
-"terminado": false
+"estado": "STATUS_FINAL",
+"terminado": true
 },
 {
 "id": "401910170",
 "inicio": "2026-12-23T01:00Z",
 "local": "Oklahoma City Thunder",
 "visita": "Detroit Pistons",
-"estado": "STATUS_SCHEDULED",
-"terminado": false
+"estado": "STATUS_FINAL",
+"terminado": true
 },
 {
 "id": "401910171",
 "inicio": "2026-12-23T03:30Z",
 "local": "Golden State Warriors",
 "visita": "Dallas Mavericks",
-"estado": "STATUS_SCHEDULED",
-"terminado": false
+"estado": "STATUS_FINAL",
+"terminado": true
 },
 {
 "id": "401910172",
@@ -2334,6 +2302,78 @@
 "inicio": "2027-01-27T04:00Z",
 "local": "Los Angeles Lakers",
 "visita": "Oklahoma City Thunder",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910428",
+"inicio": "2027-01-28T00:00Z",
+"local": "Cleveland Cavaliers",
+"visita": "Detroit Pistons",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910429",
+"inicio": "2027-01-28T00:00Z",
+"local": "Philadelphia 76ers",
+"visita": "Sacramento Kings",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910430",
+"inicio": "2027-01-28T00:30Z",
+"local": "Boston Celtics",
+"visita": "LA Clippers",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910431",
+"inicio": "2027-01-28T00:30Z",
+"local": "Brooklyn Nets",
+"visita": "Phoenix Suns",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910432",
+"inicio": "2027-01-28T00:30Z",
+"local": "Toronto Raptors",
+"visita": "Dallas Mavericks",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910433",
+"inicio": "2027-01-28T01:00Z",
+"local": "San Antonio Spurs",
+"visita": "Charlotte Hornets",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910434",
+"inicio": "2027-01-28T01:30Z",
+"local": "Houston Rockets",
+"visita": "New Orleans Pelicans",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910435",
+"inicio": "2027-01-28T02:30Z",
+"local": "Minnesota Timberwolves",
+"visita": "Denver Nuggets",
+"estado": "STATUS_SCHEDULED",
+"terminado": false
+},
+{
+"id": "401910436",
+"inicio": "2027-01-28T03:00Z",
+"local": "Portland Trail Blazers",
+"visita": "Golden State Warriors",
 "estado": "STATUS_SCHEDULED",
 "terminado": false
 }
