@@ -1,0 +1,39 @@
+{
+ "generado": "2026-12-23T17:30:54-03:00",
+ "partidos": [
+  {
+   "partido": "Atlanta Hawks - Detroit Pistons",
+   "inicio": "2026-12-24T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 179,
+   "mercados_jugador": 76,
+   "mercados_soportados": 18,
+   "props_motor": 666,
+   "registradas": 477,
+   "casas_referencia": 7
+  },
+  {
+   "partido": "Washington Wizards - Cleveland Cavaliers",
+   "inicio": "2026-12-24T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 183,
+   "mercados_jugador": 80,
+   "mercados_soportados": 18,
+   "props_motor": 776,
+   "registradas": 533,
+   "casas_referencia": 7
+  },
+  {
+   "partido": "Orlando Magic - Charlotte Hornets",
+   "inicio": "2026-12-24T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 160,
+   "mercados_jugador": 57,
+   "mercados_soportados": 18,
+   "props_motor": 847,
+   "registradas": 596,
+   "casas_referencia": 7
+  }
+ ],
+ "alertas": []
+}
