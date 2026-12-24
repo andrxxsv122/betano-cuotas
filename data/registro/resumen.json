@@ -1,213 +1,213 @@
 {
- "generado": "2026-12-23T20:39-03:00",
+ "generado": "2026-12-24T06:42-03:00",
  "registradas": 35757,
- "pendientes": 1757,
+ "pendientes": 194,
  "anuladas": 821,
  "todas": {
-  "n": 33179,
-  "ganadas": 12581,
-  "pct": 37.9,
-  "unidades": -5894.64,
-  "roi": -17.8,
+  "n": 34742,
+  "ganadas": 13194,
+  "pct": 38.0,
+  "unidades": -6119.62,
+  "roi": -17.6,
   "prob_justa_media": 39.0,
   "implicita_media": 42.4
  },
  "con_referencia": {
-  "n": 19025,
-  "ganadas": 7357,
+  "n": 19873,
+  "ganadas": 7694,
   "pct": 38.7,
-  "unidades": -2599.02,
-  "roi": -13.7,
+  "unidades": -2678.43,
+  "roi": -13.5,
   "prob_justa_media": 39.0,
-  "implicita_media": 43.1
+  "implicita_media": 43.0
  },
  "ventaja_positiva_3casas": {
-  "n": 960,
-  "ganadas": 329,
-  "pct": 34.3,
-  "unidades": -112.38,
-  "roi": -11.7,
-  "prob_justa_media": 37.4,
-  "implicita_media": 35.8
+  "n": 983,
+  "ganadas": 336,
+  "pct": 34.2,
+  "unidades": -122.64,
+  "roi": -12.5,
+  "prob_justa_media": 37.8,
+  "implicita_media": 36.2
  },
  "valor": {
   "n": 0
  },
  "buena": {
-  "n": 17,
-  "ganadas": 11,
-  "pct": 64.7,
-  "unidades": 2.47,
-  "roi": 14.5,
-  "prob_justa_media": 55.7,
-  "implicita_media": 52.9
+  "n": 20,
+  "ganadas": 13,
+  "pct": 65.0,
+  "unidades": 3.74,
+  "roi": 18.7,
+  "prob_justa_media": 55.5,
+  "implicita_media": 52.6
  },
  "limpia": {
-  "n": 72,
+  "n": 77,
   "ganadas": 40,
-  "pct": 55.6,
-  "unidades": 4.21,
-  "roi": 5.8,
-  "prob_justa_media": 53.2,
-  "implicita_media": 52.3
+  "pct": 51.9,
+  "unidades": -0.79,
+  "roi": -1.0,
+  "prob_justa_media": 53.6,
+  "implicita_media": 52.8
  },
  "limpia_desde_0712": {
-  "n": 62,
+  "n": 67,
   "ganadas": 36,
-  "pct": 58.1,
-  "unidades": 5.52,
-  "roi": 8.9,
-  "prob_justa_media": 54.4,
-  "implicita_media": 53.5
+  "pct": 53.7,
+  "unidades": 0.52,
+  "roi": 0.8,
+  "prob_justa_media": 54.8,
+  "implicita_media": 53.9
  },
  "modelo_propio_4pts": {
-  "n": 774,
-  "ganadas": 374,
-  "pct": 48.3,
-  "unidades": -38.06,
-  "roi": -4.9,
-  "prob_justa_media": 52.1,
-  "implicita_media": 49.8
+  "n": 810,
+  "ganadas": 389,
+  "pct": 48.0,
+  "unidades": -46.69,
+  "roi": -5.8,
+  "prob_justa_media": 52.2,
+  "implicita_media": 49.9
  },
  "modelo_propio_4pts_sin_ref": {
-  "n": 451,
-  "ganadas": 209,
-  "pct": 46.3,
-  "unidades": -21.05,
-  "roi": -4.7,
+  "n": 474,
+  "ganadas": 220,
+  "pct": 46.4,
+  "unidades": -23.66,
+  "roi": -5.0,
   "prob_justa_media": null,
-  "implicita_media": 46.3
+  "implicita_media": 46.5
  },
  "robos_tapones_menos": {
-  "n": 1587,
-  "ganadas": 950,
-  "pct": 59.9,
-  "unidades": 44.48,
-  "roi": 2.8,
-  "prob_justa_media": 55.5,
+  "n": 1671,
+  "ganadas": 1002,
+  "pct": 60.0,
+  "unidades": 49.66,
+  "roi": 3.0,
+  "prob_justa_media": 55.7,
   "implicita_media": 57.6
  },
  "robos_tapones_mas": {
-  "n": 5570,
-  "ganadas": 1123,
+  "n": 5837,
+  "ganadas": 1178,
   "pct": 20.2,
-  "unidades": -2476.12,
+  "unidades": -2597.3,
   "roi": -44.5,
-  "prob_justa_media": 46.2,
+  "prob_justa_media": 46.0,
   "implicita_media": 27.6
  },
  "linea_distinta_a_favor": {
-  "n": 229,
-  "ganadas": 139,
-  "pct": 60.7,
-  "unidades": 4.73,
-  "roi": 2.1,
-  "prob_justa_media": 59.5,
-  "implicita_media": 59.7
+  "n": 238,
+  "ganadas": 145,
+  "pct": 60.9,
+  "unidades": 6.15,
+  "roi": 2.6,
+  "prob_justa_media": 59.4,
+  "implicita_media": 59.6
  },
  "linea_distinta_a_favor_1pt": {
-  "n": 203,
-  "ganadas": 124,
-  "pct": 61.1,
-  "unidades": 6.39,
-  "roi": 3.1,
+  "n": 211,
+  "ganadas": 130,
+  "pct": 61.6,
+  "unidades": 8.81,
+  "roi": 4.2,
   "prob_justa_media": 59.4,
   "implicita_media": 59.3
  },
  "uno_por_jugador_ventaja": {
-  "n": 586,
-  "ganadas": 236,
-  "pct": 40.3,
-  "unidades": -33.88,
-  "roi": -5.8,
-  "prob_justa_media": 42.0,
-  "implicita_media": 40.2
+  "n": 602,
+  "ganadas": 240,
+  "pct": 39.9,
+  "unidades": -42.79,
+  "roi": -7.1,
+  "prob_justa_media": 42.4,
+  "implicita_media": 40.6
  },
  "uno_por_jugador_2pts": {
-  "n": 176,
-  "ganadas": 75,
-  "pct": 42.6,
-  "unidades": 21.48,
-  "roi": 12.2,
-  "prob_justa_media": 40.6,
-  "implicita_media": 36.5
+  "n": 182,
+  "ganadas": 77,
+  "pct": 42.3,
+  "unidades": 19.22,
+  "roi": 10.6,
+  "prob_justa_media": 41.0,
+  "implicita_media": 36.9
  },
  "sin_alarmas_ventaja_positiva": {
-  "n": 89,
-  "ganadas": 51,
-  "pct": 57.3,
-  "unidades": 6.68,
-  "roi": 7.5,
-  "prob_justa_media": 53.7,
-  "implicita_media": 52.5
+  "n": 97,
+  "ganadas": 53,
+  "pct": 54.6,
+  "unidades": 2.95,
+  "roi": 3.0,
+  "prob_justa_media": 54.0,
+  "implicita_media": 52.7
  },
  "racha_L10_70_mas": {
-  "n": 5453,
-  "ganadas": 3352,
-  "pct": 61.5,
-  "unidades": -318.83,
-  "roi": -5.8,
+  "n": 5694,
+  "ganadas": 3488,
+  "pct": 61.3,
+  "unidades": -351.53,
+  "roi": -6.2,
   "prob_justa_media": 61.3,
   "implicita_media": 65.2
  },
  "v2_fuera_de_muestra": {
   "desde": "2026-12-11",
   "todas": {
-   "n": 25235,
-   "ganadas": 9591,
-   "pct": 38.0,
-   "unidades": -4288.81,
-   "roi": -17.0,
-   "prob_justa_media": 38.8,
+   "n": 26798,
+   "ganadas": 10204,
+   "pct": 38.1,
+   "unidades": -4513.79,
+   "roi": -16.8,
+   "prob_justa_media": 38.7,
    "implicita_media": 42.3
   },
   "valor": {
    "n": 0
   },
   "buena": {
-   "n": 10,
-   "ganadas": 7,
-   "pct": 70.0,
-   "unidades": 2.29,
-   "roi": 22.9,
-   "prob_justa_media": 58.4,
-   "implicita_media": 55.5
+   "n": 13,
+   "ganadas": 9,
+   "pct": 69.2,
+   "unidades": 3.56,
+   "roi": 27.4,
+   "prob_justa_media": 57.4,
+   "implicita_media": 54.4
   },
   "limpia": {
-   "n": 45,
+   "n": 50,
    "ganadas": 25,
-   "pct": 55.6,
-   "unidades": -0.15,
-   "roi": -0.3,
-   "prob_justa_media": 56.0,
-   "implicita_media": 55.1
+   "pct": 50.0,
+   "unidades": -5.15,
+   "roi": -10.3,
+   "prob_justa_media": 56.4,
+   "implicita_media": 55.5
   },
   "uno_por_jugador_ventaja": {
-   "n": 316,
-   "ganadas": 168,
-   "pct": 53.2,
-   "unidades": 25.87,
-   "roi": 8.2,
-   "prob_justa_media": 53.0,
-   "implicita_media": 51.0
+   "n": 332,
+   "ganadas": 172,
+   "pct": 51.8,
+   "unidades": 16.96,
+   "roi": 5.1,
+   "prob_justa_media": 53.1,
+   "implicita_media": 51.2
   },
   "buena_limpia_una_por_partido": {
-   "n": 27,
-   "ganadas": 14,
-   "pct": 51.9,
-   "unidades": -1.97,
-   "roi": -7.3,
-   "prob_justa_media": 56.2,
-   "implicita_media": 54.6
+   "n": 29,
+   "ganadas": 15,
+   "pct": 51.7,
+   "unidades": -2.25,
+   "roi": -7.8,
+   "prob_justa_media": 56.5,
+   "implicita_media": 54.8
   },
   "ventaja_extremo_bajo_positiva": {
-   "n": 168,
-   "ganadas": 80,
-   "pct": 47.6,
-   "unidades": 6.59,
-   "roi": 3.9,
-   "prob_justa_media": 48.8,
-   "implicita_media": 45.3
+   "n": 177,
+   "ganadas": 82,
+   "pct": 46.3,
+   "unidades": 1.44,
+   "roi": 0.8,
+   "prob_justa_media": 49.1,
+   "implicita_media": 45.7
   }
  },
  "clv": {
@@ -271,52 +271,52 @@
  "por_puntos": [
   {
    "tramo": "≤ -6",
-   "n": 4302,
-   "ganadas": 1345,
+   "n": 4574,
+   "ganadas": 1430,
    "pct": 31.3,
-   "unidades": -1028.45,
-   "roi": -23.9,
-   "prob_justa_media": 30.9,
-   "implicita_media": 38.8
+   "unidades": -1058.92,
+   "roi": -23.2,
+   "prob_justa_media": 30.4,
+   "implicita_media": 38.3
   },
   {
    "tramo": "-6 a -3",
-   "n": 7787,
-   "ganadas": 3238,
+   "n": 8135,
+   "ganadas": 3387,
    "pct": 41.6,
-   "unidades": -856.53,
-   "roi": -11.0,
-   "prob_justa_media": 41.0,
+   "unidades": -879.78,
+   "roi": -10.8,
+   "prob_justa_media": 40.9,
    "implicita_media": 45.4
   },
   {
    "tramo": "-3 a 0",
-   "n": 5500,
-   "ganadas": 2251,
-   "pct": 40.9,
-   "unidades": -599.3,
-   "roi": -10.9,
-   "prob_justa_media": 42.7,
-   "implicita_media": 44.5
+   "n": 5692,
+   "ganadas": 2343,
+   "pct": 41.2,
+   "unidades": -610.25,
+   "roi": -10.7,
+   "prob_justa_media": 43.0,
+   "implicita_media": 44.8
   },
   {
    "tramo": "0 a 3",
-   "n": 1201,
-   "ganadas": 419,
-   "pct": 34.9,
-   "unidades": -190.36,
-   "roi": -15.9,
-   "prob_justa_media": 39.1,
-   "implicita_media": 38.1
+   "n": 1232,
+   "ganadas": 428,
+   "pct": 34.7,
+   "unidades": -204.37,
+   "roi": -16.6,
+   "prob_justa_media": 39.4,
+   "implicita_media": 38.4
   },
   {
    "tramo": "3 a 6",
-   "n": 206,
-   "ganadas": 90,
-   "pct": 43.7,
-   "unidades": 71.32,
-   "roi": 34.6,
-   "prob_justa_media": 36.8,
+   "n": 211,
+   "ganadas": 92,
+   "pct": 43.6,
+   "unidades": 70.59,
+   "roi": 33.5,
+   "prob_justa_media": 36.9,
    "implicita_media": 32.9
   },
   {
@@ -333,183 +333,183 @@
  "calibracion": [
   {
    "tramo": "30-40%",
-   "n": 2806,
-   "ganadas": 969,
-   "pct": 34.5,
-   "unidades": -306.14,
-   "roi": -10.9,
+   "n": 2912,
+   "ganadas": 1017,
+   "pct": 34.9,
+   "unidades": -293.88,
+   "roi": -10.1,
    "prob_justa_media": 35.1,
-   "implicita_media": 39.0
+   "implicita_media": 39.1
   },
   {
    "tramo": "40-50%",
-   "n": 3446,
-   "ganadas": 1567,
-   "pct": 45.5,
-   "unidades": -277.52,
-   "roi": -8.1,
+   "n": 3600,
+   "ganadas": 1645,
+   "pct": 45.7,
+   "unidades": -276.93,
+   "roi": -7.7,
    "prob_justa_media": 45.3,
-   "implicita_media": 49.6
+   "implicita_media": 49.7
   },
   {
    "tramo": "50-60%",
-   "n": 3346,
-   "ganadas": 1799,
-   "pct": 53.8,
-   "unidades": -241.01,
-   "roi": -7.2,
+   "n": 3493,
+   "ganadas": 1870,
+   "pct": 53.5,
+   "unidades": -265.3,
+   "roi": -7.6,
    "prob_justa_media": 54.4,
    "implicita_media": 58.1
   },
   {
    "tramo": "60-70%",
-   "n": 2213,
-   "ganadas": 1380,
-   "pct": 62.4,
-   "unidades": -174.62,
-   "roi": -7.9,
+   "n": 2311,
+   "ganadas": 1438,
+   "pct": 62.2,
+   "unidades": -187.31,
+   "roi": -8.1,
    "prob_justa_media": 64.4,
    "implicita_media": 67.7
   },
   {
    "tramo": "70-80%",
-   "n": 645,
-   "ganadas": 481,
+   "n": 673,
+   "ganadas": 502,
    "pct": 74.6,
-   "unidades": -25.27,
-   "roi": -3.9,
-   "prob_justa_media": 73.9,
-   "implicita_media": 77.7
+   "unidades": -25.86,
+   "roi": -3.8,
+   "prob_justa_media": 73.8,
+   "implicita_media": 77.6
   },
   {
    "tramo": "80-90%",
-   "n": 138,
-   "ganadas": 114,
-   "pct": 82.6,
-   "unidades": -6.17,
-   "roi": -4.5,
-   "prob_justa_media": 83.7,
+   "n": 145,
+   "ganadas": 119,
+   "pct": 82.1,
+   "unidades": -7.28,
+   "roi": -5.0,
+   "prob_justa_media": 83.6,
    "implicita_media": 86.9
   },
   {
    "tramo": "90-100%",
-   "n": 28,
-   "ganadas": 25,
-   "pct": 89.3,
-   "unidades": -0.25,
-   "roi": -0.9,
-   "prob_justa_media": 92.2,
-   "implicita_media": 91.3
+   "n": 29,
+   "ganadas": 26,
+   "pct": 89.7,
+   "unidades": -0.19,
+   "roi": -0.7,
+   "prob_justa_media": 92.3,
+   "implicita_media": 91.4
   }
  ],
  "por_stat": {
   "ast": {
-   "n": 4276,
-   "ganadas": 1629,
+   "n": 4475,
+   "ganadas": 1706,
    "pct": 38.1,
-   "unidades": -702.95,
-   "roi": -16.4,
-   "prob_justa_media": 37.5,
-   "implicita_media": 42.6
+   "unidades": -725.61,
+   "roi": -16.2,
+   "prob_justa_media": 37.4,
+   "implicita_media": 42.5
   },
   "pa": {
-   "n": 1670,
-   "ganadas": 835,
+   "n": 1752,
+   "ganadas": 876,
    "pct": 50.0,
-   "unidades": -125.26,
+   "unidades": -131.08,
    "roi": -7.5,
    "prob_justa_media": null,
    "implicita_media": 54.0
   },
   "pr": {
-   "n": 1702,
-   "ganadas": 851,
+   "n": 1784,
+   "ganadas": 892,
    "pct": 50.0,
-   "unidades": -128.89,
+   "unidades": -135.05,
    "roi": -7.6,
    "prob_justa_media": null,
    "implicita_media": 54.0
   },
   "pra": {
-   "n": 901,
-   "ganadas": 467,
+   "n": 954,
+   "ganadas": 494,
    "pct": 51.8,
-   "unidades": -38.17,
-   "roi": -4.2,
+   "unidades": -40.96,
+   "roi": -4.3,
    "prob_justa_media": null,
    "implicita_media": 54.1
   },
   "pts": {
-   "n": 7329,
-   "ganadas": 2804,
-   "pct": 38.3,
-   "unidades": -1046.14,
-   "roi": -14.3,
+   "n": 7646,
+   "ganadas": 2941,
+   "pct": 38.5,
+   "unidades": -1026.66,
+   "roi": -13.4,
    "prob_justa_media": 39.3,
    "implicita_media": 43.3
   },
   "ra": {
-   "n": 955,
-   "ganadas": 483,
-   "pct": 50.6,
-   "unidades": -63.28,
-   "roi": -6.6,
+   "n": 1009,
+   "ganadas": 515,
+   "pct": 51.0,
+   "unidades": -59.05,
+   "roi": -5.9,
    "prob_justa_media": null,
    "implicita_media": 54.3
   },
   "reb": {
-   "n": 5613,
-   "ganadas": 2027,
-   "pct": 36.1,
-   "unidades": -734.19,
-   "roi": -13.1,
-   "prob_justa_media": 35.7,
+   "n": 5862,
+   "ganadas": 2103,
+   "pct": 35.9,
+   "unidades": -814.25,
+   "roi": -13.9,
+   "prob_justa_media": 35.6,
    "implicita_media": 39.7
   },
   "rob": {
-   "n": 3841,
-   "ganadas": 1129,
+   "n": 4028,
+   "ganadas": 1186,
    "pct": 29.4,
-   "unidades": -1229.4,
-   "roi": -32.0,
+   "unidades": -1280.37,
+   "roi": -31.8,
    "prob_justa_media": 50.5,
    "implicita_media": 35.1
   },
   "tap": {
-   "n": 3316,
-   "ganadas": 944,
-   "pct": 28.5,
-   "unidades": -1202.24,
-   "roi": -36.3,
+   "n": 3480,
+   "ganadas": 994,
+   "pct": 28.6,
+   "unidades": -1267.27,
+   "roi": -36.4,
    "prob_justa_media": 50.7,
-   "implicita_media": 33.3
+   "implicita_media": 33.4
   },
   "triples": {
-   "n": 3576,
-   "ganadas": 1412,
-   "pct": 39.5,
-   "unidades": -624.12,
-   "roi": -17.5,
+   "n": 3752,
+   "ganadas": 1487,
+   "pct": 39.6,
+   "unidades": -639.32,
+   "roi": -17.0,
    "prob_justa_media": 49.6,
    "implicita_media": 43.9
   }
  },
  "por_lado": {
   "mas": {
-   "n": 24900,
-   "ganadas": 8155,
+   "n": 26051,
+   "ganadas": 8549,
    "pct": 32.8,
-   "unidades": -5651.99,
-   "roi": -22.7,
-   "prob_justa_media": 36.6,
-   "implicita_media": 38.3
+   "unidades": -5861.74,
+   "roi": -22.5,
+   "prob_justa_media": 36.5,
+   "implicita_media": 38.2
   },
   "menos": {
-   "n": 8279,
-   "ganadas": 4426,
-   "pct": 53.5,
-   "unidades": -242.65,
-   "roi": -2.9,
+   "n": 8691,
+   "ganadas": 4645,
+   "pct": 53.4,
+   "unidades": -257.88,
+   "roi": -3.0,
    "prob_justa_media": 51.3,
    "implicita_media": 54.9
   }
@@ -818,16 +818,34 @@
     "prob_justa_media": 51.4,
     "implicita_media": 50.3
    }
+  },
+  {
+   "fecha": "2026-12-23",
+   "n": 1563,
+   "ganadas": 613,
+   "pct": 39.2,
+   "unidades": -224.98,
+   "roi": -14.4,
+   "prob_justa_media": 37.6,
+   "implicita_media": 42.3,
+   "ventaja_pos": {
+    "n": 23,
+    "ganadas": 7,
+    "pct": 30.4,
+    "unidades": -10.26,
+    "roi": -44.6,
+    "prob_justa_media": 53.5,
+    "implicita_media": 51.7
+   }
   }
  ],
  "estados": {
-  "liquidada": 33179,
-  "por_verificar": 543,
-  "no_jugo": 429,
-  "pendiente": 1606
+  "liquidada": 34742,
+  "por_verificar": 586,
+  "no_jugo": 429
  },
  "reporte": {
-  "generado": "2026-12-23T20:39-03:00",
+  "generado": "2026-12-24T06:43-03:00",
   "aviso": "Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones.",
   "monto_simulado_clp": 10000,
   "version_reglas": "v2-2026-12-11",
@@ -835,60 +853,56 @@
   "registro": {
    "filas": 35757,
    "estados": {
-    "liquidada": 33179,
-    "por_verificar": 543,
-    "no_jugo": 429,
-    "pendiente": 1606
+    "liquidada": 34742,
+    "por_verificar": 586,
+    "no_jugo": 429
    },
    "v2_filas": 27693,
    "v2_estados": {
-    "liquidada": 25235,
+    "liquidada": 26798,
     "no_jugo": 386,
-    "por_verificar": 466,
-    "pendiente": 1606
+    "por_verificar": 509
    },
-   "ultimo_dia_con_resultados": "2026-12-22"
+   "ultimo_dia_con_resultados": "2026-12-23"
   },
   "cohortes": [
    {
     "cohorte": "v2: todas",
     "candidatas": 27693,
     "estados": {
-     "liquidada": 25235,
+     "liquidada": 26798,
      "no_jugo": 386,
-     "por_verificar": 466,
-     "pendiente": 1606
+     "por_verificar": 509
     },
     "fuera_del_denominador": {
      "no_jugo": 386,
-     "por_verificar": 466,
-     "pendiente": 1606
+     "por_verificar": 509
     },
     "todas": {
-     "n": 25235,
-     "ganadas": 9591,
-     "pct": 38.0,
-     "unidades": -4288.81,
-     "roi": -17.0,
-     "neto_clp": -42888100,
-     "apostado_clp": 252350000,
-     "recuperado_clp": 209461900,
+     "n": 26798,
+     "ganadas": 10204,
+     "pct": 38.1,
+     "unidades": -4513.79,
+     "roi": -16.8,
+     "neto_clp": -45137900,
+     "apostado_clp": 267980000,
+     "recuperado_clp": 222842100,
      "implicita_media": 42.3,
-     "brier_betano": 0.193,
-     "suma_p": 5554.84,
-     "prob_justa_media": 38.8,
-     "brier_mercado_sin_margen": 0.2015,
+     "brier_betano": 0.1931,
+     "suma_p": 5874.11,
+     "prob_justa_media": 38.7,
+     "brier_mercado_sin_margen": 0.2018,
      "brier_betano_mismas_filas": 0.2039,
-     "n_con_precio_justo": 14335,
+     "n_con_precio_justo": 15183,
      "mejor_dia": {
       "fecha": "2026-12-22",
       "unidades": -96.32,
       "neto_clp": -963200
      },
      "sin_mejor_dia": {
-      "n": 23835,
-      "unidades": -4192.49,
-      "neto_clp": -41924900
+      "n": 25398,
+      "unidades": -4417.47,
+      "neto_clp": -44174700
      },
      "mejor_partido": {
       "partido": "2026-12-13 Indiana Pacers - Detroit Pistons",
@@ -896,59 +910,59 @@
       "neto_clp": 563600
      },
      "sin_mejor_partido": {
-      "n": 24765,
-      "unidades": -4345.17,
-      "neto_clp": -43451700
+      "n": 26328,
+      "unidades": -4570.15,
+      "neto_clp": -45701500
      },
-     "dias": 12,
-     "partidos": 50,
+     "dias": 13,
+     "partidos": 53,
      "ic95_roi_por_partido": [
-      -19.7,
-      -14.4
+      -19.3,
+      -14.3
      ],
      "ic95_neto_clp": [
-      -49729873,
-      -36239824
+      -51731067,
+      -38420657
      ],
      "clv": {
-      "n": 213,
-      "cobertura_pct": 0.8,
-      "medio": -3.79
+      "n": 328,
+      "cobertura_pct": 1.2,
+      "medio": -3.56
      },
      "clv_v2": {
-      "n": 40,
-      "cobertura_pct": 0.2,
-      "medio": -4.39,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 40
+      "n": 155,
+      "cobertura_pct": 0.6,
+      "medio": -3.46,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 155
      }
     },
     "por_referencia": {
      "estimada": {
-      "n": 9455,
-      "ganadas": 3165,
+      "n": 9981,
+      "ganadas": 3339,
       "pct": 33.5,
-      "unidades": -1355.85,
-      "roi": -14.3,
-      "neto_clp": -13558500,
-      "apostado_clp": 94550000,
-      "recuperado_clp": 80991500,
-      "implicita_media": 37.5,
-      "brier_betano": 0.1812,
-      "suma_p": 3117.53,
-      "prob_justa_media": 33.0,
+      "unidades": -1416.05,
+      "roi": -14.2,
+      "neto_clp": -14160500,
+      "apostado_clp": 99810000,
+      "recuperado_clp": 85649500,
+      "implicita_media": 37.3,
+      "brier_betano": 0.1809,
+      "suma_p": 3275.46,
+      "prob_justa_media": 32.8,
       "brier_mercado_sin_margen": 0.1786,
-      "brier_betano_mismas_filas": 0.1812,
-      "n_con_precio_justo": 9455,
+      "brier_betano_mismas_filas": 0.1809,
+      "n_con_precio_justo": 9981,
       "mejor_dia": {
        "fecha": "2026-12-22",
        "unidades": 81.77,
        "neto_clp": 817700
       },
       "sin_mejor_dia": {
-       "n": 8956,
-       "unidades": -1437.62,
-       "neto_clp": -14376200
+       "n": 9482,
+       "unidades": -1497.82,
+       "neto_clp": -14978200
       },
       "mejor_partido": {
        "partido": "2026-12-13 Indiana Pacers - Detroit Pistons",
@@ -956,58 +970,58 @@
        "neto_clp": 702100
       },
       "sin_mejor_partido": {
-       "n": 9290,
-       "unidades": -1426.06,
-       "neto_clp": -14260600
+       "n": 9816,
+       "unidades": -1486.26,
+       "neto_clp": -14862600
       },
-      "dias": 12,
-      "partidos": 50,
+      "dias": 13,
+      "partidos": 53,
       "ic95_roi_por_partido": [
-       -20.1,
+       -19.9,
        -8.6
       ],
       "ic95_neto_clp": [
-       -19051418,
-       -8130891
+       -19891400,
+       -8617277
       ],
       "clv": {
-       "n": 101,
-       "cobertura_pct": 1.1,
-       "medio": -3.75
+       "n": 127,
+       "cobertura_pct": 1.3,
+       "medio": -3.53
       },
       "clv_v2": {
-       "n": 18,
-       "cobertura_pct": 0.2,
-       "medio": -4.72,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 18
+       "n": 44,
+       "cobertura_pct": 0.4,
+       "medio": -3.53,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 44
       }
      },
      "observada": {
-      "n": 4880,
-      "ganadas": 2436,
-      "pct": 49.9,
-      "unidades": -356.15,
-      "roi": -7.3,
-      "neto_clp": -3561500,
-      "apostado_clp": 48800000,
-      "recuperado_clp": 45238500,
+      "n": 5202,
+      "ganadas": 2599,
+      "pct": 50.0,
+      "unidades": -375.36,
+      "roi": -7.2,
+      "neto_clp": -3753600,
+      "apostado_clp": 52020000,
+      "recuperado_clp": 48266400,
       "implicita_media": 53.9,
-      "brier_betano": 0.2481,
-      "suma_p": 2437.31,
-      "prob_justa_media": 49.9,
-      "brier_mercado_sin_margen": 0.2457,
-      "brier_betano_mismas_filas": 0.2481,
-      "n_con_precio_justo": 4880,
+      "brier_betano": 0.2482,
+      "suma_p": 2598.64,
+      "prob_justa_media": 50.0,
+      "brier_mercado_sin_margen": 0.2462,
+      "brier_betano_mismas_filas": 0.2482,
+      "n_con_precio_justo": 5202,
       "mejor_dia": {
        "fecha": "2026-12-11",
        "unidades": -10.56,
        "neto_clp": -105600
       },
       "sin_mejor_dia": {
-       "n": 4766,
-       "unidades": -345.59,
-       "neto_clp": -3455900
+       "n": 5088,
+       "unidades": -364.8,
+       "neto_clp": -3648000
       },
       "mejor_partido": {
        "partido": "2026-12-14 Boston Celtics - Washington Wizards",
@@ -1015,53 +1029,53 @@
        "neto_clp": 3700
       },
       "sin_mejor_partido": {
-       "n": 4806,
-       "unidades": -356.52,
-       "neto_clp": -3565200
+       "n": 5128,
+       "unidades": -375.73,
+       "neto_clp": -3757300
       },
-      "dias": 12,
-      "partidos": 50,
+      "dias": 13,
+      "partidos": 53,
       "ic95_roi_por_partido": [
-       -8.4,
+       -8.2,
        -6.1
       ],
       "ic95_neto_clp": [
-       -4101739,
-       -2993938
+       -4285010,
+       -3195216
       ],
       "clv": {
-       "n": 109,
-       "cobertura_pct": 2.2,
-       "medio": -3.94
+       "n": 193,
+       "cobertura_pct": 3.7,
+       "medio": -3.66
       },
       "clv_v2": {
-       "n": 22,
-       "cobertura_pct": 0.5,
-       "medio": -4.12,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 22
+       "n": 106,
+       "cobertura_pct": 2.0,
+       "medio": -3.46,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 106
       }
      },
      "sin referencia": {
-      "n": 10900,
-      "ganadas": 3990,
-      "pct": 36.6,
-      "unidades": -2576.81,
-      "roi": -23.6,
-      "neto_clp": -25768100,
-      "apostado_clp": 109000000,
-      "recuperado_clp": 83231900,
-      "implicita_media": 41.3,
-      "brier_betano": 0.1786,
+      "n": 11615,
+      "ganadas": 4266,
+      "pct": 36.7,
+      "unidades": -2722.38,
+      "roi": -23.4,
+      "neto_clp": -27223800,
+      "apostado_clp": 116150000,
+      "recuperado_clp": 88926200,
+      "implicita_media": 41.4,
+      "brier_betano": 0.1789,
       "mejor_dia": {
        "fecha": "2026-12-21",
        "unidades": -36.67,
        "neto_clp": -366700
       },
       "sin_mejor_dia": {
-       "n": 10528,
-       "unidades": -2540.14,
-       "neto_clp": -25401400
+       "n": 11243,
+       "unidades": -2685.71,
+       "neto_clp": -26857100
       },
       "mejor_partido": {
        "partido": "2026-12-21 Los Angeles Clippers - Denver Nuggets",
@@ -1069,31 +1083,31 @@
        "neto_clp": 116000
       },
       "sin_mejor_partido": {
-       "n": 10681,
-       "unidades": -2588.41,
-       "neto_clp": -25884100
+       "n": 11396,
+       "unidades": -2733.98,
+       "neto_clp": -27339800
       },
-      "dias": 12,
-      "partidos": 50,
+      "dias": 13,
+      "partidos": 53,
       "ic95_roi_por_partido": [
-       -26.4,
+       -26.0,
        -20.7
       ],
       "ic95_neto_clp": [
-       -28762134,
-       -22581139
+       -30199102,
+       -24025306
       ],
       "clv": {
-       "n": 3,
-       "cobertura_pct": 0.0,
-       "medio": 0.3
+       "n": 8,
+       "cobertura_pct": 0.1,
+       "medio": -1.62
       },
       "clv_v2": {
-       "n": 0,
+       "n": 5,
        "cobertura_pct": 0.0,
-       "medio": null,
-       "min_antes_mediana": null,
-       "objetivo_15_30": 0
+       "medio": -2.78,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 5
       }
      }
     }
@@ -1102,41 +1116,39 @@
     "cohorte": "v2: con precio justo",
     "candidatas": 15666,
     "estados": {
-     "liquidada": 14335,
+     "liquidada": 15183,
      "no_jugo": 209,
-     "por_verificar": 247,
-     "pendiente": 875
+     "por_verificar": 274
     },
     "fuera_del_denominador": {
      "no_jugo": 209,
-     "por_verificar": 247,
-     "pendiente": 875
+     "por_verificar": 274
     },
     "todas": {
-     "n": 14335,
-     "ganadas": 5601,
+     "n": 15183,
+     "ganadas": 5938,
      "pct": 39.1,
-     "unidades": -1712.0,
-     "roi": -11.9,
-     "neto_clp": -17120000,
-     "apostado_clp": 143350000,
-     "recuperado_clp": 126230000,
-     "implicita_media": 43.1,
+     "unidades": -1791.41,
+     "roi": -11.8,
+     "neto_clp": -17914100,
+     "apostado_clp": 151830000,
+     "recuperado_clp": 133915900,
+     "implicita_media": 43.0,
      "brier_betano": 0.2039,
-     "suma_p": 5554.84,
-     "prob_justa_media": 38.8,
-     "brier_mercado_sin_margen": 0.2015,
+     "suma_p": 5874.11,
+     "prob_justa_media": 38.7,
+     "brier_mercado_sin_margen": 0.2018,
      "brier_betano_mismas_filas": 0.2039,
-     "n_con_precio_justo": 14335,
+     "n_con_precio_justo": 15183,
      "mejor_dia": {
       "fecha": "2026-12-22",
       "unidades": 64.07,
       "neto_clp": 640700
      },
      "sin_mejor_dia": {
-      "n": 13556,
-      "unidades": -1776.07,
-      "neto_clp": -17760700
+      "n": 14404,
+      "unidades": -1855.48,
+      "neto_clp": -18554800
      },
      "mejor_partido": {
       "partido": "2026-12-13 Indiana Pacers - Detroit Pistons",
@@ -1144,59 +1156,59 @@
       "neto_clp": 674600
      },
      "sin_mejor_partido": {
-      "n": 14076,
-      "unidades": -1779.46,
-      "neto_clp": -17794600
+      "n": 14924,
+      "unidades": -1858.87,
+      "neto_clp": -18588700
      },
-     "dias": 12,
-     "partidos": 50,
+     "dias": 13,
+     "partidos": 53,
      "ic95_roi_por_partido": [
-      -16.1,
-      -7.9
+      -15.7,
+      -8.1
      ],
      "ic95_neto_clp": [
-      -23049780,
-      -11379539
+      -23827258,
+      -12245126
      ],
      "clv": {
-      "n": 210,
-      "cobertura_pct": 1.5,
-      "medio": -3.85
+      "n": 320,
+      "cobertura_pct": 2.1,
+      "medio": -3.61
      },
      "clv_v2": {
-      "n": 40,
-      "cobertura_pct": 0.3,
-      "medio": -4.39,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 40
+      "n": 150,
+      "cobertura_pct": 1.0,
+      "medio": -3.48,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 150
      }
     },
     "por_referencia": {
      "estimada": {
-      "n": 9455,
-      "ganadas": 3165,
+      "n": 9981,
+      "ganadas": 3339,
       "pct": 33.5,
-      "unidades": -1355.85,
-      "roi": -14.3,
-      "neto_clp": -13558500,
-      "apostado_clp": 94550000,
-      "recuperado_clp": 80991500,
-      "implicita_media": 37.5,
-      "brier_betano": 0.1812,
-      "suma_p": 3117.53,
-      "prob_justa_media": 33.0,
+      "unidades": -1416.05,
+      "roi": -14.2,
+      "neto_clp": -14160500,
+      "apostado_clp": 99810000,
+      "recuperado_clp": 85649500,
+      "implicita_media": 37.3,
+      "brier_betano": 0.1809,
+      "suma_p": 3275.46,
+      "prob_justa_media": 32.8,
       "brier_mercado_sin_margen": 0.1786,
-      "brier_betano_mismas_filas": 0.1812,
-      "n_con_precio_justo": 9455,
+      "brier_betano_mismas_filas": 0.1809,
+      "n_con_precio_justo": 9981,
       "mejor_dia": {
        "fecha": "2026-12-22",
        "unidades": 81.77,
        "neto_clp": 817700
       },
       "sin_mejor_dia": {
-       "n": 8956,
-       "unidades": -1437.62,
-       "neto_clp": -14376200
+       "n": 9482,
+       "unidades": -1497.82,
+       "neto_clp": -14978200
       },
       "mejor_partido": {
        "partido": "2026-12-13 Indiana Pacers - Detroit Pistons",
@@ -1204,58 +1216,58 @@
        "neto_clp": 702100
       },
       "sin_mejor_partido": {
-       "n": 9290,
-       "unidades": -1426.06,
-       "neto_clp": -14260600
+       "n": 9816,
+       "unidades": -1486.26,
+       "neto_clp": -14862600
       },
-      "dias": 12,
-      "partidos": 50,
+      "dias": 13,
+      "partidos": 53,
       "ic95_roi_por_partido": [
-       -20.1,
+       -19.9,
        -8.6
       ],
       "ic95_neto_clp": [
-       -19051418,
-       -8130891
+       -19891400,
+       -8617277
       ],
       "clv": {
-       "n": 101,
-       "cobertura_pct": 1.1,
-       "medio": -3.75
+       "n": 127,
+       "cobertura_pct": 1.3,
+       "medio": -3.53
       },
       "clv_v2": {
-       "n": 18,
-       "cobertura_pct": 0.2,
-       "medio": -4.72,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 18
+       "n": 44,
+       "cobertura_pct": 0.4,
+       "medio": -3.53,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 44
       }
      },
      "observada": {
-      "n": 4880,
-      "ganadas": 2436,
-      "pct": 49.9,
-      "unidades": -356.15,
-      "roi": -7.3,
-      "neto_clp": -3561500,
-      "apostado_clp": 48800000,
-      "recuperado_clp": 45238500,
+      "n": 5202,
+      "ganadas": 2599,
+      "pct": 50.0,
+      "unidades": -375.36,
+      "roi": -7.2,
+      "neto_clp": -3753600,
+      "apostado_clp": 52020000,
+      "recuperado_clp": 48266400,
       "implicita_media": 53.9,
-      "brier_betano": 0.2481,
-      "suma_p": 2437.31,
-      "prob_justa_media": 49.9,
-      "brier_mercado_sin_margen": 0.2457,
-      "brier_betano_mismas_filas": 0.2481,
-      "n_con_precio_justo": 4880,
+      "brier_betano": 0.2482,
+      "suma_p": 2598.64,
+      "prob_justa_media": 50.0,
+      "brier_mercado_sin_margen": 0.2462,
+      "brier_betano_mismas_filas": 0.2482,
+      "n_con_precio_justo": 5202,
       "mejor_dia": {
        "fecha": "2026-12-11",
        "unidades": -10.56,
        "neto_clp": -105600
       },
       "sin_mejor_dia": {
-       "n": 4766,
-       "unidades": -345.59,
-       "neto_clp": -3455900
+       "n": 5088,
+       "unidades": -364.8,
+       "neto_clp": -3648000
       },
       "mejor_partido": {
        "partido": "2026-12-14 Boston Celtics - Washington Wizards",
@@ -1263,31 +1275,31 @@
        "neto_clp": 3700
       },
       "sin_mejor_partido": {
-       "n": 4806,
-       "unidades": -356.52,
-       "neto_clp": -3565200
+       "n": 5128,
+       "unidades": -375.73,
+       "neto_clp": -3757300
       },
-      "dias": 12,
-      "partidos": 50,
+      "dias": 13,
+      "partidos": 53,
       "ic95_roi_por_partido": [
-       -8.4,
+       -8.2,
        -6.1
       ],
       "ic95_neto_clp": [
-       -4101739,
-       -2993938
+       -4285010,
+       -3195216
       ],
       "clv": {
-       "n": 109,
-       "cobertura_pct": 2.2,
-       "medio": -3.94
+       "n": 193,
+       "cobertura_pct": 3.7,
+       "medio": -3.66
       },
       "clv_v2": {
-       "n": 22,
-       "cobertura_pct": 0.5,
-       "medio": -4.12,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 22
+       "n": 106,
+       "cobertura_pct": 2.0,
+       "medio": -3.46,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 106
       }
      }
     }
@@ -1306,131 +1318,129 @@
     "cohorte": "v2: Buena",
     "candidatas": 14,
     "estados": {
-     "liquidada": 10,
-     "no_jugo": 1,
-     "pendiente": 3
+     "liquidada": 13,
+     "no_jugo": 1
     },
     "fuera_del_denominador": {
-     "no_jugo": 1,
-     "pendiente": 3
+     "no_jugo": 1
     },
     "todas": {
-     "n": 10,
-     "ganadas": 7,
-     "pct": 70.0,
-     "unidades": 2.29,
-     "roi": 22.9,
-     "neto_clp": 22900,
-     "apostado_clp": 100000,
-     "recuperado_clp": 122900,
-     "implicita_media": 55.5,
-     "brier_betano": 0.2108,
-     "suma_p": 5.84,
-     "prob_justa_media": 58.4,
-     "brier_mercado_sin_margen": 0.2043,
-     "brier_betano_mismas_filas": 0.2108,
-     "n_con_precio_justo": 10,
+     "n": 13,
+     "ganadas": 9,
+     "pct": 69.2,
+     "unidades": 3.56,
+     "roi": 27.4,
+     "neto_clp": 35600,
+     "apostado_clp": 130000,
+     "recuperado_clp": 165600,
+     "implicita_media": 54.4,
+     "brier_betano": 0.227,
+     "suma_p": 7.46,
+     "prob_justa_media": 57.4,
+     "brier_mercado_sin_margen": 0.2186,
+     "brier_betano_mismas_filas": 0.227,
+     "n_con_precio_justo": 13,
      "mejor_dia": {
       "fecha": "2026-12-14",
       "unidades": 2.05,
       "neto_clp": 20500
      },
      "sin_mejor_dia": {
-      "n": 7,
-      "unidades": 0.24,
-      "neto_clp": 2400
+      "n": 10,
+      "unidades": 1.51,
+      "neto_clp": 15100
      },
      "mejor_partido": {
-      "partido": "2026-12-20 Miami Heat - Sacramento Kings",
-      "unidades": 0.93,
-      "neto_clp": 9300
+      "partido": "2026-12-23 Washington Wizards - Cleveland Cavaliers",
+      "unidades": 2.27,
+      "neto_clp": 22700
      },
      "sin_mejor_partido": {
-      "n": 9,
-      "unidades": 1.36,
-      "neto_clp": 13600
+      "n": 11,
+      "unidades": 1.29,
+      "neto_clp": 12900
      },
-     "dias": 7,
-     "partidos": 9,
+     "dias": 8,
+     "partidos": 11,
      "ic95_roi_por_partido": [
-      -21.9,
-      69.6
+      -22.4,
+      71.7
      ],
      "ic95_neto_clp": [
-      -21889,
-      69556
+      -29073,
+      93167
      ],
      "clv": {
-      "n": 0,
-      "cobertura_pct": 0.0,
-      "medio": null
+      "n": 3,
+      "cobertura_pct": 23.1,
+      "medio": 3.93
      },
      "clv_v2": {
-      "n": 0,
-      "cobertura_pct": 0.0,
-      "medio": null,
-      "min_antes_mediana": null,
-      "objetivo_15_30": 0
+      "n": 3,
+      "cobertura_pct": 23.1,
+      "medio": 3.93,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 3
      }
     },
     "por_referencia": {
      "observada": {
-      "n": 10,
-      "ganadas": 7,
-      "pct": 70.0,
-      "unidades": 2.29,
-      "roi": 22.9,
-      "neto_clp": 22900,
-      "apostado_clp": 100000,
-      "recuperado_clp": 122900,
-      "implicita_media": 55.5,
-      "brier_betano": 0.2108,
-      "suma_p": 5.84,
-      "prob_justa_media": 58.4,
-      "brier_mercado_sin_margen": 0.2043,
-      "brier_betano_mismas_filas": 0.2108,
-      "n_con_precio_justo": 10,
+      "n": 13,
+      "ganadas": 9,
+      "pct": 69.2,
+      "unidades": 3.56,
+      "roi": 27.4,
+      "neto_clp": 35600,
+      "apostado_clp": 130000,
+      "recuperado_clp": 165600,
+      "implicita_media": 54.4,
+      "brier_betano": 0.227,
+      "suma_p": 7.46,
+      "prob_justa_media": 57.4,
+      "brier_mercado_sin_margen": 0.2186,
+      "brier_betano_mismas_filas": 0.227,
+      "n_con_precio_justo": 13,
       "mejor_dia": {
        "fecha": "2026-12-14",
        "unidades": 2.05,
        "neto_clp": 20500
       },
       "sin_mejor_dia": {
-       "n": 7,
-       "unidades": 0.24,
-       "neto_clp": 2400
+       "n": 10,
+       "unidades": 1.51,
+       "neto_clp": 15100
       },
       "mejor_partido": {
-       "partido": "2026-12-20 Miami Heat - Sacramento Kings",
-       "unidades": 0.93,
-       "neto_clp": 9300
+       "partido": "2026-12-23 Washington Wizards - Cleveland Cavaliers",
+       "unidades": 2.27,
+       "neto_clp": 22700
       },
       "sin_mejor_partido": {
-       "n": 9,
-       "unidades": 1.36,
-       "neto_clp": 13600
+       "n": 11,
+       "unidades": 1.29,
+       "neto_clp": 12900
       },
-      "dias": 7,
-      "partidos": 9,
+      "dias": 8,
+      "partidos": 11,
       "ic95_roi_por_partido": [
-       -21.9,
-       69.6
+       -22.4,
+       71.7
       ],
       "ic95_neto_clp": [
-       -21889,
-       69556
+       -29073,
+       93167
       ],
       "clv": {
-       "n": 0,
-       "cobertura_pct": 0.0,
-       "medio": null
+       "n": 3,
+       "cobertura_pct": 23.1,
+       "medio": 3.93
       },
       "clv_v2": {
-       "n": 0,
-       "cobertura_pct": 0.0,
-       "medio": null,
-       "min_antes_mediana": null,
-       "objetivo_15_30": 0
+       "n": 3,
+       "cobertura_pct": 23.1,
+       "medio": 3.93,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 3
       }
      }
     }
@@ -1439,39 +1449,37 @@
     "cohorte": "v2: Limpia",
     "candidatas": 51,
     "estados": {
-     "liquidada": 45,
-     "no_jugo": 1,
-     "pendiente": 5
+     "liquidada": 50,
+     "no_jugo": 1
     },
     "fuera_del_denominador": {
-     "no_jugo": 1,
-     "pendiente": 5
+     "no_jugo": 1
     },
     "todas": {
-     "n": 45,
+     "n": 50,
      "ganadas": 25,
-     "pct": 55.6,
-     "unidades": -0.15,
-     "roi": -0.3,
-     "neto_clp": -1500,
-     "apostado_clp": 450000,
+     "pct": 50.0,
+     "unidades": -5.15,
+     "roi": -10.3,
+     "neto_clp": -51500,
+     "apostado_clp": 500000,
      "recuperado_clp": 448500,
-     "implicita_media": 55.1,
-     "brier_betano": 0.2387,
-     "suma_p": 25.18,
-     "prob_justa_media": 56.0,
-     "brier_mercado_sin_margen": 0.2399,
-     "brier_betano_mismas_filas": 0.2387,
-     "n_con_precio_justo": 45,
+     "implicita_media": 55.5,
+     "brier_betano": 0.25,
+     "suma_p": 28.2,
+     "prob_justa_media": 56.4,
+     "brier_mercado_sin_margen": 0.2523,
+     "brier_betano_mismas_filas": 0.25,
+     "n_con_precio_justo": 50,
      "mejor_dia": {
       "fecha": "2026-12-19",
       "unidades": 2.82,
       "neto_clp": 28200
      },
      "sin_mejor_dia": {
-      "n": 41,
-      "unidades": -2.97,
-      "neto_clp": -29700
+      "n": 46,
+      "unidades": -7.97,
+      "neto_clp": -79700
      },
      "mejor_partido": {
       "partido": "2026-12-16 Charlotte Hornets - Los Angeles Clippers",
@@ -1479,59 +1487,59 @@
       "neto_clp": 21900
      },
      "sin_mejor_partido": {
-      "n": 42,
-      "unidades": -2.34,
-      "neto_clp": -23400
+      "n": 47,
+      "unidades": -7.34,
+      "neto_clp": -73400
      },
-     "dias": 11,
-     "partidos": 22,
+     "dias": 12,
+     "partidos": 24,
      "ic95_roi_por_partido": [
-      -29.2,
-      29.8
+      -37.3,
+      19.4
      ],
      "ic95_neto_clp": [
-      -131478,
-      133875
+      -186500,
+      96900
      ],
      "clv": {
-      "n": 3,
-      "cobertura_pct": 6.7,
-      "medio": 0.83
+      "n": 8,
+      "cobertura_pct": 16.0,
+      "medio": 0.38
      },
      "clv_v2": {
-      "n": 1,
-      "cobertura_pct": 2.2,
-      "medio": -0.3,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 1
+      "n": 6,
+      "cobertura_pct": 12.0,
+      "medio": 0.03,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 6
      }
     },
     "por_referencia": {
      "observada": {
-      "n": 45,
+      "n": 50,
       "ganadas": 25,
-      "pct": 55.6,
-      "unidades": -0.15,
-      "roi": -0.3,
-      "neto_clp": -1500,
-      "apostado_clp": 450000,
+      "pct": 50.0,
+      "unidades": -5.15,
+      "roi": -10.3,
+      "neto_clp": -51500,
+      "apostado_clp": 500000,
       "recuperado_clp": 448500,
-      "implicita_media": 55.1,
-      "brier_betano": 0.2387,
-      "suma_p": 25.18,
-      "prob_justa_media": 56.0,
-      "brier_mercado_sin_margen": 0.2399,
-      "brier_betano_mismas_filas": 0.2387,
-      "n_con_precio_justo": 45,
+      "implicita_media": 55.5,
+      "brier_betano": 0.25,
+      "suma_p": 28.2,
+      "prob_justa_media": 56.4,
+      "brier_mercado_sin_margen": 0.2523,
+      "brier_betano_mismas_filas": 0.25,
+      "n_con_precio_justo": 50,
       "mejor_dia": {
        "fecha": "2026-12-19",
        "unidades": 2.82,
        "neto_clp": 28200
       },
       "sin_mejor_dia": {
-       "n": 41,
-       "unidades": -2.97,
-       "neto_clp": -29700
+       "n": 46,
+       "unidades": -7.97,
+       "neto_clp": -79700
       },
       "mejor_partido": {
        "partido": "2026-12-16 Charlotte Hornets - Los Angeles Clippers",
@@ -1539,31 +1547,31 @@
        "neto_clp": 21900
       },
       "sin_mejor_partido": {
-       "n": 42,
-       "unidades": -2.34,
-       "neto_clp": -23400
+       "n": 47,
+       "unidades": -7.34,
+       "neto_clp": -73400
       },
-      "dias": 11,
-      "partidos": 22,
+      "dias": 12,
+      "partidos": 24,
       "ic95_roi_por_partido": [
-       -29.2,
-       29.8
+       -37.3,
+       19.4
       ],
       "ic95_neto_clp": [
-       -131478,
-       133875
+       -186500,
+       96900
       ],
       "clv": {
-       "n": 3,
-       "cobertura_pct": 6.7,
-       "medio": 0.83
+       "n": 8,
+       "cobertura_pct": 16.0,
+       "medio": 0.38
       },
       "clv_v2": {
-       "n": 1,
-       "cobertura_pct": 2.2,
-       "medio": -0.3,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 1
+       "n": 6,
+       "cobertura_pct": 12.0,
+       "medio": 0.03,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 6
       }
      }
     }
@@ -1572,39 +1580,37 @@
     "cohorte": "v2: Buena/Limpia, una por partido",
     "candidatas": 30,
     "estados": {
-     "liquidada": 26,
-     "no_jugo": 2,
-     "pendiente": 2
+     "liquidada": 28,
+     "no_jugo": 2
     },
     "fuera_del_denominador": {
-     "no_jugo": 2,
-     "pendiente": 2
+     "no_jugo": 2
     },
     "todas": {
-     "n": 26,
-     "ganadas": 13,
+     "n": 28,
+     "ganadas": 14,
      "pct": 50.0,
-     "unidades": -2.59,
-     "roi": -10.0,
-     "neto_clp": -25900,
-     "apostado_clp": 260000,
-     "recuperado_clp": 234100,
-     "implicita_media": 54.4,
-     "brier_betano": 0.2399,
-     "suma_p": 14.55,
-     "prob_justa_media": 56.0,
-     "brier_mercado_sin_margen": 0.2407,
-     "brier_betano_mismas_filas": 0.2399,
-     "n_con_precio_justo": 26,
+     "unidades": -2.87,
+     "roi": -10.2,
+     "neto_clp": -28700,
+     "apostado_clp": 280000,
+     "recuperado_clp": 251300,
+     "implicita_media": 54.5,
+     "brier_betano": 0.2397,
+     "suma_p": 15.75,
+     "prob_justa_media": 56.2,
+     "brier_mercado_sin_margen": 0.2403,
+     "brier_betano_mismas_filas": 0.2397,
+     "n_con_precio_justo": 28,
      "mejor_dia": {
       "fecha": "2026-12-19",
       "unidades": 1.43,
       "neto_clp": 14300
      },
      "sin_mejor_dia": {
-      "n": 24,
-      "unidades": -4.02,
-      "neto_clp": -40200
+      "n": 26,
+      "unidades": -4.3,
+      "neto_clp": -43000
      },
      "mejor_partido": {
       "partido": "2026-12-20 Boston Celtics - Detroit Pistons",
@@ -1612,59 +1618,59 @@
       "neto_clp": 11200
      },
      "sin_mejor_partido": {
-      "n": 25,
-      "unidades": -3.71,
-      "neto_clp": -37100
+      "n": 27,
+      "unidades": -3.99,
+      "neto_clp": -39900
      },
-     "dias": 12,
-     "partidos": 26,
+     "dias": 13,
+     "partidos": 28,
      "ic95_roi_por_partido": [
-      -45.2,
-      25.2
+      -43.4,
+      23.3
      ],
      "ic95_neto_clp": [
-      -117600,
-      65600
+      -121400,
+      65300
      ],
      "clv": {
-      "n": 2,
-      "cobertura_pct": 7.7,
-      "medio": 0.45
+      "n": 4,
+      "cobertura_pct": 14.3,
+      "medio": 1.62
      },
      "clv_v2": {
-      "n": 1,
-      "cobertura_pct": 3.8,
-      "medio": -0.3,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 1
+      "n": 3,
+      "cobertura_pct": 10.7,
+      "medio": 1.77,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 3
      }
     },
     "por_referencia": {
      "observada": {
-      "n": 26,
-      "ganadas": 13,
+      "n": 28,
+      "ganadas": 14,
       "pct": 50.0,
-      "unidades": -2.59,
-      "roi": -10.0,
-      "neto_clp": -25900,
-      "apostado_clp": 260000,
-      "recuperado_clp": 234100,
-      "implicita_media": 54.4,
-      "brier_betano": 0.2399,
-      "suma_p": 14.55,
-      "prob_justa_media": 56.0,
-      "brier_mercado_sin_margen": 0.2407,
-      "brier_betano_mismas_filas": 0.2399,
-      "n_con_precio_justo": 26,
+      "unidades": -2.87,
+      "roi": -10.2,
+      "neto_clp": -28700,
+      "apostado_clp": 280000,
+      "recuperado_clp": 251300,
+      "implicita_media": 54.5,
+      "brier_betano": 0.2397,
+      "suma_p": 15.75,
+      "prob_justa_media": 56.2,
+      "brier_mercado_sin_margen": 0.2403,
+      "brier_betano_mismas_filas": 0.2397,
+      "n_con_precio_justo": 28,
       "mejor_dia": {
        "fecha": "2026-12-19",
        "unidades": 1.43,
        "neto_clp": 14300
       },
       "sin_mejor_dia": {
-       "n": 24,
-       "unidades": -4.02,
-       "neto_clp": -40200
+       "n": 26,
+       "unidades": -4.3,
+       "neto_clp": -43000
       },
       "mejor_partido": {
        "partido": "2026-12-20 Boston Celtics - Detroit Pistons",
@@ -1672,31 +1678,31 @@
        "neto_clp": 11200
       },
       "sin_mejor_partido": {
-       "n": 25,
-       "unidades": -3.71,
-       "neto_clp": -37100
+       "n": 27,
+       "unidades": -3.99,
+       "neto_clp": -39900
       },
-      "dias": 12,
-      "partidos": 26,
+      "dias": 13,
+      "partidos": 28,
       "ic95_roi_por_partido": [
-       -45.2,
-       25.2
+       -43.4,
+       23.3
       ],
       "ic95_neto_clp": [
-       -117600,
-       65600
+       -121400,
+       65300
       ],
       "clv": {
-       "n": 2,
-       "cobertura_pct": 7.7,
-       "medio": 0.45
+       "n": 4,
+       "cobertura_pct": 14.3,
+       "medio": 1.62
       },
       "clv_v2": {
-       "n": 1,
-       "cobertura_pct": 3.8,
-       "medio": -0.3,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 1
+       "n": 3,
+       "cobertura_pct": 10.7,
+       "medio": 1.77,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 3
       }
      }
     }
@@ -1705,41 +1711,39 @@
     "cohorte": "v2: una por jugador y estadística, ventaja +",
     "candidatas": 341,
     "estados": {
-     "liquidada": 316,
+     "liquidada": 332,
      "no_jugo": 6,
-     "por_verificar": 1,
-     "pendiente": 18
+     "por_verificar": 3
     },
     "fuera_del_denominador": {
      "no_jugo": 6,
-     "por_verificar": 1,
-     "pendiente": 18
+     "por_verificar": 3
     },
     "todas": {
-     "n": 316,
-     "ganadas": 168,
-     "pct": 53.2,
-     "unidades": 25.87,
-     "roi": 8.2,
-     "neto_clp": 258700,
-     "apostado_clp": 3160000,
-     "recuperado_clp": 3418700,
-     "implicita_media": 51.0,
-     "brier_betano": 0.2329,
-     "suma_p": 167.36,
-     "prob_justa_media": 53.0,
-     "brier_mercado_sin_margen": 0.2296,
-     "brier_betano_mismas_filas": 0.2329,
-     "n_con_precio_justo": 316,
+     "n": 332,
+     "ganadas": 172,
+     "pct": 51.8,
+     "unidades": 16.96,
+     "roi": 5.1,
+     "neto_clp": 169600,
+     "apostado_clp": 3320000,
+     "recuperado_clp": 3489600,
+     "implicita_media": 51.2,
+     "brier_betano": 0.2347,
+     "suma_p": 176.39,
+     "prob_justa_media": 53.1,
+     "brier_mercado_sin_margen": 0.232,
+     "brier_betano_mismas_filas": 0.2347,
+     "n_con_precio_justo": 332,
      "mejor_dia": {
       "fecha": "2026-12-13",
       "unidades": 14.02,
       "neto_clp": 140200
      },
      "sin_mejor_dia": {
-      "n": 276,
-      "unidades": 11.85,
-      "neto_clp": 118500
+      "n": 292,
+      "unidades": 2.94,
+      "neto_clp": 29400
      },
      "mejor_partido": {
       "partido": "2026-12-17 Philadelphia 76ers - Dallas Mavericks",
@@ -1747,59 +1751,59 @@
       "neto_clp": 156800
      },
      "sin_mejor_partido": {
-      "n": 304,
-      "unidades": 10.19,
-      "neto_clp": 101900
+      "n": 320,
+      "unidades": 1.28,
+      "neto_clp": 12800
      },
-     "dias": 12,
-     "partidos": 50,
+     "dias": 13,
+     "partidos": 53,
      "ic95_roi_por_partido": [
-      -8.4,
-      26.0
+      -11.2,
+      23.2
      ],
      "ic95_neto_clp": [
-      -266898,
-      821296
+      -372675,
+      769705
      ],
      "clv": {
-      "n": 10,
-      "cobertura_pct": 3.2,
-      "medio": 0.34
+      "n": 18,
+      "cobertura_pct": 5.4,
+      "medio": 0.83
      },
      "clv_v2": {
-      "n": 2,
-      "cobertura_pct": 0.6,
-      "medio": -1.8,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 2
+      "n": 10,
+      "cobertura_pct": 3.0,
+      "medio": 0.79,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 10
      }
     },
     "por_referencia": {
      "estimada": {
-      "n": 171,
-      "ganadas": 84,
-      "pct": 49.1,
-      "unidades": 17.69,
-      "roi": 10.3,
-      "neto_clp": 176900,
-      "apostado_clp": 1710000,
-      "recuperado_clp": 1886900,
+      "n": 174,
+      "ganadas": 85,
+      "pct": 48.9,
+      "unidades": 16.24,
+      "roi": 9.3,
+      "neto_clp": 162400,
+      "apostado_clp": 1740000,
+      "recuperado_clp": 1902400,
       "implicita_media": 48.2,
-      "brier_betano": 0.2307,
-      "suma_p": 86.57,
-      "prob_justa_media": 50.6,
-      "brier_mercado_sin_margen": 0.2252,
-      "brier_betano_mismas_filas": 0.2307,
-      "n_con_precio_justo": 171,
+      "brier_betano": 0.2302,
+      "suma_p": 88.2,
+      "prob_justa_media": 50.7,
+      "brier_mercado_sin_margen": 0.2249,
+      "brier_betano_mismas_filas": 0.2302,
+      "n_con_precio_justo": 174,
       "mejor_dia": {
        "fecha": "2026-12-13",
        "unidades": 13.1,
        "neto_clp": 131000
       },
       "sin_mejor_dia": {
-       "n": 141,
-       "unidades": 4.59,
-       "neto_clp": 45900
+       "n": 144,
+       "unidades": 3.14,
+       "neto_clp": 31400
       },
       "mejor_partido": {
        "partido": "2026-12-17 Philadelphia 76ers - Dallas Mavericks",
@@ -1807,58 +1811,58 @@
        "neto_clp": 131200
       },
       "sin_mejor_partido": {
-       "n": 166,
-       "unidades": 4.57,
-       "neto_clp": 45700
+       "n": 169,
+       "unidades": 3.12,
+       "neto_clp": 31200
       },
-      "dias": 12,
-      "partidos": 47,
+      "dias": 13,
+      "partidos": 50,
       "ic95_roi_por_partido": [
        -13.5,
-       38.2
+       34.9
       ],
       "ic95_neto_clp": [
-       -231208,
-       653575
+       -234297,
+       606838
       ],
       "clv": {
-       "n": 2,
-       "cobertura_pct": 1.2,
-       "medio": 1.4
+       "n": 3,
+       "cobertura_pct": 1.7,
+       "medio": 2.73
       },
       "clv_v2": {
-       "n": 0,
-       "cobertura_pct": 0.0,
-       "medio": null,
-       "min_antes_mediana": null,
-       "objetivo_15_30": 0
+       "n": 1,
+       "cobertura_pct": 0.6,
+       "medio": 5.4,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 1
       }
      },
      "observada": {
-      "n": 145,
-      "ganadas": 84,
-      "pct": 57.9,
-      "unidades": 8.18,
-      "roi": 5.6,
-      "neto_clp": 81800,
-      "apostado_clp": 1450000,
-      "recuperado_clp": 1531800,
-      "implicita_media": 54.3,
-      "brier_betano": 0.2355,
-      "suma_p": 80.78,
-      "prob_justa_media": 55.7,
-      "brier_mercado_sin_margen": 0.2347,
-      "brier_betano_mismas_filas": 0.2355,
-      "n_con_precio_justo": 145,
+      "n": 158,
+      "ganadas": 87,
+      "pct": 55.1,
+      "unidades": 0.72,
+      "roi": 0.5,
+      "neto_clp": 7200,
+      "apostado_clp": 1580000,
+      "recuperado_clp": 1587200,
+      "implicita_media": 54.4,
+      "brier_betano": 0.2398,
+      "suma_p": 88.19,
+      "prob_justa_media": 55.8,
+      "brier_mercado_sin_margen": 0.2398,
+      "brier_betano_mismas_filas": 0.2398,
+      "n_con_precio_justo": 158,
       "mejor_dia": {
        "fecha": "2026-12-12",
        "unidades": 3.96,
        "neto_clp": 39600
       },
       "sin_mejor_dia": {
-       "n": 131,
-       "unidades": 4.22,
-       "neto_clp": 42200
+       "n": 144,
+       "unidades": -3.24,
+       "neto_clp": -32400
       },
       "mejor_partido": {
        "partido": "2026-12-19 Charlotte Hornets - Portland Trail Blazers",
@@ -1866,31 +1870,31 @@
        "neto_clp": 36500
       },
       "sin_mejor_partido": {
-       "n": 140,
-       "unidades": 4.53,
-       "neto_clp": 45300
+       "n": 153,
+       "unidades": -2.93,
+       "neto_clp": -29300
       },
-      "dias": 12,
-      "partidos": 44,
+      "dias": 13,
+      "partidos": 47,
       "ic95_roi_por_partido": [
-       -10.4,
-       21.5
+       -16.2,
+       16.8
       ],
       "ic95_neto_clp": [
-       -151338,
-       311497
+       -255548,
+       264858
       ],
       "clv": {
-       "n": 8,
-       "cobertura_pct": 5.5,
-       "medio": 0.08
+       "n": 15,
+       "cobertura_pct": 9.5,
+       "medio": 0.45
       },
       "clv_v2": {
-       "n": 2,
-       "cobertura_pct": 1.4,
-       "medio": -1.8,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 2
+       "n": 9,
+       "cobertura_pct": 5.7,
+       "medio": 0.28,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 9
       }
      }
     }
@@ -1899,41 +1903,39 @@
     "cohorte": "v2: extremo bajo > 0",
     "candidatas": 187,
     "estados": {
-     "liquidada": 168,
+     "liquidada": 177,
      "no_jugo": 4,
-     "por_verificar": 5,
-     "pendiente": 10
+     "por_verificar": 6
     },
     "fuera_del_denominador": {
      "no_jugo": 4,
-     "por_verificar": 5,
-     "pendiente": 10
+     "por_verificar": 6
     },
     "todas": {
-     "n": 168,
-     "ganadas": 80,
-     "pct": 47.6,
-     "unidades": 6.59,
-     "roi": 3.9,
-     "neto_clp": 65900,
-     "apostado_clp": 1680000,
-     "recuperado_clp": 1745900,
-     "implicita_media": 45.3,
-     "brier_betano": 0.2225,
-     "suma_p": 81.97,
-     "prob_justa_media": 48.8,
-     "brier_mercado_sin_margen": 0.2159,
-     "brier_betano_mismas_filas": 0.2225,
-     "n_con_precio_justo": 168,
+     "n": 177,
+     "ganadas": 82,
+     "pct": 46.3,
+     "unidades": 1.44,
+     "roi": 0.8,
+     "neto_clp": 14400,
+     "apostado_clp": 1770000,
+     "recuperado_clp": 1784400,
+     "implicita_media": 45.7,
+     "brier_betano": 0.2248,
+     "suma_p": 86.83,
+     "prob_justa_media": 49.1,
+     "brier_mercado_sin_margen": 0.2192,
+     "brier_betano_mismas_filas": 0.2248,
+     "n_con_precio_justo": 177,
      "mejor_dia": {
       "fecha": "2026-12-13",
       "unidades": 5.3,
       "neto_clp": 53000
      },
      "sin_mejor_dia": {
-      "n": 140,
-      "unidades": 1.29,
-      "neto_clp": 12900
+      "n": 149,
+      "unidades": -3.86,
+      "neto_clp": -38600
      },
      "mejor_partido": {
       "partido": "2026-12-13 Chicago Bulls - Houston Rockets",
@@ -1941,59 +1943,59 @@
       "neto_clp": 114500
      },
      "sin_mejor_partido": {
-      "n": 165,
-      "unidades": -4.86,
-      "neto_clp": -48600
+      "n": 174,
+      "unidades": -10.01,
+      "neto_clp": -100100
      },
-     "dias": 12,
-     "partidos": 47,
+     "dias": 13,
+     "partidos": 50,
      "ic95_roi_por_partido": [
-      -16.2,
-      28.4
+      -19.2,
+      25.0
      ],
      "ic95_neto_clp": [
-      -271950,
-      476341
+      -339435,
+      442291
      ],
      "clv": {
-      "n": 3,
-      "cobertura_pct": 1.8,
-      "medio": 0.63
+      "n": 7,
+      "cobertura_pct": 4.0,
+      "medio": 2.37
      },
      "clv_v2": {
-      "n": 1,
-      "cobertura_pct": 0.6,
-      "medio": -1.7,
-      "min_antes_mediana": 17.7,
-      "objetivo_15_30": 1
+      "n": 5,
+      "cobertura_pct": 2.8,
+      "medio": 2.6,
+      "min_antes_mediana": 21.0,
+      "objetivo_15_30": 5
      }
     },
     "por_referencia": {
      "estimada": {
-      "n": 109,
+      "n": 110,
       "ganadas": 49,
-      "pct": 45.0,
-      "unidades": 6.86,
-      "roi": 6.3,
-      "neto_clp": 68600,
-      "apostado_clp": 1090000,
+      "pct": 44.5,
+      "unidades": 5.86,
+      "roi": 5.3,
+      "neto_clp": 58600,
+      "apostado_clp": 1100000,
       "recuperado_clp": 1158600,
-      "implicita_media": 41.6,
-      "brier_betano": 0.214,
-      "suma_p": 49.76,
-      "prob_justa_media": 45.7,
-      "brier_mercado_sin_margen": 0.2043,
-      "brier_betano_mismas_filas": 0.214,
-      "n_con_precio_justo": 109,
+      "implicita_media": 41.5,
+      "brier_betano": 0.213,
+      "suma_p": 50.12,
+      "prob_justa_media": 45.6,
+      "brier_mercado_sin_margen": 0.2037,
+      "brier_betano_mismas_filas": 0.213,
+      "n_con_precio_justo": 110,
       "mejor_dia": {
        "fecha": "2026-12-13",
        "unidades": 6.72,
        "neto_clp": 67200
       },
       "sin_mejor_dia": {
-       "n": 86,
-       "unidades": 0.14,
-       "neto_clp": 1400
+       "n": 87,
+       "unidades": -0.86,
+       "neto_clp": -8600
       },
       "mejor_partido": {
        "partido": "2026-12-13 Chicago Bulls - Houston Rockets",
@@ -2001,58 +2003,58 @@
        "neto_clp": 114500
       },
       "sin_mejor_partido": {
-       "n": 106,
-       "unidades": -4.59,
-       "neto_clp": -45900
+       "n": 107,
+       "unidades": -5.59,
+       "neto_clp": -55900
       },
-      "dias": 12,
-      "partidos": 38,
+      "dias": 13,
+      "partidos": 39,
       "ic95_roi_por_partido": [
-       -21.2,
-       39.7
+       -21.6,
+       37.0
       ],
       "ic95_neto_clp": [
-       -230617,
-       432499
+       -237200,
+       407000
       ],
       "clv": {
-       "n": 2,
-       "cobertura_pct": 1.8,
-       "medio": 1.2
+       "n": 3,
+       "cobertura_pct": 2.7,
+       "medio": 2.6
       },
       "clv_v2": {
-       "n": 1,
-       "cobertura_pct": 0.9,
-       "medio": -1.7,
-       "min_antes_mediana": 17.7,
-       "objetivo_15_30": 1
+       "n": 2,
+       "cobertura_pct": 1.8,
+       "medio": 1.85,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 2
       }
      },
      "observada": {
-      "n": 59,
-      "ganadas": 31,
-      "pct": 52.5,
-      "unidades": -0.27,
-      "roi": -0.5,
-      "neto_clp": -2700,
-      "apostado_clp": 590000,
-      "recuperado_clp": 587300,
-      "implicita_media": 52.3,
-      "brier_betano": 0.2382,
-      "suma_p": 32.21,
-      "prob_justa_media": 54.6,
-      "brier_mercado_sin_margen": 0.2372,
-      "brier_betano_mismas_filas": 0.2382,
-      "n_con_precio_justo": 59,
+      "n": 67,
+      "ganadas": 33,
+      "pct": 49.3,
+      "unidades": -4.42,
+      "roi": -6.6,
+      "neto_clp": -44200,
+      "apostado_clp": 670000,
+      "recuperado_clp": 625800,
+      "implicita_media": 52.5,
+      "brier_betano": 0.2442,
+      "suma_p": 36.7,
+      "prob_justa_media": 54.8,
+      "brier_mercado_sin_margen": 0.2448,
+      "brier_betano_mismas_filas": 0.2442,
+      "n_con_precio_justo": 67,
       "mejor_dia": {
        "fecha": "2026-12-12",
        "unidades": 7.17,
        "neto_clp": 71700
       },
       "sin_mejor_dia": {
-       "n": 50,
-       "unidades": -7.44,
-       "neto_clp": -74400
+       "n": 58,
+       "unidades": -11.59,
+       "neto_clp": -115900
       },
       "mejor_partido": {
        "partido": "2026-12-12 Miami Heat - New York Knicks",
@@ -2060,31 +2062,31 @@
        "neto_clp": 28500
       },
       "sin_mejor_partido": {
-       "n": 56,
-       "unidades": -3.12,
-       "neto_clp": -31200
+       "n": 64,
+       "unidades": -7.27,
+       "neto_clp": -72700
       },
-      "dias": 10,
-      "partidos": 31,
+      "dias": 11,
+      "partidos": 34,
       "ic95_roi_por_partido": [
-       -24.6,
-       26.0
+       -32.4,
+       20.5
       ],
       "ic95_neto_clp": [
-       -145393,
-       153603
+       -217100,
+       137092
       ],
       "clv": {
-       "n": 1,
-       "cobertura_pct": 1.7,
-       "medio": -0.5
+       "n": 4,
+       "cobertura_pct": 6.0,
+       "medio": 2.2
       },
       "clv_v2": {
-       "n": 0,
-       "cobertura_pct": 0.0,
-       "medio": null,
-       "min_antes_mediana": null,
-       "objetivo_15_30": 0
+       "n": 3,
+       "cobertura_pct": 4.5,
+       "medio": 3.1,
+       "min_antes_mediana": 21.0,
+       "objetivo_15_30": 3
       }
      }
     }
