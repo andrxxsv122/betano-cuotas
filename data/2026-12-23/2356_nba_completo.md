@@ -1,0 +1,1453 @@
+# Cuotas Betano Chile — nba — 23/12/2026 23:56 (hora Chile)
+Modo: completo · Eventos: 3
+
+## NBA
+### Sacramento Kings - Dallas Mavericks · 24/12 00:00 · EN VIVO
+- **Winner**: Sacramento Kings 3.5 | Dallas Mavericks 1.28
+- **Darius Acuff Jr. Total Points**: 22+ 1.42 | 23+ 1.52 | 24+ 1.62 | 25+ 1.75 | 26+ 1.93 | 27+ 2.12 | 28+ 2.32 | 29+ 2.57 | 30+ 2.85
+- **Darius Acuff Jr. Total Rebounds**: 3+ 1.4 | 4+ 1.98 | 5+ 3 | 6+ 4.8 | 7+ 7.7 | 8+ 11.25
+- **Darius Acuff Jr. Total Assists**: 7+ 1.55 | 8+ 2.05 | 9+ 2.85 | 10+ 4.15 | 11+ 6.2 | 12+ 9.25 | 13+ 12.5 | 14+ 15.5
+- **Darius Acuff Jr. Total Three Point Shots Scored**: 2+ 1.25 | 3+ 1.78 | 4+ 2.95 | 5+ 5.2
+- **Darius Acuff Jr. Total Points, Rebounds and Assists**: 33+ 1.45 | 34+ 1.55 | 35+ 1.65 | 36+ 1.78 | 37+ 1.93 | 38+ 2.1 | 39+ 2.27 | 40+ 2.5 | 41+ 2.77
+- **Handicap**: Sacramento Kings -13.5 9 | Dallas Mavericks +13.5 1.03
+- **Total Points**: Over 208.5 1.13 | Under 208.5 5
+- **1st Quarter - Total Points**: Over 55.5 1.47 | Under 55.5 2.45
+- **1st Half - Total Points**: Over 112.5 1.52 | Under 112.5 2.35
+- **Total Points Sacramento Kings**: Over 110.5 1.9 | Under 110.5 1.82
+- **Total Points Dallas Mavericks**: Over 117.5 1.83 | Under 117.5 1.88
+- **1st Quarter - Handicap**: Sacramento Kings -1.5 2.72 | Dallas Mavericks +1.5 1.39
+- **1st Quarter - Winner**: Sacramento Kings 2.45 | Dallas Mavericks 1.55
+- **End of Regulation Result**: Sacramento Kings 3.55 | Draw 11.5 | Dallas Mavericks 1.35
+- **Halftime/Full Time**: Sacramento Kings/Sacramento Kings 5.2 | Draw/Sacramento Kings 50 | Dallas Mavericks/Sacramento Kings 8.25 | Sacramento Kings/Dallas Mavericks 4.8 | Draw/Dallas Mavericks 26 | Dallas Mavericks/Dallas Mavericks 1.75
+- **1st Half - Handicap**: Sacramento Kings -1.5 2.87 | Dallas Mavericks +1.5 1.35
+- **1st Half - Winner**: Sacramento Kings 2.67 | Dallas Mavericks 1.47
+- **1st Half - Total Points Sacramento Kings**: Over 53.5 1.47 | Under 53.5 2.35
+- **1st Half - Total Points Dallas Mavericks**: Over 57.5 1.47 | Under 57.5 2.35
+- **Winner and Over/Under**: Sacramento Kings and Over 227.5 6.5 | Sacramento Kings and Under 227.5 6.7 | Dallas Mavericks and Over 227.5 2.57 | Dallas Mavericks and Under 227.5 2.57
+- **Race to X Points (Point X)**: Sacramento Kings to 20 2.25 | Dallas Mavericks to 20 1.6
+- **Winning Margin 7-Way**: 1-5 3.15 | 6-10 3.7 | 11-15 4.85 | 16-20 6.5 | 21-25 9 | 26-30 13 | 31+ 15
+- **Match to go to Overtime**: Yes 11.5 | No 1.02
+- **Total Points [Caleb Martin]**: Over 8.5 1.98 | Under 8.5 1.75
+- **Total Assists [De'Andre Hunter]**: Over 1.5 1.91 | Under 1.5 1.8
+- **Total Rebounds [Darius Acuff Jr.]**: Over 3.5 1.98 | Under 3.5 1.75
+- **Total Three Point Shots Scored [Domantas Sabonis]**: Over 0.5 3.6 | Under 0.5 1.25
+- **Total Two Point Shots Scored [Caleb Martin]**: Over 1.5 1.87 | Under 1.5 1.83
+- **Total Field Goals Scored [Caleb Martin]**: Cooper Flagg: Over 10.5 1.78 | Cooper Flagg: Under 10.5 1.9 | Darius Acuff Jr.: Over 9.5 1.85 | Darius Acuff Jr.: Under 9.5 1.82 | Zach LaVine: Over 6.5 2.05 | Zach LaVine: Under 6.5 1.67 | Domantas Sabonis: Over 6.5 2.07 | Domantas Sabonis: Under 6.5 1.65 | Precious Achiuwa: Over 5.5 2.05 | Precious Achiuwa: Under 5.5 1.67 | De'Andre Hunter: Over 4.5 1.62 | De'Andre Hunter: Under 4.5 2.12 | P.J. Washington: Over 4.5 1.65 | P.J. Washington: Under 4.5 2.07 | Morez Johnson Jr.: Over 4.5 1.67 | Morez Johnson Jr.: Under 4.5 2.02 | Daniel Gafford: Over 4.5 1.72 | Daniel Gafford: Under 4.5 1.98 | Zaccharie Risacher: Over 4.5 2 | Zaccharie Risacher: Under 4.5 1.7 | Caleb Martin: Over 2.5 1.57 | Caleb Martin: Under 2.5 2.22
+- **Total Free Throws Scored [Caleb Martin]**: Over 0.5 2.18 | Under 0.5 1.62
+- **Double-double [Darius Acuff Jr.]**: Yes 4.05 | No 1.22
+- **Triple-Double [Cooper Flagg]**: Yes 7.2 | No 1.07
+- **Darius Acuff Jr. Total Steals**: 1+ 1.4 | 2+ 2.82 | 3+ 6.5 | 4+ 13
+- **Total Steals [Darius Acuff Jr.]**: Over 0.5 1.42 | Under 0.5 2.67
+- **Darius Acuff Jr. Total Blocks**: 1+ 2.32 | 2+ 7.4 | 3+ 15.5
+- **Total Blocks [Darius Acuff Jr.]**: Over 0.5 2.3 | Under 0.5 1.55
+- **Total Turnovers [Caleb Martin]**: Over 0.5 1.47 | Under 0.5 2.5
+- **Total Points, Rebounds and Assists [Caleb Martin]**: Over 15.5 1.87 | Under 15.5 1.83
+- **Darius Acuff Jr. Total Rebounds and Assists**: 9+ 1.26 | 11+ 1.78 | 13+ 2.9 | 15+ 5.3 | 17+ 9.5 | 19+ 15 | 21+ 18
+- **Total Rebounds and Assists [Zach LaVine]**: Over 5.5 1.83 | Under 5.5 1.87
+- **Total Points and Rebounds [Caleb Martin]**: Over 12.5 1.95 | Under 12.5 1.75
+- **Total Points and Assists [Caleb Martin]**: Over 11.5 1.85 | Under 11.5 1.85
+- **Total Points and Blocks [Caleb Martin]**: Cooper Flagg: Over 30.5 1.8 | Cooper Flagg: Under 30.5 1.91 | Darius Acuff Jr.: Over 25.5 1.85 | Darius Acuff Jr.: Under 25.5 1.87 | Zach LaVine: Over 18.5 1.91 | Zach LaVine: Under 18.5 1.8 | Domantas Sabonis: Over 15.5 1.91 | Domantas Sabonis: Under 15.5 1.8 | De'Andre Hunter: Over 14.5 1.78 | De'Andre Hunter: Under 14.5 1.93 | P.J. Washington: Over 14.5 1.83 | P.J. Washington: Under 14.5 1.88 | Precious Achiuwa: Over 13.5 1.87 | Precious Achiuwa: Under 13.5 1.83 | Daniel Gafford: Over 13.5 1.95 | Daniel Gafford: Under 13.5 1.75 | Morez Johnson Jr.: Over 12.5 1.85 | Morez Johnson Jr.: Under 12.5 1.85 | Zaccharie Risacher: Over 12.5 1.9 | Zaccharie Risacher: Under 12.5 1.8 | Caleb Martin: Over 8.5 1.85 | Caleb Martin: Under 8.5 1.85
+- **Total Steals and Blocks [Darius Acuff Jr.]**: Over 1.5 1.91 | Under 1.5 1.8
+- **Total Points, Rebounds, Blocks [Caleb Martin]**: Cooper Flagg: Over 38.5 1.88 | Cooper Flagg: Under 38.5 1.82 | Darius Acuff Jr.: Over 29.5 1.91 | Darius Acuff Jr.: Under 29.5 1.8 | Domantas Sabonis: Over 26.5 1.85 | Domantas Sabonis: Under 26.5 1.85 | Zach LaVine: Over 21.5 1.83 | Zach LaVine: Under 21.5 1.87 | Precious Achiuwa: Over 20.5 1.8 | Precious Achiuwa: Under 20.5 1.9 | P.J. Washington: Over 20.5 1.85 | P.J. Washington: Under 20.5 1.85 | Daniel Gafford: Over 20.5 1.88 | Daniel Gafford: Under 20.5 1.83 | De'Andre Hunter: Over 19.5 1.83 | De'Andre Hunter: Under 19.5 1.87 | Morez Johnson Jr.: Over 19.5 1.93 | Morez Johnson Jr.: Under 19.5 1.78 | Zaccharie Risacher: Over 17.5 1.93 | Zaccharie Risacher: Under 17.5 1.78 | Caleb Martin: Over 12.5 1.85 | Caleb Martin: Under 12.5 1.85
+- **Personal Fouls Committed [P.J. Washington]**: Domantas Sabonis: Over 3.5 2.15 | Domantas Sabonis: Under 3.5 1.63 | De'Andre Hunter: Over 3.5 2.15 | De'Andre Hunter: Under 3.5 1.63 | Precious Achiuwa: Over 2.5 1.65 | Precious Achiuwa: Under 2.5 2.1 | Zach LaVine: Over 2.5 1.8 | Zach LaVine: Under 2.5 1.9 | Morez Johnson Jr.: Over 2.5 1.9 | Morez Johnson Jr.: Under 2.5 1.8 | Daniel Gafford: Over 2.5 2 | Daniel Gafford: Under 2.5 1.72 | Zaccharie Risacher: Over 2.5 2 | Zaccharie Risacher: Under 2.5 1.72 | Darius Acuff Jr.: Over 2.5 2.4 | Darius Acuff Jr.: Under 2.5 1.5 | Caleb Martin: Over 1.5 1.55 | Caleb Martin: Under 1.5 2.3 | Cooper Flagg: Over 1.5 1.55 | Cooper Flagg: Under 1.5 2.3 | P.J. Washington: Over 1.5 1.65 | P.J. Washington: Under 1.5 2.1
+- **Top Points Scorer in the Game**: Cooper Flagg: Cooper Flagg 1.67 | Darius Acuff Jr.: Darius Acuff Jr. 2.95 | Zach LaVine: Zach LaVine 9.5 | De'Andre Hunter: De'Andre Hunter 18.5 | Domantas Sabonis: Domantas Sabonis 20 | P.J. Washington: P.J. Washington 21 | Precious Achiuwa: Precious Achiuwa 35 | Daniel Gafford: Daniel Gafford 37 | Morez Johnson Jr.: Morez Johnson Jr. 37 | Zaccharie Risacher: Zaccharie Risacher 37 | Caleb Martin: Caleb Martin 80
+- **Top Rebounder in the Game**: Domantas Sabonis: Domantas Sabonis 1.57 | Precious Achiuwa: Precious Achiuwa 5 | Cooper Flagg: Cooper Flagg 5.6 | Daniel Gafford: Daniel Gafford 5.7 | Morez Johnson Jr.: Morez Johnson Jr. 7.6 | P.J. Washington: P.J. Washington 11.5 | De'Andre Hunter: De'Andre Hunter 18.5 | Zaccharie Risacher: Zaccharie Risacher 18.5 | Caleb Martin: Caleb Martin 30 | Darius Acuff Jr.: Darius Acuff Jr. 32 | Zach LaVine: Zach LaVine 37
+- **Top in Assists in the Game**: Cooper Flagg: Cooper Flagg 1.47 | Darius Acuff Jr.: Darius Acuff Jr. 2.15 | Domantas Sabonis: Domantas Sabonis 9.25 | Caleb Martin: Caleb Martin 15 | Morez Johnson Jr.: Morez Johnson Jr. 27 | Zach LaVine: Zach LaVine 32 | Daniel Gafford: Daniel Gafford 35 | Zaccharie Risacher: Zaccharie Risacher 40 | P.J. Washington: P.J. Washington 40 | Precious Achiuwa: Precious Achiuwa 45 | De'Andre Hunter: De'Andre Hunter 45
+- **1st Quarter - Total Points [Precious Achiuwa]**: Over 2.5 1.7 | Under 2.5 2
+- **1st Quarter - Total Assists [Zach LaVine]**: Over 0.5 1.8 | Under 0.5 1.9
+- **1st Quarter - Total Rebounds [Darius Acuff Jr.]**: Over 0.5 1.65 | Under 0.5 2.2
+- **First Point Scorer**: Precious Achiuwa: Precious Achiuwa 4.35 | Darius Acuff Jr.: Darius Acuff Jr. 4 | De'Andre Hunter: De'Andre Hunter 4.7 | Zach LaVine: Zach LaVine 4.9 | Domantas Sabonis: Domantas Sabonis 3.55
+- **First Assister**: Precious Achiuwa: Precious Achiuwa 5.9 | Darius Acuff Jr.: Darius Acuff Jr. 2.5 | De'Andre Hunter: De'Andre Hunter 5.1 | Zach LaVine: Zach LaVine 4.3 | Domantas Sabonis: Domantas Sabonis 3.45
+- **First Rebounder**: Domantas Sabonis: Domantas Sabonis 2.27 | Precious Achiuwa: Precious Achiuwa 3.3 | De'Andre Hunter: De'Andre Hunter 4.8 | Zach LaVine: Zach LaVine 5.4 | Darius Acuff Jr.: Darius Acuff Jr. 5.5
+- **First Three Points Shot Scorer**: Precious Achiuwa: Precious Achiuwa 12.5 | Darius Acuff Jr.: Darius Acuff Jr. 6 | De'Andre Hunter: De'Andre Hunter 6.2 | Zach LaVine: Zach LaVine 5.6 | Domantas Sabonis: Domantas Sabonis 14.5
+- **First Two Points Shot Scorer**: Precious Achiuwa: Precious Achiuwa 3.25 | Darius Acuff Jr.: Darius Acuff Jr. 3.5 | De'Andre Hunter: De'Andre Hunter 4.2 | Zach LaVine: Zach LaVine 4.6 | Domantas Sabonis: Domantas Sabonis 2.77
+- **First Free Throw Scorer**: Precious Achiuwa: Precious Achiuwa 9.25 | Darius Acuff Jr.: Darius Acuff Jr. 8.5 | De'Andre Hunter: De'Andre Hunter 8.75 | Zach LaVine: Zach LaVine 11.25 | Domantas Sabonis: Domantas Sabonis 7.8
+- **Total Three Point Shots Attempted [Domantas Sabonis]**: Darius Acuff Jr.: Over 7.5 1.88 | Darius Acuff Jr.: Under 7.5 1.83 | Zach LaVine: Over 6.5 2 | Zach LaVine: Under 6.5 1.72 | P.J. Washington: Over 6.5 2.1 | P.J. Washington: Under 6.5 1.65 | Cooper Flagg: Over 5.5 1.8 | Cooper Flagg: Under 5.5 1.9 | De'Andre Hunter: Over 4.5 1.6 | De'Andre Hunter: Under 4.5 2.2 | Zaccharie Risacher: Over 4.5 2.15 | Zaccharie Risacher: Under 4.5 1.63 | Caleb Martin: Over 3.5 1.65 | Caleb Martin: Under 3.5 2.1 | Precious Achiuwa: Over 1.5 2.2 | Precious Achiuwa: Under 1.5 1.6 | Morez Johnson Jr.: Over 1.5 2.2 | Morez Johnson Jr.: Under 1.5 1.6 | Daniel Gafford: Over 0.5 1.7 | Daniel Gafford: Under 0.5 2.05 | Domantas Sabonis: Over 0.5 1.95 | Domantas Sabonis: Under 0.5 1.75
+- **Total Two Point Shots Attempted [Caleb Martin]**: Cooper Flagg: Over 15.5 1.72 | Cooper Flagg: Under 15.5 2 | Darius Acuff Jr.: Over 13.5 1.9 | Darius Acuff Jr.: Under 13.5 1.8 | Domantas Sabonis: Over 9.5 2.05 | Domantas Sabonis: Under 9.5 1.7 | Precious Achiuwa: Over 8.5 1.8 | Precious Achiuwa: Under 8.5 1.9 | Morez Johnson Jr.: Over 7.5 1.9 | Morez Johnson Jr.: Under 7.5 1.8 | Daniel Gafford: Over 6.5 1.72 | Daniel Gafford: Under 6.5 2 | Zach LaVine: Over 6.5 2.05 | Zach LaVine: Under 6.5 1.7 | De'Andre Hunter: Over 5.5 1.65 | De'Andre Hunter: Under 5.5 2.1 | Zaccharie Risacher: Over 5.5 1.88 | Zaccharie Risacher: Under 5.5 1.83 | P.J. Washington: Over 5.5 2.15 | P.J. Washington: Under 5.5 1.63 | Caleb Martin: Over 3.5 2 | Caleb Martin: Under 3.5 1.72
+- **Total Field Goals Attempted [Daniel Gafford]**: Cooper Flagg: Over 21.5 1.9 | Cooper Flagg: Under 21.5 1.8 | Darius Acuff Jr.: Over 21.5 2.25 | Darius Acuff Jr.: Under 21.5 1.57 | Zach LaVine: Over 12.5 1.6 | Zach LaVine: Under 12.5 2.2 | P.J. Washington: Over 11.5 1.8 | P.J. Washington: Under 11.5 1.9 | De'Andre Hunter: Over 10.5 1.72 | De'Andre Hunter: Under 10.5 2 | Precious Achiuwa: Over 10.5 2.4 | Precious Achiuwa: Under 10.5 1.5 | Domantas Sabonis: Over 10.5 2.4 | Domantas Sabonis: Under 10.5 1.5 | Zaccharie Risacher: Over 9.5 1.55 | Zaccharie Risacher: Under 9.5 2.3 | Morez Johnson Jr.: Over 8.5 1.65 | Morez Johnson Jr.: Under 8.5 2.1 | Daniel Gafford: Over 7.5 1.86 | Daniel Gafford: Under 7.5 1.86 | Caleb Martin: Over 7.5 2.1 | Caleb Martin: Under 7.5 1.65
+- **Total Free Throws Attempted [Caleb Martin]**: Cooper Flagg: Over 7.5 1.72 | Cooper Flagg: Under 7.5 2 | Darius Acuff Jr.: Over 3.5 1.72 | Darius Acuff Jr.: Under 3.5 2 | Domantas Sabonis: Over 3.5 2.05 | Domantas Sabonis: Under 3.5 1.7 | Daniel Gafford: Over 2.5 1.72 | Daniel Gafford: Under 2.5 2 | Zach LaVine: Over 2.5 1.86 | Zach LaVine: Under 2.5 1.86 | De'Andre Hunter: Over 2.5 1.86 | De'Andre Hunter: Under 2.5 1.86 | P.J. Washington: Over 2.5 2 | P.J. Washington: Under 2.5 1.72 | Precious Achiuwa: Over 2.5 2.25 | Precious Achiuwa: Under 2.5 1.57 | Morez Johnson Jr.: Over 2.5 2.4 | Morez Johnson Jr.: Under 2.5 1.5 | Zaccharie Risacher: Over 1.5 1.6 | Zaccharie Risacher: Under 1.5 2.2 | Caleb Martin: Over 0.5 1.72 | Caleb Martin: Under 0.5 2
+- **Top Three Point Shots Scorer in the Game**: Darius Acuff Jr.: Darius Acuff Jr. 2.27 | Zach LaVine: Zach LaVine 2.3 | P.J. Washington: P.J. Washington 3.2 | De'Andre Hunter: De'Andre Hunter 3.55 | Cooper Flagg: Cooper Flagg 4.5 | Caleb Martin: Caleb Martin 6.2 | Zaccharie Risacher: Zaccharie Risacher 6.3 | Precious Achiuwa: Precious Achiuwa 26 | Morez Johnson Jr.: Morez Johnson Jr. 29 | Daniel Gafford: Daniel Gafford 35 | Domantas Sabonis: Domantas Sabonis 37
+- **Top in Turnovers in the Game**: Darius Acuff Jr.: Darius Acuff Jr. 2 | Cooper Flagg: Cooper Flagg 2.07 | Domantas Sabonis: Domantas Sabonis 3.6 | Zach LaVine: Zach LaVine 5.9 | De'Andre Hunter: De'Andre Hunter 7.6 | Precious Achiuwa: Precious Achiuwa 8.25 | P.J. Washington: P.J. Washington 8.75 | Daniel Gafford: Daniel Gafford 9 | Morez Johnson Jr.: Morez Johnson Jr. 9.75 | Caleb Martin: Caleb Martin 11.75 | Zaccharie Risacher: Zaccharie Risacher 13
+- **Top Two-Point Shots Scorer in a Game**: Cooper Flagg: Cooper Flagg 1.55 | Darius Acuff Jr.: Darius Acuff Jr. 3 | Domantas Sabonis: Domantas Sabonis 4.25 | Precious Achiuwa: Precious Achiuwa 7.4 | Daniel Gafford: Daniel Gafford 8 | Morez Johnson Jr.: Morez Johnson Jr. 8 | Zach LaVine: Zach LaVine 16 | De'Andre Hunter: De'Andre Hunter 22 | Zaccharie Risacher: Zaccharie Risacher 22 | P.J. Washington: P.J. Washington 26 | Caleb Martin: Caleb Martin 45
+- **Top in Free Throws Scored in a Game**: Cooper Flagg: Cooper Flagg 1.47 | Darius Acuff Jr.: Darius Acuff Jr. 4.1 | Zach LaVine: Zach LaVine 6.2 | Domantas Sabonis: Domantas Sabonis 6.6 | De'Andre Hunter: De'Andre Hunter 7 | Daniel Gafford: Daniel Gafford 9 | P.J. Washington: P.J. Washington 9.5 | Morez Johnson Jr.: Morez Johnson Jr. 11.5 | Precious Achiuwa: Precious Achiuwa 12.5 | Zaccharie Risacher: Zaccharie Risacher 15 | Caleb Martin: Caleb Martin 30
+- **Top in Steals in a Game**: Cooper Flagg: Cooper Flagg 2.77 | Caleb Martin: Caleb Martin 3.5 | Precious Achiuwa: Precious Achiuwa 3.9 | Zaccharie Risacher: Zaccharie Risacher 3.9 | Daniel Gafford: Daniel Gafford 4.1 | Darius Acuff Jr.: Darius Acuff Jr. 4.2 | Zach LaVine: Zach LaVine 4.55 | P.J. Washington: P.J. Washington 4.9 | De'Andre Hunter: De'Andre Hunter 5 | Morez Johnson Jr.: Morez Johnson Jr. 5 | Domantas Sabonis: Domantas Sabonis 5.7
+- **Top in Blocks in the Game**: Daniel Gafford: Daniel Gafford 2.47 | Cooper Flagg: Cooper Flagg 2.82 | Precious Achiuwa: Precious Achiuwa 2.95 | Zaccharie Risacher: Zaccharie Risacher 3.2 | P.J. Washington: P.J. Washington 4.05 | Zach LaVine: Zach LaVine 4.25 | Morez Johnson Jr.: Morez Johnson Jr. 4.55 | De'Andre Hunter: De'Andre Hunter 6 | Darius Acuff Jr.: Darius Acuff Jr. 6.4 | Caleb Martin: Caleb Martin 7.3 | Domantas Sabonis: Domantas Sabonis 7.5
+- **Way of first point**: Free Throw 7.9 | Two Point Shot 1.33 | Three Point Shot 4.1
+- **1st Quarter - Result**: Sacramento Kings 2.52 | Draw 16 | Dallas Mavericks 1.62
+- **1st Quarter - Total Points Sacramento Kings**: Over 26.5 1.52 | Under 26.5 2.25
+- **1st Quarter - Total Points Dallas Mavericks**: Over 28.5 1.47 | Under 28.5 2.35
+- **1st Quarter - Race to X Points**: Sacramento Kings to 10 2.12 | Dallas Mavericks to 10 1.65
+- **1st Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 3.1 | Neither Team Wins by 3+ 3.75 | Dallas Mavericks Wins by 3+ 1.93
+- **1st Quarter - Total Points Odd/Even**: Odd 1.91 | Even 1.9
+- **1st Quarter - Total Points Sacramento Kings - Odd/Even**: Odd 1.9 | Even 1.91
+- **1st Quarter - Total Points Dallas Mavericks - Odd/Even**: Odd 1.91 | Even 1.9
+- **2nd Quarter - Result**: Sacramento Kings 2.32 | Draw 15.5 | Dallas Mavericks 1.7
+- **2nd Quarter - Winner**: Sacramento Kings 2.25 | Dallas Mavericks 1.65
+- **2nd Quarter - Handicap**: Sacramento Kings +1.5 1.91 | Dallas Mavericks -1.5 1.85
+- **2nd Quarter - Total Points**: Over 57.5 1.85 | Under 57.5 1.93
+- **2nd Quarter - Total Points Sacramento Kings**: Over 27.5 1.75 | Under 27.5 1.98
+- **2nd Quarter - Total Points Dallas Mavericks**: Over 29.5 1.82 | Under 29.5 1.9
+- **2nd Quarter - Race to X Points**: Sacramento Kings to 10 2.02 | Dallas Mavericks to 10 1.7
+- **2nd Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 3 | Neither Team Wins by 3+ 3.75 | Dallas Mavericks Wins by 3+ 2.05
+- **2nd Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **2nd Quarter - Total Points Sacramento Kings - Odd/Even**: Odd 1.91 | Even 1.9
+- **2nd Quarter - Total Points Dallas Mavericks - Odd/Even**: Odd 1.91 | Even 1.9
+- **3rd Quarter - Result**: Sacramento Kings 2.47 | Draw 15.5 | Dallas Mavericks 1.65
+- **3rd Quarter - Winner**: Sacramento Kings 2.4 | Dallas Mavericks 1.57
+- **3rd Quarter - Handicap**: Sacramento Kings +2.5 1.83 | Dallas Mavericks -2.5 1.95
+- **3rd Quarter - Total Points**: Over 55.5 1.9 | Under 55.5 1.88
+- **3rd Quarter - Total Points Sacramento Kings**: Over 26.5 1.83 | Under 26.5 1.88
+- **3rd Quarter - Total Points Dallas Mavericks**: Over 28.5 1.8 | Under 28.5 1.91
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 10 2.1 | Dallas Mavericks to 10 1.65
+- **3rd Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 3.15 | Neither Team Wins by 3+ 3.8 | Dallas Mavericks Wins by 3+ 1.95
+- **3rd Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **3rd Quarter - Total Points Sacramento Kings - Odd/Even**: Odd 1.91 | Even 1.9
+- **3rd Quarter - Total Points Dallas Mavericks - Odd/Even**: Odd 1.91 | Even 1.9
+- **4th Quarter - Result**: Sacramento Kings 2.27 | Draw 15.5 | Dallas Mavericks 1.75
+- **4th Quarter - Winner**: Sacramento Kings 2.2 | Dallas Mavericks 1.67
+- **4th Quarter - Handicap**: Sacramento Kings +1.5 1.88 | Dallas Mavericks -1.5 1.88
+- **4th Quarter - Total Points**: Over 55.5 1.93 | Under 55.5 1.85
+- **4th Quarter - Total Points Sacramento Kings**: Over 26.5 1.78 | Under 26.5 1.93
+- **4th Quarter - Total Points Dallas Mavericks**: Over 28.5 1.91 | Under 28.5 1.8
+- **4th Quarter - Race to X Points**: Sacramento Kings to 10 2 | Dallas Mavericks to 10 1.72
+- **4th Quarter - Winning Margin**: Sacramento Kings Wins by 3+ 2.87 | Neither Team Wins by 3+ 3.85 | Dallas Mavericks Wins by 3+ 2.07
+- **4th Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **4th Quarter - Total Points Sacramento Kings - Odd/Even**: Odd 1.91 | Even 1.9
+- **4th Quarter - Total Points Dallas Mavericks - Odd/Even**: Odd 1.9 | Even 1.91
+- **Win All Quarters**: Sacramento Kings 37 | Neither 1.05 | Dallas Mavericks 7.3
+- **Team With Highest Scoring Quarter**: Sacramento Kings 2.77 | Draw 10.75 | Dallas Mavericks 1.57
+- **Highest Scoring Quarter**: 1st Quarter 2.92 | 2nd Quarter 3.3 | 3rd Quarter 4.7 | 4th Quarter 4.9 | Draw 14.5
+- **1st Half - Result**: Sacramento Kings 2.72 | Draw 19 | Dallas Mavericks 1.52
+- **1st Half - Total Points Odd/Even**: Odd 1.93 | Even 1.88
+- **1st Half - Total Points Sacramento Kings - Odd/Even**: Odd 1.88 | Even 1.93
+- **1st Half - Total Points Dallas Mavericks - Odd/Even**: Odd 1.91 | Even 1.9
+- **Second Half - Result**: Sacramento Kings 2.55 | Draw 20 | Dallas Mavericks 1.57
+- **Second Half - Winner**: Sacramento Kings 2.52 | Dallas Mavericks 1.53
+- **Second Half - Handicap**: Sacramento Kings +3.5 1.9 | Dallas Mavericks -3.5 1.91
+- **Second Half - Total Points**: Over 110.5 1.87 | Under 110.5 1.93
+- **Second Half - Total Points Sacramento Kings**: Over 53.5 1.83 | Under 53.5 1.87
+- **Second Half - Total Points Dallas Mavericks**: Over 57.5 1.91 | Under 57.5 1.8
+- **Win All Halves**: Sacramento Kings 10.25 | Neither 1.57 | Dallas Mavericks 2.62
+- **Team with highest scoring Half**: Sacramento Kings 3 | Draw 15.5 | Dallas Mavericks 1.45
+- **Halftime with the most scored points**: 1st Half 1.53 | Draw 32 | Second Half 2.47
+- **Match Total Three Point Shots Scored**: Over 23.5 1.78 | Under 23.5 1.9
+- **Team With Most Three Pointers Scored**: Sacramento Kings 1.85 | Draw 6.6 | Dallas Mavericks 2.05
+- **Team Total Three Point Shots Scored - Sacramento Kings**: Over 11.5 1.67 | Under 11.5 2.02
+- **Team Total Three Point Shots Scored - Dallas Mavericks**: Over 11.5 1.78 | Under 11.5 1.91
+- **Match Total Free Throws Scored**: Over 38.5 1.78 | Under 38.5 1.9
+- **Team Total Free Throws Scored - Sacramento Kings**: Over 17.5 1.85 | Under 17.5 1.83
+- **Team Total Free Throws Scored - Dallas Mavericks**: Over 21.5 1.91 | Under 21.5 1.78
+- **Team With Most Free Throws Scored**: Sacramento Kings 2.72 | Draw 11.75 | Dallas Mavericks 1.5
+- **Match Total Two Point Shots Scored**: Over 58.5 1.82 | Under 58.5 1.85
+- **Team Total Two Point Shots Scored - Sacramento Kings**: Over 28.5 1.98 | Under 28.5 1.7
+- **Team Total Two Point Shots Scored - Dallas Mavericks**: Over 30.5 1.85 | Under 30.5 1.82
+- **Team With Most Two Points Shots Scored**: Sacramento Kings 2.87 | Draw 9.5 | Dallas Mavericks 1.5
+- **Total Points Range 3-way (220 - 235)**: 236+ 2.6 | 220 - 235 2.7 | 0 - 219 2.67
+- **Winning Margin 12-Way**: Sacramento Kings Win by 1-5 7.1 | Sacramento Kings Win by 6-10 10.25 | Sacramento Kings Win by 11-15 16.5 | Sacramento Kings Win by 16-20 27 | Sacramento Kings Win by 21-25 37 | Sacramento Kings Win by 26+ 45 | Dallas Mavericks Win by 1-5 5.5 | Dallas Mavericks Win by 6-10 5 | Dallas Mavericks Win by 11-15 5.9 | Dallas Mavericks Win by 16-20 7.4 | Dallas Mavericks Win by 21-25 10.75 | Dallas Mavericks Win by 26+ 7.6
+- **Winning Margin 3-Way**: Sacramento Kings Wins by 6+ 4.9 | Neither Team Wins by 6+ 3.15 | Dallas Mavericks Wins by 6+ 1.67
+- **Winning Margin 14-Way**: Sacramento Kings Win by 1-2 13.5 | Sacramento Kings Win by 3-6 9.75 | Sacramento Kings Win by 7-9 14.5 | Sacramento Kings Win by 10-13 16 | Sacramento Kings Win by 14-16 22 | Sacramento Kings Win by 17-20 24 | Sacramento Kings Win by 21+ 25 | Dallas Mavericks Win by 1-2 12.5 | Dallas Mavericks Win by 3-6 6.6 | Dallas Mavericks Win by 7-9 8.25 | Dallas Mavericks Win by 10-13 7.2 | Dallas Mavericks Win by 14-16 10 | Dallas Mavericks Win by 17-20 9.75 | Dallas Mavericks Win by 21+ 5.1
+- **Way of last point**: Free Throw 2.5 | Two Point Shot 2.05 | Three Point Shot 4.7
+- **Game Winning Buzzer Beater**: Yes 30 | No 1.002
+- **Total Points Range 11-Way**: 151-160 200 | 161-170 150 | 171-180 100 | 181-190 35 | 191-200 15.5 | 201-210 7.4 | 211-220 4.65 | 221-230 3.9 | 231-240 4.25 | 241+ 3.35
+- **Last Team to Score**: Sacramento Kings 1.93 | Dallas Mavericks 1.75
+- **Total Points - Odd/Even**: Odd 1.87 | Even 1.95
+- **Total Points Sacramento Kings - Odd/Even**: Odd 1.91 | Even 1.9
+- **Total Points Dallas Mavericks - Odd/Even**: Odd 1.9 | Even 1.91
+- **Sacramento Kings Next Basket made after 12:00 of Period 1**: 2-pointer 1.28 | 3-pointer 6.2 | Free Throw 7.9
+- **Dallas Mavericks Next Basket made after 12:00 of Period 1**: 2-pointer 1.24 | 3-pointer 7.4 | Free Throw 7.9
+- **Sacramento Kings Next Field Goal made after  12:00 of Period 1**: 2-pointer 1.15 | 3-pointer 5.1
+- **Dallas Mavericks Next Field Goal made after  12:00 of Period 1**: 2-pointer 1.11 | 3-pointer 6
+- **Cooper Flagg Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.13 | 3-pointer 5.5
+- **De'Andre Hunter Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.44 | 3-pointer 2.65
+- **Caleb Martin Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.29 | 3-pointer 3.35
+- **Precious Achiuwa Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.09 | 3-pointer 6.7
+- **Zaccharie Risacher Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.2 | 3-pointer 4.15
+- **Zach LaVine Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.35 | 3-pointer 3
+- **Domantas Sabonis Next Field Goal made after 12:00 of Period 1**: 2-pointer 1.009 | 3-pointer 12.5
+- **Winner**: Sacramento Kings 3.8 | Dallas Mavericks 1.3
+- **Cooper Flagg Total Points**: 27+ 1.45 | 28+ 1.55 | 29+ 1.67 | 30+ 1.8 | 31+ 1.98 | 32+ 2.15 | 33+ 2.35 | 34+ 2.6 | 35+ 2.9
+- **Zach LaVine Total Points**: 16+ 1.55 | 18+ 1.87 | 20+ 2.32 | 22+ 2.95 | 24+ 3.9 | 26+ 5.1 | 28+ 6.7 | 30+ 9 | 32+ 11.25
+- **Domantas Sabonis Total Points**: 13+ 1.45 | 15+ 1.8 | 17+ 2.32 | 19+ 3.1 | 21+ 4.2 | 23+ 5.9 | 25+ 8.25 | 27+ 11 | 29+ 14
+- **De'Andre Hunter Total Points**: 12+ 1.4 | 13+ 1.53 | 14+ 1.7 | 15+ 1.9 | 16+ 2.15 | 17+ 2.45 | 18+ 2.8 | 19+ 3.25 | 20+ 3.75
+- **P.J. Washington Total Points**: 12+ 1.45 | 13+ 1.6 | 14+ 1.78 | 15+ 2 | 16+ 2.27 | 17+ 2.62 | 18+ 3 | 19+ 3.5 | 20+ 4.1
+- **Precious Achiuwa Total Points**: 10+ 1.35 | 11+ 1.5 | 12+ 1.67 | 13+ 1.91 | 14+ 2.18 | 15+ 2.55 | 16+ 3 | 17+ 3.55 | 18+ 4.15
+- **Daniel Gafford Total Points**: 10+ 1.4 | 12+ 1.78 | 14+ 2.35 | 16+ 3.3 | 18+ 4.65 | 20+ 6.6 | 22+ 9.25 | 24+ 12 | 26+ 15
+- **Morez Johnson Jr. Total Points**: 9+ 1.3 | 10+ 1.4 | 11+ 1.57 | 12+ 1.78 | 13+ 2.05 | 14+ 2.37 | 15+ 2.8 | 16+ 3.3 | 17+ 3.95
+- **Zaccharie Risacher Total Points**: 9+ 1.37 | 10+ 1.52 | 11+ 1.7 | 12+ 1.91 | 13+ 2.2 | 14+ 2.55 | 15+ 2.95 | 16+ 3.5 | 17+ 4.15
+- **Caleb Martin Total Points**: 7+ 1.5 | 8+ 1.7 | 9+ 1.98 | 10+ 2.32 | 11+ 2.77 | 12+ 3.35 | 13+ 4.05 | 14+ 4.85
+- **Domantas Sabonis Total Rebounds**: 10+ 1.4 | 11+ 1.65 | 12+ 2 | 13+ 2.52 | 14+ 3.25 | 15+ 4.2 | 16+ 5.6 | 17+ 7.3 | 18+ 9.5
+- **Precious Achiuwa Total Rebounds**: 7+ 1.57 | 8+ 2 | 9+ 2.62 | 10+ 3.6 | 11+ 5 | 12+ 6.9 | 13+ 9.25 | 14+ 12
+- **Daniel Gafford Total Rebounds**: 7+ 1.6 | 8+ 2.05 | 9+ 2.72 | 10+ 3.8 | 11+ 5.3 | 12+ 7.3 | 13+ 9.75 | 14+ 12.5
+- **Cooper Flagg Total Rebounds**: 6+ 1.32 | 7+ 1.62 | 8+ 2.05 | 9+ 2.67 | 10+ 3.7 | 11+ 5.2 | 12+ 7.1 | 13+ 9.5
+- **Morez Johnson Jr. Total Rebounds**: 6+ 1.5 | 7+ 1.88 | 8+ 2.5 | 9+ 3.45 | 10+ 4.85 | 11+ 6.8 | 12+ 9.25 | 13+ 12
+- **P.J. Washington Total Rebounds**: 5+ 1.4 | 6+ 1.8 | 7+ 2.42 | 8+ 3.45 | 9+ 5 | 10+ 7.2
+- **Zaccharie Risacher Total Rebounds**: 4+ 1.35 | 5+ 1.75 | 6+ 2.42 | 7+ 3.55 | 8+ 5.4 | 9+ 8
+- **De'Andre Hunter Total Rebounds**: 4+ 1.4 | 5+ 1.83 | 6+ 2.57 | 7+ 3.85 | 8+ 5.8 | 9+ 8.75
+- **Caleb Martin Total Rebounds**: 3+ 1.29 | 4+ 1.7 | 5+ 2.45 | 6+ 3.75 | 7+ 5.9 | 8+ 9
+- **Zach LaVine Total Rebounds**: 3+ 1.45 | 4+ 2.07 | 5+ 3.25 | 6+ 5.2 | 7+ 8.25 | 8+ 12
+- **Cooper Flagg Total Assists**: 7+ 1.26 | 8+ 1.52 | 9+ 1.93 | 10+ 2.65 | 11+ 3.8 | 12+ 5.5 | 13+ 8 | 14+ 11.25
+- **Domantas Sabonis Total Assists**: 4+ 1.55 | 5+ 2.2 | 6+ 3.4 | 7+ 5.5 | 8+ 9 | 9+ 13
+- **Caleb Martin Total Assists**: 3+ 1.44 | 4+ 2.07 | 5+ 3.3 | 6+ 5.6 | 7+ 9.25 | 8+ 13.5
+- **Morez Johnson Jr. Total Assists**: 2+ 1.33 | 3+ 2 | 4+ 3.45 | 5+ 6.3
+- **Zach LaVine Total Assists**: 1+ 1.06 | 2+ 1.4 | 3+ 2.22 | 4+ 4
+- **Daniel Gafford Total Assists**: 1+ 1.08 | 2+ 1.5 | 3+ 2.5 | 4+ 4.6
+- **P.J. Washington Total Assists**: 1+ 1.17 | 2+ 1.82 | 3+ 3.45 | 4+ 6.9
+- **De'Andre Hunter Total Assists**: 1+ 1.18 | 2+ 1.91 | 3+ 3.7 | 4+ 7.4
+- **Zaccharie Risacher Total Assists**: 1+ 1.19 | 2+ 1.93 | 3+ 3.75 | 4+ 7.6
+- **Precious Achiuwa Total Assists**: 1+ 1.25 | 2+ 2.2 | 3+ 4.65 | 4+ 9.5
+- **Zach LaVine Total Three Point Shots Scored**: 2+ 1.26 | 3+ 1.82 | 4+ 2.95 | 5+ 5.3
+- **P.J. Washington Total Three Point Shots Scored**: 2+ 1.44 | 3+ 2.32 | 4+ 4.3 | 5+ 8
+- **De'Andre Hunter Total Three Point Shots Scored**: 1+ 1.09 | 2+ 1.53 | 3+ 2.62 | 4+ 5
+- **Cooper Flagg Total Three Point Shots Scored**: 1+ 1.14 | 2+ 1.72 | 3+ 3.2 | 4+ 6.4
+- **Caleb Martin Total Three Point Shots Scored**: 1+ 1.23 | 2+ 2.12 | 3+ 4.35 | 4+ 9
+- **Zaccharie Risacher Total Three Point Shots Scored**: 1+ 1.24 | 2+ 2.12 | 3+ 4.35 | 4+ 9
+- **Precious Achiuwa Total Three Point Shots Scored**: 1+ 2.4 | 2+ 7.9 | 3+ 16
+- **Morez Johnson Jr. Total Three Point Shots Scored**: 1+ 2.6 | 2+ 8.75 | 3+ 17
+- **Daniel Gafford Total Three Point Shots Scored**: 1+ 3.15 | 2+ 11 | 3+ 18.5
+- **Domantas Sabonis Total Three Point Shots Scored**: 1+ 3.75 | 2+ 13.5
+- **Handicap**: Sacramento Kings -12.5 8.5 | Dallas Mavericks +12.5 1.03
+- **Handicap**: Sacramento Kings -11.5 8 | Dallas Mavericks +11.5 1.04
+- **Handicap**: Sacramento Kings -10.5 7.5 | Dallas Mavericks +10.5 1.05
+- **Handicap**: Sacramento Kings -9.5 6.9 | Dallas Mavericks +9.5 1.06
+- **Handicap**: Sacramento Kings -8.5 6.4 | Dallas Mavericks +8.5 1.08
+- **Handicap**: Sacramento Kings -7.5 5.9 | Dallas Mavericks +7.5 1.09
+- **Handicap**: Sacramento Kings -6.5 5.4 | Dallas Mavericks +6.5 1.11
+- **Handicap**: Sacramento Kings -5.5 4.9 | Dallas Mavericks +5.5 1.13
+- **Handicap**: Sacramento Kings -4.5 4.5 | Dallas Mavericks +4.5 1.16
+- **Handicap**: Sacramento Kings -3.5 4.1 | Dallas Mavericks +3.5 1.19
+- **Handicap**: Sacramento Kings -2.5 3.75 | Dallas Mavericks +2.5 1.22
+- **Handicap**: Sacramento Kings -1.5 3.45 | Dallas Mavericks +1.5 1.26
+- **Handicap**: Sacramento Kings +1.5 2.92 | Dallas Mavericks -1.5 1.35
+- **Handicap**: Sacramento Kings +2.5 2.7 | Dallas Mavericks -2.5 1.4
+- **Handicap**: Sacramento Kings +3.5 2.47 | Dallas Mavericks -3.5 1.47
+- **Handicap**: Sacramento Kings +4.5 2.4 | Dallas Mavericks -4.5 1.57
+- **Handicap**: Sacramento Kings +5.5 2.22 | Dallas Mavericks -5.5 1.67
+- **Handicap**: Sacramento Kings +6.5 2.05 | Dallas Mavericks -6.5 1.78
+- **Handicap**: Sacramento Kings +7.5 1.91 | Dallas Mavericks -7.5 1.9
+- **Handicap**: Sacramento Kings +8.5 1.8 | Dallas Mavericks -8.5 2.02
+- **Handicap**: Sacramento Kings +9.5 1.7 | Dallas Mavericks -9.5 2.18
+- **Handicap**: Sacramento Kings +10.5 1.6 | Dallas Mavericks -10.5 2.35
+- **Handicap**: Sacramento Kings +11.5 1.5 | Dallas Mavericks -11.5 2.4
+- **Handicap**: Sacramento Kings +12.5 1.42 | Dallas Mavericks -12.5 2.62
+- **Handicap**: Sacramento Kings +13.5 1.37 | Dallas Mavericks -13.5 2.82
+- **Handicap**: Sacramento Kings +14.5 1.32 | Dallas Mavericks -14.5 3.05
+- **Handicap**: Sacramento Kings +15.5 1.28 | Dallas Mavericks -15.5 3.3
+- **Handicap**: Sacramento Kings +16.5 1.24 | Dallas Mavericks -16.5 3.6
+- **Handicap**: Sacramento Kings +17.5 1.2 | Dallas Mavericks -17.5 3.95
+- **Handicap**: Sacramento Kings +18.5 1.18 | Dallas Mavericks -18.5 4.25
+- **Handicap**: Sacramento Kings +19.5 1.15 | Dallas Mavericks -19.5 4.65
+- **Handicap**: Sacramento Kings +20.5 1.12 | Dallas Mavericks -20.5 5.1
+- **Handicap**: Sacramento Kings +21.5 1.11 | Dallas Mavericks -21.5 5.5
+- **Handicap**: Sacramento Kings +22.5 1.09 | Dallas Mavericks -22.5 6
+- **Handicap**: Sacramento Kings +23.5 1.07 | Dallas Mavericks -23.5 6.6
+- **Handicap**: Sacramento Kings +24.5 1.06 | Dallas Mavericks -24.5 7.1
+- **Handicap**: Sacramento Kings +25.5 1.05 | Dallas Mavericks -25.5 7.6
+- **Handicap**: Sacramento Kings +26.5 1.04 | Dallas Mavericks -26.5 8.25
+- **Handicap**: Sacramento Kings +27.5 1.03 | Dallas Mavericks -27.5 8.5
+- **Total Points**: Over 209.5 1.15 | Under 209.5 4.7
+- **Total Points**: Over 210.5 1.16 | Under 210.5 4.45
+- **Total Points**: Over 211.5 1.18 | Under 211.5 4.2
+- **Total Points**: Over 212.5 1.2 | Under 212.5 3.95
+- **Total Points**: Over 213.5 1.22 | Under 213.5 3.75
+- **Total Points**: Over 214.5 1.25 | Under 214.5 3.5
+- **Total Points**: Over 215.5 1.28 | Under 215.5 3.3
+- **Total Points**: Over 216.5 1.3 | Under 216.5 3.15
+- **Total Points**: Over 217.5 1.33 | Under 217.5 3
+- **Total Points**: Over 218.5 1.37 | Under 218.5 2.82
+- **Total Points**: Over 219.5 1.4 | Under 219.5 2.67
+- **Total Points**: Over 220.5 1.44 | Under 220.5 2.55
+- **Total Points**: Over 221.5 1.5 | Under 221.5 2.4
+- **Total Points**: Over 222.5 1.53 | Under 222.5 2.32
+- **Total Points**: Over 223.5 1.57 | Under 223.5 2.22
+- **Total Points**: Over 224.5 1.67 | Under 224.5 2.2
+- **Total Points**: Over 225.5 1.75 | Under 225.5 2.1
+- **Total Points**: Over 226.5 1.82 | Under 226.5 2
+- **Total Points**: Over 227.5 1.9 | Under 227.5 1.91
+- **Total Points**: Over 228.5 1.98 | Under 228.5 1.85
+- **Total Points**: Over 229.5 2.05 | Under 229.5 1.78
+- **Total Points**: Over 230.5 2.15 | Under 230.5 1.72
+- **Total Points**: Over 231.5 2.18 | Under 231.5 1.6
+- **Total Points**: Over 232.5 2.25 | Under 232.5 1.55
+- **Total Points**: Over 233.5 2.35 | Under 233.5 1.52
+- **Total Points**: Over 234.5 2.47 | Under 234.5 1.47
+- **Total Points**: Over 235.5 2.6 | Under 235.5 1.42
+- **Total Points**: Over 236.5 2.72 | Under 236.5 1.39
+- **Total Points**: Over 237.5 2.87 | Under 237.5 1.36
+- **Total Points**: Over 238.5 3 | Under 238.5 1.33
+- **Total Points**: Over 239.5 3.2 | Under 239.5 1.3
+- **Total Points**: Over 240.5 3.35 | Under 240.5 1.27
+- **Total Points**: Over 241.5 3.55 | Under 241.5 1.24
+- **Total Points**: Over 242.5 3.75 | Under 242.5 1.22
+- **Total Points**: Over 243.5 3.95 | Under 243.5 1.2
+- **Total Points**: Over 244.5 4.2 | Under 244.5 1.18
+- **Total Points**: Over 245.5 4.4 | Under 245.5 1.16
+- **Total Points**: Over 246.5 4.65 | Under 246.5 1.15
+- **Total Points**: Over 247.5 4.9 | Under 247.5 1.14
+- **Total Points Sacramento Kings**: Over 98.5 1.13 | Under 98.5 4.6
+- **Total Points Sacramento Kings**: Over 99.5 1.15 | Under 99.5 4.2
+- **Total Points Sacramento Kings**: Over 100.5 1.18 | Under 100.5 3.9
+- **Total Points Sacramento Kings**: Over 101.5 1.22 | Under 101.5 3.55
+- **Total Points Sacramento Kings**: Over 102.5 1.26 | Under 102.5 3.25
+- **Total Points Sacramento Kings**: Over 103.5 1.3 | Under 103.5 2.95
+- **Total Points Sacramento Kings**: Over 104.5 1.36 | Under 104.5 2.72
+- **Total Points Sacramento Kings**: Over 105.5 1.42 | Under 105.5 2.5
+- **Total Points Sacramento Kings**: Over 106.5 1.47 | Under 106.5 2.35
+- **Total Points Sacramento Kings**: Over 107.5 1.57 | Under 107.5 2.25
+- **Total Points Sacramento Kings**: Over 108.5 1.67 | Under 108.5 2.07
+- **Total Points Sacramento Kings**: Over 109.5 1.78 | Under 109.5 1.93
+- **Total Points Sacramento Kings**: Over 111.5 2.02 | Under 111.5 1.7
+- **Total Points Sacramento Kings**: Over 112.5 2.12 | Under 112.5 1.57
+- **Total Points Sacramento Kings**: Over 113.5 2.27 | Under 113.5 1.5
+- **Total Points Sacramento Kings**: Over 114.5 2.45 | Under 114.5 1.44
+- **Total Points Sacramento Kings**: Over 115.5 2.67 | Under 115.5 1.37
+- **Total Points Sacramento Kings**: Over 116.5 2.9 | Under 116.5 1.32
+- **Total Points Sacramento Kings**: Over 117.5 3.15 | Under 117.5 1.27
+- **Total Points Sacramento Kings**: Over 118.5 3.4 | Under 118.5 1.23
+- **Total Points Sacramento Kings**: Over 119.5 3.7 | Under 119.5 1.2
+- **Total Points Sacramento Kings**: Over 120.5 4.05 | Under 120.5 1.17
+- **Total Points Sacramento Kings**: Over 121.5 4.4 | Under 121.5 1.14
+- **Total Points Sacramento Kings**: Over 122.5 4.75 | Under 122.5 1.12
+- **Total Points Dallas Mavericks**: Over 105.5 1.11 | Under 105.5 4.9
+- **Total Points Dallas Mavericks**: Over 106.5 1.13 | Under 106.5 4.45
+- **Total Points Dallas Mavericks**: Over 107.5 1.16 | Under 107.5 4.1
+- **Total Points Dallas Mavericks**: Over 108.5 1.19 | Under 108.5 3.75
+- **Total Points Dallas Mavericks**: Over 109.5 1.23 | Under 109.5 3.45
+- **Total Points Dallas Mavericks**: Over 110.5 1.27 | Under 110.5 3.15
+- **Total Points Dallas Mavericks**: Over 111.5 1.31 | Under 111.5 2.9
+- **Total Points Dallas Mavericks**: Over 112.5 1.37 | Under 112.5 2.67
+- **Total Points Dallas Mavericks**: Over 113.5 1.44 | Under 113.5 2.45
+- **Total Points Dallas Mavericks**: Over 114.5 1.5 | Under 114.5 2.27
+- **Total Points Dallas Mavericks**: Over 115.5 1.62 | Under 115.5 2.15
+- **Total Points Dallas Mavericks**: Over 116.5 1.72 | Under 116.5 2.02
+- **Total Points Dallas Mavericks**: Over 118.5 1.93 | Under 118.5 1.78
+- **Total Points Dallas Mavericks**: Over 119.5 2.07 | Under 119.5 1.67
+- **Total Points Dallas Mavericks**: Over 120.5 2.18 | Under 120.5 1.55
+- **Total Points Dallas Mavericks**: Over 121.5 2.37 | Under 121.5 1.47
+- **Total Points Dallas Mavericks**: Over 122.5 2.57 | Under 122.5 1.4
+- **Total Points Dallas Mavericks**: Over 123.5 2.77 | Under 123.5 1.34
+- **Total Points Dallas Mavericks**: Over 124.5 3.05 | Under 124.5 1.29
+- **Total Points Dallas Mavericks**: Over 125.5 3.3 | Under 125.5 1.25
+- **Total Points Dallas Mavericks**: Over 126.5 3.6 | Under 126.5 1.21
+- **Total Points Dallas Mavericks**: Over 127.5 3.9 | Under 127.5 1.18
+- **Total Points Dallas Mavericks**: Over 128.5 4.25 | Under 128.5 1.15
+- **Total Points Dallas Mavericks**: Over 129.5 4.65 | Under 129.5 1.12
+- **Race to X Points (Point X)**: Sacramento Kings to 30 2.37 | Dallas Mavericks to 30 1.55
+- **Race to X Points (Point X)**: Sacramento Kings to 40 2.45 | Dallas Mavericks to 40 1.52
+- **Race to X Points (Point X)**: Sacramento Kings to 50 2.55 | Dallas Mavericks to 50 1.47
+- **Race to X Points (Point X)**: Sacramento Kings to 60 2.62 | Dallas Mavericks to 60 1.45
+- **Race to X Points (Point X)**: Sacramento Kings to 70 2.75 | Dallas Mavericks to 70 1.42
+- **Race to X Points (Point X)**: Sacramento Kings to 80 2.85 | Dallas Mavericks to 80 1.39
+- **1st Half - Handicap**: Sacramento Kings +1.5 2.22 | Dallas Mavericks -1.5 1.57
+- **1st Half - Handicap**: Sacramento Kings +2.5 2.12 | Dallas Mavericks -2.5 1.72
+- **1st Half - Handicap**: Sacramento Kings +3.5 1.98 | Dallas Mavericks -3.5 1.85
+- **1st Half - Handicap**: Sacramento Kings +4.5 1.83 | Dallas Mavericks -4.5 1.98
+- **1st Half - Handicap**: Sacramento Kings +5.5 1.67 | Dallas Mavericks -5.5 2.07
+- **1st Half - Handicap**: Sacramento Kings +6.5 1.57 | Dallas Mavericks -6.5 2.25
+- **1st Half - Handicap**: Sacramento Kings +7.5 1.47 | Dallas Mavericks -7.5 2.45
+- **1st Half - Handicap**: Sacramento Kings +8.5 1.42 | Dallas Mavericks -8.5 2.65
+- **1st Half - Total Points**: Over 113.5 1.57 | Under 113.5 2.22
+- **1st Half - Total Points**: Over 114.5 1.65 | Under 114.5 2.07
+- **1st Half - Total Points**: Over 115.5 1.8 | Under 115.5 2.02
+- **1st Half - Total Points**: Over 116.5 1.91 | Under 116.5 1.9
+- **1st Half - Total Points**: Over 117.5 2.02 | Under 117.5 1.8
+- **1st Half - Total Points**: Over 118.5 2.07 | Under 118.5 1.67
+- **1st Half - Total Points**: Over 119.5 2.18 | Under 119.5 1.6
+- **1st Half - Total Points**: Over 120.5 2.35 | Under 120.5 1.52
+- **1st Half - Total Points Sacramento Kings**: Over 54.5 1.57 | Under 54.5 2.12
+- **1st Half - Total Points Sacramento Kings**: Over 55.5 1.75 | Under 55.5 1.98
+- **1st Half - Total Points Sacramento Kings**: Over 56.5 1.9 | Under 56.5 1.8
+- **1st Half - Total Points Sacramento Kings**: Over 57.5 2.07 | Under 57.5 1.67
+- **1st Half - Total Points Sacramento Kings**: Over 58.5 2.22 | Under 58.5 1.53
+- **1st Half - Total Points Sacramento Kings**: Over 59.5 2.45 | Under 59.5 1.44
+- **1st Half - Total Points Dallas Mavericks**: Over 58.5 1.57 | Under 58.5 2.12
+- **1st Half - Total Points Dallas Mavericks**: Over 59.5 1.72 | Under 59.5 2
+- **1st Half - Total Points Dallas Mavericks**: Over 60.5 1.88 | Under 60.5 1.82
+- **1st Half - Total Points Dallas Mavericks**: Over 61.5 2.07 | Under 61.5 1.67
+- **1st Half - Total Points Dallas Mavericks**: Over 62.5 2.22 | Under 62.5 1.52
+- **1st Half - Total Points Dallas Mavericks**: Over 63.5 2.45 | Under 63.5 1.44
+- **1st Quarter - Handicap**: Sacramento Kings +1.5 2.05 | Dallas Mavericks -1.5 1.78
+- **1st Quarter - Handicap**: Sacramento Kings +2.5 1.87 | Dallas Mavericks -2.5 1.93
+- **1st Quarter - Handicap**: Sacramento Kings +3.5 1.72 | Dallas Mavericks -3.5 2.15
+- **1st Quarter - Handicap**: Sacramento Kings +4.5 1.55 | Dallas Mavericks -4.5 2.27
+- **1st Quarter - Handicap**: Sacramento Kings +5.5 1.45 | Dallas Mavericks -5.5 2.52
+- **1st Quarter - Handicap**: Sacramento Kings +6.5 1.36 | Dallas Mavericks -6.5 2.87
+- **1st Quarter - Total Points**: Over 56.5 1.57 | Under 56.5 2.22
+- **1st Quarter - Total Points**: Over 57.5 1.72 | Under 57.5 2.12
+- **1st Quarter - Total Points**: Over 58.5 1.88 | Under 58.5 1.93
+- **1st Quarter - Total Points**: Over 59.5 2.05 | Under 59.5 1.78
+- **1st Quarter - Total Points**: Over 60.5 2.15 | Under 60.5 1.62
+- **1st Quarter - Total Points**: Over 61.5 2.37 | Under 61.5 1.5
+- **1st Quarter - Race to X Points**: Sacramento Kings to 15 2.15 | Neither to 15 100 | Dallas Mavericks to 15 1.62
+- **1st Quarter - Race to X Points**: Sacramento Kings to 20 2.25 | Neither to 20 70 | Dallas Mavericks to 20 1.6
+- **1st Quarter - Total Points Sacramento Kings**: Over 27.5 1.72 | Under 27.5 2.02
+- **1st Quarter - Total Points Sacramento Kings**: Over 28.5 1.93 | Under 28.5 1.78
+- **1st Quarter - Total Points Sacramento Kings**: Over 29.5 2.2 | Under 29.5 1.6
+- **1st Quarter - Total Points Sacramento Kings**: Over 30.5 2.45 | Under 30.5 1.44
+- **1st Quarter - Total Points Dallas Mavericks**: Over 29.5 1.65 | Under 29.5 2.1
+- **1st Quarter - Total Points Dallas Mavericks**: Over 30.5 1.85 | Under 30.5 1.85
+- **1st Quarter - Total Points Dallas Mavericks**: Over 31.5 2.1 | Under 31.5 1.65
+- **1st Quarter - Total Points Dallas Mavericks**: Over 32.5 2.35 | Under 32.5 1.47
+- **2nd Quarter - Race to X Points**: Sacramento Kings to 15 2.07 | Neither to 15 100 | Dallas Mavericks to 15 1.67
+- **2nd Quarter - Race to X Points**: Sacramento Kings to 20 2.12 | Neither to 20 60 | Dallas Mavericks to 20 1.67
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 15 2.15 | Neither to 15 100 | Dallas Mavericks to 15 1.62
+- **3rd Quarter - Race to X Points**: Sacramento Kings to 20 2.25 | Neither to 20 45 | Dallas Mavericks to 20 1.6
+- **4th Quarter - Race to X Points**: Sacramento Kings to 15 2.05 | Neither to 15 100 | Dallas Mavericks to 15 1.7
+- **4th Quarter - Race to X Points**: Sacramento Kings to 20 2.1 | Neither to 20 50 | Dallas Mavericks to 20 1.7
+- **Total Points [Cooper Flagg]**: Over 29.5 1.8 | Under 29.5 1.9
+- **Total Points [Darius Acuff Jr.]**: Over 25.5 1.93 | Under 25.5 1.78
+- **Total Points [Zach LaVine]**: Over 17.5 1.87 | Under 17.5 1.83
+- **Total Points [Domantas Sabonis]**: Over 14.5 1.8 | Under 14.5 1.9
+- **Total Points [De'Andre Hunter]**: Over 14.5 1.9 | Under 14.5 1.8
+- **Total Points [P.J. Washington]**: Over 13.5 1.78 | Under 13.5 1.93
+- **Total Points [Precious Achiuwa]**: Over 12.5 1.91 | Under 12.5 1.8
+- **Total Points [Zaccharie Risacher]**: Over 11.5 1.91 | Under 11.5 1.8
+- **Total Points [Daniel Gafford]**: Over 11.5 1.78 | Under 11.5 1.93
+- **Total Points [Morez Johnson Jr.]**: Over 11.5 1.78 | Under 11.5 1.93
+- **Total Rebounds [Domantas Sabonis]**: Over 11.5 2 | Under 11.5 1.72
+- **Total Rebounds [Precious Achiuwa]**: Over 7.5 2 | Under 7.5 1.72
+- **Total Rebounds [Daniel Gafford]**: Over 7.5 2.05 | Under 7.5 1.7
+- **Total Rebounds [Cooper Flagg]**: Over 7.5 2.05 | Under 7.5 1.7
+- **Total Rebounds [Morez Johnson Jr.]**: Over 6.5 1.88 | Under 6.5 1.82
+- **Total Rebounds [P.J. Washington]**: Over 5.5 1.8 | Under 5.5 1.91
+- **Total Rebounds [De'Andre Hunter]**: Over 4.5 1.83 | Under 4.5 1.87
+- **Total Rebounds [Zaccharie Risacher]**: Over 4.5 1.75 | Under 4.5 1.95
+- **Total Rebounds [Caleb Martin]**: Over 3.5 1.72 | Under 3.5 2.02
+- **Total Rebounds [Zach LaVine]**: Over 3.5 2.07 | Under 3.5 1.67
+- **Total Assists [Cooper Flagg]**: Over 8.5 1.93 | Under 8.5 1.78
+- **Total Assists [Darius Acuff Jr.]**: Over 7.5 2.02 | Under 7.5 1.7
+- **Total Assists [Domantas Sabonis]**: Over 4.5 2.18 | Under 4.5 1.62
+- **Total Assists [Caleb Martin]**: Over 3.5 2.07 | Under 3.5 1.67
+- **Total Assists [Morez Johnson Jr.]**: Over 2.5 2 | Under 2.5 1.72
+- **Total Assists [Zach LaVine]**: Over 2.5 2.2 | Under 2.5 1.6
+- **Total Assists [P.J. Washington]**: Over 1.5 1.82 | Under 1.5 1.88
+- **Total Assists [Zaccharie Risacher]**: Over 1.5 1.93 | Under 1.5 1.78
+- **Total Assists [Precious Achiuwa]**: Over 1.5 2.18 | Under 1.5 1.62
+- **Total Assists [Daniel Gafford]**: Over 1.5 1.52 | Under 1.5 2.37
+- **Total Three Point Shots Scored [Zach LaVine]**: Over 2.5 1.82 | Under 2.5 1.88
+- **Total Three Point Shots Scored [Darius Acuff Jr.]**: Over 2.5 1.8 | Under 2.5 1.91
+- **Total Three Point Shots Scored [P.J. Washington]**: Over 2.5 2.3 | Under 2.5 1.55
+- **Total Three Point Shots Scored [Cooper Flagg]**: Over 1.5 1.72 | Under 1.5 2
+- **Total Three Point Shots Scored [Caleb Martin]**: Over 1.5 2.1 | Under 1.5 1.65
+- **Total Three Point Shots Scored [Zaccharie Risacher]**: Over 1.5 2.1 | Under 1.5 1.65
+- **Total Three Point Shots Scored [De'Andre Hunter]**: Over 1.5 1.55 | Under 1.5 2.3
+- **Total Three Point Shots Scored [Precious Achiuwa]**: Over 0.5 2.37 | Under 0.5 1.52
+- **Total Three Point Shots Scored [Morez Johnson Jr.]**: Over 0.5 2.55 | Under 0.5 1.45
+- **Total Three Point Shots Scored [Daniel Gafford]**: Over 0.5 3.05 | Under 0.5 1.33
+- **Total Two Point Shots Scored [Cooper Flagg]**: Over 8.5 1.72 | Under 8.5 2.02
+- **Total Two Point Shots Scored [Darius Acuff Jr.]**: Over 6.5 1.75 | Under 6.5 1.98
+- **Total Two Point Shots Scored [Domantas Sabonis]**: Over 5.5 1.72 | Under 5.5 2.02
+- **Total Two Point Shots Scored [Daniel Gafford]**: Over 4.5 1.9 | Under 4.5 1.8
+- **Total Two Point Shots Scored [Morez Johnson Jr.]**: Over 4.5 1.9 | Under 4.5 1.8
+- **Total Two Point Shots Scored [Precious Achiuwa]**: Over 4.5 1.78 | Under 4.5 1.93
+- **Total Two Point Shots Scored [Zach LaVine]**: Over 3.5 1.93 | Under 3.5 1.78
+- **Total Two Point Shots Scored [P.J. Washington]**: Over 2.5 1.78 | Under 2.5 1.93
+- **Total Two Point Shots Scored [Zaccharie Risacher]**: Over 2.5 1.7 | Under 2.5 2.05
+- **Total Two Point Shots Scored [De'Andre Hunter]**: Over 2.5 1.6 | Under 2.5 2.18
+- **Total Free Throws Scored [Cooper Flagg]**: Over 6.5 1.93 | Under 6.5 1.78
+- **Total Free Throws Scored [Darius Acuff Jr.]**: Over 3.5 2.1 | Under 3.5 1.65
+- **Total Free Throws Scored [Zach LaVine]**: Over 2.5 2.05 | Under 2.5 1.7
+- **Total Free Throws Scored [Domantas Sabonis]**: Over 2.5 2.12 | Under 2.5 1.65
+- **Total Free Throws Scored [De'Andre Hunter]**: Over 2.5 2.22 | Under 2.5 1.6
+- **Total Free Throws Scored [P.J. Washington]**: Over 1.5 1.78 | Under 1.5 1.93
+- **Total Free Throws Scored [Morez Johnson Jr.]**: Over 1.5 1.93 | Under 1.5 1.78
+- **Total Free Throws Scored [Daniel Gafford]**: Over 1.5 1.75 | Under 1.5 1.98
+- **Total Free Throws Scored [Precious Achiuwa]**: Over 1.5 2.05 | Under 1.5 1.7
+- **Total Free Throws Scored [Zaccharie Risacher]**: Over 1.5 2.25 | Under 1.5 1.57
+- **Total Steals [Cooper Flagg]**: Over 1.5 2 | Under 1.5 1.72
+- **Total Steals [Caleb Martin]**: Over 1.5 2.37 | Under 1.5 1.52
+- **Total Steals [Precious Achiuwa]**: Over 1.5 2.62 | Under 1.5 1.44
+- **Total Steals [Zaccharie Risacher]**: Over 1.5 2.65 | Under 1.5 1.42
+- **Total Steals [Domantas Sabonis]**: Over 0.5 1.65 | Under 0.5 2.12
+- **Total Steals [De'Andre Hunter]**: Over 0.5 1.53 | Under 0.5 2.35
+- **Total Steals [Morez Johnson Jr.]**: Over 0.5 1.53 | Under 0.5 2.35
+- **Total Steals [P.J. Washington]**: Over 0.5 1.52 | Under 0.5 2.35
+- **Total Steals [Zach LaVine]**: Over 0.5 1.47 | Under 0.5 2.52
+- **Total Steals [Daniel Gafford]**: Over 0.5 1.4 | Under 0.5 2.7
+- **Total Blocks [Daniel Gafford]**: Over 1.5 2.42 | Under 1.5 1.5
+- **Total Blocks [Morez Johnson Jr.]**: Over 0.5 1.8 | Under 0.5 1.9
+- **Total Blocks [Zach LaVine]**: Over 0.5 1.72 | Under 0.5 2
+- **Total Blocks [P.J. Washington]**: Over 0.5 1.7 | Under 0.5 2.05
+- **Total Blocks [De'Andre Hunter]**: Over 0.5 2.15 | Under 0.5 1.62
+- **Total Blocks [Zaccharie Risacher]**: Over 0.5 1.5 | Under 0.5 2.42
+- **Total Blocks [Domantas Sabonis]**: Over 0.5 2.57 | Under 0.5 1.45
+- **Total Blocks [Caleb Martin]**: Over 0.5 2.57 | Under 0.5 1.45
+- **Total Blocks [Precious Achiuwa]**: Over 0.5 1.42 | Under 0.5 2.65
+- **Total Blocks [Cooper Flagg]**: Over 0.5 1.42 | Under 0.5 2.67
+- **Total Turnovers [Darius Acuff Jr.]**: Over 3.5 1.87 | Under 3.5 1.83
+- **Total Turnovers [Cooper Flagg]**: Over 3.5 1.91 | Under 3.5 1.8
+- **Total Turnovers [Domantas Sabonis]**: Over 2.5 1.98 | Under 2.5 1.75
+- **Total Turnovers [De'Andre Hunter]**: Over 1.5 2 | Under 1.5 1.72
+- **Total Turnovers [Zach LaVine]**: Over 1.5 1.67 | Under 1.5 2.07
+- **Total Turnovers [Precious Achiuwa]**: Over 1.5 2.12 | Under 1.5 1.65
+- **Total Turnovers [P.J. Washington]**: Over 1.5 2.18 | Under 1.5 1.6
+- **Total Turnovers [Daniel Gafford]**: Over 1.5 2.3 | Under 1.5 1.55
+- **Total Turnovers [Morez Johnson Jr.]**: Over 1.5 2.42 | Under 1.5 1.5
+- **Total Turnovers [Zaccharie Risacher]**: Over 0.5 1.53 | Under 0.5 2.32
+- **Total Points, Rebounds and Assists [Cooper Flagg]**: Over 45.5 1.82 | Under 45.5 1.88
+- **Total Points, Rebounds and Assists [Darius Acuff Jr.]**: Over 35.5 1.78 | Under 35.5 1.93
+- **Total Points, Rebounds and Assists [Domantas Sabonis]**: Over 30.5 1.87 | Under 30.5 1.83
+- **Total Points, Rebounds and Assists [Zach LaVine]**: Over 23.5 1.91 | Under 23.5 1.8
+- **Total Points, Rebounds and Assists [P.J. Washington]**: Over 21.5 1.87 | Under 21.5 1.83
+- **Total Points, Rebounds and Assists [Daniel Gafford]**: Over 21.5 1.9 | Under 21.5 1.8
+- **Total Points, Rebounds and Assists [Precious Achiuwa]**: Over 21.5 1.93 | Under 21.5 1.78
+- **Total Points, Rebounds and Assists [De'Andre Hunter]**: Over 20.5 1.82 | Under 20.5 1.88
+- **Total Points, Rebounds and Assists [Morez Johnson Jr.]**: Over 20.5 1.78 | Under 20.5 1.93
+- **Total Points, Rebounds and Assists [Zaccharie Risacher]**: Over 17.5 1.8 | Under 17.5 1.9
+- **Total Points and Rebounds [Cooper Flagg]**: Over 37.5 1.9 | Under 37.5 1.8
+- **Total Points and Rebounds [Darius Acuff Jr.]**: Over 28.5 1.85 | Under 28.5 1.87
+- **Total Points and Rebounds [Domantas Sabonis]**: Over 26.5 1.93 | Under 26.5 1.78
+- **Total Points and Rebounds [Zach LaVine]**: Over 20.5 1.8 | Under 20.5 1.9
+- **Total Points and Rebounds [Precious Achiuwa]**: Over 19.5 1.82 | Under 19.5 1.88
+- **Total Points and Rebounds [P.J. Washington]**: Over 19.5 1.82 | Under 19.5 1.9
+- **Total Points and Rebounds [Daniel Gafford]**: Over 19.5 1.93 | Under 19.5 1.78
+- **Total Points and Rebounds [De'Andre Hunter]**: Over 19.5 1.93 | Under 19.5 1.78
+- **Total Points and Rebounds [Morez Johnson Jr.]**: Over 18.5 1.87 | Under 18.5 1.83
+- **Total Points and Rebounds [Zaccharie Risacher]**: Over 16.5 1.93 | Under 16.5 1.78
+- **Total Points and Assists [Cooper Flagg]**: Over 38.5 1.87 | Under 38.5 1.83
+- **Total Points and Assists [Darius Acuff Jr.]**: Over 32.5 1.85 | Under 32.5 1.85
+- **Total Points and Assists [Zach LaVine]**: Over 19.5 1.8 | Under 19.5 1.9
+- **Total Points and Assists [Domantas Sabonis]**: Over 19.5 1.93 | Under 19.5 1.78
+- **Total Points and Assists [P.J. Washington]**: Over 15.5 1.85 | Under 15.5 1.85
+- **Total Points and Assists [De'Andre Hunter]**: Over 15.5 1.78 | Under 15.5 1.93
+- **Total Points and Assists [Morez Johnson Jr.]**: Over 14.5 1.9 | Under 14.5 1.82
+- **Total Points and Assists [Precious Achiuwa]**: Over 13.5 1.8 | Under 13.5 1.9
+- **Total Points and Assists [Daniel Gafford]**: Over 13.5 1.75 | Under 13.5 1.95
+- **Total Points and Assists [Zaccharie Risacher]**: Over 12.5 1.78 | Under 12.5 1.93
+- **Total Rebounds and Assists [Cooper Flagg]**: Over 15.5 1.82 | Under 15.5 1.9
+- **Total Rebounds and Assists [Domantas Sabonis]**: Over 15.5 1.9 | Under 15.5 1.8
+- **Total Rebounds and Assists [Darius Acuff Jr.]**: Over 10.5 1.78 | Under 10.5 1.93
+- **Total Rebounds and Assists [Daniel Gafford]**: Over 9.5 1.95 | Under 9.5 1.75
+- **Total Rebounds and Assists [Precious Achiuwa]**: Over 8.5 1.8 | Under 8.5 1.9
+- **Total Rebounds and Assists [Morez Johnson Jr.]**: Over 8.5 1.7 | Under 8.5 2.05
+- **Total Rebounds and Assists [P.J. Washington]**: Over 7.5 1.93 | Under 7.5 1.78
+- **Total Rebounds and Assists [Caleb Martin]**: Over 7.5 2.02 | Under 7.5 1.7
+- **Total Rebounds and Assists [Zaccharie Risacher]**: Over 6.5 1.93 | Under 6.5 1.78
+- **Total Rebounds and Assists [De'Andre Hunter]**: Over 6.5 2.02 | Under 6.5 1.72
+- **Total Steals and Blocks [Cooper Flagg]**: Over 2.5 1.85 | Under 2.5 1.87
+- **Total Steals and Blocks [Daniel Gafford]**: Over 2.5 2.07 | Under 2.5 1.67
+- **Total Steals and Blocks [Precious Achiuwa]**: Over 2.5 2.22 | Under 2.5 1.6
+- **Total Steals and Blocks [Zaccharie Risacher]**: Over 2.5 2.35 | Under 2.5 1.53
+- **Total Steals and Blocks [Morez Johnson Jr.]**: Over 1.5 1.85 | Under 1.5 1.85
+- **Total Steals and Blocks [Caleb Martin]**: Over 1.5 1.82 | Under 1.5 1.88
+- **Total Steals and Blocks [P.J. Washington]**: Over 1.5 1.75 | Under 1.5 1.95
+- **Total Steals and Blocks [Zach LaVine]**: Over 1.5 1.72 | Under 1.5 2.02
+- **Total Steals and Blocks [De'Andre Hunter]**: Over 1.5 2.02 | Under 1.5 1.7
+- **Total Steals and Blocks [Domantas Sabonis]**: Over 1.5 2.42 | Under 1.5 1.5
+- **1st Quarter - Total Points [Cooper Flagg]**: Over 8.5 1.86 | Under 8.5 1.86
+- **1st Quarter - Total Points [Darius Acuff Jr.]**: Over 6.5 2 | Under 6.5 1.72
+- **1st Quarter - Total Points [Zach LaVine]**: Over 3.5 1.8 | Under 3.5 1.9
+- **1st Quarter - Total Points [De'Andre Hunter]**: Over 3.5 1.8 | Under 3.5 1.9
+- **1st Quarter - Total Points [Domantas Sabonis]**: Over 3.5 1.75 | Under 3.5 1.95
+- **1st Quarter - Total Points [P.J. Washington]**: Over 3.5 2 | Under 3.5 1.72
+- **1st Quarter - Total Points [Caleb Martin]**: Over 2.5 1.95 | Under 2.5 1.75
+- **1st Quarter - Total Points [Zaccharie Risacher]**: Over 2.5 1.72 | Under 2.5 2
+- **1st Quarter - Total Points [Daniel Gafford]**: Over 2.5 1.7 | Under 2.5 2
+- **1st Quarter - Total Points [Morez Johnson Jr.]**: Over 2.5 2.15 | Under 2.5 1.63
+- **1st Quarter - Total Rebounds [Domantas Sabonis]**: Over 2.5 1.55 | Under 2.5 2.3
+- **1st Quarter - Total Rebounds [Precious Achiuwa]**: Over 2.5 2.3 | Under 2.5 1.55
+- **1st Quarter - Total Rebounds [P.J. Washington]**: Over 1.5 2 | Under 1.5 1.72
+- **1st Quarter - Total Rebounds [Cooper Flagg]**: Over 1.5 1.65 | Under 1.5 2.1
+- **1st Quarter - Total Rebounds [Morez Johnson Jr.]**: Over 1.5 1.65 | Under 1.5 2.1
+- **1st Quarter - Total Rebounds [Daniel Gafford]**: Over 1.5 1.6 | Under 1.5 2.2
+- **1st Quarter - Total Rebounds [De'Andre Hunter]**: Over 1.5 2.55 | Under 1.5 1.45
+- **1st Quarter - Total Rebounds [Zach LaVine]**: Over 0.5 1.72 | Under 0.5 2
+- **1st Quarter - Total Rebounds [Caleb Martin]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Rebounds [Zaccharie Risacher]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Assists [Cooper Flagg]**: Over 2.5 1.88 | Under 2.5 1.83
+- **1st Quarter - Total Assists [Darius Acuff Jr.]**: Over 2.5 2.3 | Under 2.5 1.55
+- **1st Quarter - Total Assists [Morez Johnson Jr.]**: Over 0.5 1.86 | Under 0.5 1.86
+- **1st Quarter - Total Assists [De'Andre Hunter]**: Over 0.5 1.95 | Under 0.5 1.75
+- **1st Quarter - Total Assists [Caleb Martin]**: Over 0.5 1.65 | Under 0.5 2.2
+- **1st Quarter - Total Assists [Daniel Gafford]**: Over 0.5 2.2 | Under 0.5 1.6
+- **1st Quarter - Total Assists [Domantas Sabonis]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Assists [Precious Achiuwa]**: Over 0.5 2.3 | Under 0.5 1.55
+- **1st Quarter - Total Assists [P.J. Washington]**: Over 0.5 2.7 | Under 0.5 1.4
+- **1st Quarter - Total Assists [Zaccharie Risacher]**: Over 0.5 2.7 | Under 0.5 1.4
+- **Double-double [Cooper Flagg]**: Yes 1.93 | No 1.82
+- **Double-double [Domantas Sabonis]**: Yes 1.65 | No 2.15
+- **Double-double [Precious Achiuwa]**: Yes 4.25 | No 1.2
+- **Double-double [Daniel Gafford]**: Yes 4.55 | No 1.18
+- **Double-double [Morez Johnson Jr.]**: Yes 5.6 | No 1.12
+- **Double-double [P.J. Washington]**: Yes 7.3 | No 1.07
+- **Double-double [De'Andre Hunter]**: Yes 10.75 | No 1.025
+- **Double-double [Zaccharie Risacher]**: Yes 10.75 | No 1.025
+- **Double-double [Caleb Martin]**: Yes 14 | No 1.006
+- **Cooper Flagg Total Steals**: 1+ 1.21 | 2+ 2.02 | 3+ 4 | 4+ 8
+- **Caleb Martin Total Steals**: 1+ 1.31 | 2+ 2.42 | 3+ 5.2 | 4+ 10.75
+- **Precious Achiuwa Total Steals**: 1+ 1.36 | 2+ 2.67 | 3+ 6 | 4+ 11.75
+- **Zaccharie Risacher Total Steals**: 1+ 1.37 | 2+ 2.67 | 3+ 5.9 | 4+ 12
+- **Daniel Gafford Total Steals**: 1+ 1.39 | 2+ 2.77 | 3+ 6.5 | 4+ 12.5
+- **Zach LaVine Total Steals**: 1+ 1.45 | 2+ 3.05 | 3+ 7.2 | 4+ 14
+- **P.J. Washington Total Steals**: 1+ 1.5 | 2+ 3.35 | 3+ 8 | 4+ 14.5
+- **De'Andre Hunter Total Steals**: 1+ 1.52 | 2+ 3.35 | 3+ 8 | 4+ 15
+- **Morez Johnson Jr. Total Steals**: 1+ 1.52 | 2+ 3.35 | 3+ 8 | 4+ 15
+- **Domantas Sabonis Total Steals**: 1+ 1.65 | 2+ 3.95 | 3+ 9.5 | 4+ 16
+- **Daniel Gafford Total Blocks**: 1+ 1.31 | 2+ 2.45 | 3+ 5.4 | 4+ 10.75
+- **Cooper Flagg Total Blocks**: 1+ 1.39 | 2+ 2.8 | 3+ 6.3 | 4+ 12.5
+- **Precious Achiuwa Total Blocks**: 1+ 1.4 | 2+ 2.87 | 3+ 6.7 | 4+ 13
+- **Zaccharie Risacher Total Blocks**: 1+ 1.47 | 2+ 3.2 | 3+ 7.5 | 4+ 14
+- **P.J. Washington Total Blocks**: 1+ 1.7 | 2+ 4.2 | 3+ 10.25 | 4+ 17
+- **Zach LaVine Total Blocks**: 1+ 1.72 | 2+ 4.4 | 3+ 10.75 | 4+ 17.5
+- **Morez Johnson Jr. Total Blocks**: 1+ 1.8 | 2+ 4.85 | 3+ 11.5 | 4+ 17.5
+- **De'Andre Hunter Total Blocks**: 1+ 2.18 | 2+ 6.7 | 3+ 15
+- **Caleb Martin Total Blocks**: 1+ 2.6 | 2+ 8.75 | 3+ 17
+- **Domantas Sabonis Total Blocks**: 1+ 2.62 | 2+ 8.5 | 3+ 17
+- **Cooper Flagg Total Points, Rebounds and Assists**: 42+ 1.44 | 43+ 1.52 | 44+ 1.6 | 45+ 1.7 | 46+ 1.82 | 47+ 1.95 | 48+ 2.12 | 49+ 2.3 | 50+ 2.5
+- **Domantas Sabonis Total Points, Rebounds and Assists**: 28+ 1.47 | 29+ 1.6 | 30+ 1.72 | 31+ 1.87 | 32+ 2.05 | 33+ 2.27 | 34+ 2.52 | 35+ 2.82 | 36+ 3.15
+- **Zach LaVine Total Points, Rebounds and Assists**: 21+ 1.5 | 22+ 1.6 | 23+ 1.75 | 24+ 1.91 | 25+ 2.1 | 26+ 2.32 | 27+ 2.57 | 28+ 2.9 | 29+ 3.25
+- **P.J. Washington Total Points, Rebounds and Assists**: 20+ 1.55 | 22+ 1.87 | 24+ 2.3 | 26+ 2.95 | 28+ 3.75 | 30+ 4.9 | 32+ 6.4 | 34+ 8.25 | 36+ 10.25
+- **Daniel Gafford Total Points, Rebounds and Assists**: 20+ 1.57 | 22+ 1.9 | 24+ 2.37 | 26+ 3.05 | 28+ 4 | 30+ 5.4 | 32+ 7.1 | 34+ 9.25 | 36+ 11.5
+- **Precious Achiuwa Total Points, Rebounds and Assists**: 19+ 1.45 | 20+ 1.6 | 21+ 1.75 | 22+ 1.93 | 23+ 2.15 | 24+ 2.42 | 25+ 2.72 | 26+ 3.1 | 27+ 3.55
+- **De'Andre Hunter Total Points, Rebounds and Assists**: 19+ 1.52 | 20+ 1.65 | 21+ 1.82 | 22+ 2.02 | 23+ 2.25 | 24+ 2.52 | 25+ 2.85 | 26+ 3.25 | 27+ 3.65
+- **Morez Johnson Jr. Total Points, Rebounds and Assists**: 18+ 1.36 | 19+ 1.47 | 20+ 1.6 | 21+ 1.78 | 22+ 1.95 | 23+ 2.2 | 24+ 2.47 | 25+ 2.82 | 26+ 3.2
+- **Zaccharie Risacher Total Points, Rebounds and Assists**: 16+ 1.47 | 18+ 1.8 | 20+ 2.27 | 22+ 2.92 | 24+ 3.85 | 26+ 5.1 | 28+ 6.8 | 30+ 9 | 32+ 11.25
+- **Caleb Martin Total Points, Rebounds and Assists**: 14+ 1.5 | 16+ 1.87 | 18+ 2.42 | 20+ 3.25 | 22+ 4.4 | 24+ 6 | 26+ 8.25 | 28+ 10.75 | 30+ 13.5
+- **Domantas Sabonis Total Rebounds and Assists**: 14+ 1.42 | 16+ 1.9 | 18+ 2.8 | 20+ 4.35 | 22+ 6.9 | 24+ 10.5 | 26+ 14.5 | 28+ 17
+- **Cooper Flagg Total Rebounds and Assists**: 13+ 1.22 | 14+ 1.35 | 15+ 1.55 | 16+ 1.82 | 17+ 2.18 | 18+ 2.67 | 19+ 3.35 | 20+ 4.3 | 21+ 5.5
+- **Daniel Gafford Total Rebounds and Assists**: 9+ 1.6 | 10+ 1.95 | 11+ 2.5 | 12+ 3.25 | 13+ 4.35 | 14+ 5.8 | 15+ 7.6 | 16+ 9.75
+- **Morez Johnson Jr. Total Rebounds and Assists**: 8+ 1.42 | 9+ 1.7 | 10+ 2.1 | 11+ 2.7 | 12+ 3.55 | 13+ 4.75 | 14+ 6.3 | 15+ 8.25
+- **Precious Achiuwa Total Rebounds and Assists**: 8+ 1.47 | 9+ 1.8 | 10+ 2.27 | 11+ 3 | 12+ 3.95 | 13+ 5.4 | 14+ 7.2 | 15+ 9.25
+- **P.J. Washington Total Rebounds and Assists**: 7+ 1.55 | 8+ 1.93 | 9+ 2.55 | 10+ 3.4 | 11+ 4.7 | 12+ 6.4 | 13+ 8.75 | 14+ 11.75
+- **Caleb Martin Total Rebounds and Assists**: 6+ 1.32 | 7+ 1.6 | 8+ 2.05 | 9+ 2.67 | 10+ 3.65 | 11+ 5 | 12+ 7.1 | 13+ 9.5
+- **Zaccharie Risacher Total Rebounds and Assists**: 6+ 1.53 | 7+ 1.95 | 8+ 2.62 | 9+ 3.65 | 10+ 5.2 | 11+ 7.3 | 12+ 10 | 13+ 13
+- **De'Andre Hunter Total Rebounds and Assists**: 6+ 1.57 | 7+ 2.02 | 8+ 2.75 | 9+ 3.9 | 10+ 5.5 | 11+ 7.7 | 12+ 10.5 | 13+ 13.5
+- **Zach LaVine Total Rebounds and Assists**: 5+ 1.42 | 6+ 1.83 | 7+ 2.5 | 8+ 3.55 | 9+ 5.2 | 10+ 7.6
+
+### Los Angeles Lakers - Denver Nuggets · 24/12 00:00 · EN VIVO
+- **Winner**: Los Angeles Lakers 1.53 | Denver Nuggets 2.4
+- **Luka Doncic Total Points**: 32+ 1.44 | 33+ 1.52 | 34+ 1.62 | 35+ 1.72 | 36+ 1.85 | 37+ 1.98 | 38+ 2.15 | 39+ 2.35 | 40+ 2.57
+- **Luka Doncic Total Rebounds**: 6+ 1.44 | 7+ 1.8 | 8+ 2.35 | 9+ 3.2 | 10+ 4.45 | 11+ 6.2 | 12+ 8.75 | 13+ 11.5
+- **Luka Doncic Total Assists**: 7+ 1.5 | 8+ 1.93 | 9+ 2.7 | 10+ 3.9 | 11+ 5.8 | 12+ 8.5 | 13+ 12 | 14+ 15
+- **Luka Doncic Total Three Point Shots Scored**: 4+ 1.47 | 5+ 2.02 | 6+ 3.05 | 7+ 4.85 | 8+ 7.6 | 9+ 11.5
+- **Luka Doncic Total Points, Rebounds and Assists**: 47+ 1.52 | 48+ 1.6 | 49+ 1.7 | 50+ 1.8 | 51+ 1.93 | 52+ 2.07 | 53+ 2.22 | 54+ 2.37 | 55+ 2.57
+- **Handicap**: Los Angeles Lakers -23.5 8.75 | Denver Nuggets +23.5 1.03
+- **Total Points**: Over 213.5 1.14 | Under 213.5 4.9
+- **1st Quarter - Total Points**: Over 55.5 1.52 | Under 55.5 2.35
+- **1st Half - Total Points**: Over 110.5 1.5 | Under 110.5 2.4
+- **Total Points Los Angeles Lakers**: Over 118.5 1.9 | Under 118.5 1.8
+- **Total Points Denver Nuggets**: Over 115.5 1.88 | Under 115.5 1.82
+- **1st Quarter - Handicap**: Los Angeles Lakers -4.5 2.62 | Denver Nuggets +4.5 1.42
+- **1st Quarter - Winner**: Los Angeles Lakers 1.72 | Denver Nuggets 2.12
+- **End of Regulation Result**: Los Angeles Lakers 1.67 | Draw 10.75 | Denver Nuggets 2.37
+- **Halftime/Full Time**: Los Angeles Lakers/Los Angeles Lakers 2.25 | Draw/Los Angeles Lakers 32 | Denver Nuggets/Los Angeles Lakers 5.2 | Los Angeles Lakers/Denver Nuggets 5.8 | Draw/Denver Nuggets 40 | Denver Nuggets/Denver Nuggets 3.5
+- **1st Half - Handicap**: Los Angeles Lakers -6.5 2.7 | Denver Nuggets +6.5 1.4
+- **1st Half - Winner**: Los Angeles Lakers 1.67 | Denver Nuggets 2.22
+- **1st Half - Total Points Los Angeles Lakers**: Over 55.5 1.47 | Under 55.5 2.35
+- **1st Half - Total Points Denver Nuggets**: Over 53.5 1.45 | Under 53.5 2.4
+- **Winner and Over/Under**: Los Angeles Lakers and Over 233.5 3.2 | Los Angeles Lakers and Under 233.5 3.15 | Denver Nuggets and Over 233.5 4.6 | Denver Nuggets and Under 233.5 4.35
+- **Race to X Points (Point X)**: Los Angeles Lakers to 20 1.75 | Denver Nuggets to 20 2.02
+- **Winning Margin 7-Way**: 1-5 2.82 | 6-10 3.4 | 11-15 4.9 | 16-20 7.3 | 21-25 11 | 26-30 15 | 31+ 17
+- **Match to go to Overtime**: Yes 10.75 | No 1.025
+- **Total Points [Matisse Thybulle]**: Over 5.5 1.8 | Under 5.5 1.9
+- **Total Assists [Ziaire Williams]**: Over 0.5 1.47 | Under 0.5 2.5
+- **Total Rebounds [DeMar DeRozan]**: Over 1.5 1.88 | Under 1.5 1.82
+- **Total Three Point Shots Scored [Jake LaRavia]**: Over 0.5 1.42 | Under 0.5 2.65
+- **Total Two Point Shots Scored [Matisse Thybulle]**: Over 0.5 1.8 | Under 0.5 1.9
+- **Total Field Goals Scored [Matisse Thybulle]**: Luka Doncic: Over 11.5 1.75 | Luka Doncic: Under 11.5 1.93 | Nikola Jokic: Over 9.5 1.93 | Nikola Jokic: Under 9.5 1.75 | Jamal Murray: Over 8.5 1.98 | Jamal Murray: Under 8.5 1.72 | Austin Reaves: Over 7.5 1.78 | Austin Reaves: Under 7.5 1.9 | Rui Hachimura: Over 5.5 2.15 | Rui Hachimura: Under 5.5 1.6 | Christian Braun: Over 4.5 2.1 | Christian Braun: Under 4.5 1.62 | Cameron Johnson: Over 4.5 2.15 | Cameron Johnson: Under 4.5 1.6 | Quentin Grimes: Over 3.5 2.15 | Quentin Grimes: Under 3.5 1.6 | Jake LaRavia: Over 2.5 1.6 | Jake LaRavia: Under 2.5 2.15 | Derrick Jones Jr.: Over 2.5 1.6 | Derrick Jones Jr.: Under 2.5 2.15 | DeMar DeRozan: Over 2.5 1.95 | DeMar DeRozan: Under 2.5 1.72 | Ziaire Williams: Over 2.5 2.05 | Ziaire Williams: Under 2.5 1.65 | Matisse Thybulle: Over 1.5 1.5 | Matisse Thybulle: Under 1.5 2.37
+- **Total Free Throws Scored [Jake LaRavia]**: Over 0.5 2.25 | Under 0.5 1.57
+- **Double-double [Luka Doncic]**: Yes 2.55 | No 1.47
+- **Triple-Double [Luka Doncic]**: Yes 7.2 | No 1.07
+- **Luka Doncic Total Steals**: 1+ 1.24 | 2+ 2.15 | 3+ 4.35 | 4+ 9
+- **Total Steals [Walker Kessler]**: Over 0.5 1.47 | Under 0.5 2.5
+- **Walker Kessler Total Blocks**: 2+ 1.45 | 3+ 2.4 | 4+ 4.5 | 5+ 8.25
+- **Total Blocks [Jake LaRavia]**: Over 0.5 2 | Under 0.5 1.72
+- **Total Turnovers [Jake LaRavia]**: Over 0.5 1.53 | Under 0.5 2.35
+- **Total Points, Rebounds and Assists [Matisse Thybulle]**: Over 9.5 1.91 | Under 9.5 1.8
+- **Luka Doncic Total Rebounds and Assists**: 13+ 1.44 | 15+ 1.98 | 17+ 3.05 | 19+ 5 | 21+ 8.5 | 23+ 13 | 25+ 17
+- **Total Rebounds and Assists [Matisse Thybulle]**: Over 3.5 1.88 | Under 3.5 1.82
+- **Total Points and Rebounds [Matisse Thybulle]**: Over 8.5 1.95 | Under 8.5 1.75
+- **Total Points and Assists [Matisse Thybulle]**: Over 6.5 1.78 | Under 6.5 1.93
+- **Total Points and Blocks [Matisse Thybulle]**: Luka Doncic: Over 36.5 1.9 | Luka Doncic: Under 36.5 1.82 | Nikola Jokic: Over 25.5 1.85 | Nikola Jokic: Under 25.5 1.85 | Jamal Murray: Over 24.5 1.85 | Jamal Murray: Under 24.5 1.85 | Austin Reaves: Over 23.5 1.87 | Austin Reaves: Under 23.5 1.83 | Walker Kessler: Over 14.5 1.95 | Walker Kessler: Under 14.5 1.75 | Rui Hachimura: Over 13.5 1.87 | Rui Hachimura: Under 13.5 1.83 | Cameron Johnson: Over 11.5 1.88 | Cameron Johnson: Under 11.5 1.82 | Christian Braun: Over 10.5 1.75 | Christian Braun: Under 10.5 1.98 | Quentin Grimes: Over 9.5 1.85 | Quentin Grimes: Under 9.5 1.85 | Jake LaRavia: Over 8.5 1.93 | Jake LaRavia: Under 8.5 1.78 | Derrick Jones Jr.: Over 8.5 1.95 | Derrick Jones Jr.: Under 8.5 1.75 | DeMar DeRozan: Over 6.5 1.75 | DeMar DeRozan: Under 6.5 1.95 | Ziaire Williams: Over 6.5 1.78 | Ziaire Williams: Under 6.5 1.93 | Matisse Thybulle: Over 6.5 1.93 | Matisse Thybulle: Under 6.5 1.78
+- **Total Steals and Blocks [Quentin Grimes]**: Over 0.5 1.47 | Under 0.5 2.52
+- **Total Points, Rebounds, Blocks [Matisse Thybulle]**: Luka Doncic: Over 42.5 1.8 | Luka Doncic: Under 42.5 1.91 | Nikola Jokic: Over 36.5 1.88 | Nikola Jokic: Under 36.5 1.83 | Jamal Murray: Over 28.5 1.8 | Jamal Murray: Under 28.5 1.91 | Austin Reaves: Over 27.5 1.8 | Austin Reaves: Under 27.5 1.91 | Walker Kessler: Over 25.5 1.83 | Walker Kessler: Under 25.5 1.87 | Rui Hachimura: Over 18.5 1.83 | Rui Hachimura: Under 18.5 1.88 | Christian Braun: Over 15.5 1.9 | Christian Braun: Under 15.5 1.8 | Cameron Johnson: Over 14.5 1.9 | Cameron Johnson: Under 14.5 1.8 | Jake LaRavia: Over 12.5 1.78 | Jake LaRavia: Under 12.5 1.93 | Quentin Grimes: Over 12.5 1.9 | Quentin Grimes: Under 12.5 1.8 | Derrick Jones Jr.: Over 11.5 1.82 | Derrick Jones Jr.: Under 11.5 1.9 | Ziaire Williams: Over 9.5 1.93 | Ziaire Williams: Under 9.5 1.78 | Matisse Thybulle: Over 8.5 1.78 | Matisse Thybulle: Under 8.5 1.93 | DeMar DeRozan: Over 8.5 1.85 | DeMar DeRozan: Under 8.5 1.85
+- **Personal Fouls Committed [Matisse Thybulle]**: Walker Kessler: Over 3.5 1.9 | Walker Kessler: Under 3.5 1.8 | Christian Braun: Over 3.5 2.1 | Christian Braun: Under 3.5 1.65 | Jake LaRavia: Over 2.5 1.6 | Jake LaRavia: Under 2.5 2.2 | Nikola Jokic: Over 2.5 1.65 | Nikola Jokic: Under 2.5 2.1 | Jamal Murray: Over 2.5 1.65 | Jamal Murray: Under 2.5 2.1 | Luka Doncic: Over 2.5 1.86 | Luka Doncic: Under 2.5 1.86 | Cameron Johnson: Over 2.5 1.9 | Cameron Johnson: Under 2.5 1.8 | Austin Reaves: Over 2.5 2.2 | Austin Reaves: Under 2.5 1.6 | Rui Hachimura: Over 2.5 2.3 | Rui Hachimura: Under 2.5 1.55 | Ziaire Williams: Over 1.5 1.55 | Ziaire Williams: Under 1.5 2.3 | Quentin Grimes: Over 1.5 1.65 | Quentin Grimes: Under 1.5 2.1 | Derrick Jones Jr.: Over 1.5 1.65 | Derrick Jones Jr.: Under 1.5 2.1 | Matisse Thybulle: Over 1.5 1.86 | Matisse Thybulle: Under 1.5 1.86 | DeMar DeRozan: Over 1.5 2.2 | DeMar DeRozan: Under 1.5 1.6
+- **Top Points Scorer in the Game**: Luka Doncic: Luka Doncic 1.47 | Austin Reaves: Austin Reaves 5.7 | Nikola Jokic: Nikola Jokic 5.7 | Jamal Murray: Jamal Murray 6.5 | Rui Hachimura: Rui Hachimura 50 | Walker Kessler: Walker Kessler 60 | Cameron Johnson: Cameron Johnson 65 | Christian Braun: Christian Braun 75 | Quentin Grimes: Quentin Grimes 80 | Jake LaRavia: Jake LaRavia 90 | Derrick Jones Jr.: Derrick Jones Jr. 90 | Matisse Thybulle: Matisse Thybulle 100 | Ziaire Williams: Ziaire Williams 100 | DeMar DeRozan: DeMar DeRozan 100
+- **Top Rebounder in the Game**: Walker Kessler: Walker Kessler 1.67 | Nikola Jokic: Nikola Jokic 2.1 | Luka Doncic: Luka Doncic 7.5 | Rui Hachimura: Rui Hachimura 18 | Jake LaRavia: Jake LaRavia 22 | Austin Reaves: Austin Reaves 25 | Jamal Murray: Jamal Murray 25 | Christian Braun: Christian Braun 27 | Derrick Jones Jr.: Derrick Jones Jr. 37 | Matisse Thybulle: Matisse Thybulle 45 | Cameron Johnson: Cameron Johnson 45 | Quentin Grimes: Quentin Grimes 45 | Ziaire Williams: Ziaire Williams 45 | DeMar DeRozan: DeMar DeRozan 50
+- **Top in Assists in the Game**: Nikola Jokic: Nikola Jokic 1.65 | Luka Doncic: Luka Doncic 2.77 | Jamal Murray: Jamal Murray 3.7 | Austin Reaves: Austin Reaves 6.3 | Christian Braun: Christian Braun 35 | Cameron Johnson: Cameron Johnson 37 | Quentin Grimes: Quentin Grimes 37 | Walker Kessler: Walker Kessler 40 | Jake LaRavia: Jake LaRavia 45 | DeMar DeRozan: DeMar DeRozan 45 | Matisse Thybulle: Matisse Thybulle 50 | Ziaire Williams: Ziaire Williams 50 | Rui Hachimura: Rui Hachimura 50 | Derrick Jones Jr.: Derrick Jones Jr. 50
+- **1st Quarter - Total Points [Matisse Thybulle]**: Over 0.5 2.05 | Under 0.5 1.7
+- **1st Quarter - Total Assists [Cameron Johnson]**: Over 0.5 2.3 | Under 0.5 1.55
+- **1st Quarter - Total Rebounds [Cameron Johnson]**: Over 0.5 1.65 | Under 0.5 2.1
+- **Total Three Point Shots Attempted [DeMar DeRozan]**: Luka Doncic: Over 13.5 1.9 | Luka Doncic: Under 13.5 1.8 | Austin Reaves: Over 6.5 1.72 | Austin Reaves: Under 6.5 2 | Jamal Murray: Over 6.5 1.8 | Jamal Murray: Under 6.5 1.9 | Rui Hachimura: Over 5.5 2.15 | Rui Hachimura: Under 5.5 1.63 | Cameron Johnson: Over 4.5 1.6 | Cameron Johnson: Under 4.5 2.2 | Nikola Jokic: Over 3.5 1.6 | Nikola Jokic: Under 3.5 2.2 | Quentin Grimes: Over 3.5 1.65 | Quentin Grimes: Under 3.5 2.1 | Christian Braun: Over 3.5 2.05 | Christian Braun: Under 3.5 1.7 | Matisse Thybulle: Over 3.5 2.15 | Matisse Thybulle: Under 3.5 1.63 | Ziaire Williams: Over 2.5 1.6 | Ziaire Williams: Under 2.5 2.2 | Derrick Jones Jr.: Over 2.5 1.65 | Derrick Jones Jr.: Under 2.5 2.1 | Jake LaRavia: Over 2.5 1.8 | Jake LaRavia: Under 2.5 1.9 | DeMar DeRozan: Over 0.5 1.8 | DeMar DeRozan: Under 0.5 1.9
+- **Total Two Point Shots Attempted [Matisse Thybulle]**: Nikola Jokic: Over 12.5 1.8 | Nikola Jokic: Under 12.5 1.9 | Luka Doncic: Over 12.5 1.86 | Luka Doncic: Under 12.5 1.86 | Jamal Murray: Over 10.5 1.8 | Jamal Murray: Under 10.5 1.9 | Austin Reaves: Over 9.5 1.88 | Austin Reaves: Under 9.5 1.83 | Walker Kessler: Over 7.5 1.88 | Walker Kessler: Under 7.5 1.83 | Rui Hachimura: Over 5.5 2.05 | Rui Hachimura: Under 5.5 1.7 | DeMar DeRozan: Over 4.5 1.8 | DeMar DeRozan: Under 4.5 1.9 | Christian Braun: Over 4.5 2.05 | Christian Braun: Under 4.5 1.7 | Cameron Johnson: Over 3.5 1.86 | Cameron Johnson: Under 3.5 1.86 | Jake LaRavia: Over 3.5 2.15 | Jake LaRavia: Under 3.5 1.63 | Quentin Grimes: Over 2.5 1.6 | Quentin Grimes: Under 2.5 2.2 | Derrick Jones Jr.: Over 2.5 1.65 | Derrick Jones Jr.: Under 2.5 2.1 | Ziaire Williams: Over 1.5 2 | Ziaire Williams: Under 1.5 1.72 | Matisse Thybulle: Over 1.5 2.55 | Matisse Thybulle: Under 1.5 1.45
+- **Total Field Goals Attempted [Matisse Thybulle]**: Jamal Murray: Over 17.5 2 | Jamal Murray: Under 17.5 1.72 | Nikola Jokic: Over 16.5 1.86 | Nikola Jokic: Under 16.5 1.86 | Austin Reaves: Over 16.5 2 | Austin Reaves: Under 16.5 1.72 | Rui Hachimura: Over 10.5 1.75 | Rui Hachimura: Under 10.5 1.95 | Cameron Johnson: Over 8.5 1.88 | Cameron Johnson: Under 8.5 1.83 | Christian Braun: Over 7.5 1.65 | Christian Braun: Under 7.5 2.1 | Quentin Grimes: Over 6.5 1.72 | Quentin Grimes: Under 6.5 2 | Jake LaRavia: Over 6.5 2.4 | Jake LaRavia: Under 6.5 1.5 | Derrick Jones Jr.: Over 5.5 1.75 | Derrick Jones Jr.: Under 5.5 1.95 | DeMar DeRozan: Over 5.5 2.05 | DeMar DeRozan: Under 5.5 1.7 | Matisse Thybulle: Over 4.5 2.05 | Matisse Thybulle: Under 4.5 1.7 | Ziaire Williams: Over 4.5 2.05 | Ziaire Williams: Under 4.5 1.7
+- **Total Free Throws Attempted [Matisse Thybulle]**: Luka Doncic: Over 8.5 1.88 | Luka Doncic: Under 8.5 1.83 | Austin Reaves: Over 6.5 2.1 | Austin Reaves: Under 6.5 1.65 | Nikola Jokic: Over 5.5 1.72 | Nikola Jokic: Under 5.5 2 | Jamal Murray: Over 4.5 1.8 | Jamal Murray: Under 4.5 1.9 | Walker Kessler: Over 2.5 2 | Walker Kessler: Under 2.5 1.72 | DeMar DeRozan: Over 2.5 2.25 | DeMar DeRozan: Under 2.5 1.57 | Quentin Grimes: Over 1.5 1.6 | Quentin Grimes: Under 1.5 2.2 | Cameron Johnson: Over 1.5 1.8 | Cameron Johnson: Under 1.5 1.9 | Rui Hachimura: Over 1.5 1.8 | Rui Hachimura: Under 1.5 1.9 | Christian Braun: Over 1.5 1.8 | Christian Braun: Under 1.5 1.9 | Jake LaRavia: Over 0.5 1.72 | Jake LaRavia: Under 0.5 2 | Derrick Jones Jr.: Over 0.5 1.8 | Derrick Jones Jr.: Under 0.5 1.9 | Ziaire Williams: Over 0.5 2.2 | Ziaire Williams: Under 0.5 1.6 | Matisse Thybulle: Over 0.5 3.6 | Matisse Thybulle: Under 0.5 1.23
+- **Top Three Point Shots Scorer in the Game**: Luka Doncic: Luka Doncic 1.57 | Jamal Murray: Jamal Murray 3.5 | Austin Reaves: Austin Reaves 3.8 | Rui Hachimura: Rui Hachimura 5.6 | Cameron Johnson: Cameron Johnson 6 | Quentin Grimes: Quentin Grimes 9 | Ziaire Williams: Ziaire Williams 10.25 | Matisse Thybulle: Matisse Thybulle 10.75 | Christian Braun: Christian Braun 11 | Nikola Jokic: Nikola Jokic 12.5 | Jake LaRavia: Jake LaRavia 16.5 | Derrick Jones Jr.: Derrick Jones Jr. 16.5 | DeMar DeRozan: DeMar DeRozan 45
+- **Top in Turnovers in the Game**: Luka Doncic: Luka Doncic 1.78 | Nikola Jokic: Nikola Jokic 2.4 | Austin Reaves: Austin Reaves 3.5 | Jamal Murray: Jamal Murray 3.9 | Walker Kessler: Walker Kessler 9.5 | Cameron Johnson: Cameron Johnson 11.75 | Quentin Grimes: Quentin Grimes 12.5 | Christian Braun: Christian Braun 13 | Rui Hachimura: Rui Hachimura 14.5 | Jake LaRavia: Jake LaRavia 15 | DeMar DeRozan: DeMar DeRozan 17 | Derrick Jones Jr.: Derrick Jones Jr. 17.5 | Matisse Thybulle: Matisse Thybulle 18 | Ziaire Williams: Ziaire Williams 18
+- **Top Two-Point Shots Scorer in a Game**: Nikola Jokic: Nikola Jokic 1.87 | Luka Doncic: Luka Doncic 2.2 | Jamal Murray: Jamal Murray 4.5 | Austin Reaves: Austin Reaves 5.3 | Walker Kessler: Walker Kessler 5.4 | Rui Hachimura: Rui Hachimura 19 | Christian Braun: Christian Braun 22 | Cameron Johnson: Cameron Johnson 32 | DeMar DeRozan: DeMar DeRozan 32 | Jake LaRavia: Jake LaRavia 37 | Quentin Grimes: Quentin Grimes 40 | Derrick Jones Jr.: Derrick Jones Jr. 40 | Ziaire Williams: Ziaire Williams 50
+- **Top in Free Throws Scored in a Game**: Luka Doncic: Luka Doncic 1.67 | Austin Reaves: Austin Reaves 3.15 | Nikola Jokic: Nikola Jokic 3.5 | Jamal Murray: Jamal Murray 4 | DeMar DeRozan: DeMar DeRozan 19 | Walker Kessler: Walker Kessler 21 | Quentin Grimes: Quentin Grimes 22 | Cameron Johnson: Cameron Johnson 30 | Christian Braun: Christian Braun 32 | Rui Hachimura: Rui Hachimura 32 | Jake LaRavia: Jake LaRavia 37 | Derrick Jones Jr.: Derrick Jones Jr. 37 | Ziaire Williams: Ziaire Williams 40 | Matisse Thybulle: Matisse Thybulle 45
+- **Top in Steals in a Game**: Matisse Thybulle: Matisse Thybulle 2.55 | Nikola Jokic: Nikola Jokic 3.55 | Luka Doncic: Luka Doncic 3.8 | Jake LaRavia: Jake LaRavia 4.4 | Christian Braun: Christian Braun 4.5 | Cameron Johnson: Cameron Johnson 4.5 | Jamal Murray: Jamal Murray 4.7 | Walker Kessler: Walker Kessler 5.9 | Austin Reaves: Austin Reaves 6 | Rui Hachimura: Rui Hachimura 6.4 | Derrick Jones Jr.: Derrick Jones Jr. 6.9 | Ziaire Williams: Ziaire Williams 7.1 | Quentin Grimes: Quentin Grimes 9 | DeMar DeRozan: DeMar DeRozan 10.5
+- **Top in Blocks in the Game**: Walker Kessler: Walker Kessler 1.42 | Jamal Murray: Jamal Murray 3.9 | Nikola Jokic: Nikola Jokic 4.25 | Matisse Thybulle: Matisse Thybulle 4.8 | Derrick Jones Jr.: Derrick Jones Jr. 5.2 | Jake LaRavia: Jake LaRavia 5.5 | Luka Doncic: Luka Doncic 5.6 | Austin Reaves: Austin Reaves 6.8 | Rui Hachimura: Rui Hachimura 7.8 | Quentin Grimes: Quentin Grimes 8.25 | Christian Braun: Christian Braun 8.5 | Cameron Johnson: Cameron Johnson 9.5 | Ziaire Williams: Ziaire Williams 9.75 | DeMar DeRozan: DeMar DeRozan 10.75
+- **Total Points H2H Luka Doncic - Austin Reaves**: Luka Doncic: Luka Doncic 1.22 | Draw 26 | Austin Reaves: Austin Reaves 3.85
+- **Total Points H2H Luka Doncic - Jamal Murray**: Luka Doncic: Luka Doncic 1.19 | Draw 25 | Jamal Murray: Jamal Murray 4.25
+- **Total Points H2H Luka Doncic - Nikola Jokic**: Luka Doncic: Luka Doncic 1.22 | Draw 23 | Nikola Jokic: Nikola Jokic 3.95
+- **Total Points H2H Rui Hachimura - Luka Doncic**: Rui Hachimura: Rui Hachimura 10.5 | Draw 23 | Luka Doncic: Luka Doncic 1.02
+- **Total Points H2H Jamal Murray - Austin Reaves**: Jamal Murray: Jamal Murray 1.8 | Draw 18 | Austin Reaves: Austin Reaves 1.95
+- **Total Points H2H Nikola Jokic - Austin Reaves**: Nikola Jokic: Nikola Jokic 1.7 | Draw 19 | Austin Reaves: Austin Reaves 2.1
+- **Total Points H2H Rui Hachimura - Austin Reaves**: Rui Hachimura: Rui Hachimura 4.5 | Draw 21 | Austin Reaves: Austin Reaves 1.17
+- **Total Points H2H Nikola Jokic - Jamal Murray**: Nikola Jokic: Nikola Jokic 1.75 | Draw 21 | Jamal Murray: Jamal Murray 1.98
+- **Total Points H2H Rui Hachimura - Jamal Murray**: Rui Hachimura: Rui Hachimura 4.45 | Draw 22 | Jamal Murray: Jamal Murray 1.18
+- **Total Points H2H Rui Hachimura - Nikola Jokic**: Rui Hachimura: Rui Hachimura 4.9 | Draw 22 | Nikola Jokic: Nikola Jokic 1.15
+- **Total Rebounds H2H Nikola Jokic - Walker Kessler**: Nikola Jokic: Nikola Jokic 2.25 | Draw 9.5 | Walker Kessler: Walker Kessler 1.75
+- **Total Rebounds H2H Luka Doncic - Walker Kessler**: Luka Doncic: Luka Doncic 4.8 | Draw 12 | Walker Kessler: Walker Kessler 1.21
+- **Total Rebounds H2H Walker Kessler - Jake LaRavia**: Walker Kessler: Walker Kessler 1.06 | Draw 14 | Jake LaRavia: Jake LaRavia 9.25
+- **Total Rebounds H2H Luka Doncic - Nikola Jokic**: Luka Doncic: Luka Doncic 4.5 | Draw 10.75 | Nikola Jokic: Nikola Jokic 1.24
+- **Total Rebounds H2H Nikola Jokic - Jake LaRavia**: Nikola Jokic: Nikola Jokic 1.08 | Draw 13 | Jake LaRavia: Jake LaRavia 8.75
+- **Total Rebounds H2H Luka Doncic - Jake LaRavia**: Luka Doncic: Luka Doncic 1.42 | Draw 8.25 | Jake LaRavia: Jake LaRavia 3.45
+- **Total Assists H2H Luka Doncic - Nikola Jokic**: Luka Doncic: Luka Doncic 2.8 | Draw 7.5 | Nikola Jokic: Nikola Jokic 1.6
+- **Total Assists H2H Nikola Jokic - Jamal Murray**: Nikola Jokic: Nikola Jokic 1.42 | Draw 8.75 | Jamal Murray: Jamal Murray 3.35
+- **Total Assists H2H Luka Doncic - Jamal Murray**: Luka Doncic: Luka Doncic 1.72 | Draw 7.3 | Jamal Murray: Jamal Murray 2.47
+- **Total Three Point Shots Scored H2H Luka Doncic - Jamal Murray**: Luka Doncic: Luka Doncic 1.44 | Draw 6.2 | Jamal Murray: Jamal Murray 3.8
+- **Total Three Point Shots Scored H2H Luka Doncic - Austin Reaves**: Luka Doncic: Luka Doncic 1.4 | Draw 6.5 | Austin Reaves: Austin Reaves 4
+- **Total Three Point Shots Scored H2H Jamal Murray - Austin Reaves**: Jamal Murray: Jamal Murray 2.05 | Draw 4.7 | Austin Reaves: Austin Reaves 2.4
+- **Total Steals H2H Matisse Thybulle - Nikola Jokic**: Matisse Thybulle: Matisse Thybulle 1.95 | Draw 3.95 | Nikola Jokic: Nikola Jokic 2.82
+- **Total Steals H2H Matisse Thybulle - Luka Doncic**: Matisse Thybulle: Matisse Thybulle 1.9 | Draw 3.95 | Luka Doncic: Luka Doncic 2.95
+- **Total Steals H2H Luka Doncic - Nikola Jokic**: Luka Doncic: Luka Doncic 2.5 | Draw 3.65 | Nikola Jokic: Nikola Jokic 2.25
+- **Total Blocks H2H Jamal Murray - Walker Kessler**: Jamal Murray: Jamal Murray 5.6 | Draw 4.25 | Walker Kessler: Walker Kessler 1.42
+- **Total Blocks H2H Nikola Jokic - Walker Kessler**: Nikola Jokic: Nikola Jokic 6.1 | Draw 4.25 | Walker Kessler: Walker Kessler 1.39
+- **Total Blocks H2H Nikola Jokic - Jamal Murray**: Nikola Jokic: Nikola Jokic 2.85 | Draw 2.65 | Jamal Murray: Jamal Murray 2.55
+- **Total Turnovers H2H Luka Doncic - Nikola Jokic**: Luka Doncic: Luka Doncic 1.78 | Draw 5.9 | Nikola Jokic: Nikola Jokic 2.57
+- **Total Turnovers H2H Luka Doncic - Austin Reaves**: Luka Doncic: Luka Doncic 1.53 | Draw 6.2 | Austin Reaves: Austin Reaves 3.3
+- **Total Turnovers H2H Nikola Jokic - Austin Reaves**: Nikola Jokic: Nikola Jokic 1.75 | Draw 5.5 | Austin Reaves: Austin Reaves 2.75
+- **Way of first point**: Free Throw 8 | Two Point Shot 1.38 | Three Point Shot 3.7
+- **1st Quarter - Result**: Los Angeles Lakers 1.8 | Draw 15 | Denver Nuggets 2.18
+- **1st Quarter - Total Points Los Angeles Lakers**: Over 27.5 1.45 | Under 27.5 2.4
+- **1st Quarter - Total Points Denver Nuggets**: Over 26.5 1.47 | Under 26.5 2.37
+- **1st Quarter - Race to X Points**: Los Angeles Lakers to 10 1.75 | Denver Nuggets to 10 1.95
+- **1st Quarter - Winning Margin**: Los Angeles Lakers Wins by 3+ 2.2 | Neither Team Wins by 3+ 3.7 | Denver Nuggets Wins by 3+ 2.62
+- **1st Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **1st Quarter - Total Points Los Angeles Lakers - Odd/Even**: Odd 1.9 | Even 1.91
+- **1st Quarter - Total Points Denver Nuggets - Odd/Even**: Odd 1.9 | Even 1.9
+- **2nd Quarter - Result**: Los Angeles Lakers 1.83 | Draw 16 | Denver Nuggets 2.12
+- **2nd Quarter - Winner**: Los Angeles Lakers 1.78 | Denver Nuggets 2.05
+- **2nd Quarter - Handicap**: Los Angeles Lakers -1.5 2.02 | Denver Nuggets +1.5 1.78
+- **2nd Quarter - Total Points**: Over 56.5 1.9 | Under 56.5 1.87
+- **2nd Quarter - Total Points Los Angeles Lakers**: Over 28.5 1.85 | Under 28.5 1.87
+- **2nd Quarter - Total Points Denver Nuggets**: Over 27.5 1.8 | Under 27.5 1.9
+- **2nd Quarter - Race to X Points**: Los Angeles Lakers to 10 1.78 | Denver Nuggets to 10 1.93
+- **2nd Quarter - Winning Margin**: Los Angeles Lakers Wins by 3+ 2.22 | Neither Team Wins by 3+ 3.75 | Denver Nuggets Wins by 3+ 2.7
+- **2nd Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **2nd Quarter - Total Points Los Angeles Lakers - Odd/Even**: Odd 1.91 | Even 1.9
+- **2nd Quarter - Total Points Denver Nuggets - Odd/Even**: Odd 1.91 | Even 1.9
+- **3rd Quarter - Result**: Los Angeles Lakers 1.88 | Draw 16 | Denver Nuggets 2.07
+- **3rd Quarter - Winner**: Los Angeles Lakers 1.82 | Denver Nuggets 2
+- **3rd Quarter - Handicap**: Los Angeles Lakers -1.5 2.05 | Denver Nuggets +1.5 1.75
+- **3rd Quarter - Total Points**: Over 59.5 1.93 | Under 59.5 1.85
+- **3rd Quarter - Total Points Los Angeles Lakers**: Over 29.5 1.78 | Under 29.5 1.93
+- **3rd Quarter - Total Points Denver Nuggets**: Over 29.5 1.9 | Under 29.5 1.82
+- **3rd Quarter - Race to X Points**: Los Angeles Lakers to 10 1.8 | Denver Nuggets to 10 1.9
+- **3rd Quarter - Winning Margin**: Los Angeles Lakers Wins by 3+ 2.3 | Neither Team Wins by 3+ 3.8 | Denver Nuggets Wins by 3+ 2.55
+- **3rd Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **3rd Quarter - Total Points Los Angeles Lakers - Odd/Even**: Odd 1.9 | Even 1.91
+- **3rd Quarter - Total Points Denver Nuggets - Odd/Even**: Odd 1.9 | Even 1.91
+- **4th Quarter - Result**: Los Angeles Lakers 1.88 | Draw 16 | Denver Nuggets 2.05
+- **4th Quarter - Winner**: Los Angeles Lakers 1.82 | Denver Nuggets 2
+- **4th Quarter - Handicap**: Los Angeles Lakers -1.5 2.05 | Denver Nuggets +1.5 1.75
+- **4th Quarter - Total Points**: Over 58.5 1.91 | Under 58.5 1.87
+- **4th Quarter - Total Points Los Angeles Lakers**: Over 29.5 1.87 | Under 29.5 1.83
+- **4th Quarter - Total Points Denver Nuggets**: Over 28.5 1.78 | Under 28.5 1.93
+- **4th Quarter - Race to X Points**: Los Angeles Lakers to 10 1.82 | Denver Nuggets to 10 1.88
+- **4th Quarter - Winning Margin**: Los Angeles Lakers Wins by 3+ 2.3 | Neither Team Wins by 3+ 3.8 | Denver Nuggets Wins by 3+ 2.55
+- **4th Quarter - Total Points Odd/Even**: Odd 1.91 | Even 1.9
+- **4th Quarter - Total Points Los Angeles Lakers - Odd/Even**: Odd 1.9 | Even 1.91
+- **4th Quarter - Total Points Denver Nuggets - Odd/Even**: Odd 1.91 | Even 1.9
+- **Win All Quarters**: Los Angeles Lakers 10.5 | Neither 1.03 | Denver Nuggets 19
+- **Team With Highest Scoring Quarter**: Los Angeles Lakers 1.8 | Draw 10.5 | Denver Nuggets 2.27
+- **Highest Scoring Quarter**: 1st Quarter 3.75 | 2nd Quarter 4.8 | 3rd Quarter 3.2 | 4th Quarter 3.65 | Draw 14.5
+- **1st Half - Result**: Los Angeles Lakers 1.72 | Draw 19.5 | Denver Nuggets 2.25
+- **1st Half - Total Points Odd/Even**: Odd 1.88 | Even 1.93
+- **1st Half - Total Points Los Angeles Lakers - Odd/Even**: Odd 1.91 | Even 1.9
+- **1st Half - Total Points Denver Nuggets - Odd/Even**: Odd 1.91 | Even 1.9
+- **Second Half - Result**: Los Angeles Lakers 1.82 | Draw 21 | Denver Nuggets 2.07
+- **Second Half - Winner**: Los Angeles Lakers 1.78 | Denver Nuggets 2.05
+- **Second Half - Handicap**: Los Angeles Lakers -1.5 1.98 | Denver Nuggets +1.5 1.83
+- **Second Half - Total Points**: Over 117.5 1.9 | Under 117.5 1.91
+- **Second Half - Total Points Los Angeles Lakers**: Over 59.5 1.88 | Under 59.5 1.83
+- **Second Half - Total Points Denver Nuggets**: Over 58.5 1.88 | Under 58.5 1.83
+- **Win All Halves**: Los Angeles Lakers 3.6 | Neither 1.47 | Denver Nuggets 6
+- **Team with highest scoring Half**: Los Angeles Lakers 1.72 | Draw 15.5 | Denver Nuggets 2.27
+- **Halftime with the most scored points**: 1st Half 2.15 | Draw 30 | Second Half 1.7
+- **Match Total Three Point Shots Scored**: Over 25.5 1.83 | Under 25.5 1.83
+- **Team With Most Three Pointers Scored**: Los Angeles Lakers 1.45 | Draw 7 | Denver Nuggets 2.92
+- **Team Total Three Point Shots Scored - Los Angeles Lakers**: Over 13.5 1.75 | Under 13.5 1.91
+- **Team Total Three Point Shots Scored - Denver Nuggets**: Over 11.5 1.72 | Under 11.5 1.95
+- **Match Total Free Throws Scored**: Over 40.5 1.87 | Under 40.5 1.8
+- **Team Total Free Throws Scored - Los Angeles Lakers**: Over 20.5 1.83 | Under 20.5 1.83
+- **Team Total Free Throws Scored - Denver Nuggets**: Over 19.5 1.87 | Under 19.5 1.8
+- **Team With Most Free Throws Scored**: Los Angeles Lakers 1.78 | Draw 11.5 | Denver Nuggets 2.12
+- **Match Total Two Point Shots Scored**: Over 57.5 1.78 | Under 57.5 1.9
+- **Team Total Two Point Shots Scored - Los Angeles Lakers**: Over 27.5 1.75 | Under 27.5 1.93
+- **Team Total Two Point Shots Scored - Denver Nuggets**: Over 29.5 1.72 | Under 29.5 1.95
+- **Team With Most Two Points Shots Scored**: Los Angeles Lakers 2.72 | Draw 9.25 | Denver Nuggets 1.55
+- **Total Points Range 3-way (226 - 241)**: 242+ 2.65 | 226 - 241 2.75 | 0 - 225 2.57
+- **Winning Margin 12-Way**: Los Angeles Lakers Win by 1-5 5.2 | Los Angeles Lakers Win by 6-10 5.5 | Los Angeles Lakers Win by 11-15 7.3 | Los Angeles Lakers Win by 16-20 10.25 | Los Angeles Lakers Win by 21-25 16.5 | Los Angeles Lakers Win by 26+ 9.75 | Denver Nuggets Win by 1-5 5.7 | Denver Nuggets Win by 6-10 7.1 | Denver Nuggets Win by 11-15 11 | Denver Nuggets Win by 16-20 17.5 | Denver Nuggets Win by 21-25 27 | Denver Nuggets Win by 26+ 35
+- **Winning Margin 3-Way**: Los Angeles Lakers Wins by 6+ 2.22 | Neither Team Wins by 6+ 2.82 | Denver Nuggets Wins by 6+ 3.25
+- **Winning Margin 14-Way**: Los Angeles Lakers Win by 1-2 11.5 | Los Angeles Lakers Win by 3-6 6.7 | Los Angeles Lakers Win by 7-9 8.75 | Los Angeles Lakers Win by 10-13 8.25 | Los Angeles Lakers Win by 14-16 12.5 | Los Angeles Lakers Win by 17-20 13 | Los Angeles Lakers Win by 21+ 7.3 | Denver Nuggets Win by 1-2 11.75 | Denver Nuggets Win by 3-6 7.6 | Denver Nuggets Win by 7-9 10.75 | Denver Nuggets Win by 10-13 11.5 | Denver Nuggets Win by 14-16 17 | Denver Nuggets Win by 17-20 18.5 | Denver Nuggets Win by 21+ 19
+- **Way of last point**: Free Throw 2.45 | Two Point Shot 2.15 | Three Point Shot 4.5
+- **Game Winning Buzzer Beater**: Yes 30 | No 1.002
+- **Total Points Range 11-Way**: 151-160 200 | 161-170 175 | 171-180 120 | 181-190 55 | 191-200 21 | 201-210 10 | 211-220 5.8 | 221-230 4.15 | 231-240 3.95 | 241+ 2.52
+- **Last Team to Score**: Los Angeles Lakers 1.83 | Denver Nuggets 1.83
+- **Total Points - Odd/Even**: Odd 1.85 | Even 1.95
+- **Total Points Los Angeles Lakers - Odd/Even**: Odd 1.91 | Even 1.9
+- **Total Points Denver Nuggets - Odd/Even**: Odd 1.9 | Even 1.91
+- **Winner**: Los Angeles Lakers 1.57 | Denver Nuggets 2.52
+- **Nikola Jokic Total Points**: 22+ 1.44 | 23+ 1.55 | 24+ 1.67 | 25+ 1.82 | 26+ 2 | 27+ 2.2 | 28+ 2.42 | 29+ 2.7 | 30+ 3.05
+- **Jamal Murray Total Points**: 22+ 1.55 | 23+ 1.67 | 24+ 1.83 | 25+ 2 | 26+ 2.2 | 27+ 2.42 | 28+ 2.7 | 29+ 3 | 30+ 3.35
+- **Austin Reaves Total Points**: 21+ 1.52 | 22+ 1.65 | 23+ 1.78 | 24+ 1.95 | 25+ 2.15 | 26+ 2.37 | 27+ 2.65 | 28+ 2.95 | 29+ 3.3
+- **Rui Hachimura Total Points**: 10+ 1.3 | 11+ 1.42 | 12+ 1.55 | 13+ 1.75 | 14+ 1.95 | 15+ 2.22 | 16+ 2.55 | 17+ 2.95 | 18+ 3.4
+- **Walker Kessler Total Points**: 10+ 1.39 | 12+ 1.75 | 14+ 2.35 | 16+ 3.25 | 18+ 4.75 | 20+ 6.7 | 22+ 9.5 | 24+ 12.5 | 26+ 15
+- **Cameron Johnson Total Points**: 9+ 1.39 | 10+ 1.53 | 11+ 1.72 | 12+ 1.95 | 13+ 2.25 | 14+ 2.6 | 15+ 3 | 16+ 3.55 | 17+ 4.15
+- **Christian Braun Total Points**: 9+ 1.44 | 11+ 1.82 | 13+ 2.42 | 15+ 3.35 | 17+ 4.75 | 19+ 6.7 | 21+ 9.25 | 23+ 12 | 25+ 15
+- **Quentin Grimes Total Points**: 9+ 1.72 | 10+ 1.95 | 11+ 2.27 | 12+ 2.67 | 13+ 3.2 | 14+ 3.8 | 15+ 4.55 | 16+ 5.4
+- **Jake LaRavia Total Points**: 7+ 1.57 | 8+ 1.85 | 9+ 2.15 | 10+ 2.57 | 11+ 3.1 | 12+ 3.8 | 13+ 4.65 | 14+ 5.6
+- **Derrick Jones Jr. Total Points**: 7+ 1.6 | 8+ 1.85 | 9+ 2.18 | 10+ 2.62 | 11+ 3.2 | 12+ 3.9 | 13+ 4.8 | 14+ 5.8
+- **DeMar DeRozan Total Points**: 6+ 1.52 | 7+ 1.85 | 8+ 2.18 | 9+ 2.75 | 10+ 3.35 | 11+ 4.25 | 12+ 5.3 | 13+ 6.7
+- **Ziaire Williams Total Points**: 6+ 1.6 | 7+ 1.88 | 8+ 2.18 | 9+ 2.65 | 10+ 3.2 | 11+ 3.9 | 12+ 4.85 | 13+ 6
+- **Matisse Thybulle Total Points**: 5+ 1.5 | 6+ 1.8 | 7+ 2.25 | 8+ 2.57 | 9+ 3.2 | 10+ 4.1
+- **Walker Kessler Total Rebounds**: 10+ 1.35 | 12+ 1.9 | 14+ 2.95 | 16+ 5 | 18+ 8.5 | 20+ 13.5 | 22+ 17
+- **Nikola Jokic Total Rebounds**: 9+ 1.31 | 10+ 1.52 | 11+ 1.82 | 12+ 2.27 | 13+ 2.92 | 14+ 3.8 | 15+ 5.1 | 16+ 6.8 | 17+ 9
+- **Rui Hachimura Total Rebounds**: 4+ 1.28 | 5+ 1.62 | 6+ 2.18 | 7+ 3.1 | 8+ 4.65 | 9+ 6.9
+- **Jake LaRavia Total Rebounds**: 4+ 1.42 | 5+ 1.88 | 6+ 2.7 | 7+ 4 | 8+ 6 | 9+ 9
+- **Austin Reaves Total Rebounds**: 4+ 1.5 | 5+ 2.02 | 6+ 2.95 | 7+ 4.5 | 8+ 6.8 | 9+ 10.25
+- **Jamal Murray Total Rebounds**: 4+ 1.52 | 5+ 2.05 | 6+ 3 | 7+ 4.6 | 8+ 7 | 9+ 10.25
+- **Christian Braun Total Rebounds**: 4+ 1.55 | 5+ 2.15 | 6+ 3.2 | 7+ 5 | 8+ 7.7 | 9+ 11.25
+- **Derrick Jones Jr. Total Rebounds**: 3+ 1.42 | 4+ 1.98 | 5+ 3.05 | 6+ 4.9 | 7+ 7.8 | 8+ 11.5
+- **Cameron Johnson Total Rebounds**: 2+ 1.22 | 3+ 1.7 | 4+ 2.62 | 5+ 4.45
+- **Quentin Grimes Total Rebounds**: 2+ 1.25 | 3+ 1.78 | 4+ 2.82 | 5+ 4.75
+- **Matisse Thybulle Total Rebounds**: 2+ 1.36 | 3+ 2.05 | 4+ 3.45 | 5+ 6.1
+- **Ziaire Williams Total Rebounds**: 2+ 1.38 | 3+ 2.15 | 4+ 3.65 | 5+ 6.6
+- **DeMar DeRozan Total Rebounds**: 1+ 1.19 | 2+ 1.88 | 3+ 3.6 | 4+ 7.2
+- **Nikola Jokic Total Assists**: 8+ 1.42 | 9+ 1.75 | 10+ 2.3 | 11+ 3.2 | 12+ 4.6 | 13+ 6.7 | 14+ 9.5 | 15+ 12.5
+- **Jamal Murray Total Assists**: 5+ 1.21 | 6+ 1.45 | 7+ 1.88 | 8+ 2.6 | 9+ 3.8 | 10+ 5.7
+- **Austin Reaves Total Assists**: 5+ 1.42 | 6+ 1.87 | 7+ 2.67 | 8+ 4.05 | 9+ 6.2 | 10+ 9.25
+- **Christian Braun Total Assists**: 2+ 1.29 | 3+ 1.88 | 4+ 3.15 | 5+ 5.7
+- **Quentin Grimes Total Assists**: 2+ 1.34 | 3+ 2 | 4+ 3.45 | 5+ 6.1
+- **Cameron Johnson Total Assists**: 2+ 1.38 | 3+ 2.12 | 4+ 3.75 | 5+ 6.7
+- **Walker Kessler Total Assists**: 1+ 1.08 | 2+ 1.47 | 3+ 2.4 | 4+ 4.45
+- **Jake LaRavia Total Assists**: 1+ 1.13 | 2+ 1.7 | 3+ 3.05 | 4+ 6
+- **DeMar DeRozan Total Assists**: 1+ 1.15 | 2+ 1.75 | 3+ 3.25 | 4+ 6.4
+- **Rui Hachimura Total Assists**: 1+ 1.23 | 2+ 2.1 | 3+ 4.25 | 4+ 8.75
+- **Matisse Thybulle Total Assists**: 1+ 1.38 | 2+ 2.72 | 3+ 6.2 | 4+ 12.5
+- **Derrick Jones Jr. Total Assists**: 1+ 1.47 | 2+ 3.15 | 3+ 7.7 | 4+ 14.5
+- **Ziaire Williams Total Assists**: 1+ 1.47 | 2+ 3.1 | 3+ 7.3 | 4+ 14
+- **Jamal Murray Total Three Point Shots Scored**: 2+ 1.24 | 3+ 1.75 | 4+ 2.85 | 5+ 4.9
+- **Austin Reaves Total Three Point Shots Scored**: 2+ 1.3 | 3+ 1.93 | 4+ 3.25 | 5+ 5.8
+- **Rui Hachimura Total Three Point Shots Scored**: 1+ 1.08 | 2+ 1.5 | 3+ 2.47 | 4+ 4.6
+- **Cameron Johnson Total Three Point Shots Scored**: 1+ 1.09 | 2+ 1.55 | 3+ 2.6 | 4+ 4.85
+- **Quentin Grimes Total Three Point Shots Scored**: 1+ 1.2 | 2+ 1.95 | 3+ 3.85 | 4+ 7.8
+- **Christian Braun Total Three Point Shots Scored**: 1+ 1.23 | 2+ 2.12 | 3+ 4.45 | 4+ 9
+- **Ziaire Williams Total Three Point Shots Scored**: 1+ 1.24 | 2+ 2.12 | 3+ 4.35 | 4+ 8.75
+- **Matisse Thybulle Total Three Point Shots Scored**: 1+ 1.25 | 2+ 2.18 | 3+ 4.45 | 4+ 9.25
+- **Nikola Jokic Total Three Point Shots Scored**: 1+ 1.28 | 2+ 2.3 | 3+ 5 | 4+ 10
+- **Jake LaRavia Total Three Point Shots Scored**: 1+ 1.4 | 2+ 2.85 | 3+ 6.6 | 4+ 12.5
+- **Derrick Jones Jr. Total Three Point Shots Scored**: 1+ 1.42 | 2+ 2.9 | 3+ 6.7 | 4+ 13
+- **DeMar DeRozan Total Three Point Shots Scored**: 1+ 3.95 | 2+ 14
+- **Handicap**: Los Angeles Lakers -22.5 8.25 | Denver Nuggets +22.5 1.04
+- **Handicap**: Los Angeles Lakers -21.5 7.8 | Denver Nuggets +21.5 1.05
+- **Handicap**: Los Angeles Lakers -20.5 7.3 | Denver Nuggets +20.5 1.05
+- **Handicap**: Los Angeles Lakers -19.5 6.7 | Denver Nuggets +19.5 1.07
+- **Handicap**: Los Angeles Lakers -18.5 6.2 | Denver Nuggets +18.5 1.08
+- **Handicap**: Los Angeles Lakers -17.5 5.8 | Denver Nuggets +17.5 1.1
+- **Handicap**: Los Angeles Lakers -16.5 5.3 | Denver Nuggets +16.5 1.11
+- **Handicap**: Los Angeles Lakers -15.5 4.9 | Denver Nuggets +15.5 1.14
+- **Handicap**: Los Angeles Lakers -14.5 4.5 | Denver Nuggets +14.5 1.16
+- **Handicap**: Los Angeles Lakers -13.5 4.15 | Denver Nuggets +13.5 1.19
+- **Handicap**: Los Angeles Lakers -12.5 3.8 | Denver Nuggets +12.5 1.22
+- **Handicap**: Los Angeles Lakers -11.5 3.5 | Denver Nuggets +11.5 1.25
+- **Handicap**: Los Angeles Lakers -10.5 3.2 | Denver Nuggets +10.5 1.3
+- **Handicap**: Los Angeles Lakers -9.5 2.92 | Denver Nuggets +9.5 1.34
+- **Handicap**: Los Angeles Lakers -8.5 2.7 | Denver Nuggets +8.5 1.4
+- **Handicap**: Los Angeles Lakers -7.5 2.47 | Denver Nuggets +7.5 1.47
+- **Handicap**: Los Angeles Lakers -6.5 2.4 | Denver Nuggets +6.5 1.57
+- **Handicap**: Los Angeles Lakers -5.5 2.22 | Denver Nuggets +5.5 1.67
+- **Handicap**: Los Angeles Lakers -4.5 2.07 | Denver Nuggets +4.5 1.75
+- **Handicap**: Los Angeles Lakers -3.5 1.95 | Denver Nuggets +3.5 1.87
+- **Handicap**: Los Angeles Lakers -2.5 1.82 | Denver Nuggets +2.5 2
+- **Handicap**: Los Angeles Lakers -1.5 1.72 | Denver Nuggets +1.5 2.15
+- **Handicap**: Los Angeles Lakers +1.5 1.55 | Denver Nuggets -1.5 2.47
+- **Handicap**: Los Angeles Lakers +2.5 1.45 | Denver Nuggets -2.5 2.55
+- **Handicap**: Los Angeles Lakers +3.5 1.38 | Denver Nuggets -3.5 2.77
+- **Handicap**: Los Angeles Lakers +4.5 1.33 | Denver Nuggets -4.5 3
+- **Handicap**: Los Angeles Lakers +5.5 1.29 | Denver Nuggets -5.5 3.25
+- **Handicap**: Los Angeles Lakers +6.5 1.25 | Denver Nuggets -6.5 3.55
+- **Handicap**: Los Angeles Lakers +7.5 1.21 | Denver Nuggets -7.5 3.9
+- **Handicap**: Los Angeles Lakers +8.5 1.17 | Denver Nuggets -8.5 4.3
+- **Handicap**: Los Angeles Lakers +9.5 1.15 | Denver Nuggets -9.5 4.7
+- **Handicap**: Los Angeles Lakers +10.5 1.12 | Denver Nuggets -10.5 5.1
+- **Handicap**: Los Angeles Lakers +11.5 1.1 | Denver Nuggets -11.5 5.6
+- **Handicap**: Los Angeles Lakers +12.5 1.09 | Denver Nuggets -12.5 6
+- **Handicap**: Los Angeles Lakers +13.5 1.07 | Denver Nuggets -13.5 6.6
+- **Handicap**: Los Angeles Lakers +14.5 1.06 | Denver Nuggets -14.5 7.1
+- **Handicap**: Los Angeles Lakers +15.5 1.05 | Denver Nuggets -15.5 7.6
+- **Handicap**: Los Angeles Lakers +16.5 1.04 | Denver Nuggets -16.5 8
+- **Handicap**: Los Angeles Lakers +17.5 1.03 | Denver Nuggets -17.5 8.5
+- **Total Points**: Over 214.5 1.15 | Under 214.5 4.65
+- **Total Points**: Over 215.5 1.17 | Under 215.5 4.4
+- **Total Points**: Over 216.5 1.18 | Under 216.5 4.2
+- **Total Points**: Over 217.5 1.2 | Under 217.5 3.95
+- **Total Points**: Over 218.5 1.22 | Under 218.5 3.75
+- **Total Points**: Over 219.5 1.25 | Under 219.5 3.55
+- **Total Points**: Over 220.5 1.27 | Under 220.5 3.35
+- **Total Points**: Over 221.5 1.3 | Under 221.5 3.15
+- **Total Points**: Over 222.5 1.33 | Under 222.5 3
+- **Total Points**: Over 223.5 1.36 | Under 223.5 2.87
+- **Total Points**: Over 224.5 1.39 | Under 224.5 2.72
+- **Total Points**: Over 225.5 1.44 | Under 225.5 2.57
+- **Total Points**: Over 226.5 1.47 | Under 226.5 2.47
+- **Total Points**: Over 227.5 1.52 | Under 227.5 2.35
+- **Total Points**: Over 228.5 1.57 | Under 228.5 2.22
+- **Total Points**: Over 229.5 1.62 | Under 229.5 2.15
+- **Total Points**: Over 230.5 1.72 | Under 230.5 2.15
+- **Total Points**: Over 231.5 1.78 | Under 231.5 2.05
+- **Total Points**: Over 232.5 1.85 | Under 232.5 1.95
+- **Total Points**: Over 233.5 1.93 | Under 233.5 1.88
+- **Total Points**: Over 234.5 2.02 | Under 234.5 1.8
+- **Total Points**: Over 235.5 2.1 | Under 235.5 1.75
+- **Total Points**: Over 236.5 2.2 | Under 236.5 1.67
+- **Total Points**: Over 237.5 2.22 | Under 237.5 1.57
+- **Total Points**: Over 238.5 2.3 | Under 238.5 1.53
+- **Total Points**: Over 239.5 2.4 | Under 239.5 1.5
+- **Total Points**: Over 240.5 2.52 | Under 240.5 1.45
+- **Total Points**: Over 241.5 2.65 | Under 241.5 1.42
+- **Total Points**: Over 242.5 2.77 | Under 242.5 1.38
+- **Total Points**: Over 243.5 2.92 | Under 243.5 1.35
+- **Total Points**: Over 244.5 3.05 | Under 244.5 1.32
+- **Total Points**: Over 245.5 3.25 | Under 245.5 1.29
+- **Total Points**: Over 246.5 3.4 | Under 246.5 1.26
+- **Total Points**: Over 247.5 3.6 | Under 247.5 1.24
+- **Total Points**: Over 248.5 3.8 | Under 248.5 1.22
+- **Total Points**: Over 249.5 4 | Under 249.5 1.2
+- **Total Points**: Over 250.5 4.25 | Under 250.5 1.18
+- **Total Points**: Over 251.5 4.5 | Under 251.5 1.16
+- **Total Points**: Over 252.5 4.7 | Under 252.5 1.15
+- **Total Points Los Angeles Lakers**: Over 106.5 1.14 | Under 106.5 4.45
+- **Total Points Los Angeles Lakers**: Over 107.5 1.16 | Under 107.5 4.1
+- **Total Points Los Angeles Lakers**: Over 108.5 1.19 | Under 108.5 3.75
+- **Total Points Los Angeles Lakers**: Over 109.5 1.23 | Under 109.5 3.45
+- **Total Points Los Angeles Lakers**: Over 110.5 1.27 | Under 110.5 3.15
+- **Total Points Los Angeles Lakers**: Over 111.5 1.31 | Under 111.5 2.9
+- **Total Points Los Angeles Lakers**: Over 112.5 1.37 | Under 112.5 2.67
+- **Total Points Los Angeles Lakers**: Over 113.5 1.42 | Under 113.5 2.47
+- **Total Points Los Angeles Lakers**: Over 114.5 1.5 | Under 114.5 2.3
+- **Total Points Los Angeles Lakers**: Over 115.5 1.57 | Under 115.5 2.15
+- **Total Points Los Angeles Lakers**: Over 116.5 1.67 | Under 116.5 2.07
+- **Total Points Los Angeles Lakers**: Over 117.5 1.78 | Under 117.5 1.93
+- **Total Points Los Angeles Lakers**: Over 119.5 2.02 | Under 119.5 1.7
+- **Total Points Los Angeles Lakers**: Over 120.5 2.18 | Under 120.5 1.62
+- **Total Points Los Angeles Lakers**: Over 121.5 2.27 | Under 121.5 1.5
+- **Total Points Los Angeles Lakers**: Over 122.5 2.45 | Under 122.5 1.44
+- **Total Points Los Angeles Lakers**: Over 123.5 2.62 | Under 123.5 1.38
+- **Total Points Los Angeles Lakers**: Over 124.5 2.85 | Under 124.5 1.33
+- **Total Points Los Angeles Lakers**: Over 125.5 3.1 | Under 125.5 1.28
+- **Total Points Los Angeles Lakers**: Over 126.5 3.35 | Under 126.5 1.24
+- **Total Points Los Angeles Lakers**: Over 127.5 3.65 | Under 127.5 1.2
+- **Total Points Los Angeles Lakers**: Over 128.5 4 | Under 128.5 1.17
+- **Total Points Los Angeles Lakers**: Over 129.5 4.35 | Under 129.5 1.14
+- **Total Points Los Angeles Lakers**: Over 130.5 4.75 | Under 130.5 1.12
+- **Total Points Denver Nuggets**: Over 103.5 1.13 | Under 103.5 4.55
+- **Total Points Denver Nuggets**: Over 104.5 1.16 | Under 104.5 4.2
+- **Total Points Denver Nuggets**: Over 105.5 1.18 | Under 105.5 3.85
+- **Total Points Denver Nuggets**: Over 106.5 1.22 | Under 106.5 3.5
+- **Total Points Denver Nuggets**: Over 107.5 1.26 | Under 107.5 3.2
+- **Total Points Denver Nuggets**: Over 108.5 1.3 | Under 108.5 2.95
+- **Total Points Denver Nuggets**: Over 109.5 1.35 | Under 109.5 2.72
+- **Total Points Denver Nuggets**: Over 110.5 1.42 | Under 110.5 2.52
+- **Total Points Denver Nuggets**: Over 111.5 1.47 | Under 111.5 2.35
+- **Total Points Denver Nuggets**: Over 112.5 1.55 | Under 112.5 2.18
+- **Total Points Denver Nuggets**: Over 113.5 1.67 | Under 113.5 2.07
+- **Total Points Denver Nuggets**: Over 114.5 1.78 | Under 114.5 1.93
+- **Total Points Denver Nuggets**: Over 116.5 2.02 | Under 116.5 1.72
+- **Total Points Denver Nuggets**: Over 117.5 2.15 | Under 117.5 1.62
+- **Total Points Denver Nuggets**: Over 118.5 2.25 | Under 118.5 1.52
+- **Total Points Denver Nuggets**: Over 119.5 2.42 | Under 119.5 1.44
+- **Total Points Denver Nuggets**: Over 120.5 2.62 | Under 120.5 1.38
+- **Total Points Denver Nuggets**: Over 121.5 2.85 | Under 121.5 1.33
+- **Total Points Denver Nuggets**: Over 122.5 3.1 | Under 122.5 1.28
+- **Total Points Denver Nuggets**: Over 123.5 3.35 | Under 123.5 1.24
+- **Total Points Denver Nuggets**: Over 124.5 3.65 | Under 124.5 1.2
+- **Total Points Denver Nuggets**: Over 125.5 4 | Under 125.5 1.17
+- **Total Points Denver Nuggets**: Over 126.5 4.35 | Under 126.5 1.14
+- **Total Points Denver Nuggets**: Over 127.5 4.75 | Under 127.5 1.12
+- **Race to X Points (Point X)**: Los Angeles Lakers to 30 1.72 | Denver Nuggets to 30 2.05
+- **Race to X Points (Point X)**: Los Angeles Lakers to 40 1.7 | Denver Nuggets to 40 2.07
+- **Race to X Points (Point X)**: Los Angeles Lakers to 50 1.67 | Denver Nuggets to 50 2.1
+- **Race to X Points (Point X)**: Los Angeles Lakers to 60 1.65 | Denver Nuggets to 60 2.15
+- **Race to X Points (Point X)**: Los Angeles Lakers to 70 1.65 | Denver Nuggets to 70 2.15
+- **Race to X Points (Point X)**: Los Angeles Lakers to 80 1.65 | Denver Nuggets to 80 2.15
+- **1st Half - Handicap**: Los Angeles Lakers -5.5 2.45 | Denver Nuggets +5.5 1.47
+- **1st Half - Handicap**: Los Angeles Lakers -4.5 2.25 | Denver Nuggets +4.5 1.57
+- **1st Half - Handicap**: Los Angeles Lakers -3.5 2.07 | Denver Nuggets +3.5 1.65
+- **1st Half - Handicap**: Los Angeles Lakers -2.5 2 | Denver Nuggets +2.5 1.82
+- **1st Half - Handicap**: Los Angeles Lakers -1.5 1.87 | Denver Nuggets +1.5 1.95
+- **1st Half - Handicap**: Los Angeles Lakers +1.5 1.53 | Denver Nuggets -1.5 2.5
+- **1st Half - Handicap**: Los Angeles Lakers +2.5 1.42 | Denver Nuggets -2.5 2.6
+- **1st Half - Handicap**: Los Angeles Lakers +3.5 1.36 | Denver Nuggets -3.5 2.85
+- **1st Half - Total Points**: Over 111.5 1.57 | Under 111.5 2.25
+- **1st Half - Total Points**: Over 112.5 1.65 | Under 112.5 2.1
+- **1st Half - Total Points**: Over 113.5 1.72 | Under 113.5 1.98
+- **1st Half - Total Points**: Over 114.5 1.87 | Under 114.5 1.93
+- **1st Half - Total Points**: Over 115.5 2 | Under 115.5 1.82
+- **1st Half - Total Points**: Over 116.5 2.12 | Under 116.5 1.72
+- **1st Half - Total Points**: Over 117.5 2.18 | Under 117.5 1.6
+- **1st Half - Total Points**: Over 118.5 2.32 | Under 118.5 1.53
+- **1st Half - Total Points Los Angeles Lakers**: Over 56.5 1.6 | Under 56.5 2.1
+- **1st Half - Total Points Los Angeles Lakers**: Over 57.5 1.75 | Under 57.5 1.98
+- **1st Half - Total Points Los Angeles Lakers**: Over 58.5 1.9 | Under 58.5 1.82
+- **1st Half - Total Points Los Angeles Lakers**: Over 59.5 2.07 | Under 59.5 1.67
+- **1st Half - Total Points Los Angeles Lakers**: Over 60.5 2.22 | Under 60.5 1.53
+- **1st Half - Total Points Los Angeles Lakers**: Over 61.5 2.45 | Under 61.5 1.44
+- **1st Half - Total Points Denver Nuggets**: Over 54.5 1.55 | Under 54.5 2.18
+- **1st Half - Total Points Denver Nuggets**: Over 55.5 1.72 | Under 55.5 2.02
+- **1st Half - Total Points Denver Nuggets**: Over 56.5 1.85 | Under 56.5 1.85
+- **1st Half - Total Points Denver Nuggets**: Over 57.5 2.05 | Under 57.5 1.7
+- **1st Half - Total Points Denver Nuggets**: Over 58.5 2.18 | Under 58.5 1.55
+- **1st Half - Total Points Denver Nuggets**: Over 59.5 2.4 | Under 59.5 1.45
+- **1st Quarter - Handicap**: Los Angeles Lakers -3.5 2.35 | Denver Nuggets +3.5 1.52
+- **1st Quarter - Handicap**: Los Angeles Lakers -2.5 2.2 | Denver Nuggets +2.5 1.67
+- **1st Quarter - Handicap**: Los Angeles Lakers -1.5 2 | Denver Nuggets +1.5 1.82
+- **1st Quarter - Handicap**: Los Angeles Lakers +1.5 1.55 | Denver Nuggets -1.5 2.47
+- **1st Quarter - Handicap**: Los Angeles Lakers +2.5 1.42 | Denver Nuggets -2.5 2.62
+- **1st Quarter - Handicap**: Los Angeles Lakers +3.5 1.34 | Denver Nuggets -3.5 2.92
+- **1st Quarter - Total Points**: Over 56.5 1.57 | Under 56.5 2.25
+- **1st Quarter - Total Points**: Over 57.5 1.78 | Under 57.5 2.05
+- **1st Quarter - Total Points**: Over 58.5 1.93 | Under 58.5 1.88
+- **1st Quarter - Total Points**: Over 59.5 2.12 | Under 59.5 1.72
+- **1st Quarter - Total Points**: Over 60.5 2.22 | Under 60.5 1.57
+- **1st Quarter - Total Points**: Over 61.5 2.45 | Under 61.5 1.47
+- **1st Quarter - Race to X Points**: Los Angeles Lakers to 15 1.75 | Neither to 15 100 | Denver Nuggets to 15 1.98
+- **1st Quarter - Race to X Points**: Los Angeles Lakers to 20 1.75 | Neither to 20 60 | Denver Nuggets to 20 2
+- **1st Quarter - Total Points Los Angeles Lakers**: Over 28.5 1.65 | Under 28.5 2.12
+- **1st Quarter - Total Points Los Angeles Lakers**: Over 29.5 1.83 | Under 29.5 1.87
+- **1st Quarter - Total Points Los Angeles Lakers**: Over 30.5 2.07 | Under 30.5 1.67
+- **1st Quarter - Total Points Los Angeles Lakers**: Over 31.5 2.27 | Under 31.5 1.5
+- **1st Quarter - Total Points Denver Nuggets**: Over 27.5 1.65 | Under 27.5 2.12
+- **1st Quarter - Total Points Denver Nuggets**: Over 28.5 1.82 | Under 28.5 1.88
+- **1st Quarter - Total Points Denver Nuggets**: Over 29.5 2.07 | Under 29.5 1.67
+- **1st Quarter - Total Points Denver Nuggets**: Over 30.5 2.27 | Under 30.5 1.5
+- **2nd Quarter - Race to X Points**: Los Angeles Lakers to 15 1.78 | Neither to 15 100 | Denver Nuggets to 15 1.95
+- **2nd Quarter - Race to X Points**: Los Angeles Lakers to 20 1.78 | Neither to 20 50 | Denver Nuggets to 20 1.98
+- **3rd Quarter - Race to X Points**: Los Angeles Lakers to 15 1.8 | Neither to 15 100 | Denver Nuggets to 15 1.91
+- **3rd Quarter - Race to X Points**: Los Angeles Lakers to 20 1.8 | Neither to 20 65 | Denver Nuggets to 20 1.93
+- **4th Quarter - Race to X Points**: Los Angeles Lakers to 15 1.8 | Neither to 15 100 | Denver Nuggets to 15 1.91
+- **4th Quarter - Race to X Points**: Los Angeles Lakers to 20 1.8 | Neither to 20 65 | Denver Nuggets to 20 1.93
+- **Total Points [Luka Doncic]**: Over 35.5 1.85 | Under 35.5 1.85
+- **Total Points [Nikola Jokic]**: Over 24.5 1.82 | Under 24.5 1.9
+- **Total Points [Jamal Murray]**: Over 23.5 1.83 | Under 23.5 1.87
+- **Total Points [Austin Reaves]**: Over 22.5 1.78 | Under 22.5 1.93
+- **Total Points [Rui Hachimura]**: Over 13.5 1.95 | Under 13.5 1.75
+- **Total Points [Cameron Johnson]**: Over 11.5 1.95 | Under 11.5 1.75
+- **Total Points [Walker Kessler]**: Over 11.5 1.75 | Under 11.5 1.98
+- **Total Points [Christian Braun]**: Over 10.5 1.82 | Under 10.5 1.88
+- **Total Points [Quentin Grimes]**: Over 9.5 1.95 | Under 9.5 1.75
+- **Total Points [Derrick Jones Jr.]**: Over 7.5 1.85 | Under 7.5 1.85
+- **Total Points [Jake LaRavia]**: Over 7.5 1.85 | Under 7.5 1.85
+- **Total Points [DeMar DeRozan]**: Over 6.5 1.85 | Under 6.5 1.85
+- **Total Points [Ziaire Williams]**: Over 6.5 1.88 | Under 6.5 1.83
+- **Total Rebounds [Walker Kessler]**: Over 11.5 1.9 | Under 11.5 1.82
+- **Total Rebounds [Nikola Jokic]**: Over 10.5 1.82 | Under 10.5 1.88
+- **Total Rebounds [Luka Doncic]**: Over 6.5 1.8 | Under 6.5 1.9
+- **Total Rebounds [Jake LaRavia]**: Over 4.5 1.88 | Under 4.5 1.82
+- **Total Rebounds [Austin Reaves]**: Over 4.5 2.02 | Under 4.5 1.72
+- **Total Rebounds [Jamal Murray]**: Over 4.5 2.05 | Under 4.5 1.7
+- **Total Rebounds [Christian Braun]**: Over 4.5 2.12 | Under 4.5 1.65
+- **Total Rebounds [Rui Hachimura]**: Over 4.5 1.62 | Under 4.5 2.15
+- **Total Rebounds [Derrick Jones Jr.]**: Over 3.5 1.98 | Under 3.5 1.75
+- **Total Rebounds [Quentin Grimes]**: Over 2.5 1.78 | Under 2.5 1.93
+- **Total Rebounds [Matisse Thybulle]**: Over 2.5 2.05 | Under 2.5 1.7
+- **Total Rebounds [Cameron Johnson]**: Over 2.5 1.7 | Under 2.5 2.05
+- **Total Rebounds [Ziaire Williams]**: Over 2.5 2.12 | Under 2.5 1.65
+- **Total Assists [Nikola Jokic]**: Over 8.5 1.75 | Under 8.5 1.95
+- **Total Assists [Luka Doncic]**: Over 7.5 1.93 | Under 7.5 1.78
+- **Total Assists [Jamal Murray]**: Over 6.5 1.88 | Under 6.5 1.82
+- **Total Assists [Austin Reaves]**: Over 5.5 1.87 | Under 5.5 1.83
+- **Total Assists [Christian Braun]**: Over 2.5 1.88 | Under 2.5 1.82
+- **Total Assists [Quentin Grimes]**: Over 2.5 2 | Under 2.5 1.72
+- **Total Assists [Cameron Johnson]**: Over 2.5 2.1 | Under 2.5 1.65
+- **Total Assists [Walker Kessler]**: Over 2.5 2.37 | Under 2.5 1.52
+- **Total Assists [DeMar DeRozan]**: Over 1.5 1.75 | Under 1.5 1.95
+- **Total Assists [Jake LaRavia]**: Over 1.5 1.7 | Under 1.5 2.02
+- **Total Assists [Rui Hachimura]**: Over 1.5 2.07 | Under 1.5 1.67
+- **Total Assists [Matisse Thybulle]**: Over 1.5 2.67 | Under 1.5 1.42
+- **Total Assists [Derrick Jones Jr.]**: Over 0.5 1.5 | Under 0.5 2.42
+- **Total Three Point Shots Scored [Luka Doncic]**: Over 4.5 2.02 | Under 4.5 1.7
+- **Total Three Point Shots Scored [Jamal Murray]**: Over 2.5 1.78 | Under 2.5 1.93
+- **Total Three Point Shots Scored [Austin Reaves]**: Over 2.5 1.93 | Under 2.5 1.78
+- **Total Three Point Shots Scored [Quentin Grimes]**: Over 1.5 1.95 | Under 1.5 1.75
+- **Total Three Point Shots Scored [Ziaire Williams]**: Over 1.5 2.1 | Under 1.5 1.65
+- **Total Three Point Shots Scored [Christian Braun]**: Over 1.5 2.1 | Under 1.5 1.65
+- **Total Three Point Shots Scored [Matisse Thybulle]**: Over 1.5 2.15 | Under 1.5 1.62
+- **Total Three Point Shots Scored [Nikola Jokic]**: Over 1.5 2.27 | Under 1.5 1.57
+- **Total Three Point Shots Scored [Cameron Johnson]**: Over 1.5 1.55 | Under 1.5 2.3
+- **Total Three Point Shots Scored [Rui Hachimura]**: Over 1.5 1.5 | Under 1.5 2.42
+- **Total Three Point Shots Scored [Derrick Jones Jr.]**: Over 0.5 1.42 | Under 0.5 2.65
+- **Total Three Point Shots Scored [DeMar DeRozan]**: Over 0.5 3.8 | Under 0.5 1.23
+- **Total Two Point Shots Scored [Luka Doncic]**: Over 7.5 1.93 | Under 7.5 1.78
+- **Total Two Point Shots Scored [Nikola Jokic]**: Over 7.5 1.7 | Under 7.5 2.05
+- **Total Two Point Shots Scored [Jamal Murray]**: Over 5.5 1.91 | Under 5.5 1.8
+- **Total Two Point Shots Scored [Austin Reaves]**: Over 5.5 2.12 | Under 5.5 1.65
+- **Total Two Point Shots Scored [Walker Kessler]**: Over 4.5 1.62 | Under 4.5 2.15
+- **Total Two Point Shots Scored [Christian Braun]**: Over 2.5 1.75 | Under 2.5 1.95
+- **Total Two Point Shots Scored [Rui Hachimura]**: Over 2.5 1.62 | Under 2.5 2.15
+- **Total Two Point Shots Scored [DeMar DeRozan]**: Over 2.5 2.22 | Under 2.5 1.6
+- **Total Two Point Shots Scored [Cameron Johnson]**: Over 2.5 2.4 | Under 2.5 1.5
+- **Total Two Point Shots Scored [Quentin Grimes]**: Over 1.5 1.87 | Under 1.5 1.83
+- **Total Two Point Shots Scored [Derrick Jones Jr.]**: Over 1.5 1.65 | Under 1.5 2.12
+- **Total Two Point Shots Scored [Jake LaRavia]**: Over 1.5 1.62 | Under 1.5 2.15
+- **Total Two Point Shots Scored [Ziaire Williams]**: Over 0.5 1.53 | Under 0.5 2.35
+- **Total Free Throws Scored [Luka Doncic]**: Over 7.5 1.95 | Under 7.5 1.75
+- **Total Free Throws Scored [Nikola Jokic]**: Over 4.5 1.85 | Under 4.5 1.85
+- **Total Free Throws Scored [Austin Reaves]**: Over 4.5 1.75 | Under 4.5 1.95
+- **Total Free Throws Scored [Jamal Murray]**: Over 4.5 2.02 | Under 4.5 1.72
+- **Total Free Throws Scored [DeMar DeRozan]**: Over 1.5 1.93 | Under 1.5 1.78
+- **Total Free Throws Scored [Walker Kessler]**: Over 1.5 2.07 | Under 1.5 1.67
+- **Total Free Throws Scored [Quentin Grimes]**: Over 1.5 2.1 | Under 1.5 1.65
+- **Total Free Throws Scored [Cameron Johnson]**: Over 0.5 1.85 | Under 0.5 1.87
+- **Total Free Throws Scored [Christian Braun]**: Over 0.5 1.83 | Under 0.5 1.88
+- **Total Free Throws Scored [Rui Hachimura]**: Over 0.5 1.82 | Under 0.5 1.88
+- **Total Free Throws Scored [Derrick Jones Jr.]**: Over 0.5 2.2 | Under 0.5 1.6
+- **Total Free Throws Scored [Ziaire Williams]**: Over 0.5 2.5 | Under 0.5 1.47
+- **Total Free Throws Scored [Matisse Thybulle]**: Over 0.5 3.45 | Under 0.5 1.27
+- **Total Steals [Nikola Jokic]**: Over 1.5 1.98 | Under 1.5 1.75
+- **Total Steals [Luka Doncic]**: Over 1.5 2.12 | Under 1.5 1.65
+- **Total Steals [Matisse Thybulle]**: Over 1.5 1.62 | Under 1.5 2.18
+- **Total Steals [Cameron Johnson]**: Over 1.5 2.37 | Under 1.5 1.52
+- **Total Steals [Jake LaRavia]**: Over 1.5 2.37 | Under 1.5 1.52
+- **Total Steals [Christian Braun]**: Over 1.5 2.4 | Under 1.5 1.5
+- **Total Steals [Jamal Murray]**: Over 1.5 2.5 | Under 1.5 1.47
+- **Total Steals [Quentin Grimes]**: Over 0.5 1.85 | Under 0.5 1.85
+- **Total Steals [DeMar DeRozan]**: Over 0.5 2.02 | Under 0.5 1.7
+- **Total Steals [Ziaire Williams]**: Over 0.5 1.6 | Under 0.5 2.18
+- **Total Steals [Derrick Jones Jr.]**: Over 0.5 1.57 | Under 0.5 2.25
+- **Total Steals [Rui Hachimura]**: Over 0.5 1.53 | Under 0.5 2.32
+- **Total Steals [Austin Reaves]**: Over 0.5 1.5 | Under 0.5 2.42
+- **Total Blocks [Walker Kessler]**: Over 2.5 2.37 | Under 2.5 1.52
+- **Total Blocks [Matisse Thybulle]**: Over 0.5 1.85 | Under 0.5 1.87
+- **Total Blocks [Derrick Jones Jr.]**: Over 0.5 1.95 | Under 0.5 1.75
+- **Total Blocks [Luka Doncic]**: Over 0.5 2.02 | Under 0.5 1.7
+- **Total Blocks [Nikola Jokic]**: Over 0.5 1.7 | Under 0.5 2.05
+- **Total Blocks [Jamal Murray]**: Over 0.5 1.6 | Under 0.5 2.18
+- **Total Blocks [Austin Reaves]**: Over 0.5 2.3 | Under 0.5 1.55
+- **Total Blocks [Rui Hachimura]**: Over 0.5 2.67 | Under 0.5 1.42
+- **Total Blocks [Quentin Grimes]**: Over 0.5 2.8 | Under 0.5 1.38
+- **Total Blocks [Christian Braun]**: Over 0.5 2.85 | Under 0.5 1.37
+- **Total Blocks [Cameron Johnson]**: Over 0.5 3.25 | Under 0.5 1.3
+- **Total Blocks [Ziaire Williams]**: Over 0.5 3.3 | Under 0.5 1.29
+- **Total Blocks [DeMar DeRozan]**: Over 0.5 3.75 | Under 0.5 1.23
+- **Total Turnovers [Luka Doncic]**: Over 4.5 2 | Under 4.5 1.72
+- **Total Turnovers [Nikola Jokic]**: Over 3.5 1.78 | Under 3.5 1.93
+- **Total Turnovers [Jamal Murray]**: Over 2.5 1.7 | Under 2.5 2.05
+- **Total Turnovers [Austin Reaves]**: Over 2.5 1.62 | Under 2.5 2.18
+- **Total Turnovers [Walker Kessler]**: Over 1.5 2 | Under 1.5 1.72
+- **Total Turnovers [Cameron Johnson]**: Over 1.5 2.37 | Under 1.5 1.52
+- **Total Turnovers [Quentin Grimes]**: Over 1.5 2.55 | Under 1.5 1.45
+- **Total Turnovers [Christian Braun]**: Over 1.5 2.6 | Under 1.5 1.44
+- **Total Turnovers [Derrick Jones Jr.]**: Over 0.5 1.8 | Under 0.5 1.91
+- **Total Turnovers [Ziaire Williams]**: Over 0.5 1.91 | Under 0.5 1.8
+- **Total Turnovers [Matisse Thybulle]**: Over 0.5 1.93 | Under 0.5 1.78
+- **Total Turnovers [DeMar DeRozan]**: Over 0.5 1.75 | Under 0.5 1.95
+- **Total Turnovers [Rui Hachimura]**: Over 0.5 1.47 | Under 0.5 2.52
+- **Total Points, Rebounds and Assists [Luka Doncic]**: Over 49.5 1.8 | Under 49.5 1.9
+- **Total Points, Rebounds and Assists [Nikola Jokic]**: Over 44.5 1.87 | Under 44.5 1.85
+- **Total Points, Rebounds and Assists [Jamal Murray]**: Over 34.5 1.83 | Under 34.5 1.88
+- **Total Points, Rebounds and Assists [Austin Reaves]**: Over 33.5 1.91 | Under 33.5 1.8
+- **Total Points, Rebounds and Assists [Walker Kessler]**: Over 25.5 1.83 | Under 25.5 1.87
+- **Total Points, Rebounds and Assists [Rui Hachimura]**: Over 19.5 1.82 | Under 19.5 1.9
+- **Total Points, Rebounds and Assists [Christian Braun]**: Over 17.5 1.85 | Under 17.5 1.87
+- **Total Points, Rebounds and Assists [Cameron Johnson]**: Over 16.5 1.87 | Under 16.5 1.85
+- **Total Points, Rebounds and Assists [Quentin Grimes]**: Over 14.5 1.85 | Under 14.5 1.85
+- **Total Points, Rebounds and Assists [Jake LaRavia]**: Over 14.5 1.93 | Under 14.5 1.78
+- **Total Points, Rebounds and Assists [Derrick Jones Jr.]**: Over 12.5 1.98 | Under 12.5 1.75
+- **Total Points, Rebounds and Assists [DeMar DeRozan]**: Over 10.5 2 | Under 10.5 1.72
+- **Total Points, Rebounds and Assists [Ziaire Williams]**: Over 9.5 1.75 | Under 9.5 1.98
+- **Total Points and Rebounds [Luka Doncic]**: Over 42.5 1.87 | Under 42.5 1.83
+- **Total Points and Rebounds [Nikola Jokic]**: Over 35.5 1.85 | Under 35.5 1.85
+- **Total Points and Rebounds [Jamal Murray]**: Over 28.5 1.93 | Under 28.5 1.78
+- **Total Points and Rebounds [Austin Reaves]**: Over 27.5 1.87 | Under 27.5 1.83
+- **Total Points and Rebounds [Walker Kessler]**: Over 23.5 1.87 | Under 23.5 1.83
+- **Total Points and Rebounds [Rui Hachimura]**: Over 18.5 1.9 | Under 18.5 1.8
+- **Total Points and Rebounds [Christian Braun]**: Over 14.5 1.78 | Under 14.5 1.93
+- **Total Points and Rebounds [Cameron Johnson]**: Over 13.5 1.75 | Under 13.5 1.95
+- **Total Points and Rebounds [Jake LaRavia]**: Over 12.5 1.93 | Under 12.5 1.78
+- **Total Points and Rebounds [Quentin Grimes]**: Over 11.5 1.75 | Under 11.5 1.95
+- **Total Points and Rebounds [Derrick Jones Jr.]**: Over 11.5 1.98 | Under 11.5 1.75
+- **Total Points and Rebounds [DeMar DeRozan]**: Over 8.5 1.93 | Under 8.5 1.78
+- **Total Points and Rebounds [Ziaire Williams]**: Over 8.5 1.75 | Under 8.5 1.98
+- **Total Points and Assists [Luka Doncic]**: Over 43.5 1.91 | Under 43.5 1.8
+- **Total Points and Assists [Nikola Jokic]**: Over 33.5 1.83 | Under 33.5 1.88
+- **Total Points and Assists [Jamal Murray]**: Over 30.5 1.88 | Under 30.5 1.83
+- **Total Points and Assists [Austin Reaves]**: Over 28.5 1.83 | Under 28.5 1.87
+- **Total Points and Assists [Rui Hachimura]**: Over 14.5 1.85 | Under 14.5 1.85
+- **Total Points and Assists [Walker Kessler]**: Over 14.5 1.98 | Under 14.5 1.75
+- **Total Points and Assists [Cameron Johnson]**: Over 13.5 1.85 | Under 13.5 1.85
+- **Total Points and Assists [Christian Braun]**: Over 13.5 1.9 | Under 13.5 1.8
+- **Total Points and Assists [Quentin Grimes]**: Over 11.5 1.82 | Under 11.5 1.9
+- **Total Points and Assists [Jake LaRavia]**: Over 9.5 1.88 | Under 9.5 1.83
+- **Total Points and Assists [Derrick Jones Jr.]**: Over 8.5 1.85 | Under 8.5 1.87
+- **Total Points and Assists [DeMar DeRozan]**: Over 8.5 1.88 | Under 8.5 1.82
+- **Total Points and Assists [Ziaire Williams]**: Over 7.5 1.85 | Under 7.5 1.87
+- **Total Rebounds and Assists [Nikola Jokic]**: Over 19.5 1.87 | Under 19.5 1.83
+- **Total Rebounds and Assists [Luka Doncic]**: Over 14.5 1.98 | Under 14.5 1.75
+- **Total Rebounds and Assists [Walker Kessler]**: Over 13.5 1.83 | Under 13.5 1.87
+- **Total Rebounds and Assists [Jamal Murray]**: Over 10.5 1.75 | Under 10.5 1.98
+- **Total Rebounds and Assists [Austin Reaves]**: Over 9.5 1.72 | Under 9.5 2
+- **Total Rebounds and Assists [Rui Hachimura]**: Over 6.5 1.85 | Under 6.5 1.85
+- **Total Rebounds and Assists [Christian Braun]**: Over 6.5 1.78 | Under 6.5 1.93
+- **Total Rebounds and Assists [Jake LaRavia]**: Over 6.5 1.95 | Under 6.5 1.75
+- **Total Rebounds and Assists [Cameron Johnson]**: Over 5.5 2.07 | Under 5.5 1.67
+- **Total Rebounds and Assists [Quentin Grimes]**: Over 5.5 2.07 | Under 5.5 1.67
+- **Total Rebounds and Assists [Derrick Jones Jr.]**: Over 4.5 1.98 | Under 4.5 1.75
+- **Total Rebounds and Assists [DeMar DeRozan]**: Over 3.5 2.05 | Under 3.5 1.7
+- **Total Rebounds and Assists [Ziaire Williams]**: Over 3.5 2.05 | Under 3.5 1.7
+- **Total Steals and Blocks [Walker Kessler]**: Over 3.5 2.2 | Under 3.5 1.6
+- **Total Steals and Blocks [Matisse Thybulle]**: Over 2.5 1.87 | Under 2.5 1.85
+- **Total Steals and Blocks [Nikola Jokic]**: Over 2.5 2.15 | Under 2.5 1.62
+- **Total Steals and Blocks [Christian Braun]**: Over 1.5 1.9 | Under 1.5 1.82
+- **Total Steals and Blocks [Cameron Johnson]**: Over 1.5 1.93 | Under 1.5 1.78
+- **Total Steals and Blocks [Derrick Jones Jr.]**: Over 1.5 2 | Under 1.5 1.72
+- **Total Steals and Blocks [Austin Reaves]**: Over 1.5 2.05 | Under 1.5 1.7
+- **Total Steals and Blocks [Jake LaRavia]**: Over 1.5 1.65 | Under 1.5 2.1
+- **Total Steals and Blocks [Rui Hachimura]**: Over 1.5 2.25 | Under 1.5 1.57
+- **Total Steals and Blocks [Luka Doncic]**: Over 1.5 1.57 | Under 1.5 2.27
+- **Total Steals and Blocks [Jamal Murray]**: Over 1.5 1.52 | Under 1.5 2.37
+- **Total Steals and Blocks [Ziaire Williams]**: Over 1.5 2.62 | Under 1.5 1.44
+- **Total Steals and Blocks [DeMar DeRozan]**: Over 0.5 1.65 | Under 0.5 2.1
+- **1st Quarter - Total Points [Luka Doncic]**: Over 10.5 1.65 | Under 10.5 2.07
+- **1st Quarter - Total Points [Nikola Jokic]**: Over 7.5 1.95 | Under 7.5 1.75
+- **1st Quarter - Total Points [Austin Reaves]**: Over 4.5 1.8 | Under 4.5 1.9
+- **1st Quarter - Total Points [Jamal Murray]**: Over 4.5 1.6 | Under 4.5 2.2
+- **1st Quarter - Total Points [Walker Kessler]**: Over 2.5 1.86 | Under 2.5 1.86
+- **1st Quarter - Total Points [Cameron Johnson]**: Over 2.5 1.9 | Under 2.5 1.8
+- **1st Quarter - Total Points [Christian Braun]**: Over 2.5 2 | Under 2.5 1.72
+- **1st Quarter - Total Points [Rui Hachimura]**: Over 2.5 1.65 | Under 2.5 2.07
+- **1st Quarter - Total Points [Quentin Grimes]**: Over 2.5 2.15 | Under 2.5 1.63
+- **1st Quarter - Total Points [Derrick Jones Jr.]**: Over 1.5 1.8 | Under 1.5 1.9
+- **1st Quarter - Total Points [Jake LaRavia]**: Over 1.5 1.72 | Under 1.5 2
+- **1st Quarter - Total Points [DeMar DeRozan]**: Over 1.5 1.6 | Under 1.5 2.2
+- **1st Quarter - Total Points [Ziaire Williams]**: Over 0.5 2.2 | Under 0.5 1.6
+- **1st Quarter - Total Rebounds [Nikola Jokic]**: Over 3.5 2 | Under 3.5 1.72
+- **1st Quarter - Total Rebounds [Walker Kessler]**: Over 2.5 1.65 | Under 2.5 2.1
+- **1st Quarter - Total Rebounds [Luka Doncic]**: Over 2.5 2.4 | Under 2.5 1.5
+- **1st Quarter - Total Rebounds [Rui Hachimura]**: Over 1.5 2.7 | Under 1.5 1.4
+- **1st Quarter - Total Rebounds [Jake LaRavia]**: Over 1.5 2.7 | Under 1.5 1.4
+- **1st Quarter - Total Rebounds [Quentin Grimes]**: Over 0.5 1.86 | Under 0.5 1.86
+- **1st Quarter - Total Rebounds [Derrick Jones Jr.]**: Over 0.5 1.72 | Under 0.5 2
+- **1st Quarter - Total Rebounds [Matisse Thybulle]**: Over 0.5 2.2 | Under 0.5 1.6
+- **1st Quarter - Total Rebounds [Ziaire Williams]**: Over 0.5 2.2 | Under 0.5 1.6
+- **1st Quarter - Total Rebounds [Jamal Murray]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Rebounds [Austin Reaves]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Rebounds [Christian Braun]**: Over 0.5 1.55 | Under 0.5 2.3
+- **1st Quarter - Total Rebounds [DeMar DeRozan]**: Over 0.5 2.4 | Under 0.5 1.5
+- **1st Quarter - Total Assists [Luka Doncic]**: Over 2.5 1.86 | Under 2.5 1.86
+- **1st Quarter - Total Assists [Nikola Jokic]**: Over 2.5 1.55 | Under 2.5 2.3
+- **1st Quarter - Total Assists [Jamal Murray]**: Over 1.5 1.9 | Under 1.5 1.8
+- **1st Quarter - Total Assists [Austin Reaves]**: Over 1.5 2.7 | Under 1.5 1.4
+- **1st Quarter - Total Assists [Christian Braun]**: Over 0.5 1.95 | Under 0.5 1.75
+- **1st Quarter - Total Assists [Walker Kessler]**: Over 0.5 2.2 | Under 0.5 1.6
+- **1st Quarter - Total Assists [Quentin Grimes]**: Over 0.5 2.3 | Under 0.5 1.55
+- **1st Quarter - Total Assists [Jake LaRavia]**: Over 0.5 2.4 | Under 0.5 1.5
+- **1st Quarter - Total Assists [DeMar DeRozan]**: Over 0.5 2.7 | Under 0.5 1.4
+- **1st Quarter - Total Assists [Rui Hachimura]**: Over 0.5 3.2 | Under 0.5 1.3
+- **1st Quarter - Total Assists [Matisse Thybulle]**: Over 0.5 3.55 | Under 0.5 1.25
+- **1st Quarter - Total Assists [Ziaire Williams]**: Over 0.5 4 | Under 0.5 1.18
+- **1st Quarter - Total Assists [Derrick Jones Jr.]**: Over 0.5 4.35 | Under 0.5 1.15
+- **Double-double [Nikola Jokic]**: Yes 1.29 | No 3.35
+- **Double-double [Jamal Murray]**: Yes 5 | No 1.15
+- **Double-double [Austin Reaves]**: Yes 7.2 | No 1.07
+- **Double-double [Rui Hachimura]**: Yes 9.5 | No 1.04
+- **Double-double [Jake LaRavia]**: Yes 12.5 | No 1.01
+- **Double-double [Christian Braun]**: Yes 12.5 | No 1.01
+- **Triple-Double [Nikola Jokic]**: Yes 2.72 | No 1.42
+- **Matisse Thybulle Total Steals**: 1+ 1.12 | 2+ 1.6 | 3+ 2.8 | 4+ 5.4
+- **Nikola Jokic Total Steals**: 1+ 1.2 | 2+ 1.98 | 3+ 4 | 4+ 8.25
+- **Cameron Johnson Total Steals**: 1+ 1.3 | 2+ 2.4 | 3+ 5.3 | 4+ 10.5
+- **Jake LaRavia Total Steals**: 1+ 1.3 | 2+ 2.4 | 3+ 5.2 | 4+ 10.5
+- **Christian Braun Total Steals**: 1+ 1.3 | 2+ 2.45 | 3+ 5.3 | 4+ 10.75
+- **Jamal Murray Total Steals**: 1+ 1.32 | 2+ 2.52 | 3+ 5.5 | 4+ 11
+- **Walker Kessler Total Steals**: 1+ 1.45 | 2+ 3.05 | 3+ 7.2 | 4+ 14.5
+- **Austin Reaves Total Steals**: 1+ 1.47 | 2+ 3.2 | 3+ 7.5 | 4+ 14
+- **Rui Hachimura Total Steals**: 1+ 1.52 | 2+ 3.35 | 3+ 8 | 4+ 14.5
+- **Derrick Jones Jr. Total Steals**: 1+ 1.57 | 2+ 3.65 | 3+ 8.75 | 4+ 16
+- **Ziaire Williams Total Steals**: 1+ 1.6 | 2+ 3.75 | 3+ 9 | 4+ 15.5
+- **Quentin Grimes Total Steals**: 1+ 1.85 | 2+ 5 | 3+ 12 | 4+ 18
+- **DeMar DeRozan Total Steals**: 1+ 2.05 | 2+ 6 | 3+ 14
+- **Jamal Murray Total Blocks**: 1+ 1.6 | 2+ 3.85 | 3+ 9.5 | 4+ 16
+- **Nikola Jokic Total Blocks**: 1+ 1.7 | 2+ 4.25 | 3+ 10.25 | 4+ 17
+- **Matisse Thybulle Total Blocks**: 1+ 1.85 | 2+ 5 | 3+ 12 | 4+ 18
+- **Derrick Jones Jr. Total Blocks**: 1+ 1.98 | 2+ 5.4 | 3+ 13
+- **Jake LaRavia Total Blocks**: 1+ 2 | 2+ 5.9 | 3+ 13.5
+- **Luka Doncic Total Blocks**: 1+ 2.05 | 2+ 6 | 3+ 13.5
+- **Austin Reaves Total Blocks**: 1+ 2.32 | 2+ 7.5 | 3+ 16
+- **Rui Hachimura Total Blocks**: 1+ 2.72 | 2+ 9.25 | 3+ 17.5
+- **Quentin Grimes Total Blocks**: 1+ 2.87 | 2+ 9.75 | 3+ 18
+- **Christian Braun Total Blocks**: 1+ 2.92 | 2+ 10.25 | 3+ 18
+- **Cameron Johnson Total Blocks**: 1+ 3.35 | 2+ 11.5
+- **Ziaire Williams Total Blocks**: 1+ 3.4 | 2+ 12
+- **DeMar DeRozan Total Blocks**: 1+ 3.9 | 2+ 13.5
+- **Nikola Jokic Total Points, Rebounds and Assists**: 41+ 1.45 | 42+ 1.53 | 43+ 1.62 | 44+ 1.75 | 45+ 1.87 | 46+ 2.02 | 47+ 2.18 | 48+ 2.35 | 49+ 2.55
+- **Jamal Murray Total Points, Rebounds and Assists**: 33+ 1.6 | 34+ 1.7 | 35+ 1.83 | 36+ 1.98 | 37+ 2.15 | 38+ 2.32 | 39+ 2.55 | 40+ 2.8 | 41+ 3.05
+- **Austin Reaves Total Points, Rebounds and Assists**: 32+ 1.65 | 33+ 1.78 | 34+ 1.91 | 35+ 2.1 | 36+ 2.27 | 37+ 2.47 | 38+ 2.72 | 39+ 3 | 40+ 3.3
+- **Walker Kessler Total Points, Rebounds and Assists**: 24+ 1.53 | 25+ 1.67 | 26+ 1.83 | 27+ 2.02 | 28+ 2.25 | 29+ 2.52 | 30+ 2.85 | 31+ 3.2 | 32+ 3.65
+- **Rui Hachimura Total Points, Rebounds and Assists**: 18+ 1.5 | 20+ 1.82 | 22+ 2.25 | 24+ 2.85 | 26+ 3.65 | 28+ 4.8 | 30+ 6.3 | 32+ 8 | 34+ 10.25
+- **Christian Braun Total Points, Rebounds and Assists**: 16+ 1.52 | 18+ 1.85 | 20+ 2.32 | 22+ 3.05 | 24+ 4.05 | 26+ 5.4 | 28+ 7.3 | 30+ 9.5 | 32+ 12
+- **Cameron Johnson Total Points, Rebounds and Assists**: 15+ 1.52 | 17+ 1.87 | 19+ 2.37 | 21+ 3.1 | 23+ 4.15 | 25+ 5.6 | 27+ 7.4 | 29+ 9.75 | 31+ 12
+- **Quentin Grimes Total Points, Rebounds and Assists**: 13+ 1.5 | 15+ 1.85 | 17+ 2.4 | 19+ 3.25 | 21+ 4.45 | 23+ 6.1 | 25+ 8.25 | 27+ 10.75 | 29+ 13.5
+- **Jake LaRavia Total Points, Rebounds and Assists**: 12+ 1.39 | 13+ 1.55 | 14+ 1.72 | 15+ 1.95 | 16+ 2.22 | 17+ 2.57 | 18+ 3 | 19+ 3.5 | 20+ 4.15
+- **Derrick Jones Jr. Total Points, Rebounds and Assists**: 10+ 1.38 | 11+ 1.53 | 12+ 1.72 | 13+ 1.98 | 14+ 2.27 | 15+ 2.67 | 16+ 3.15 | 17+ 3.75 | 18+ 4.45
+- **DeMar DeRozan Total Points, Rebounds and Assists**: 9+ 1.5 | 10+ 1.7 | 11+ 2 | 12+ 2.37 | 13+ 2.85 | 14+ 3.45 | 15+ 4.2 | 16+ 5.2
+- **Ziaire Williams Total Points, Rebounds and Assists**: 9+ 1.52 | 10+ 1.75 | 11+ 2 | 12+ 2.35 | 13+ 2.77 | 14+ 3.3 | 15+ 3.95 | 16+ 4.75
+- **Matisse Thybulle Total Points, Rebounds and Assists**: 9+ 1.65 | 10+ 1.91 | 11+ 2.25 | 12+ 2.65 | 13+ 3.2 | 14+ 3.85 | 15+ 4.7 | 16+ 5.7
+- **Nikola Jokic Total Rebounds and Assists**: 17+ 1.29 | 18+ 1.44 | 19+ 1.62 | 20+ 1.87 | 21+ 2.22 | 22+ 2.65 | 23+ 3.2 | 24+ 4 | 25+ 5
+- **Walker Kessler Total Rebounds and Assists**: 12+ 1.37 | 14+ 1.83 | 16+ 2.7 | 18+ 4.25 | 20+ 6.9 | 22+ 10.75 | 24+ 15 | 26+ 17.5
+- **Jamal Murray Total Rebounds and Assists**: 9+ 1.27 | 11+ 1.72 | 13+ 2.75 | 15+ 4.8 | 17+ 8.5 | 19+ 13 | 21+ 17
+- **Austin Reaves Total Rebounds and Assists**: 9+ 1.42 | 10+ 1.72 | 11+ 2.15 | 12+ 2.75 | 13+ 3.6 | 14+ 4.8 | 15+ 6.5 | 16+ 8.5
+- **Christian Braun Total Rebounds and Assists**: 6+ 1.42 | 7+ 1.75 | 8+ 2.3 | 9+ 3.15 | 10+ 4.4 | 11+ 6.2 | 12+ 8.5 | 13+ 11.25
+- **Rui Hachimura Total Rebounds and Assists**: 6+ 1.47 | 7+ 1.85 | 8+ 2.47 | 9+ 3.45 | 10+ 4.8 | 11+ 6.8 | 12+ 9.25 | 13+ 12
+- **Jake LaRavia Total Rebounds and Assists**: 6+ 1.53 | 7+ 1.95 | 8+ 2.65 | 9+ 3.65 | 10+ 5.1 | 11+ 7.3 | 12+ 10 | 13+ 13
+- **Cameron Johnson Total Rebounds and Assists**: 5+ 1.55 | 6+ 2.07 | 7+ 2.95 | 8+ 4.3 | 9+ 6.4 | 10+ 9
+- **Quentin Grimes Total Rebounds and Assists**: 5+ 1.57 | 6+ 2.1 | 7+ 2.92 | 8+ 4.3 | 9+ 6.3 | 10+ 9
+- **Derrick Jones Jr. Total Rebounds and Assists**: 4+ 1.47 | 5+ 1.98 | 6+ 2.82 | 7+ 4.3 | 8+ 6.4 | 9+ 9.25
+- **Matisse Thybulle Total Rebounds and Assists**: 3+ 1.38 | 4+ 1.9 | 5+ 2.85 | 6+ 4.5 | 7+ 7.1 | 8+ 10.75
+- **DeMar DeRozan Total Rebounds and Assists**: 3+ 1.44 | 4+ 2.05 | 5+ 3.2 | 6+ 5.2 | 7+ 8.25 | 8+ 12.5
+- **Ziaire Williams Total Rebounds and Assists**: 3+ 1.45 | 4+ 2.05 | 5+ 3.15 | 6+ 5.1 | 7+ 8.25 | 8+ 12
+
+### Los Angeles Clippers - Golden State Warriors · 24/12 00:30
+- **Winner**: Los Angeles Clippers 2.92 | Golden State Warriors 1.37
+- **Handicap**: Los Angeles Clippers -14.5 0 8 | Golden State Warriors +14.5 0 1.04 | Los Angeles Clippers -13.5 0 7.5 | Golden State Warriors +13.5 0 1.05 | Los Angeles Clippers -12.5 0 7.1 | Golden State Warriors +12.5 0 1.06 | Los Angeles Clippers -11.5 0 6.6 | Golden State Warriors +11.5 0 1.07 | Los Angeles Clippers -10.5 6.1 | Golden State Warriors +10.5 1.09 | Los Angeles Clippers -9.5 0 5.6 | Golden State Warriors +9.5 0 1.1 | Los Angeles Clippers -8.5 0 5.2 | Golden State Warriors +8.5 0 1.12 | Los Angeles Clippers -7.5 0 4.75 | Golden State Warriors +7.5 0 1.14 | Los Angeles Clippers -6.5 0 4.35 | Golden State Warriors +6.5 0 1.17 | Los Angeles Clippers -5.5 0 4.05 | Golden State Warriors +5.5 0 1.2 | Los Angeles Clippers -4.5 0 3.7 | Golden State Warriors +4.5 0 1.23 | Los Angeles Clippers -3.5 0 3.4 | Golden State Warriors +3.5 0 1.26 | Los Angeles Clippers -2.5 0 3.1 | Golden State Warriors +2.5 0 1.31 | Los Angeles Clippers -1.5 0 2.9 | Golden State Warriors +1.5 0 1.35 | Los Angeles Clippers +1.5 0 2.52 | Golden State Warriors -1.5 0 1.45 | Los Angeles Clippers +2.5 0 2.47 | Golden State Warriors -2.5 0 1.55 | Los Angeles Clippers +3.5 0 2.3 | Golden State Warriors -3.5 0 1.62 | Los Angeles Clippers +4.5 0 2.15 | Golden State Warriors -4.5 0 1.72 | Los Angeles Clippers +5.5 0 2 | Golden State Warriors -5.5 0 1.82 | Los Angeles Clippers +6.5 0 1.88 | Golden State Warriors -6.5 0 1.93 | Los Angeles Clippers +7.5 0 1.78 | Golden State Warriors -7.5 0 2.05 | Los Angeles Clippers +8.5 0 1.67 | Golden State Warriors -8.5 0 2.2 | Los Angeles Clippers +9.5 0 1.55 | Golden State Warriors -9.5 0 2.25 | Los Angeles Clippers +10.5 1.5 | Golden State Warriors -10.5 2.4 | Los Angeles Clippers +11.5 0 1.44 | Golden State Warriors -11.5 0 2.57 | Los Angeles Clippers +12.5 0 1.38 | Golden State Warriors -12.5 0 2.77 | Los Angeles Clippers +13.5 0 1.33 | Golden State Warriors -13.5 0 3 | Los Angeles Clippers +14.5 0 1.29 | Golden State Warriors -14.5 0 3.25 | Los Angeles Clippers +15.5 0 1.25 | Golden State Warriors -15.5 0 3.5 | Los Angeles Clippers +16.5 0 1.22 | Golden State Warriors -16.5 0 3.75 | Los Angeles Clippers +17.5 0 1.19 | Golden State Warriors -17.5 0 4.1 | Los Angeles Clippers +18.5 0 1.16 | Golden State Warriors -18.5 0 4.45 | Los Angeles Clippers +19.5 0 1.14 | Golden State Warriors -19.5 0 4.8 | Los Angeles Clippers +20.5 1.12 | Golden State Warriors -20.5 5.2 | Los Angeles Clippers +21.5 0 1.1 | Golden State Warriors -21.5 0 5.6 | Los Angeles Clippers +22.5 0 1.09 | Golden State Warriors -22.5 0 6.1 | Los Angeles Clippers +23.5 0 1.07 | Golden State Warriors -23.5 0 6.5 | Los Angeles Clippers +24.5 0 1.06 | Golden State Warriors -24.5 0 7 | Los Angeles Clippers +25.5 0 1.05 | Golden State Warriors -25.5 0 7.4 | Los Angeles Clippers +26.5 0 1.04 | Golden State Warriors -26.5 0 8.5
+- **Total Points**: Over 210.5 1.15 | Under 210.5 4.7 | Over 211.5 1.16 | Under 211.5 4.4 | Over 212.5 1.18 | Under 212.5 4.2 | Over 213.5 1.2 | Under 213.5 3.95 | Over 214.5 1.22 | Under 214.5 3.75 | Over 215.5 1.25 | Under 215.5 3.55 | Over 216.5 1.27 | Under 216.5 3.35 | Over 217.5 1.3 | Under 217.5 3.2 | Over 218.5 1.33 | Under 218.5 3 | Over 219.5 1.36 | Under 219.5 2.87 | Over 220.5 1.39 | Under 220.5 2.72 | Over 221.5 1.42 | Under 221.5 2.6 | Over 222.5 1.47 | Under 222.5 2.47 | Over 223.5 1.52 | Under 223.5 2.35 | Over 224.5 1.55 | Under 224.5 2.25 | Over 225.5 1.65 | Under 225.5 2.25 | Over 226.5 1.72 | Under 226.5 2.15 | Over 227.5 1.78 | Under 227.5 2.05 | Over 228.5 1.85 | Under 228.5 1.98 | Over 229.5 1.91 | Under 229.5 1.9 | Over 230.5 2 | Under 230.5 1.82 | Over 231.5 2.07 | Under 231.5 1.75 | Over 232.5 2.1 | Under 232.5 1.65 | Over 233.5 2.18 | Under 233.5 1.6 | Over 234.5 2.27 | Under 234.5 1.55 | Over 235.5 2.4 | Under 235.5 1.5 | Over 236.5 2.5 | Under 236.5 1.47 | Over 237.5 2.62 | Under 237.5 1.42 | Over 238.5 2.75 | Under 238.5 1.39 | Over 239.5 2.9 | Under 239.5 1.35 | Over 240.5 3.05 | Under 240.5 1.32 | Over 241.5 3.2 | Under 241.5 1.29 | Over 242.5 3.4 | Under 242.5 1.27 | Over 243.5 3.55 | Under 243.5 1.24 | Over 244.5 3.75 | Under 244.5 1.22 | Over 245.5 3.95 | Under 245.5 1.2 | Over 246.5 4.15 | Under 246.5 1.18 | Over 247.5 4.4 | Under 247.5 1.16 | Over 248.5 4.65 | Under 248.5 1.15 | Over 249.5 4.9 | Under 249.5 1.13
+- **1st Quarter - Total Points**: Over 55.5 1.57 | Under 55.5 2.4 | Over 55.5 1.57 | Under 55.5 2.4 | Over 56.5 1.7 | Under 56.5 2.18 | Over 56.5 1.7 | Under 56.5 2.18 | Over 57.5 1.82 | Under 57.5 2 | Over 57.5 1.82 | Under 57.5 2 | Over 58.5 1.9 | Under 58.5 1.78 | Over 58.5 1.9 | Under 58.5 1.78 | Over 59.5 2.07 | Under 59.5 1.65 | Over 59.5 2.07 | Under 59.5 1.65 | Over 60.5 2.37 | Under 60.5 1.6 | Over 60.5 2.37 | Under 60.5 1.6 | Over 61.5 2.62 | Under 61.5 1.5 | Over 61.5 2.62 | Under 61.5 1.5
+- **1st Half - Total Points**: Over 112.5 1.57 | Under 112.5 2.4 | Over 112.5 1.57 | Under 112.5 2.4 | Over 113.5 1.67 | Under 113.5 2.22 | Over 113.5 1.67 | Under 113.5 2.22 | Over 114.5 1.7 | Under 114.5 2 | Over 114.5 1.7 | Under 114.5 2 | Over 115.5 1.8 | Under 115.5 1.9 | Over 115.5 1.8 | Under 115.5 1.9 | Over 116.5 1.9 | Under 116.5 1.8 | Over 116.5 1.9 | Under 116.5 1.8 | Over 117.5 2.07 | Under 117.5 1.75 | Over 117.5 2.07 | Under 117.5 1.75 | Over 118.5 2.22 | Under 118.5 1.67 | Over 118.5 2.22 | Under 118.5 1.67 | Over 119.5 2.37 | Under 119.5 1.6 | Over 119.5 2.37 | Under 119.5 1.6 | Over 120.5 2.55 | Under 120.5 1.52 | Over 120.5 2.55 | Under 120.5 1.52
+- **Total Points Los Angeles Clippers**: Over 99.5 1.13 | Under 99.5 4.6 | Over 100.5 1.15 | Under 100.5 4.25 | Over 101.5 1.18 | Under 101.5 3.9 | Over 102.5 1.21 | Under 102.5 3.55 | Over 103.5 1.25 | Under 103.5 3.25 | Over 104.5 1.29 | Under 104.5 3.05 | Over 105.5 1.34 | Under 105.5 2.8 | Over 106.5 1.39 | Under 106.5 2.57 | Over 107.5 1.45 | Under 107.5 2.4 | Over 108.5 1.53 | Under 108.5 2.22 | Over 109.5 1.62 | Under 109.5 2.07 | Over 110.5 1.75 | Under 110.5 1.98 | Over 111.5 1.85 | Under 111.5 1.85 | Over 112.5 1.98 | Under 112.5 1.75 | Over 113.5 2.1 | Under 113.5 1.65 | Over 114.5 2.25 | Under 114.5 1.57 | Over 115.5 2.35 | Under 115.5 1.47 | Over 116.5 2.52 | Under 116.5 1.42 | Over 117.5 2.7 | Under 117.5 1.36 | Over 118.5 2.95 | Under 118.5 1.31 | Over 119.5 3.2 | Under 119.5 1.26 | Over 120.5 3.45 | Under 120.5 1.23 | Over 121.5 3.75 | Under 121.5 1.19 | Over 122.5 4.05 | Under 122.5 1.16 | Over 123.5 4.4 | Under 123.5 1.14
+- **Total Points Golden State Warriors**: Over 105.5 1.12 | Under 105.5 4.65 | Over 106.5 1.15 | Under 106.5 4.25 | Over 107.5 1.18 | Under 107.5 3.9 | Over 108.5 1.21 | Under 108.5 3.6 | Over 109.5 1.24 | Under 109.5 3.3 | Over 110.5 1.29 | Under 110.5 3.05 | Over 111.5 1.33 | Under 111.5 2.82 | Over 112.5 1.39 | Under 112.5 2.6 | Over 113.5 1.44 | Under 113.5 2.42 | Over 114.5 1.53 | Under 114.5 2.35 | Over 115.5 1.62 | Under 115.5 2.18 | Over 116.5 1.7 | Under 116.5 2.02 | Over 117.5 1.8 | Under 117.5 1.9 | Over 118.5 1.93 | Under 118.5 1.78 | Over 119.5 2.02 | Under 119.5 1.65 | Over 120.5 2.18 | Under 120.5 1.55 | Over 121.5 2.35 | Under 121.5 1.47 | Over 122.5 2.5 | Under 122.5 1.42 | Over 123.5 2.72 | Under 123.5 1.36 | Over 124.5 2.92 | Under 124.5 1.31 | Over 125.5 3.15 | Under 125.5 1.27 | Over 126.5 3.45 | Under 126.5 1.23 | Over 127.5 3.75 | Under 127.5 1.19 | Over 128.5 4.1 | Under 128.5 1.16 | Over 129.5 4.4 | Under 129.5 1.14
+- **1st Quarter - Handicap**: Los Angeles Clippers -2.5 0 2.67 | Golden State Warriors +2.5 0 1.4 | Los Angeles Clippers -1.5 0 2.52 | Golden State Warriors +1.5 0 1.53 | Los Angeles Clippers +1.5 0 1.87 | Golden State Warriors -1.5 0 1.95 | Los Angeles Clippers +2.5 0 1.72 | Golden State Warriors -2.5 0 2.15 | Los Angeles Clippers +3.5 0 1.55 | Golden State Warriors -3.5 0 2.25 | Los Angeles Clippers +4.5 0 1.45 | Golden State Warriors -4.5 0 2.5 | Los Angeles Clippers +5.5 0 1.4 | Golden State Warriors -5.5 0 2.95
+- **1st Quarter - Winner**: Los Angeles Clippers 2.15 | Golden State Warriors 1.7
+- **End of Regulation Result**: Los Angeles Clippers 2.95 | Draw 11.25 | Golden State Warriors 1.45
+- **Halftime/Full Time**: Los Angeles Clippers/Los Angeles Clippers 4.2 | Draw/Los Angeles Clippers 50 | Golden State Warriors/Los Angeles Clippers 7.7 | Los Angeles Clippers/Golden State Warriors 5 | Draw/Golden State Warriors 29 | Golden State Warriors/Golden State Warriors 1.91
+- **1st Half - Handicap**: Los Angeles Clippers -2.5 0 2.8 | Golden State Warriors +2.5 0 1.37 | Los Angeles Clippers -1.5 0 2.57 | Golden State Warriors +1.5 0 1.44 | Los Angeles Clippers +1.5 0 2.12 | Golden State Warriors -1.5 0 1.72 | Los Angeles Clippers +2.5 0 1.98 | Golden State Warriors -2.5 0 1.85 | Los Angeles Clippers +3.5 0 1.85 | Golden State Warriors -3.5 0 1.98 | Los Angeles Clippers +4.5 0 1.67 | Golden State Warriors -4.5 0 2.05 | Los Angeles Clippers +5.5 0 1.6 | Golden State Warriors -5.5 0 2.18 | Los Angeles Clippers +6.5 0 1.5 | Golden State Warriors -6.5 0 2.37 | Los Angeles Clippers +7.5 0 1.44 | Golden State Warriors -7.5 0 2.57
+- **1st Half - Winner**: Los Angeles Clippers 2.42 | Golden State Warriors 1.57
+- **1st Half - Total Points Los Angeles Clippers**: Over 53.5 1.45 | Under 53.5 2.4 | Over 54.5 1.57 | Under 54.5 2.25 | Over 55.5 1.7 | Under 55.5 2.02 | Over 56.5 1.85 | Under 56.5 1.85 | Over 57.5 1.98 | Under 57.5 1.67 | Over 58.5 2.18 | Under 58.5 1.55 | Over 59.5 2.5 | Under 59.5 1.47
+- **1st Half - Total Points Golden State Warriors**: Over 56.5 1.47 | Under 56.5 2.5 | Over 57.5 1.57 | Under 57.5 2.25 | Over 58.5 1.7 | Under 58.5 2.02 | Over 59.5 1.8 | Under 59.5 1.82 | Over 60.5 1.98 | Under 60.5 1.67 | Over 61.5 2.22 | Under 61.5 1.6 | Over 62.5 2.42 | Under 62.5 1.5
+- **Winner and Over/Under**: Los Angeles Clippers and Over 229.5 5.6 | Los Angeles Clippers and Under 229.5 5.6 | Golden State Warriors and Over 229.5 2.8 | Golden State Warriors and Under 229.5 2.75
+- **Race to X Points (Point X)**: Los Angeles Clippers to 20 2.07 | Golden State Warriors to 20 1.7 | Los Angeles Clippers to 30 2.12 | Golden State Warriors to 30 1.67 | Los Angeles Clippers to 40 2.2 | Golden State Warriors to 40 1.62 | Los Angeles Clippers to 50 2.27 | Golden State Warriors to 50 1.6 | Los Angeles Clippers to 60 2.35 | Golden State Warriors to 60 1.55 | Los Angeles Clippers to 70 2.47 | Golden State Warriors to 70 1.5 | Los Angeles Clippers to 80 2.55 | Golden State Warriors to 80 1.47
+- **Winning Margin 7-Way**: 1-5 3.2 | 6-10 3.75 | 11-15 4.85 | 16-20 6.5 | 21-25 9.25 | 26-30 12.5 | 31+ 14
+- **Match to go to Overtime**: Yes 11.25 | No 1.02
+- **Total Points [Draymond Green]**: Stephen Curry: Over 26.5 1.8 | Stephen Curry: Under 26.5 1.91 | Brandon Ingram: Over 18.5 1.83 | Brandon Ingram: Under 18.5 1.87 | Darius Garland: Over 18.5 1.85 | Darius Garland: Under 18.5 1.85 | Yaxel Lendeborg: Over 17.5 1.8 | Yaxel Lendeborg: Under 17.5 1.91 | Brandin Podziemski: Over 14.5 1.78 | Brandin Podziemski: Under 14.5 1.93 | Aaron Gordon: Over 12.5 1.75 | Aaron Gordon: Under 12.5 1.95 | Brandon Williams: Over 10.5 1.8 | Brandon Williams: Under 10.5 1.9 | Brook Lopez: Over 10.5 1.9 | Brook Lopez: Under 10.5 1.82 | Gui Santos: Over 9.5 1.88 | Gui Santos: Under 9.5 1.82 | Max Strus: Over 9.5 1.9 | Max Strus: Under 9.5 1.8 | Kobe Sanders: Over 8.5 1.93 | Kobe Sanders: Under 8.5 1.78 | Gradey Dick: Over 7.5 1.72 | Gradey Dick: Under 7.5 2 | Yanic Konan Niederhauser: Over 7.5 1.83 | Yanic Konan Niederhauser: Under 7.5 1.87 | Baba Miller: Over 7.5 1.88 | Baba Miller: Under 7.5 1.83 | Georges Niang: Over 5.5 1.85 | Georges Niang: Under 5.5 1.85 | Draymond Green: Over 4.5 1.83 | Draymond Green: Under 4.5 1.87
+- **Total Assists [Gradey Dick]**: Darius Garland: Over 7.5 2.02 | Darius Garland: Under 7.5 1.72 | Draymond Green: Over 5.5 1.67 | Draymond Green: Under 5.5 2.07 | Stephen Curry: Over 4.5 1.88 | Stephen Curry: Under 4.5 1.83 | Brandin Podziemski: Over 3.5 1.62 | Brandin Podziemski: Under 3.5 2.18 | Yaxel Lendeborg: Over 3.5 1.65 | Yaxel Lendeborg: Under 3.5 2.1 | Brandon Ingram: Over 3.5 1.7 | Brandon Ingram: Under 3.5 2.05 | Max Strus: Over 2.5 1.8 | Max Strus: Under 2.5 1.91 | Brandon Williams: Over 2.5 1.83 | Brandon Williams: Under 2.5 1.87 | Aaron Gordon: Over 2.5 2.02 | Aaron Gordon: Under 2.5 1.72 | Baba Miller: Over 2.5 2.02 | Baba Miller: Under 2.5 1.72 | Gui Santos: Over 2.5 2.07 | Gui Santos: Under 2.5 1.67 | Kobe Sanders: Over 2.5 2.4 | Kobe Sanders: Under 2.5 1.5 | Brook Lopez: Over 1.5 2 | Brook Lopez: Under 1.5 1.72 | Georges Niang: Over 1.5 2.5 | Georges Niang: Under 1.5 1.47 | Gradey Dick: Over 0.5 1.47 | Gradey Dick: Under 0.5 2.5
+- **Total Rebounds [Georges Niang]**: Yaxel Lendeborg: Over 6.5 1.78 | Yaxel Lendeborg: Under 6.5 1.93 | Brandin Podziemski: Over 5.5 2 | Brandin Podziemski: Under 5.5 1.72 | Brandon Ingram: Over 5.5 2.12 | Brandon Ingram: Under 5.5 1.65 | Aaron Gordon: Over 5.5 2.12 | Aaron Gordon: Under 5.5 1.65 | Draymond Green: Over 4.5 1.75 | Draymond Green: Under 4.5 1.95 | Baba Miller: Over 4.5 1.85 | Baba Miller: Under 4.5 1.85 | Brook Lopez: Over 4.5 1.93 | Brook Lopez: Under 4.5 1.78 | Max Strus: Over 4.5 2.05 | Max Strus: Under 4.5 1.7 | Gui Santos: Over 4.5 2.05 | Gui Santos: Under 4.5 1.7 | Stephen Curry: Over 3.5 1.85 | Stephen Curry: Under 3.5 1.85 | Gradey Dick: Over 3.5 2.15 | Gradey Dick: Under 3.5 1.62 | Kobe Sanders: Over 2.5 1.78 | Kobe Sanders: Under 2.5 1.93 | Darius Garland: Over 2.5 2.12 | Darius Garland: Under 2.5 1.65 | Georges Niang: Over 1.5 1.6 | Georges Niang: Under 1.5 2.22 | Brandon Williams: Over 1.5 1.65 | Brandon Williams: Under 1.5 2.12
+- **Total Three Point Shots Scored [Draymond Green]**: Stephen Curry: Over 4.5 1.87 | Stephen Curry: Under 4.5 1.83 | Brandin Podziemski: Over 2.5 2.1 | Brandin Podziemski: Under 2.5 1.65 | Darius Garland: Over 2.5 2.15 | Darius Garland: Under 2.5 1.62 | Max Strus: Over 2.5 2.32 | Max Strus: Under 2.5 1.55 | Brook Lopez: Over 1.5 1.87 | Brook Lopez: Under 1.5 1.83 | Yaxel Lendeborg: Over 1.5 1.87 | Yaxel Lendeborg: Under 1.5 1.85 | Brandon Ingram: Over 1.5 1.88 | Brandon Ingram: Under 1.5 1.82 | Kobe Sanders: Over 1.5 1.9 | Kobe Sanders: Under 1.5 1.8 | Aaron Gordon: Over 1.5 2.42 | Aaron Gordon: Under 1.5 1.5 | Gui Santos: Over 1.5 2.65 | Gui Santos: Under 1.5 1.42 | Georges Niang: Over 1.5 2.67 | Georges Niang: Under 1.5 1.42 | Brandon Williams: Over 0.5 1.57 | Brandon Williams: Under 0.5 2.25 | Draymond Green: Over 0.5 1.8 | Draymond Green: Under 0.5 1.91
+- **Total Two Point Shots Scored [Draymond Green]**: Brandon Ingram: Over 5.5 2.07 | Brandon Ingram: Under 5.5 1.67 | Yaxel Lendeborg: Over 5.5 2.18 | Yaxel Lendeborg: Under 5.5 1.62 | Darius Garland: Over 4.5 1.9 | Darius Garland: Under 4.5 1.82 | Stephen Curry: Over 4.5 2.15 | Stephen Curry: Under 4.5 1.62 | Aaron Gordon: Over 3.5 1.91 | Aaron Gordon: Under 3.5 1.8 | Brandin Podziemski: Over 2.5 1.72 | Brandin Podziemski: Under 2.5 2 | Brandon Williams: Over 2.5 1.75 | Brandon Williams: Under 2.5 1.95 | Brook Lopez: Over 2.5 2.05 | Brook Lopez: Under 2.5 1.7 | Gui Santos: Over 2.5 2.12 | Gui Santos: Under 2.5 1.65 | Kobe Sanders: Over 1.5 1.98 | Kobe Sanders: Under 1.5 1.75 | Max Strus: Over 1.5 2.42 | Max Strus: Under 1.5 1.5 | Draymond Green: Over 0.5 1.42 | Draymond Green: Under 0.5 2.67 | Georges Niang: Over 0.5 1.5 | Georges Niang: Under 0.5 2.42
+- **Total Field Goals Scored [Draymond Green]**: Stephen Curry: Over 8.5 1.75 | Stephen Curry: Under 8.5 1.91 | Darius Garland: Over 6.5 1.72 | Darius Garland: Under 6.5 1.95 | Brandon Ingram: Over 6.5 1.72 | Brandon Ingram: Under 6.5 1.95 | Yaxel Lendeborg: Over 6.5 1.78 | Yaxel Lendeborg: Under 6.5 1.91 | Brandin Podziemski: Over 5.5 2.07 | Brandin Podziemski: Under 5.5 1.65 | Aaron Gordon: Over 4.5 1.75 | Aaron Gordon: Under 4.5 1.93 | Brook Lopez: Over 3.5 1.6 | Brook Lopez: Under 3.5 2.15 | Brandon Williams: Over 3.5 1.8 | Brandon Williams: Under 3.5 1.87 | Gui Santos: Over 3.5 1.93 | Gui Santos: Under 3.5 1.75 | Max Strus: Over 3.5 1.98 | Max Strus: Under 3.5 1.7 | Kobe Sanders: Over 3.5 2.25 | Kobe Sanders: Under 3.5 1.55 | Georges Niang: Over 2.5 2.35 | Georges Niang: Under 2.5 1.5 | Draymond Green: Over 1.5 1.7 | Draymond Green: Under 1.5 2
+- **Total Free Throws Scored [Brook Lopez]**: Stephen Curry: Over 4.5 1.85 | Stephen Curry: Under 4.5 1.85 | Brandon Ingram: Over 3.5 2.07 | Brandon Ingram: Under 3.5 1.67 | Yaxel Lendeborg: Over 2.5 1.87 | Yaxel Lendeborg: Under 2.5 1.83 | Brandon Williams: Over 2.5 1.93 | Brandon Williams: Under 2.5 1.78 | Darius Garland: Over 2.5 1.98 | Darius Garland: Under 2.5 1.75 | Aaron Gordon: Over 2.5 2.15 | Aaron Gordon: Under 2.5 1.62 | Brandin Podziemski: Over 2.5 2.25 | Brandin Podziemski: Under 2.5 1.57 | Gui Santos: Over 1.5 2.05 | Gui Santos: Under 1.5 1.7 | Brook Lopez: Over 0.5 2 | Brook Lopez: Under 0.5 1.72 | Kobe Sanders: Over 0.5 2.37 | Kobe Sanders: Under 0.5 1.52 | Max Strus: Over 0.5 2.37 | Max Strus: Under 0.5 1.52 | Georges Niang: Over 0.5 3 | Georges Niang: Under 0.5 1.34 | Draymond Green: Over 0.5 3.05 | Draymond Green: Under 0.5 1.33
+- **Double-double [Darius Garland]**: Darius Garland: Yes 0 4.15 | Darius Garland: No 0 1.21 | Yaxel Lendeborg: Yes 0 4.35 | Yaxel Lendeborg: No 0 1.19 | Brandin Podziemski: Yes 0 7.9 | Brandin Podziemski: No 0 1.06 | Brandon Ingram: Yes 0 8.5 | Brandon Ingram: No 0 1.05 | Aaron Gordon: Yes 0 9.25 | Aaron Gordon: No 0 1.04 | Stephen Curry: Yes 0 10.75 | Stephen Curry: No 0 1.025 | Draymond Green: Yes 0 11 | Draymond Green: No 0 1.02 | Brook Lopez: Yes 0 12 | Brook Lopez: No 0 1.015 | Max Strus: Yes 0 12.5 | Max Strus: No 0 1.01 | Gui Santos: Yes 0 12.5 | Gui Santos: No 0 1.01 | Baba Miller: Yes 0 12.5 | Baba Miller: No 0 1.01
+- **Total Steals [Darius Garland]**: Brandin Podziemski: Over 1.5 2.65 | Brandin Podziemski: Under 1.5 1.42 | Darius Garland: Over 0.5 1.45 | Darius Garland: Under 0.5 2.55 | Brandon Ingram: Over 0.5 1.47 | Brandon Ingram: Under 0.5 2.45 | Stephen Curry: Over 0.5 1.47 | Stephen Curry: Under 0.5 2.5 | Yaxel Lendeborg: Over 0.5 1.47 | Yaxel Lendeborg: Under 0.5 2.5 | Draymond Green: Over 0.5 1.5 | Draymond Green: Under 0.5 2.42 | Kobe Sanders: Over 0.5 1.52 | Kobe Sanders: Under 0.5 2.37 | Aaron Gordon: Over 0.5 1.6 | Aaron Gordon: Under 0.5 2.22 | Gui Santos: Over 0.5 1.62 | Gui Santos: Under 0.5 2.15 | Brandon Williams: Over 0.5 1.67 | Brandon Williams: Under 0.5 2.07 | Max Strus: Over 0.5 1.7 | Max Strus: Under 0.5 2.05 | Brook Lopez: Over 0.5 1.72 | Brook Lopez: Under 0.5 2 | Georges Niang: Over 0.5 2.32 | Georges Niang: Under 0.5 1.55
+- **Total Blocks [Darius Garland]**: Brook Lopez: Over 0.5 1.55 | Brook Lopez: Under 0.5 2.32 | Yaxel Lendeborg: Over 0.5 1.72 | Yaxel Lendeborg: Under 0.5 2.02 | Brandon Ingram: Over 0.5 1.91 | Brandon Ingram: Under 0.5 1.8 | Draymond Green: Over 0.5 2.07 | Draymond Green: Under 0.5 1.67 | Aaron Gordon: Over 0.5 2.32 | Aaron Gordon: Under 0.5 1.53 | Brandin Podziemski: Over 0.5 2.37 | Brandin Podziemski: Under 0.5 1.52 | Gui Santos: Over 0.5 2.75 | Gui Santos: Under 0.5 1.4 | Brandon Williams: Over 0.5 3 | Brandon Williams: Under 0.5 1.34 | Kobe Sanders: Over 0.5 3.25 | Kobe Sanders: Under 0.5 1.29 | Darius Garland: Over 0.5 3.4 | Darius Garland: Under 0.5 1.27 | Max Strus: Over 0.5 3.7 | Max Strus: Under 0.5 1.24 | Stephen Curry: Over 0.5 3.7 | Stephen Curry: Under 0.5 1.23 | Georges Niang: Over 0.5 3.9 | Georges Niang: Under 0.5 1.21
+- **Total Turnovers [Brook Lopez]**: Darius Garland: Over 2.5 1.65 | Darius Garland: Under 2.5 2.12 | Brandon Ingram: Over 2.5 2.1 | Brandon Ingram: Under 2.5 1.65 | Yaxel Lendeborg: Over 2.5 2.15 | Yaxel Lendeborg: Under 2.5 1.62 | Stephen Curry: Over 2.5 2.35 | Stephen Curry: Under 2.5 1.53 | Brandin Podziemski: Over 1.5 1.82 | Brandin Podziemski: Under 1.5 1.88 | Draymond Green: Over 1.5 1.95 | Draymond Green: Under 1.5 1.75 | Gui Santos: Over 1.5 2.15 | Gui Santos: Under 1.5 1.62 | Aaron Gordon: Over 1.5 2.5 | Aaron Gordon: Under 1.5 1.47 | Brandon Williams: Over 1.5 2.5 | Brandon Williams: Under 1.5 1.47 | Max Strus: Over 1.5 2.52 | Max Strus: Under 1.5 1.47 | Kobe Sanders: Over 0.5 1.6 | Kobe Sanders: Under 0.5 2.22 | Brook Lopez: Over 0.5 1.62 | Brook Lopez: Under 0.5 2.15 | Georges Niang: Over 0.5 2.02 | Georges Niang: Under 0.5 1.7
+- **Total Points, Rebounds and Assists [Georges Niang]**: Stephen Curry: Over 35.5 1.88 | Stephen Curry: Under 35.5 1.83 | Yaxel Lendeborg: Over 28.5 1.8 | Yaxel Lendeborg: Under 28.5 1.9 | Darius Garland: Over 28.5 1.88 | Darius Garland: Under 28.5 1.82 | Brandon Ingram: Over 27.5 1.8 | Brandon Ingram: Under 27.5 1.9 | Brandin Podziemski: Over 24.5 1.85 | Brandin Podziemski: Under 24.5 1.85 | Aaron Gordon: Over 20.5 1.8 | Aaron Gordon: Under 20.5 1.9 | Max Strus: Over 16.5 1.85 | Max Strus: Under 16.5 1.85 | Brook Lopez: Over 16.5 1.85 | Brook Lopez: Under 16.5 1.85 | Gui Santos: Over 16.5 1.91 | Gui Santos: Under 16.5 1.8 | Draymond Green: Over 15.5 1.85 | Draymond Green: Under 15.5 1.87 | Brandon Williams: Over 15.5 1.88 | Brandon Williams: Under 15.5 1.82 | Baba Miller: Over 14.5 1.83 | Baba Miller: Under 14.5 1.88 | Kobe Sanders: Over 13.5 1.91 | Kobe Sanders: Under 13.5 1.8 | Gradey Dick: Over 12.5 1.88 | Gradey Dick: Under 12.5 1.82 | Georges Niang: Over 8.5 1.75 | Georges Niang: Under 8.5 1.95
+- **Total Rebounds and Assists [Georges Niang]**: Draymond Green: Over 10.5 1.75 | Draymond Green: Under 10.5 1.95 | Yaxel Lendeborg: Over 10.5 1.78 | Yaxel Lendeborg: Under 10.5 1.93 | Darius Garland: Over 9.5 1.83 | Darius Garland: Under 9.5 1.88 | Brandin Podziemski: Over 9.5 1.91 | Brandin Podziemski: Under 9.5 1.8 | Brandon Ingram: Over 8.5 1.7 | Brandon Ingram: Under 8.5 2.05 | Stephen Curry: Over 8.5 2.02 | Stephen Curry: Under 8.5 1.72 | Aaron Gordon: Over 7.5 1.83 | Aaron Gordon: Under 7.5 1.87 | Max Strus: Over 6.5 1.67 | Max Strus: Under 6.5 2.07 | Baba Miller: Over 6.5 1.67 | Baba Miller: Under 6.5 2.07 | Gui Santos: Over 6.5 1.8 | Gui Santos: Under 6.5 1.9 | Brook Lopez: Over 5.5 1.67 | Brook Lopez: Under 5.5 2.07 | Kobe Sanders: Over 4.5 1.72 | Kobe Sanders: Under 4.5 2 | Brandon Williams: Over 4.5 1.88 | Brandon Williams: Under 4.5 1.83 | Gradey Dick: Over 4.5 2.07 | Gradey Dick: Under 4.5 1.67 | Georges Niang: Over 3.5 2.18 | Georges Niang: Under 3.5 1.62
+- **Total Points and Rebounds [Georges Niang]**: Stephen Curry: Over 30.5 1.83 | Stephen Curry: Under 30.5 1.87 | Yaxel Lendeborg: Over 24.5 1.8 | Yaxel Lendeborg: Under 24.5 1.9 | Brandon Ingram: Over 23.5 1.8 | Brandon Ingram: Under 23.5 1.91 | Darius Garland: Over 20.5 1.78 | Darius Garland: Under 20.5 1.93 | Brandin Podziemski: Over 20.5 1.88 | Brandin Podziemski: Under 20.5 1.83 | Aaron Gordon: Over 18.5 1.9 | Aaron Gordon: Under 18.5 1.8 | Brook Lopez: Over 14.5 1.78 | Brook Lopez: Under 14.5 1.93 | Max Strus: Over 13.5 1.8 | Max Strus: Under 13.5 1.91 | Gui Santos: Over 13.5 1.8 | Gui Santos: Under 13.5 1.91 | Brandon Williams: Over 12.5 1.82 | Brandon Williams: Under 12.5 1.88 | Baba Miller: Over 12.5 1.95 | Baba Miller: Under 12.5 1.75 | Gradey Dick: Over 11.5 1.9 | Gradey Dick: Under 11.5 1.8 | Kobe Sanders: Over 11.5 1.98 | Kobe Sanders: Under 11.5 1.75 | Draymond Green: Over 9.5 1.88 | Draymond Green: Under 9.5 1.82 | Georges Niang: Over 7.5 1.82 | Georges Niang: Under 7.5 1.88
+- **Total Points and Assists [Georges Niang]**: Stephen Curry: Over 31.5 1.85 | Stephen Curry: Under 31.5 1.87 | Darius Garland: Over 25.5 1.78 | Darius Garland: Under 25.5 1.93 | Brandon Ingram: Over 22.5 1.85 | Brandon Ingram: Under 22.5 1.85 | Yaxel Lendeborg: Over 21.5 1.78 | Yaxel Lendeborg: Under 21.5 1.93 | Brandin Podziemski: Over 19.5 1.93 | Brandin Podziemski: Under 19.5 1.78 | Aaron Gordon: Over 15.5 1.85 | Aaron Gordon: Under 15.5 1.85 | Brandon Williams: Over 13.5 1.87 | Brandon Williams: Under 13.5 1.83 | Max Strus: Over 12.5 1.93 | Max Strus: Under 12.5 1.78 | Brook Lopez: Over 11.5 1.75 | Brook Lopez: Under 11.5 1.95 | Gui Santos: Over 11.5 1.78 | Gui Santos: Under 11.5 1.93 | Draymond Green: Over 10.5 1.8 | Draymond Green: Under 10.5 1.9 | Kobe Sanders: Over 10.5 1.87 | Kobe Sanders: Under 10.5 1.85 | Baba Miller: Over 9.5 1.75 | Baba Miller: Under 9.5 1.98 | Gradey Dick: Over 9.5 2 | Gradey Dick: Under 9.5 1.72 | Georges Niang: Over 6.5 1.75 | Georges Niang: Under 6.5 1.95
+- **Total Points and Blocks [Draymond Green]**: Stephen Curry: Over 27.5 1.9 | Stephen Curry: Under 27.5 1.8 | Brandon Ingram: Over 19.5 1.9 | Brandon Ingram: Under 19.5 1.82 | Darius Garland: Over 18.5 1.8 | Darius Garland: Under 18.5 1.9 | Yaxel Lendeborg: Over 18.5 1.83 | Yaxel Lendeborg: Under 18.5 1.88 | Brandin Podziemski: Over 15.5 1.88 | Brandin Podziemski: Under 15.5 1.83 | Aaron Gordon: Over 13.5 1.85 | Aaron Gordon: Under 13.5 1.85 | Brook Lopez: Over 11.5 1.9 | Brook Lopez: Under 11.5 1.8 | Brandon Williams: Over 11.5 1.98 | Brandon Williams: Under 11.5 1.75 | Gui Santos: Over 9.5 1.8 | Gui Santos: Under 9.5 1.91 | Max Strus: Over 9.5 1.85 | Max Strus: Under 9.5 1.87 | Kobe Sanders: Over 8.5 1.85 | Kobe Sanders: Under 8.5 1.85 | Georges Niang: Over 5.5 1.78 | Georges Niang: Under 5.5 1.93 | Draymond Green: Over 5.5 2.02 | Draymond Green: Under 5.5 1.72
+- **Total Steals and Blocks [Max Strus]**: Yaxel Lendeborg: Over 1.5 1.72 | Yaxel Lendeborg: Under 1.5 2 | Brook Lopez: Over 1.5 1.8 | Brook Lopez: Under 1.5 1.91 | Brandon Ingram: Over 1.5 1.85 | Brandon Ingram: Under 1.5 1.85 | Brandin Podziemski: Over 1.5 1.88 | Brandin Podziemski: Under 1.5 1.82 | Draymond Green: Over 1.5 1.93 | Draymond Green: Under 1.5 1.78 | Aaron Gordon: Over 1.5 2.25 | Aaron Gordon: Under 1.5 1.57 | Darius Garland: Over 1.5 2.32 | Darius Garland: Under 1.5 1.55 | Kobe Sanders: Over 1.5 2.37 | Kobe Sanders: Under 1.5 1.52 | Stephen Curry: Over 1.5 2.42 | Stephen Curry: Under 1.5 1.5 | Gui Santos: Over 1.5 2.5 | Gui Santos: Under 1.5 1.47 | Brandon Williams: Over 1.5 2.7 | Brandon Williams: Under 1.5 1.4 | Max Strus: Over 0.5 1.47 | Max Strus: Under 0.5 2.52 | Georges Niang: Over 0.5 1.82 | Georges Niang: Under 0.5 1.88
+- **Total Points, Rebounds, Blocks [Georges Niang]**: Stephen Curry: Over 30.5 1.8 | Stephen Curry: Under 30.5 1.9 | Yaxel Lendeborg: Over 25.5 1.83 | Yaxel Lendeborg: Under 25.5 1.87 | Brandon Ingram: Over 24.5 1.85 | Brandon Ingram: Under 24.5 1.85 | Darius Garland: Over 21.5 1.9 | Darius Garland: Under 21.5 1.8 | Brandin Podziemski: Over 20.5 1.8 | Brandin Podziemski: Under 20.5 1.91 | Aaron Gordon: Over 18.5 1.8 | Aaron Gordon: Under 18.5 1.9 | Brook Lopez: Over 15.5 1.78 | Brook Lopez: Under 15.5 1.93 | Gui Santos: Over 14.5 1.93 | Gui Santos: Under 14.5 1.78 | Max Strus: Over 14.5 1.95 | Max Strus: Under 14.5 1.75 | Brandon Williams: Over 12.5 1.75 | Brandon Williams: Under 12.5 1.95 | Kobe Sanders: Over 11.5 1.9 | Kobe Sanders: Under 11.5 1.8 | Draymond Green: Over 9.5 1.72 | Draymond Green: Under 9.5 2 | Georges Niang: Over 7.5 1.78 | Georges Niang: Under 7.5 1.93
+- **Personal Fouls Committed [Brandon Ingram]**: Yaxel Lendeborg: Over 2.5 1.72 | Yaxel Lendeborg: Under 2.5 2 | Max Strus: Over 2.5 2 | Max Strus: Under 2.5 1.72 | Kobe Sanders: Over 2.5 2.15 | Kobe Sanders: Under 2.5 1.63 | Draymond Green: Over 2.5 2.15 | Draymond Green: Under 2.5 1.63 | Darius Garland: Over 2.5 2.2 | Darius Garland: Under 2.5 1.6 | Aaron Gordon: Over 2.5 2.4 | Aaron Gordon: Under 2.5 1.5 | Brandon Ingram: Over 1.5 1.55 | Brandon Ingram: Under 1.5 2.3 | Gui Santos: Over 1.5 1.55 | Gui Santos: Under 1.5 2.3 | Brook Lopez: Over 1.5 1.6 | Brook Lopez: Under 1.5 2.2 | Brandin Podziemski: Over 1.5 1.6 | Brandin Podziemski: Under 1.5 2.2 | Stephen Curry: Over 1.5 2.1 | Stephen Curry: Under 1.5 1.65 | Georges Niang: Over 1.5 2.3 | Georges Niang: Under 1.5 1.55 | Brandon Williams: Over 1.5 2.55 | Brandon Williams: Under 1.5 1.45
+- **Top Points Scorer in the Game**: Stephen Curry: Stephen Curry 1.75 | Darius Garland: Darius Garland 5.8 | Brandon Ingram: Brandon Ingram 5.9 | Yaxel Lendeborg: Yaxel Lendeborg 6.1 | Brandin Podziemski: Brandin Podziemski 10.5 | Aaron Gordon: Aaron Gordon 20 | Brandon Williams: Brandon Williams 32 | Brook Lopez: Brook Lopez 37 | Max Strus: Max Strus 45 | Gui Santos: Gui Santos 45 | Kobe Sanders: Kobe Sanders 60 | Gradey Dick: Gradey Dick 75 | Yanic Konan Niederhauser: Yanic Konan Niederhauser 75 | Baba Miller: Baba Miller 75 | Draymond Green: Draymond Green 90 | Georges Niang: Georges Niang 90
+- **Top Rebounder in the Game**: Yaxel Lendeborg: Yaxel Lendeborg 2.5 | Brandin Podziemski: Brandin Podziemski 4.7 | Brandon Ingram: Brandon Ingram 5.2 | Aaron Gordon: Aaron Gordon 5.3 | Draymond Green: Draymond Green 6.2 | Baba Miller: Baba Miller 7.3 | Brook Lopez: Brook Lopez 7.7 | Max Strus: Max Strus 8.5 | Gui Santos: Gui Santos 8.5 | Stephen Curry: Stephen Curry 12.5 | Gradey Dick: Gradey Dick 18 | Kobe Sanders: Kobe Sanders 26 | Darius Garland: Darius Garland 32 | Georges Niang: Georges Niang 40 | Brandon Williams: Brandon Williams 40
+- **Top in Assists in the Game**: Darius Garland: Darius Garland 1.75 | Draymond Green: Draymond Green 2.77 | Stephen Curry: Stephen Curry 5.8 | Brandin Podziemski: Brandin Podziemski 7.8 | Yaxel Lendeborg: Yaxel Lendeborg 8.5 | Brandon Ingram: Brandon Ingram 8.75 | Max Strus: Max Strus 19.5 | Brandon Williams: Brandon Williams 21 | Baba Miller: Baba Miller 24 | Aaron Gordon: Aaron Gordon 25 | Gui Santos: Gui Santos 26 | Kobe Sanders: Kobe Sanders 30 | Brook Lopez: Brook Lopez 40 | Georges Niang: Georges Niang 45 | Gradey Dick: Gradey Dick 50
+- **1st Quarter - Total Points [Draymond Green]**: Stephen Curry: Over 5.5 1.75 | Stephen Curry: Under 5.5 1.95 | Darius Garland: Over 5.5 1.9 | Darius Garland: Under 5.5 1.8 | Brandon Ingram: Over 4.5 1.75 | Brandon Ingram: Under 4.5 1.95 | Yaxel Lendeborg: Over 4.5 1.95 | Yaxel Lendeborg: Under 4.5 1.75 | Aaron Gordon: Over 3.5 1.83 | Aaron Gordon: Under 3.5 1.83 | Brandin Podziemski: Over 3.5 1.95 | Brandin Podziemski: Under 3.5 1.75 | Brook Lopez: Over 2.5 1.75 | Brook Lopez: Under 2.5 1.95 | Kobe Sanders: Over 2.5 1.86 | Kobe Sanders: Under 2.5 1.86 | Brandon Williams: Over 2.5 1.95 | Brandon Williams: Under 2.5 1.75 | Gui Santos: Over 2.5 2.2 | Gui Santos: Under 2.5 1.6 | Georges Niang: Over 1.5 1.8 | Georges Niang: Under 1.5 1.9 | Max Strus: Over 0.5 1.86 | Max Strus: Under 0.5 1.86 | Draymond Green: Over 0.5 1.95 | Draymond Green: Under 0.5 1.75
+- **1st Quarter - Total Assists [Aaron Gordon]**: Darius Garland: Over 2.5 2.2 | Darius Garland: Under 2.5 1.6 | Draymond Green: Over 1.5 1.88 | Draymond Green: Under 1.5 1.83 | Stephen Curry: Over 1.5 2.55 | Stephen Curry: Under 1.5 1.45 | Brandon Ingram: Over 1.5 2.55 | Brandon Ingram: Under 1.5 1.45 | Brandin Podziemski: Over 0.5 1.55 | Brandin Podziemski: Under 0.5 2.3 | Yaxel Lendeborg: Over 0.5 1.55 | Yaxel Lendeborg: Under 0.5 2.3 | Aaron Gordon: Over 0.5 1.8 | Aaron Gordon: Under 0.5 1.9 | Kobe Sanders: Over 0.5 1.8 | Kobe Sanders: Under 0.5 1.9 | Gui Santos: Over 0.5 1.95 | Gui Santos: Under 0.5 1.75 | Brandon Williams: Over 0.5 1.95 | Brandon Williams: Under 0.5 1.75 | Brook Lopez: Over 0.5 2.3 | Brook Lopez: Under 0.5 1.55 | Max Strus: Over 0.5 2.3 | Max Strus: Under 0.5 1.55 | Georges Niang: Over 0.5 2.7 | Georges Niang: Under 0.5 1.4
+- **1st Quarter - Total Rebounds [Darius Garland]**: Yaxel Lendeborg: Over 1.5 1.72 | Yaxel Lendeborg: Under 1.5 2 | Brandon Ingram: Over 1.5 1.9 | Brandon Ingram: Under 1.5 1.8 | Aaron Gordon: Over 1.5 2 | Aaron Gordon: Under 1.5 1.72 | Brook Lopez: Over 1.5 2.1 | Brook Lopez: Under 1.5 1.65 | Draymond Green: Over 1.5 2.15 | Draymond Green: Under 1.5 1.63 | Brandin Podziemski: Over 1.5 2.25 | Brandin Podziemski: Under 1.5 1.57 | Kobe Sanders: Over 0.5 1.55 | Kobe Sanders: Under 0.5 2.3 | Stephen Curry: Over 0.5 1.55 | Stephen Curry: Under 0.5 2.3 | Gui Santos: Over 0.5 1.55 | Gui Santos: Under 0.5 2.3 | Darius Garland: Over 0.5 1.7 | Darius Garland: Under 0.5 2.05 | Max Strus: Over 0.5 1.75 | Max Strus: Under 0.5 1.95 | Georges Niang: Over 0.5 1.95 | Georges Niang: Under 0.5 1.75 | Brandon Williams: Over 0.5 2.3 | Brandon Williams: Under 0.5 1.55
+- **First Point Scorer**: Darius Garland: Darius Garland 3.8 | Brandon Ingram: Brandon Ingram 3.45 | Brook Lopez: Brook Lopez 4.1 | Kobe Sanders: Kobe Sanders 4.85 | Aaron Gordon: Aaron Gordon 3.7
+- **First Assister**: Darius Garland: Darius Garland 2.52 | Brandon Ingram: Brandon Ingram 3.35 | Brook Lopez: Brook Lopez 5.3 | Aaron Gordon: Aaron Gordon 4.3
+- **First Rebounder**: Brook Lopez: Brook Lopez 3.5 | Aaron Gordon: Aaron Gordon 3.6 | Brandon Ingram: Brandon Ingram 3.95 | Darius Garland: Darius Garland 6.3
+- **First Three Points Shot Scorer**: Darius Garland: Darius Garland 5.5 | Brandon Ingram: Brandon Ingram 5.9 | Brook Lopez: Brook Lopez 5.3 | Kobe Sanders: Kobe Sanders 5.3 | Aaron Gordon: Aaron Gordon 6
+- **First Two Points Shot Scorer**: Darius Garland: Darius Garland 3.45 | Brandon Ingram: Brandon Ingram 3.05 | Brook Lopez: Brook Lopez 3.8 | Aaron Gordon: Aaron Gordon 3.25
+- **First Free Throw Scorer**: Darius Garland: Darius Garland 8 | Brandon Ingram: Brandon Ingram 7 | Brook Lopez: Brook Lopez 9.75 | Aaron Gordon: Aaron Gordon 7.1
+- **Total Three Point Shots Attempted [Draymond Green]**: Stephen Curry: Over 10.5 1.8 | Stephen Curry: Under 10.5 1.9 | Darius Garland: Over 6.5 1.88 | Darius Garland: Under 6.5 1.83 | Brandin Podziemski: Over 5.5 1.65 | Brandin Podziemski: Under 5.5 2.1 | Max Strus: Over 5.5 1.72 | Max Strus: Under 5.5 2 | Brandon Ingram: Over 4.5 1.72 | Brandon Ingram: Under 4.5 2 | Yaxel Lendeborg: Over 4.5 2 | Yaxel Lendeborg: Under 4.5 1.72 | Brook Lopez: Over 4.5 2.15 | Brook Lopez: Under 4.5 1.63 | Kobe Sanders: Over 3.5 1.55 | Kobe Sanders: Under 3.5 2.3 | Aaron Gordon: Over 3.5 2 | Aaron Gordon: Under 3.5 1.72 | Gui Santos: Over 3.5 2.15 | Gui Santos: Under 3.5 1.63 | Georges Niang: Over 2.5 1.65 | Georges Niang: Under 2.5 2.1 | Brandon Williams: Over 2.5 1.72 | Brandon Williams: Under 2.5 2 | Draymond Green: Over 2.5 2.1 | Draymond Green: Under 2.5 1.65
+- **Total Two Point Shots Attempted [Draymond Green]**: Brandon Ingram: Over 10.5 2.05 | Brandon Ingram: Under 10.5 1.7 | Yaxel Lendeborg: Over 9.5 1.8 | Yaxel Lendeborg: Under 9.5 1.9 | Darius Garland: Over 8.5 1.72 | Darius Garland: Under 8.5 2 | Stephen Curry: Over 6.5 1.65 | Stephen Curry: Under 6.5 2.1 | Brandin Podziemski: Over 5.5 1.8 | Brandin Podziemski: Under 5.5 1.9 | Aaron Gordon: Over 5.5 1.9 | Aaron Gordon: Under 5.5 1.8 | Brandon Williams: Over 5.5 2.05 | Brandon Williams: Under 5.5 1.7 | Gui Santos: Over 4.5 2.2 | Gui Santos: Under 4.5 1.6 | Brook Lopez: Over 3.5 1.72 | Brook Lopez: Under 3.5 2 | Kobe Sanders: Over 2.5 1.88 | Kobe Sanders: Under 2.5 1.83 | Max Strus: Over 2.5 2.4 | Max Strus: Under 2.5 1.5 | Draymond Green: Over 1.5 1.55 | Draymond Green: Under 1.5 2.3 | Georges Niang: Over 1.5 1.65 | Georges Niang: Under 1.5 2.1
+- **Total Field Goals Attempted [Draymond Green]**: Stephen Curry: Over 17.5 1.88 | Stephen Curry: Under 17.5 1.83 | Darius Garland: Over 15.5 2 | Darius Garland: Under 15.5 1.72 | Brandon Ingram: Over 15.5 2.2 | Brandon Ingram: Under 15.5 1.6 | Yaxel Lendeborg: Over 14.5 2.25 | Yaxel Lendeborg: Under 14.5 1.57 | Brandin Podziemski: Over 11.5 1.88 | Brandin Podziemski: Under 11.5 1.83 | Aaron Gordon: Over 9.5 2.35 | Aaron Gordon: Under 9.5 1.53 | Brandon Williams: Over 8.5 2.2 | Brandon Williams: Under 8.5 1.6 | Brook Lopez: Over 8.5 2.3 | Brook Lopez: Under 8.5 1.55 | Max Strus: Over 7.5 1.55 | Max Strus: Under 7.5 2.3 | Gui Santos: Over 7.5 1.88 | Gui Santos: Under 7.5 1.83 | Kobe Sanders: Over 6.5 1.88 | Kobe Sanders: Under 6.5 1.83 | Georges Niang: Over 4.5 1.75 | Georges Niang: Under 4.5 1.95 | Draymond Green: Over 4.5 2.1 | Draymond Green: Under 4.5 1.65
+- **Total Free Throws Attempted [Kobe Sanders]**: Stephen Curry: Over 5.5 2 | Stephen Curry: Under 5.5 1.72 | Brandon Ingram: Over 4.5 2 | Brandon Ingram: Under 4.5 1.72 | Yaxel Lendeborg: Over 4.5 2.1 | Yaxel Lendeborg: Under 4.5 1.65 | Brandon Williams: Over 3.5 1.8 | Brandon Williams: Under 3.5 1.9 | Darius Garland: Over 3.5 2 | Darius Garland: Under 3.5 1.72 | Brandin Podziemski: Over 2.5 1.72 | Brandin Podziemski: Under 2.5 2 | Aaron Gordon: Over 2.5 1.86 | Aaron Gordon: Under 2.5 1.86 | Gui Santos: Over 2.5 2.4 | Gui Santos: Under 2.5 1.5 | Brook Lopez: Over 1.5 1.9 | Brook Lopez: Under 1.5 1.8 | Kobe Sanders: Over 0.5 2.05 | Kobe Sanders: Under 0.5 1.7 | Max Strus: Over 0.5 2.2 | Max Strus: Under 0.5 1.6 | Draymond Green: Over 0.5 2.2 | Draymond Green: Under 0.5 1.6 | Georges Niang: Over 0.5 2.7 | Georges Niang: Under 0.5 1.4
+- **Top Three Point Shots Scorer in the Game**: Stephen Curry: Stephen Curry 1.44 | Brandin Podziemski: Brandin Podziemski 4.25 | Darius Garland: Darius Garland 4.8 | Max Strus: Max Strus 5.3 | Yaxel Lendeborg: Yaxel Lendeborg 8 | Brook Lopez: Brook Lopez 8.5 | Brandon Ingram: Brandon Ingram 9 | Kobe Sanders: Kobe Sanders 9 | Aaron Gordon: Aaron Gordon 13.5 | Gui Santos: Gui Santos 14 | Georges Niang: Georges Niang 14.5 | Brandon Williams: Brandon Williams 21 | Draymond Green: Draymond Green 26
+- **Top in Turnovers in the Game**: Darius Garland: Darius Garland 2.22 | Brandon Ingram: Brandon Ingram 3.15 | Yaxel Lendeborg: Yaxel Lendeborg 3.25 | Stephen Curry: Stephen Curry 3.55 | Brandin Podziemski: Brandin Podziemski 5.3 | Draymond Green: Draymond Green 6 | Gui Santos: Gui Santos 7 | Max Strus: Max Strus 8 | Aaron Gordon: Aaron Gordon 8.25 | Brandon Williams: Brandon Williams 8.25 | Kobe Sanders: Kobe Sanders 11.75 | Brook Lopez: Brook Lopez 12 | Georges Niang: Georges Niang 15.5
+- **Top Two-Point Shots Scorer in a Game**: Brandon Ingram: Brandon Ingram 2.42 | Yaxel Lendeborg: Yaxel Lendeborg 2.57 | Darius Garland: Darius Garland 3.25 | Stephen Curry: Stephen Curry 4 | Aaron Gordon: Aaron Gordon 5.7 | Brandin Podziemski: Brandin Podziemski 9.75 | Brandon Williams: Brandon Williams 10 | Brook Lopez: Brook Lopez 13.5 | Gui Santos: Gui Santos 14 | Kobe Sanders: Kobe Sanders 29 | Max Strus: Max Strus 37 | Draymond Green: Draymond Green 40 | Georges Niang: Georges Niang 40
+- **Top in Free Throws Scored in a Game**: Stephen Curry: Stephen Curry 2.1 | Brandon Ingram: Brandon Ingram 3.55 | Yaxel Lendeborg: Yaxel Lendeborg 4.8 | Brandon Williams: Brandon Williams 5 | Darius Garland: Darius Garland 5.1 | Aaron Gordon: Aaron Gordon 6 | Brandin Podziemski: Brandin Podziemski 6.3 | Gui Santos: Gui Santos 11 | Brook Lopez: Brook Lopez 21 | Kobe Sanders: Kobe Sanders 27 | Max Strus: Max Strus 30 | Draymond Green: Draymond Green 32 | Georges Niang: Georges Niang 35
+- **Top in Steals in a Game**: Brandin Podziemski: Brandin Podziemski 3.4 | Darius Garland: Darius Garland 3.85 | Stephen Curry: Stephen Curry 3.95 | Draymond Green: Draymond Green 3.95 | Yaxel Lendeborg: Yaxel Lendeborg 3.95 | Brandon Ingram: Brandon Ingram 4.05 | Kobe Sanders: Kobe Sanders 4.15 | Aaron Gordon: Aaron Gordon 4.65 | Gui Santos: Gui Santos 4.8 | Max Strus: Max Strus 5.1 | Brandon Williams: Brandon Williams 5.2 | Brook Lopez: Brook Lopez 5.5 | Georges Niang: Georges Niang 8.25
+- **Top in Blocks in the Game**: Brook Lopez: Brook Lopez 2.18 | Yaxel Lendeborg: Yaxel Lendeborg 2.6 | Brandon Ingram: Brandon Ingram 3 | Draymond Green: Draymond Green 3.4 | Aaron Gordon: Aaron Gordon 3.95 | Brandin Podziemski: Brandin Podziemski 4 | Gui Santos: Gui Santos 4.75 | Brandon Williams: Brandon Williams 5.1 | Kobe Sanders: Kobe Sanders 5.7 | Darius Garland: Darius Garland 5.9 | Max Strus: Max Strus 6.4 | Stephen Curry: Stephen Curry 6.5 | Georges Niang: Georges Niang 6.8
+- **Way of first point**: Free Throw 8.5 | Two Point Shot 1.42 | Three Point Shot 3.3
+- **1st Quarter - Result**: Los Angeles Clippers 2.22 | Draw 16 | Golden State Warriors 1.75
+- **1st Quarter - Total Points Los Angeles Clippers**: Over 26.5 1.53 | Under 26.5 2.32 | Over 27.5 1.7 | Under 27.5 2.05 | Over 28.5 1.88 | Under 28.5 1.82 | Over 29.5 2.07 | Under 29.5 1.6 | Over 30.5 2.35 | Under 30.5 1.47
+- **1st Quarter - Total Points Golden State Warriors**: Over 27.5 1.5 | Under 27.5 2.42 | Over 28.5 1.62 | Under 28.5 2.15 | Over 29.5 1.82 | Under 29.5 1.9 | Over 30.5 1.98 | Under 30.5 1.67 | Over 31.5 2.32 | Under 31.5 1.53
+- **1st Quarter - Race to X Points**: Los Angeles Clippers to 10 1.98 | Golden State Warriors to 10 1.75 | Los Angeles Clippers to 15 2.02 | Golden State Warriors to 15 1.7 | Neither to 15 100 | Los Angeles Clippers to 20 2.07 | Golden State Warriors to 20 1.7 | Neither to 20 55
+- **1st Quarter - Winning Margin**: Los Angeles Clippers Wins by 3+ 2.67 | Neither Team Wins by 3+ 3.8 | Golden State Warriors Wins by 3+ 2.15
+- **1st Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **1st Quarter - Total Points Los Angeles Clippers - Odd/Even**: Odd 1.91 | Even 1.9
+- **1st Quarter - Total Points Golden State Warriors - Odd/Even**: Odd 1.91 | Even 1.9
+- **2nd Quarter - Result**: Los Angeles Clippers 2.35 | Draw 16 | Golden State Warriors 1.7
+- **2nd Quarter - Winner**: Los Angeles Clippers 2.3 | Golden State Warriors 1.62
+- **2nd Quarter - Handicap**: Los Angeles Clippers +1.5 0 1.93 | Golden State Warriors -1.5 0 1.85
+- **2nd Quarter - Total Points**: Over 57.5 1.83 | Under 57.5 1.95
+- **2nd Quarter - Total Points Los Angeles Clippers**: Over 28.5 1.95 | Under 28.5 1.75
+- **2nd Quarter - Total Points Golden State Warriors**: Over 29.5 1.78 | Under 29.5 1.93
+- **2nd Quarter - Race to X Points**: Los Angeles Clippers to 10 2.02 | Golden State Warriors to 10 1.72 | Los Angeles Clippers to 15 2.07 | Golden State Warriors to 15 1.67 | Neither to 15 100 | Los Angeles Clippers to 20 2.12 | Golden State Warriors to 20 1.65 | Neither to 20 60
+- **2nd Quarter - Winning Margin**: Los Angeles Clippers Wins by 3+ 2.95 | Neither Team Wins by 3+ 3.85 | Golden State Warriors Wins by 3+ 2.02
+- **2nd Quarter - Total Points Odd/Even**: Odd 1.9 | Even 1.91
+- **2nd Quarter - Total Points Los Angeles Clippers - Odd/Even**: Odd 1.9 | Even 1.91
+- **2nd Quarter - Total Points Golden State Warriors - Odd/Even**: Odd 1.9 | Even 1.91
+- **3rd Quarter - Result**: Los Angeles Clippers 2.42 | Draw 16 | Golden State Warriors 1.65
+- **3rd Quarter - Winner**: Los Angeles Clippers 2.37 | Golden State Warriors 1.6
+- **3rd Quarter - Handicap**: Los Angeles Clippers +2.5 0 1.82 | Golden State Warriors -2.5 0 1.95
+- **3rd Quarter - Total Points**: Over 57.5 1.93 | Under 57.5 1.83
+- **3rd Quarter - Total Points Los Angeles Clippers**: Over 27.5 1.85 | Under 27.5 1.85
+- **3rd Quarter - Total Points Golden State Warriors**: Over 29.5 1.83 | Under 29.5 1.88
+- **3rd Quarter - Race to X Points**: Los Angeles Clippers to 10 2.07 | Golden State Warriors to 10 1.67 | Los Angeles Clippers to 15 2.12 | Golden State Warriors to 15 1.65 | Neither to 15 100 | Los Angeles Clippers to 20 2.2 | Golden State Warriors to 20 1.62 | Neither to 20 50
+- **3rd Quarter - Winning Margin**: Los Angeles Clippers Wins by 3+ 3.1 | Neither Team Wins by 3+ 3.85 | Golden State Warriors Wins by 3+ 1.95
+- **3rd Quarter - Total Points Odd/Even**: Odd 1.91 | Even 1.9
+- **3rd Quarter - Total Points Los Angeles Clippers - Odd/Even**: Odd 1.9 | Even 1.91
+- **3rd Quarter - Total Points Golden State Warriors - Odd/Even**: Odd 1.91 | Even 1.9
+- **4th Quarter - Result**: Los Angeles Clippers 2.15 | Draw 16 | Golden State Warriors 1.8
+- **4th Quarter - Winner**: Los Angeles Clippers 2.1 | Golden State Warriors 1.75
+- **4th Quarter - Handicap**: Los Angeles Clippers +1.5 0 1.82 | Golden State Warriors -1.5 0 1.95
+- **4th Quarter - Total Points**: Over 55.5 1.9 | Under 55.5 1.88
+- **4th Quarter - Total Points Los Angeles Clippers**: Over 27.5 1.93 | Under 27.5 1.78
+- **4th Quarter - Total Points Golden State Warriors**: Over 28.5 1.91 | Under 28.5 1.8
+- **4th Quarter - Race to X Points**: Los Angeles Clippers to 10 1.95 | Golden State Warriors to 10 1.78 | Los Angeles Clippers to 15 1.98 | Golden State Warriors to 15 1.75 | Neither to 15 100 | Los Angeles Clippers to 20 2.02 | Golden State Warriors to 20 1.75 | Neither to 20 40
+- **4th Quarter - Winning Margin**: Los Angeles Clippers Wins by 3+ 2.7 | Neither Team Wins by 3+ 3.9 | Golden State Warriors Wins by 3+ 2.15
+- **4th Quarter - Total Points Odd/Even**: Odd 1.91 | Even 1.9
+- **4th Quarter - Total Points Los Angeles Clippers - Odd/Even**: Odd 1.93 | Even 1.88
+- **4th Quarter - Total Points Golden State Warriors - Odd/Even**: Odd 1.91 | Even 1.9
+- **Win All Quarters**: Los Angeles Clippers 27 | Neither 1.05 | Golden State Warriors 7.8
+- **Team With Highest Scoring Quarter**: Los Angeles Clippers 2.6 | Draw 10.75 | Golden State Warriors 1.62
+- **Highest Scoring Quarter**: 1st Quarter 3.35 | 2nd Quarter 3.45 | 3rd Quarter 3.75 | 4th Quarter 4.9 | Draw 14.5
+- **1st Half - Result**: Los Angeles Clippers 2.45 | Draw 20 | Golden State Warriors 1.62
+- **1st Half - Total Points Odd/Even**: Odd 1.91 | Even 1.9
+- **1st Half - Total Points Los Angeles Clippers - Odd/Even**: Odd 1.9 | Even 1.91
+- **1st Half - Total Points Golden State Warriors - Odd/Even**: Odd 1.91 | Even 1.9
+- **Second Half - Result**: Los Angeles Clippers 2.42 | Draw 22 | Golden State Warriors 1.62
+- **Second Half - Winner**: Los Angeles Clippers 2.4 | Golden State Warriors 1.57
+- **Second Half - Handicap**: Los Angeles Clippers +3.5 0 1.85 | Golden State Warriors -3.5 0 1.98
+- **Second Half - Total Points**: Over 112.5 1.87 | Under 112.5 1.93
+- **Second Half - Total Points Los Angeles Clippers**: Over 54.5 1.8 | Under 54.5 1.9
+- **Second Half - Total Points Golden State Warriors**: Over 57.5 1.8 | Under 57.5 1.9
+- **Win All Halves**: Los Angeles Clippers 7.7 | Neither 1.57 | Golden State Warriors 2.85
+- **Team with highest scoring Half**: Los Angeles Clippers 2.67 | Draw 16 | Golden State Warriors 1.53
+- **Halftime with the most scored points**: 1st Half 1.67 | Draw 30 | Second Half 2.18
+- **Match Total Three Point Shots Scored**: Over 28.5 1.85 | Under 28.5 1.82
+- **Team With Most Three Pointers Scored**: Los Angeles Clippers 2.32 | Draw 6.9 | Golden State Warriors 1.65
+- **Team Total Three Point Shots Scored - Los Angeles Clippers**: Over 13.5 1.75 | Under 13.5 1.93
+- **Team Total Three Point Shots Scored - Golden State Warriors**: Over 14.5 1.78 | Under 14.5 1.88
+- **Match Total Free Throws Scored**: Over 35.5 1.8 | Under 35.5 1.87
+- **Team Total Free Throws Scored - Los Angeles Clippers**: Over 16.5 1.78 | Under 16.5 1.91
+- **Team Total Free Throws Scored - Golden State Warriors**: Over 18.5 1.83 | Under 18.5 1.85
+- **Team With Most Free Throws Scored**: Los Angeles Clippers 2.25 | Draw 11.5 | Golden State Warriors 1.7
+- **Match Total Two Point Shots Scored**: Over 53.5 1.8 | Under 53.5 1.88
+- **Team Total Two Point Shots Scored - Los Angeles Clippers**: Over 26.5 1.85 | Under 26.5 1.82
+- **Team Total Two Point Shots Scored - Golden State Warriors**: Over 27.5 1.91 | Under 27.5 1.75
+- **Team With Most Two Points Shots Scored**: Los Angeles Clippers 2.22 | Draw 9 | Golden State Warriors 1.8
+- **Total Points Range 3-way (222 - 237)**: 238+ 2.62 | 222 - 237 2.77 | 0 - 221 2.6
+- **Winning Margin 12-Way**: Los Angeles Clippers Win by 1-5 6.7 | Los Angeles Clippers Win by 6-10 9 | Los Angeles Clippers Win by 11-15 13.5 | Los Angeles Clippers Win by 16-20 20 | Los Angeles Clippers Win by 21-25 32 | Los Angeles Clippers Win by 26+ 37 | Golden State Warriors Win by 1-5 5.7 | Golden State Warriors Win by 6-10 5.5 | Golden State Warriors Win by 11-15 6.4 | Golden State Warriors Win by 16-20 8.25 | Golden State Warriors Win by 21-25 11.75 | Golden State Warriors Win by 26+ 7.4
+- **Winning Margin 3-Way**: Los Angeles Clippers Wins by 6+ 4.05 | Neither Team Wins by 6+ 3.2 | Golden State Warriors Wins by 6+ 1.82
+- **Winning Margin 14-Way**: Los Angeles Clippers Win by 1-2 13.5 | Los Angeles Clippers Win by 3-6 8.75 | Los Angeles Clippers Win by 7-9 13 | Los Angeles Clippers Win by 10-13 13.5 | Los Angeles Clippers Win by 14-16 19.5 | Los Angeles Clippers Win by 17-20 21 | Los Angeles Clippers Win by 21+ 21 | Golden State Warriors Win by 1-2 13 | Golden State Warriors Win by 3-6 7.1 | Golden State Warriors Win by 7-9 8.75 | Golden State Warriors Win by 10-13 7.7 | Golden State Warriors Win by 14-16 11 | Golden State Warriors Win by 17-20 10.25 | Golden State Warriors Win by 21+ 5.2
+- **Way of last point**: Free Throw 2.57 | Two Point Shot 2.18 | Three Point Shot 3.95
+- **Game Winning Buzzer Beater**: Yes 30 | No 1.002
+- **Total Points Range 11-Way**: 151-160 200 | 161-170 175 | 171-180 90 | 181-190 37 | 191-200 16 | 201-210 8 | 211-220 5 | 221-230 4 | 231-240 4.15 | 241+ 3.05
+- **Last Team to Score**: Los Angeles Clippers 1.87 | Golden State Warriors 1.8
+- **Total Points - Odd/Even**: Odd 1.87 | Even 1.95
+- **Total Points Los Angeles Clippers - Odd/Even**: Odd 1.91 | Even 1.9
+- **Total Points Golden State Warriors - Odd/Even**: Odd 1.91 | Even 1.9
