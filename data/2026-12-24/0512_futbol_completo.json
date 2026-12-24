@@ -1,0 +1,21 @@
+{
+ "generado": "2026-12-24T05:12:43.373469-03:00",
+ "deporte": "futbol",
+ "modo": "completo",
+ "input": {
+  "country": "CL",
+  "sport": "football",
+  "hoursAhead": "24",
+  "maxEvents": 6,
+  "markets": [
+   "all"
+  ],
+  "searchQueries": [
+   "Trabzonspor - Sebat Genclik Spor",
+   "Besiktas JK - Eskisehirspor",
+   "Ceramica Cleopatra - Al-Ahly Cairo",
+   "Petrojet Suez SC - Modern Sport Club"
+  ]
+ },
+ "partidos": []
+}
