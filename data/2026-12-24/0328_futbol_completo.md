@@ -1,0 +1,312 @@
+# Cuotas Betano Chile — futbol — 24/12/2026 03:28 (hora Chile)
+Modo: completo · Eventos: 4
+
+## Premier League
+### Ceramica Cleopatra - Al-Ahly Cairo · 24/12 15:00
+- **Match Result**: 1 4.75 | X 3.4 | 2 1.75
+- **Over/Under Total Goals**: Over 0.5 1.07 | Under 0.5 7 | Over 1.5 1.31 | Under 1.5 3.15 | Over 2.5 1.93 | Under 2.5 1.78 | Over 3.5 3.15 | Under 3.5 1.31 | Over 4.5 5.5 | Under 4.5 1.11 | Over 5.5 8.75 | Under 5.5 1.04 | Over 6.5 11 | Under 6.5 1.01
+- **Double Chance**: Ceramica Cleopatra or Draw 2.07 | Ceramica Cleopatra or Al-Ahly Cairo 1.28 | Al-Ahly Cairo or Draw 1.19
+- **Both Teams to Score**: Yes 1.82 | No 1.88
+- **Over/Under Corners**: Over 8.5 1.67 | Under 8.5 2.07 | Over 9.5 2.1 | Under 9.5 1.65 | Over 10.5 2.82 | Under 10.5 1.38
+- **First-Half Result**: Ceramica Cleopatra 4.85 | Draw 2.15 | Al-Ahly Cairo 2.3
+- **Over/Under First Half Goals**: Over 0.5 1.39 | Under 0.5 2.8 | Over 1.5 2.6 | Under 1.5 1.44 | Over 2.5 5.6 | Under 2.5 1.11 | Over 3.5 9.75 | Under 3.5 1.025
+- **Over/Under 1st Half Corners**: Over 4.5 2.07 | Under 4.5 1.67
+- **Ceramica Cleopatra - Over/Under Total Goals**: Over 0.5 1.57 | Under 0.5 2.3 | Over 1.5 3.6 | Under 1.5 1.26 | Over 2.5 8.25 | Under 2.5 1.05
+- **Al-Ahly Cairo - Over/Under Total Goals**: Over 0.5 1.18 | Under 0.5 4.55 | Over 1.5 1.85 | Under 1.5 1.88 | Over 2.5 3.6 | Under 2.5 1.26 | Over 3.5 7.3 | Under 3.5 1.07 | Over 4.5 11.5 | Under 4.5 1.015
+- **Both Teams to Score or Over 2.5**: Yes 1.55 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.3
+- **Draw No Bet**: Ceramica Cleopatra 3.3 | Al-Ahly Cairo 1.28
+- **Handicap Match Result**: Ceramica Cleopatra -1 0 12 | Draw -1 0 6 | Al-Ahly Cairo +1 0 1.19 | Ceramica Cleopatra +1 0 2.07 | Draw +1 0 3.5 | Al-Ahly Cairo -1 0 3.1 | Ceramica Cleopatra +2 0 1.36 | Draw +2 0 4.9 | Al-Ahly Cairo -2 0 6.6
+- **Halftime/Full Time**: Ceramica Cleopatra / Ceramica Cleopatra 8 | Ceramica Cleopatra / Draw 14 | Ceramica Cleopatra / Al-Ahly Cairo 24 | Draw / Ceramica Cleopatra 9.75 | Draw / Draw 4.85 | Draw / Al-Ahly Cairo 4.45 | Al-Ahly Cairo / Ceramica Cleopatra 50 | Al-Ahly Cairo / Draw 14.5 | Al-Ahly Cairo / Al-Ahly Cairo 2.62
+- **Correct Score**: 1 - 0 13 | 2 - 0 29 | 2 - 1 15 | 3 - 0 90 | 3 - 1 45 | 3 - 2 45 | 4 - 0 350 | 4 - 1 175 | 4 - 2 175 | 4 - 3 250 | 5 - 1 900 | 5 - 2 900 | 0 - 0 7 | 1 - 1 6.6 | 2 - 2 15 | 3 - 3 70 | 4 - 4 500 | 0 - 1 6.5 | 0 - 2 7.9 | 1 - 2 8 | 0 - 3 14 | 1 - 3 14 | 2 - 3 27 | 0 - 4 32 | 1 - 4 32 | 2 - 4 60 | 3 - 4 175 | 0 - 5 90 | 1 - 5 90 | 2 - 5 175 | 3 - 5 500 | 0 - 6 300 | 1 - 6 300 | 2 - 6 600
+- **Next Team to Score (Goal 1)**: Ceramica Cleopatra 2.67 | No Score 7 | Al-Ahly Cairo 1.6
+- **Over/Under First Half Goals Ceramica Cleopatra**: Over 0.5 2.55 | Under 0.5 1.45 | Over 1.5 7.6 | Under 1.5 1.05
+- **Over/Under First Half Goals Al-Ahly Cairo**: Over 0.5 1.72 | Under 0.5 2 | Over 1.5 4.3 | Under 1.5 1.18 | Over 2.5 9.25 | Under 2.5 1.03
+- **Over/Under Second Half Goals**: Over 0.5 1.27 | Under 0.5 3.4 | Over 1.5 2.2 | Under 1.5 1.6 | Over 2.5 4.45 | Under 2.5 1.17
+- **Goals**: 0-2 1.78 | 0-3 1.31 | 0-4 1.11 | 1-2 1.95 | 1-3 1.42 | 1-4 1.2 | 1-5 1.12 | 2-4 1.5 | 2-5 1.36 | 2-6 1.31 | 3-4 2.3 | 3-5 1.98 | 3-6 1.87 | 5-6 6.2
+- **Goals (extra)**: 0-1 3.15 | 2-3 1.95 | 4-6 3.4 | 7+ 11
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.8
+- **Corners 3-Way**: Over 8 1.67 | Exactly 8 5.9 | Under 8 2.87 | Over 9 2.1 | Exactly 9 6.1 | Under 9 2.07 | Over 10 2.82 | Exactly 10 6.2 | Under 10 1.65
+- **First Half Corners 3-Way**: Over 4 2.07 | Exactly 4 3.7 | Under 4 2.3
+- **Total Corners**: 0-5 7.6 | 6-8 2.62 | 9-11 2.47 | 12-14 5.1 | 15+ 15.5
+- **Match Result with Over/Under (2.5)**: Ceramica Cleopatra and Over 2.5 7.9 | Ceramica Cleopatra and Under 2.5 9.25 | Al-Ahly Cairo and Over 2.5 2.8 | Al-Ahly Cairo and Under 2.5 3.75 | Draw and Over 2.5 12.5 | Draw and Under 2.5 4.15
+- **Match Result with Over/Under (3.5)**: Ceramica Cleopatra and Over 3.5 17 | Ceramica Cleopatra and Under 3.5 5.8 | Al-Ahly Cairo and Over 3.5 5.1 | Al-Ahly Cairo and Under 3.5 2.35 | Draw and Over 3.5 12 | Draw and Under 3.5 4.15
+- **Double Chance with Over/Under (1.5)**: Ceramica Cleopatra or Al-Ahly Cairo and Over 1.5 1.72 | Ceramica Cleopatra or Al-Ahly Cairo and Under 1.5 4.55 | Ceramica Cleopatra or Draw and Over 1.5 2.85 | Ceramica Cleopatra or Draw and Under 1.5 5.9 | Al-Ahly Cairo or Draw and Over 1.5 1.57 | Al-Ahly Cairo or Draw and Under 1.5 4.1
+- **Double Chance with Over/Under (2.5)**: Ceramica Cleopatra or Al-Ahly Cairo and Over 2.5 2.2 | Ceramica Cleopatra or Al-Ahly Cairo and Under 2.5 2.87 | Ceramica Cleopatra or Draw and Over 2.5 5.2 | Ceramica Cleopatra or Draw and Under 2.5 3.1 | Al-Ahly Cairo or Draw and Over 2.5 2.42 | Al-Ahly Cairo or Draw and Under 2.5 2.12
+- **Double Chance with Over/Under (3.5)**: Ceramica Cleopatra or Al-Ahly Cairo and Over 3.5 4.2 | Ceramica Cleopatra or Al-Ahly Cairo and Under 3.5 1.78 | Ceramica Cleopatra or Draw and Over 3.5 7.7 | Ceramica Cleopatra or Draw and Under 3.5 2.6 | Al-Ahly Cairo or Draw and Over 3.5 3.85 | Al-Ahly Cairo or Draw and Under 3.5 1.6
+- **Double Chance with Over/Under (4.5)**: Ceramica Cleopatra or Al-Ahly Cairo and Over 4.5 6.8 | Ceramica Cleopatra or Al-Ahly Cairo and Under 4.5 1.52 | Ceramica Cleopatra or Draw and Over 4.5 18.5 | Ceramica Cleopatra or Draw and Under 4.5 2.15 | Al-Ahly Cairo or Draw and Over 4.5 7.7 | Al-Ahly Cairo or Draw and Under 4.5 1.34
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.37 | No and Over 2.5 8.25 | Yes and Under 2.5 6.6 | No and Under 2.5 2.32
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 3.7 | No and Over 3.5 21 | Yes and Under 3.5 3.15 | No and Under 3.5 2.02
+- **Match Result / Both Teams to Score**: Ceramica Cleopatra / Yes 8.75 | Ceramica Cleopatra / No 8.5 | Draw / Yes 4.5 | Draw / No 7 | Al-Ahly Cairo / Yes 3.75 | Al-Ahly Cairo / No 2.8
+- **Double Chance / Both Teams to Score**: Ceramica Cleopatra or Al-Ahly Cairo and Yes 2.82 | Ceramica Cleopatra or Al-Ahly Cairo and No 2.27 | Ceramica Cleopatra or Draw and Yes 3.25 | Ceramica Cleopatra or Draw and No 5 | Al-Ahly Cairo or Draw and Yes 2.22 | Al-Ahly Cairo or Draw and No 2.32
+- **Halftime Double Chance**: Ceramica Cleopatra or Draw 1.57 | Ceramica Cleopatra or Al-Ahly Cairo 1.6 | Al-Ahly Cairo or Draw 1.18
+- **Handicap First Half**: Ceramica Cleopatra +1 0 1.57 | Draw +1 0 3.25 | Al-Ahly Cairo -1 0 6.7
+- **Win Either Half**: Ceramica Cleopatra 2.42 | Al-Ahly Cairo 1.38
+- **Half- or Full-Time Result**: Ceramica Cleopatra 3.15 | Draw 1.72 | Al-Ahly Cairo 1.53
+- **Halftime/Full Time - Double Chance**: Ceramica Cleopatra or Draw / Ceramica Cleopatra or Draw 2.4 | Ceramica Cleopatra or Draw / Ceramica Cleopatra or Al-Ahly Cairo 2.45 | Ceramica Cleopatra or Draw / Al-Ahly Cairo or Draw 2.18 | Ceramica Cleopatra or Al-Ahly Cairo / Ceramica Cleopatra or Draw 4.35 | Ceramica Cleopatra or Al-Ahly Cairo / Ceramica Cleopatra or Al-Ahly Cairo 2 | Ceramica Cleopatra or Al-Ahly Cairo / Al-Ahly Cairo or Draw 2.05 | Al-Ahly Cairo or Draw / Ceramica Cleopatra or Draw 3 | Al-Ahly Cairo or Draw / Ceramica Cleopatra or Al-Ahly Cairo 1.57 | Al-Ahly Cairo or Draw / Al-Ahly Cairo or Draw 1.33
+- **Next Team to Score First Half (Goal 1)**: Ceramica Cleopatra 3.5 | No Score 2.8 | Al-Ahly Cairo 2.1
+- **Both Teams to Score in First Half**: Yes 3.95 | No 1.21
+- **Correct Score in the First Half**: 1 - 0 6.5 | 2 - 0 26 | 2 - 1 29 | 3 - 0 150 | 3 - 1 175 | 3 - 2 350 | 0 - 0 2.8 | 1 - 1 7 | 2 - 2 60 | 0 - 1 3.6 | 0 - 2 8.5 | 1 - 2 17 | 0 - 3 29 | 1 - 3 60 | 2 - 3 200 | 0 - 4 120 | 1 - 4 250
+- **Halftime Draw No Bet**: Ceramica Cleopatra 2.85 | Al-Ahly Cairo 1.37
+- **Goal Scored in both Halves**: Yes 1.78 | No 1.93
+- **Half With Most Goals**: First Half 2.8 | Second Half 2.15 | Tie 3.2
+- **Ceramica Cleopatra to Win Both Halves**: Yes 8.5 | No 1.015
+- **Al-Ahly Cairo to Win Both Halves**: Yes 4.2 | No 1.16
+- **Second-Half Result**: Ceramica Cleopatra 4.6 | Draw 2.45 | Al-Ahly Cairo 2.12
+- **Second-Half Double Chance**: Ceramica Cleopatra or Draw 1.65 | Ceramica Cleopatra or Al-Ahly Cairo 1.5 | Al-Ahly Cairo or Draw 1.19
+- **First Half Ceramica Cleopatra Exact Total Goals**: 0 1.45 | 1 2.92 | 2+ 7.6
+- **First Half Al-Ahly Cairo Exact Total Goals**: 0 2 | 1 2.4 | 2+ 4.3
+- **Second Half - Over/Under Total Goals Ceramica Cleopatra**: Over 0.5 2.3 | Under 0.5 1.55 | Over 1.5 6.6 | Under 1.5 1.08
+- **Second Half - Over/Under Total Goals Al-Ahly Cairo**: Over 0.5 1.55 | Under 0.5 2.3 | Over 1.5 3.55 | Under 1.5 1.25 | Over 2.5 7.9 | Under 2.5 1.05
+- **First Half Total Goals**: 0 2.8 | 1 2.57 | 2 3.9 | 3 9 | 4+ 9.75
+- **Halftime/Full Time and Over/Under Goals**: Ceramica Cleopatra / Ceramica Cleopatra and Over 2.5 14 | Ceramica Cleopatra / Ceramica Cleopatra and Under 2.5 19 | Ceramica Cleopatra / Draw and Over 2.5 35 | Ceramica Cleopatra / Draw and Under 2.5 25 | Draw / Ceramica Cleopatra and Over 2.5 22 | Draw / Ceramica Cleopatra and Under 2.5 18 | Draw / Draw and Over 2.5 30 | Draw / Draw and Under 2.5 5.8 | Draw / Al-Ahly Cairo and Over 2.5 9.5 | Draw / Al-Ahly Cairo and Under 2.5 8.25 | Al-Ahly Cairo / Draw and Over 2.5 40 | Al-Ahly Cairo / Draw and Under 2.5 25 | Al-Ahly Cairo / Al-Ahly Cairo and Over 2.5 4.2 | Al-Ahly Cairo / Al-Ahly Cairo and Under 2.5 6.4
+- **Halftime/Full Time and Over/Under Goals**: Ceramica Cleopatra / Ceramica Cleopatra and Over 3.5 28 | Ceramica Cleopatra / Ceramica Cleopatra and Under 3.5 11.5 | Ceramica Cleopatra / Draw and Over 3.5 35 | Ceramica Cleopatra / Draw and Under 3.5 24 | Draw / Ceramica Cleopatra and Over 3.5 60 | Draw / Ceramica Cleopatra and Under 3.5 12 | Draw / Draw and Over 3.5 30 | Draw / Draw and Under 3.5 5.8 | Draw / Al-Ahly Cairo and Over 3.5 21 | Draw / Al-Ahly Cairo and Under 3.5 5.7 | Al-Ahly Cairo / Draw and Over 3.5 40 | Al-Ahly Cairo / Draw and Under 3.5 25 | Al-Ahly Cairo / Al-Ahly Cairo and Over 3.5 7.3 | Al-Ahly Cairo / Al-Ahly Cairo and Under 3.5 3.9
+- **Ceramica Cleopatra to Score in Both Halves**: Yes 5.2 | No 1.13
+- **Al-Ahly Cairo to Score in Both Halves**: Yes 2.7 | No 1.4
+- **Winning Margin**: Ceramica Cleopatra to win by exactly 1 goal 6 | Ceramica Cleopatra to win by exactly 2 goals 18 | Ceramica Cleopatra to win by 3 or more goals 50 | Draw 3.4 | Al-Ahly Cairo to win by exactly 1 goal 3.5 | Al-Ahly Cairo to win by exactly 2 goals 4.9 | Al-Ahly Cairo to win by 3 or more goals 6.6
+- **Run of Play**: Ceramica Cleopatra to score first and win 5.4 | Ceramica Cleopatra to score first and draw 8.25 | Ceramica Cleopatra to score first and lose 10.75 | Al-Ahly Cairo to score first and win 1.95 | Al-Ahly Cairo to score first and draw 9 | Al-Ahly Cairo to score first and lose 26 | No Score 7
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 9 | (0-1) (0-2) or (0-3) 3.1 | (4-0) (5-0) or (6-0) 300 | (0-4) (0-5) or (0-6) 23 | (2-1) (3-1) or (4-1) 11.25 | (1-2) (1-3) or (1-4) 4.85 | (3-2) (4-2) (4-3) or (5-1) 35 | (2-3) (2-4) (3-4) or (1-5) 16 | Al-Ahly Cairo to win by any other score 70 | Score Draw 4.5 | No Score 7
+- **Anytime Correct Score**: 1 - 0 2.67 | 2 - 0 8.75 | 2 - 1 6.3 | 3 - 0 35 | 3 - 1 22 | 3 - 2 25 | 4 - 0 175 | 4 - 1 100 | 4 - 2 110 | 4 - 3 200 | 1 - 1 2.47 | 2 - 2 7.9 | 3 - 3 45 | 0 - 1 1.6 | 0 - 2 2.85 | 1 - 2 3.7 | 0 - 3 6.2 | 1 - 3 7.4 | 2 - 3 15 | 0 - 4 16 | 1 - 4 18.5 | 2 - 4 37 | 3 - 4 110 | 0 - 5 50 | 1 - 5 55 | 2 - 5 120 | 3 - 5 350 | 0 - 6 200 | 1 - 6 250
+- **Asian Handicap (Current Score 0 - 0)**: Ceramica Cleopatra +0.5 2.05 | Al-Ahly Cairo -0.5 1.72 | Ceramica Cleopatra +1.0 1.57 | Al-Ahly Cairo -1.0 2.32
+- **Asian (Over/Under) Goals**: Over 2.0 1.5 | Under 2.0 2.5 | Over 2.5 1.93 | Under 2.5 1.8 | Over 3.0 2.62 | Under 3.0 1.45
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Ceramica Cleopatra 0.0 2.9 | Al-Ahly Cairo 0.0 1.38 | Ceramica Cleopatra +0.5 1.57 | Al-Ahly Cairo -0.5 2.3
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.39 | Under 0.5 2.85 | Over 1.0 1.8 | Under 1.0 1.95 | Over 1.5 0 2.62 | Under 1.5 0 1.45
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4 | No Goal Before Minute 10:00 1.2 | Goal Before Minute 20:00 2.4 | No Goal Before Minute 20:00 1.5 | Goal Before Minute 30:00 1.8 | No Goal Before Minute 30:00 1.9 | Goal Before Minute 40:00 1.5 | No Goal Before Minute 40:00 2.4 | Goal Before Minute 50:00 1.32 | No Goal Before Minute 50:00 3.1 | Goal Before Minute 60:00 1.22 | No Goal Before Minute 60:00 3.8 | Goal Before Minute 70:00 1.16 | No Goal Before Minute 70:00 4.65 | Goal Before Minute 80:00 1.11 | No Goal Before Minute 80:00 5.6
+- **Ceramica Cleopatra Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.2 | No Goal Before Minute 10 10:00 1.06 | Goal Before Minute 20 20:00 4.75 | No Goal Before Minute 20 20:00 1.15 | Goal Before Minute 30 30:00 3.55 | No Goal Before Minute 30 30:00 1.25 | Goal Before Minute 40 40:00 2.85 | No Goal Before Minute 40 40:00 1.37 | Goal Before Minute 50 50:00 2.37 | No Goal Before Minute 50 50:00 1.52 | Goal Before Minute 60 60:00 2.1 | No Goal Before Minute 60 60:00 1.65 | Goal Before Minute 70 70:00 1.9 | No Goal Before Minute 70 70:00 1.82 | Goal Before Minute 80 80:00 1.72 | No Goal Before Minute 80 80:00 2
+- **Al-Ahly Cairo Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.3 | No Goal Before Minute 10 10:00 1.12 | Goal Before Minute 20 20:00 3.2 | No Goal Before Minute 20 20:00 1.3 | Goal Before Minute 30 30:00 2.35 | No Goal Before Minute 30 30:00 1.53 | Goal Before Minute 40 40:00 1.9 | No Goal Before Minute 40 40:00 1.8 | Goal Before Minute 50 50:00 1.62 | No Goal Before Minute 50 50:00 2.15 | Goal Before Minute 60 60:00 1.45 | No Goal Before Minute 60 60:00 2.55 | Goal Before Minute 70 70:00 1.34 | No Goal Before Minute 70 70:00 3 | Goal Before Minute 80 80:00 1.26 | No Goal Before Minute 80 80:00 3.55
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4 | 10:00 - 19:59 5.1 | 20:00 - 29:59 6.1 | 30:00 - 39:59 7.5 | 40:00 - 49:59 9 | 50:00 - 59:59 13 | 60:00 - 69:59 16 | 70:00 - 79:59 20 | 80:00 - 90+ 20 | No Score 7
+- **Time of Next Goal Ceramica Cleopatra (Goal 1)**: 00:00 - 09:59 7.2 | 10:00 - 19:59 10.5 | 20:00 - 29:59 11 | 30:00 - 39:59 11.5 | 40:00 - 49:59 11.5 | 50:00 - 59:59 14 | 60:00 - 69:59 15 | 70:00 - 79:59 16 | 80:00 - 90+ 12.5 | No Score 2.3
+- **Time of Next Goal Al-Ahly Cairo (Goal 1)**: 00:00 - 09:59 5.3 | 10:00 - 19:59 6.5 | 20:00 - 29:59 7.3 | 30:00 - 39:59 8.25 | 40:00 - 49:59 9 | 50:00 - 59:59 11.75 | 60:00 - 69:59 14 | 70:00 - 79:59 16 | 80:00 - 90+ 14.5 | No Score 4.55
+- **Exact Total Goals**: 0 7 | 1 4.6 | 2 3.5 | 3 4.05 | 4 5.9 | 5 10.75 | 6 23 | 7+ 11
+- **Win Rest of Match [0 - 0]**: Ceramica Cleopatra 4.75 | Draw 3.4 | Al-Ahly Cairo 1.75
+- **Second-Half Draw No Bet**: Ceramica Cleopatra 2.9 | Al-Ahly Cairo 1.36
+
+### Petrojet Suez SC - Modern Sport Club · 24/12 15:00
+- **Match Result**: 1 2.95 | X 3 | 2 2.45
+- **Over/Under Total Goals**: Over 0.5 1.1 | Under 0.5 5.8 | Over 1.5 1.45 | Under 1.5 2.55 | Over 2.5 2.32 | Under 2.5 1.53 | Over 3.5 4.15 | Under 3.5 1.19 | Over 4.5 7.2 | Under 4.5 1.06 | Over 5.5 10.25 | Under 5.5 1.02
+- **Double Chance**: Petrojet Suez SC or Draw 1.55 | Petrojet Suez SC or Modern Sport Club 1.35 | Modern Sport Club or Draw 1.4
+- **Both Teams to Score**: Yes 1.98 | No 1.75
+- **Over/Under Corners**: Over 8.5 1.47 | Under 8.5 2.5 | Over 9.5 1.8 | Under 9.5 1.91 | Over 10.5 2.32 | Under 10.5 1.55
+- **First-Half Result**: Petrojet Suez SC 3.7 | Draw 1.9 | Modern Sport Club 3.2
+- **Over/Under First Half Goals**: Over 0.5 1.55 | Under 0.5 2.3 | Over 1.5 3.35 | Under 1.5 1.28 | Over 2.5 7.4 | Under 2.5 1.06 | Over 3.5 11.25 | Under 3.5 1.01
+- **Over/Under 1st Half Corners**: Over 4.5 1.85 | Under 4.5 1.85
+- **Petrojet Suez SC - Over/Under Total Goals**: Over 0.5 1.47 | Under 0.5 2.57 | Over 1.5 3.1 | Under 1.5 1.34 | Over 2.5 7.2 | Under 2.5 1.07 | Over 3.5 12 | Under 3.5 1.015
+- **Modern Sport Club - Over/Under Total Goals**: Over 0.5 1.38 | Under 0.5 2.9 | Over 1.5 2.67 | Under 1.5 1.44 | Over 2.5 6 | Under 2.5 1.11 | Over 3.5 11 | Under 3.5 1.02
+- **Both Teams to Score or Over 2.5**: Yes 1.78 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 1.93
+- **Draw No Bet**: Petrojet Suez SC 2.02 | Modern Sport Club 1.7
+- **Handicap Match Result**: Petrojet Suez SC -1 0 7 | Draw -1 0 4.3 | Modern Sport Club +1 0 1.4 | Petrojet Suez SC +1 0 1.55 | Draw +1 0 3.9 | Modern Sport Club -1 0 5.4 | Petrojet Suez SC +2 0 1.16 | Draw +2 0 6.7 | Modern Sport Club -2 0 13
+- **Halftime/Full Time**: Petrojet Suez SC / Petrojet Suez SC 5 | Petrojet Suez SC / Draw 14.5 | Petrojet Suez SC / Modern Sport Club 35 | Draw / Petrojet Suez SC 6.1 | Draw / Draw 4.1 | Draw / Modern Sport Club 5.3 | Modern Sport Club / Petrojet Suez SC 40 | Modern Sport Club / Draw 14 | Modern Sport Club / Modern Sport Club 4.05
+- **Correct Score**: 1 - 0 7.4 | 2 - 0 13.5 | 2 - 1 11 | 3 - 0 37 | 3 - 1 30 | 3 - 2 45 | 4 - 0 120 | 4 - 1 100 | 4 - 2 150 | 4 - 3 350 | 5 - 0 500 | 5 - 1 450 | 5 - 2 700 | 0 - 0 5.8 | 1 - 1 5.8 | 2 - 2 16.5 | 3 - 3 100 | 0 - 1 6.6 | 0 - 2 10.75 | 1 - 2 9.75 | 0 - 3 26 | 1 - 3 23 | 2 - 3 40 | 0 - 4 80 | 1 - 4 70 | 2 - 4 120 | 3 - 4 300 | 0 - 5 300 | 1 - 5 250 | 2 - 5 450
+- **Next Team to Score (Goal 1)**: Petrojet Suez SC 2.22 | No Score 5.8 | Modern Sport Club 1.98
+- **Over/Under First Half Goals Petrojet Suez SC**: Over 0.5 2.5 | Under 0.5 1.47 | Over 1.5 7.4 | Under 1.5 1.06
+- **Over/Under First Half Goals Modern Sport Club**: Over 0.5 2.27 | Under 0.5 1.57 | Over 1.5 6.6 | Under 1.5 1.08
+- **Over/Under Second Half Goals**: Over 0.5 1.33 | Under 0.5 3.05 | Over 1.5 2.42 | Under 1.5 1.5 | Over 2.5 5.1 | Under 2.5 1.13
+- **Goals**: 0-2 1.53 | 0-3 1.19 | 0-4 1.06 | 1-2 1.75 | 1-3 1.34 | 1-4 1.19 | 1-5 1.13 | 2-4 1.57 | 2-5 1.47 | 2-6 1.42 | 3-4 2.6 | 3-5 2.3 | 3-6 2.2 | 5-6 8.75
+- **Goals (extra)**: 0-1 2.55 | 2-3 1.95 | 4-6 4.55 | 7+ 14
+- **Total Goals Odd/Even**: Odd 1.9 | Even 1.8
+- **Corners 3-Way**: Over 9 1.8 | Exactly 9 6.3 | Under 9 2.5 | Over 10 2.32 | Exactly 10 6.1 | Under 10 1.91 | Over 11 3.1 | Exactly 11 6.8 | Under 11 1.55
+- **First Half Corners 3-Way**: Over 4 1.85 | Exactly 4 3.85 | Under 4 2.57
+- **Total Corners**: 0-5 10 | 6-8 3.05 | 9-11 2.42 | 12-14 4.1 | 15+ 10.5
+- **Match Result with Over/Under (2.5)**: Petrojet Suez SC and Over 2.5 5.7 | Petrojet Suez SC and Under 2.5 5.1 | Modern Sport Club and Over 2.5 4.6 | Modern Sport Club and Under 2.5 4.35 | Draw and Over 2.5 14.5 | Draw and Under 2.5 3.45
+- **Match Result with Over/Under (3.5)**: Petrojet Suez SC and Over 3.5 13 | Petrojet Suez SC and Under 3.5 3.4 | Modern Sport Club and Over 3.5 9.75 | Modern Sport Club and Under 3.5 2.92 | Draw and Over 3.5 14 | Draw and Under 3.5 3.45
+- **Double Chance with Over/Under (1.5)**: Petrojet Suez SC or Modern Sport Club and Over 1.5 2.02 | Petrojet Suez SC or Modern Sport Club and Under 1.5 3.75 | Petrojet Suez SC or Draw and Over 1.5 2.32 | Petrojet Suez SC or Draw and Under 1.5 3.9 | Modern Sport Club or Draw and Over 1.5 2.07 | Modern Sport Club or Draw and Under 1.5 3.7
+- **Double Chance with Over/Under (2.5)**: Petrojet Suez SC or Modern Sport Club and Over 2.5 2.72 | Petrojet Suez SC or Modern Sport Club and Under 2.5 2.52 | Petrojet Suez SC or Draw and Over 2.5 4.35 | Petrojet Suez SC or Draw and Under 2.5 2.2 | Modern Sport Club or Draw and Over 2.5 3.7 | Modern Sport Club or Draw and Under 2.5 2.07
+- **Double Chance with Over/Under (3.5)**: Petrojet Suez SC or Modern Sport Club and Over 3.5 6 | Petrojet Suez SC or Modern Sport Club and Under 3.5 1.7 | Petrojet Suez SC or Draw and Over 3.5 7.2 | Petrojet Suez SC or Draw and Under 3.5 1.83 | Modern Sport Club or Draw and Over 3.5 6.2 | Modern Sport Club or Draw and Under 3.5 1.67
+- **Double Chance with Over/Under (4.5)**: Petrojet Suez SC or Modern Sport Club and Over 4.5 10 | Petrojet Suez SC or Modern Sport Club and Under 4.5 1.5 | Petrojet Suez SC or Draw and Over 4.5 17.5 | Petrojet Suez SC or Draw and Under 4.5 1.6 | Modern Sport Club or Draw and Over 4.5 14.5 | Modern Sport Club or Draw and Under 4.5 1.47
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.75 | No and Over 2.5 12 | Yes and Under 2.5 5.8 | No and Under 2.5 1.95
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 4.75 | No and Over 3.5 40 | Yes and Under 3.5 3 | No and Under 3.5 1.78
+- **Match Result / Both Teams to Score**: Petrojet Suez SC / Yes 6.7 | Petrojet Suez SC / No 4.5 | Draw / Yes 4.4 | Draw / No 5.8 | Modern Sport Club / Yes 5.6 | Modern Sport Club / No 3.75
+- **Double Chance / Both Teams to Score**: Petrojet Suez SC or Modern Sport Club and Yes 3.35 | Petrojet Suez SC or Modern Sport Club and No 2.22 | Petrojet Suez SC or Draw and Yes 2.87 | Petrojet Suez SC or Draw and No 3 | Modern Sport Club or Draw and Yes 2.7 | Modern Sport Club or Draw and No 2.65
+- **Halftime Double Chance**: Petrojet Suez SC or Draw 1.33 | Petrojet Suez SC or Modern Sport Club 1.75 | Modern Sport Club or Draw 1.26
+- **Handicap First Half**: Petrojet Suez SC +1 0 1.33 | Draw +1 0 3.9 | Modern Sport Club -1 0 12
+- **Win Either Half**: Petrojet Suez SC 1.91 | Modern Sport Club 1.72
+- **Half- or Full-Time Result**: Petrojet Suez SC 2.27 | Draw 1.57 | Modern Sport Club 1.98
+- **Halftime/Full Time - Double Chance**: Petrojet Suez SC or Draw / Petrojet Suez SC or Draw 1.75 | Petrojet Suez SC or Draw / Petrojet Suez SC or Modern Sport Club 2.02 | Petrojet Suez SC or Draw / Modern Sport Club or Draw 2.2 | Petrojet Suez SC or Modern Sport Club / Petrojet Suez SC or Draw 3.25 | Petrojet Suez SC or Modern Sport Club / Petrojet Suez SC or Modern Sport Club 2.3 | Petrojet Suez SC or Modern Sport Club / Modern Sport Club or Draw 2.82 | Modern Sport Club or Draw / Petrojet Suez SC or Draw 2.32 | Modern Sport Club or Draw / Petrojet Suez SC or Modern Sport Club 1.88 | Modern Sport Club or Draw / Modern Sport Club or Draw 1.57
+- **Next Team to Score First Half (Goal 1)**: Petrojet Suez SC 3.1 | No Score 2.3 | Modern Sport Club 2.77
+- **Both Teams to Score in First Half**: Yes 4.85 | No 1.14
+- **Correct Score in the First Half**: 1 - 0 4.7 | 2 - 0 17.5 | 2 - 1 30 | 3 - 0 90 | 3 - 1 150 | 3 - 2 500 | 0 - 0 2.3 | 1 - 1 7.9 | 2 - 2 90 | 0 - 1 4.2 | 0 - 2 14 | 1 - 2 27 | 0 - 3 65 | 1 - 3 120 | 2 - 3 450 | 0 - 4 400
+- **Halftime Draw No Bet**: Petrojet Suez SC 2 | Modern Sport Club 1.72
+- **Goal Scored in both Halves**: Yes 2.07 | No 1.67
+- **Half With Most Goals**: First Half 3.2 | Second Half 2.07 | Tie 3
+- **Petrojet Suez SC to Win Both Halves**: Yes 7 | No 1.04
+- **Modern Sport Club to Win Both Halves**: Yes 6.1 | No 1.07
+- **Second-Half Result**: Petrojet Suez SC 3.3 | Draw 2.27 | Modern Sport Club 2.82
+- **Second-Half Double Chance**: Petrojet Suez SC or Draw 1.4 | Petrojet Suez SC or Modern Sport Club 1.57 | Modern Sport Club or Draw 1.32
+- **First Half Petrojet Suez SC Exact Total Goals**: 0 1.47 | 1 2.85 | 2+ 7.4
+- **First Half Modern Sport Club Exact Total Goals**: 0 1.57 | 1 2.72 | 2+ 6.6
+- **Second Half - Over/Under Total Goals Petrojet Suez SC**: Over 0.5 2 | Under 0.5 1.72 | Over 1.5 5.6 | Under 1.5 1.11 | Over 2.5 10.75 | Under 2.5 1.015
+- **Second Half - Over/Under Total Goals Modern Sport Club**: Over 0.5 1.87 | Under 0.5 1.83 | Over 1.5 4.9 | Under 1.5 1.14 | Over 2.5 10 | Under 2.5 1.02
+- **First Half Total Goals**: 0 2.3 | 1 2.5 | 2 4.7 | 3 13 | 4+ 11.25
+- **Halftime/Full Time and Over/Under Goals**: Petrojet Suez SC / Petrojet Suez SC and Over 2.5 9.75 | Petrojet Suez SC / Petrojet Suez SC and Under 2.5 9.75 | Petrojet Suez SC / Draw and Over 2.5 45 | Petrojet Suez SC / Draw and Under 2.5 22 | Draw / Petrojet Suez SC and Over 2.5 16 | Draw / Petrojet Suez SC and Under 2.5 9.75 | Draw / Draw and Over 2.5 37 | Draw / Draw and Under 2.5 4.65 | Draw / Modern Sport Club and Over 2.5 13.5 | Draw / Modern Sport Club and Under 2.5 8.5 | Modern Sport Club / Draw and Over 2.5 45 | Modern Sport Club / Draw and Under 2.5 22 | Modern Sport Club / Modern Sport Club and Over 2.5 7.6 | Modern Sport Club / Modern Sport Club and Under 2.5 8.25
+- **Halftime/Full Time and Over/Under Goals**: Petrojet Suez SC / Petrojet Suez SC and Over 3.5 20 | Petrojet Suez SC / Petrojet Suez SC and Under 3.5 6.5 | Petrojet Suez SC / Draw and Over 3.5 45 | Petrojet Suez SC / Draw and Under 3.5 22 | Draw / Petrojet Suez SC and Over 3.5 45 | Draw / Petrojet Suez SC and Under 3.5 7.2 | Draw / Draw and Over 3.5 35 | Draw / Draw and Under 3.5 4.65 | Draw / Modern Sport Club and Over 3.5 35 | Draw / Modern Sport Club and Under 3.5 6.2 | Modern Sport Club / Draw and Over 3.5 40 | Modern Sport Club / Draw and Under 3.5 22 | Modern Sport Club / Modern Sport Club and Over 3.5 15 | Modern Sport Club / Modern Sport Club and Under 3.5 5.4
+- **Petrojet Suez SC to Score in Both Halves**: Yes 4.6 | No 1.16
+- **Modern Sport Club to Score in Both Halves**: Yes 4.05 | No 1.2
+- **Winning Margin**: Petrojet Suez SC to win by exactly 1 goal 4.3 | Petrojet Suez SC to win by exactly 2 goals 9.75 | Petrojet Suez SC to win by 3 or more goals 23 | Draw 3 | Modern Sport Club to win by exactly 1 goal 3.9 | Modern Sport Club to win by exactly 2 goals 6.7 | Modern Sport Club to win by 3 or more goals 13
+- **Run of Play**: Petrojet Suez SC to score first and win 3.25 | Petrojet Suez SC to score first and draw 8.5 | Petrojet Suez SC to score first and lose 17 | Modern Sport Club to score first and win 2.72 | Modern Sport Club to score first and draw 8.25 | Modern Sport Club to score first and lose 19.5 | No Score 5.8
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.65 | (0-1) (0-2) or (0-3) 3.9 | (4-0) (5-0) or (6-0) 110 | (0-4) (0-5) or (0-6) 65 | (2-1) (3-1) or (4-1) 8 | (1-2) (1-3) or (1-4) 6.9 | (3-2) (4-2) (4-3) or (5-1) 32 | (2-3) (2-4) (3-4) or (1-5) 28 | Petrojet Suez SC to win by any other score 350 | Modern Sport Club to win by any other score 250 | Score Draw 4.4 | No Score 5.8
+- **Anytime Correct Score**: 1 - 0 2.22 | 2 - 0 5.6 | 2 - 1 5.6 | 3 - 0 18 | 3 - 1 16.5 | 3 - 2 27 | 4 - 0 75 | 4 - 1 60 | 4 - 2 110 | 4 - 3 250 | 5 - 1 350 | 1 - 1 2.55 | 2 - 2 9.5 | 3 - 3 65 | 0 - 1 1.98 | 0 - 2 4.5 | 1 - 2 5 | 0 - 3 12.5 | 1 - 3 13 | 2 - 3 24 | 0 - 4 45 | 1 - 4 45 | 2 - 4 75 | 3 - 4 250 | 0 - 5 200 | 1 - 5 200 | 2 - 5 350
+- **Asian Handicap (Current Score 0 - 0)**: Petrojet Suez SC -0.5 2.82 | Modern Sport Club +0.5 1.4 | Petrojet Suez SC 0.0 2.05 | Modern Sport Club 0.0 1.72 | Petrojet Suez SC +0.5 1.53 | Modern Sport Club -0.5 2.4
+- **Asian (Over/Under) Goals**: Over 1.5 1.47 | Under 1.5 2.57 | Over 2.0 1.78 | Under 2.0 1.95 | Over 2.5 2.37 | Under 2.5 1.55
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Petrojet Suez SC -0.5 3.6 | Modern Sport Club +0.5 1.27 | Petrojet Suez SC 0.0 2.02 | Modern Sport Club 0.0 1.75 | Petrojet Suez SC +0.5 1.33 | Modern Sport Club -0.5 3.15
+- **Asian (Over/Under) - First Half Total Goals**: Over 0.5 1.57 | Under 0.5 2.32 | Over 1.0 2.35 | Under 1.0 1.55 | Over 1.5 0 3.4 | Under 1.5 0 1.29
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 4.6 | No Goal Before Minute 10:00 1.16 | Goal Before Minute 20:00 2.77 | No Goal Before Minute 20:00 1.39 | Goal Before Minute 30:00 2.07 | No Goal Before Minute 30:00 1.67 | Goal Before Minute 40:00 1.7 | No Goal Before Minute 40:00 2.02 | Goal Before Minute 50:00 1.47 | No Goal Before Minute 50:00 2.52 | Goal Before Minute 60:00 1.32 | No Goal Before Minute 60:00 3.1 | Goal Before Minute 70:00 1.23 | No Goal Before Minute 70:00 3.75 | Goal Before Minute 80:00 1.16 | No Goal Before Minute 80:00 4.55
+- **Petrojet Suez SC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.1 | No Goal Before Minute 10 10:00 1.07 | Goal Before Minute 20 20:00 4.6 | No Goal Before Minute 20 20:00 1.16 | Goal Before Minute 30 30:00 3.45 | No Goal Before Minute 30 30:00 1.27 | Goal Before Minute 40 40:00 2.75 | No Goal Before Minute 40 40:00 1.4 | Goal Before Minute 50 50:00 2.3 | No Goal Before Minute 50 50:00 1.55 | Goal Before Minute 60 60:00 1.98 | No Goal Before Minute 60 60:00 1.75 | Goal Before Minute 70 70:00 1.78 | No Goal Before Minute 70 70:00 1.93 | Goal Before Minute 80 80:00 1.62 | No Goal Before Minute 80 80:00 2.18
+- **Modern Sport Club Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.6 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.25 | No Goal Before Minute 20 20:00 1.18 | Goal Before Minute 30 30:00 3.15 | No Goal Before Minute 30 30:00 1.31 | Goal Before Minute 40 40:00 2.52 | No Goal Before Minute 40 40:00 1.47 | Goal Before Minute 50 50:00 2.1 | No Goal Before Minute 50 50:00 1.65 | Goal Before Minute 60 60:00 1.83 | No Goal Before Minute 60 60:00 1.87 | Goal Before Minute 70 70:00 1.65 | No Goal Before Minute 70 70:00 2.12 | Goal Before Minute 80 80:00 1.5 | No Goal Before Minute 80 80:00 2.4
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 4.6 | 10:00 - 19:59 5.9 | 20:00 - 29:59 6.8 | 30:00 - 39:59 8 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11 | 60:00 - 69:59 13.5 | 70:00 - 79:59 17 | 80:00 - 90+ 16 | No Score 5.8
+- **Time of Next Goal Petrojet Suez SC (Goal 1)**: 00:00 - 09:59 7.1 | 10:00 - 19:59 10 | 20:00 - 29:59 10.5 | 30:00 - 39:59 11 | 40:00 - 49:59 10.75 | 50:00 - 59:59 12 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 11.75 | No Score 2.57
+- **Time of Next Goal Modern Sport Club (Goal 1)**: 00:00 - 09:59 6.6 | 10:00 - 19:59 9 | 20:00 - 29:59 9.75 | 30:00 - 39:59 10.25 | 40:00 - 49:59 10.25 | 50:00 - 59:59 11.75 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 2.9
+- **Exact Total Goals**: 0 5.8 | 1 3.75 | 2 3.3 | 3 4.4 | 4 7.3 | 5 15.5 | 6 37 | 7+ 14
+- **Win Rest of Match [0 - 0]**: Petrojet Suez SC 2.95 | Draw 3 | Modern Sport Club 2.45
+- **Second-Half Draw No Bet**: Petrojet Suez SC 2 | Modern Sport Club 1.72
+
+## Turkiye Kupasi
+### Trabzonspor - Sebat Genclik Spor · 24/12 13:00
+- **Match Result**: 1 1.12 | X 8.75 | 2 14.5
+- **To Qualify**: Trabzonspor 1.05 | Sebat Genclik Spor 8.5
+- **Method Of Qualification**: Trabzonspor in Regular Time 1.12 | Sebat Genclik Spor in Regular Time 14.5 | Trabzonspor in Extra Time 11.25 | Sebat Genclik Spor in Extra Time 55 | Trabzonspor on Penalties 35 | Sebat Genclik Spor on Penalties 35
+- **Over/Under Total Goals**: Over 1.5 1.04 | Under 1.5 8.25 | Over 2.5 1.16 | Under 2.5 4.6 | Over 3.5 1.42 | Under 3.5 2.67 | Over 4.5 1.9 | Under 4.5 1.82 | Over 5.5 2.77 | Under 5.5 1.39 | Over 6.5 4.25 | Under 6.5 1.18 | Over 7.5 6.5 | Under 7.5 1.08
+- **Double Chance**: Trabzonspor or Draw 1.03 | Trabzonspor or Sebat Genclik Spor 1.06 | Sebat Genclik Spor or Draw 6.5
+- **Both Teams to Score**: Yes 1.67 | No 2.07
+- **First-Half Result**: Trabzonspor 1.37 | Draw 3.7 | Sebat Genclik Spor 9.25
+- **Over/Under First Half Goals**: Over 0.5 1.12 | Under 0.5 5.4 | Over 1.5 1.55 | Under 1.5 2.32 | Over 2.5 2.57 | Under 2.5 1.44 | Over 3.5 4.75 | Under 3.5 1.15 | Over 4.5 8.25 | Under 4.5 1.04
+- **Trabzonspor - Over/Under Total Goals**: Over 1.5 1.1 | Under 1.5 6.2 | Over 2.5 1.33 | Under 2.5 3.15 | Over 3.5 1.82 | Under 3.5 1.93 | Over 4.5 2.75 | Under 4.5 1.42 | Over 5.5 4.45 | Under 5.5 1.18
+- **Sebat Genclik Spor - Over/Under Total Goals**: Over 0.5 1.65 | Under 0.5 2.15 | Over 1.5 3.9 | Under 1.5 1.23 | Over 2.5 9 | Under 2.5 1.04
+- **Both Teams to Score or Over 2.5**: Yes 1.12 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 5.4
+- **Draw No Bet**: Trabzonspor 1.04 | Sebat Genclik Spor 8.75
+- **Handicap Match Result**: Trabzonspor -4 0 4 | Draw -4 0 5.5 | Sebat Genclik Spor +4 0 1.52 | Trabzonspor -3 0 2.5 | Draw -3 0 4.7 | Sebat Genclik Spor +3 0 2.1 | Trabzonspor -2 0 1.72 | Draw -2 0 4.7 | Sebat Genclik Spor +2 0 3.4
+- **Halftime/Full Time**: Trabzonspor / Trabzonspor 1.39 | Trabzonspor / Draw 26 | Trabzonspor / Sebat Genclik Spor 90 | Draw / Trabzonspor 4.45 | Draw / Draw 15 | Draw / Sebat Genclik Spor 30 | Sebat Genclik Spor / Trabzonspor 16 | Sebat Genclik Spor / Draw 26 | Sebat Genclik Spor / Sebat Genclik Spor 23
+- **Correct Score**: 1 - 0 21 | 2 - 0 11.5 | 2 - 1 13 | 3 - 0 9.25 | 3 - 1 10.75 | 3 - 2 23 | 4 - 0 9.75 | 4 - 1 11.25 | 4 - 2 25 | 4 - 3 80 | 5 - 0 13 | 5 - 1 15 | 5 - 2 32 | 5 - 3 100 | 5 - 4 450 | 6 - 0 19.5 | 6 - 1 23 | 6 - 2 50 | 6 - 3 150 | 6 - 4 700 | 7 - 0 35 | 7 - 1 40 | 7 - 2 90 | 7 - 3 300 | 8 - 0 70 | 8 - 1 80 | 8 - 2 175 | 8 - 3 600 | 9 - 0 150 | 9 - 1 200 | 9 - 2 400 | 10 - 0 400 | 10 - 1 450 | 10 - 2 1000 | 0 - 0 50 | 1 - 1 24 | 2 - 2 29 | 3 - 3 75 | 4 - 4 350 | 0 - 1 80 | 0 - 2 175 | 1 - 2 50 | 0 - 3 600 | 1 - 3 175 | 2 - 3 90 | 1 - 4 700 | 2 - 4 400 | 3 - 4 300
+- **Match to be decided in Extra Time**: Yes 9 | No 1.04
+- **Match to go to Penalties**: Yes 11.75 | No 1.015
+- **Next Team to Score (Goal 1)**: Trabzonspor 1.2 | No Score 50 | Sebat Genclik Spor 4.1
+- **Over/Under First Half Goals Trabzonspor**: Over 0.5 1.19 | Under 0.5 4.2 | Over 1.5 1.85 | Under 1.5 1.87 | Over 2.5 3.45 | Under 2.5 1.26
+- **Over/Under First Half Goals Sebat Genclik Spor**: Over 0.5 2.72 | Under 0.5 1.4 | Over 1.5 8.25 | Under 1.5 1.04
+- **Over/Under Second Half Goals**: Over 0.5 1.06 | Under 0.5 7.2 | Over 1.5 1.32 | Under 1.5 3.1 | Over 2.5 1.95 | Under 2.5 1.75
+- **Goals**: 0-2 4.6 | 0-3 2.67 | 0-4 1.82 | 1-2 4.65 | 1-3 2.55 | 1-4 1.75 | 1-5 1.37 | 2-4 1.88 | 2-5 1.45 | 2-6 1.24 | 3-4 2.35 | 3-5 1.7 | 3-6 1.4 | 5-6 2.6
+- **Goals (extra)**: 0-1 8.25 | 2-3 3.2 | 4-6 1.87 | 7+ 4.25
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Match Result with Over/Under (2.5)**: Trabzonspor and Over 2.5 1.24 | Trabzonspor and Under 2.5 6.4 | Sebat Genclik Spor and Over 2.5 17.5 | Sebat Genclik Spor and Under 2.5 40 | Draw and Over 2.5 15.5 | Draw and Under 2.5 14
+- **Match Result with Over/Under (3.5)**: Trabzonspor and Over 3.5 1.5 | Trabzonspor and Under 3.5 3.2 | Sebat Genclik Spor and Over 3.5 32 | Sebat Genclik Spor and Under 3.5 22 | Draw and Over 3.5 16.5 | Draw and Under 3.5 14
+- **Double Chance with Over/Under (1.5)**: Trabzonspor or Sebat Genclik Spor and Over 1.5 1.11 | Trabzonspor or Sebat Genclik Spor and Under 1.5 12 | Trabzonspor or Draw and Over 1.5 1.08 | Trabzonspor or Draw and Under 1.5 11.75 | Sebat Genclik Spor or Draw and Over 1.5 6.1 | Sebat Genclik Spor or Draw and Under 1.5 25
+- **Double Chance with Over/Under (2.5)**: Trabzonspor or Sebat Genclik Spor and Over 2.5 1.21 | Trabzonspor or Sebat Genclik Spor and Under 2.5 6.2 | Trabzonspor or Draw and Over 2.5 1.2 | Trabzonspor or Draw and Under 2.5 5.1 | Sebat Genclik Spor or Draw and Over 2.5 10 | Sebat Genclik Spor or Draw and Under 2.5 12.5
+- **Double Chance with Over/Under (3.5)**: Trabzonspor or Sebat Genclik Spor and Over 3.5 1.5 | Trabzonspor or Sebat Genclik Spor and Under 3.5 3.05 | Trabzonspor or Draw and Over 3.5 1.45 | Trabzonspor or Draw and Under 3.5 2.92 | Sebat Genclik Spor or Draw and Over 3.5 13 | Sebat Genclik Spor or Draw and Under 3.5 10.75
+- **Double Chance with Over/Under (4.5)**: Trabzonspor or Sebat Genclik Spor and Over 4.5 1.93 | Trabzonspor or Sebat Genclik Spor and Under 4.5 2.05 | Trabzonspor or Draw and Over 4.5 1.95 | Trabzonspor or Draw and Under 4.5 1.91 | Sebat Genclik Spor or Draw and Over 4.5 28 | Sebat Genclik Spor or Draw and Under 4.5 7.9
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.75 | No and Over 2.5 2.82 | Yes and Under 2.5 24 | No and Under 2.5 6.2
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.05 | No and Over 3.5 3.9 | Yes and Under 3.5 7.6 | No and Under 3.5 3.95
+- **Match Result / Both Teams to Score**: Trabzonspor / Yes 1.95 | Trabzonspor / No 2.12 | Draw / Yes 10 | Draw / No 50 | Sebat Genclik Spor / Yes 20 | Sebat Genclik Spor / No 40
+- **Double Chance / Both Teams to Score**: Trabzonspor or Sebat Genclik Spor and Yes 1.9 | Trabzonspor or Sebat Genclik Spor and No 2.15 | Trabzonspor or Draw and Yes 1.78 | Trabzonspor or Draw and No 2.15 | Sebat Genclik Spor or Draw and Yes 8 | Sebat Genclik Spor or Draw and No 30
+- **Halftime Double Chance**: Trabzonspor or Draw 1.07 | Trabzonspor or Sebat Genclik Spor 1.23 | Sebat Genclik Spor or Draw 3.05
+- **Handicap First Half**: Trabzonspor -1 0 2.27 | Draw -1 0 3.15 | Sebat Genclik Spor +1 0 3.05
+- **Win Either Half**: Trabzonspor 1.07 | Sebat Genclik Spor 4.7
+- **Half- or Full-Time Result**: Trabzonspor 1.1 | Draw 3.15 | Sebat Genclik Spor 7.1
+- **Halftime/Full Time - Double Chance**: Trabzonspor or Draw / Trabzonspor or Draw 1.1 | Trabzonspor or Draw / Trabzonspor or Sebat Genclik Spor 1.15 | Trabzonspor or Draw / Sebat Genclik Spor or Draw 9.5 | Trabzonspor or Sebat Genclik Spor / Trabzonspor or Draw 1.3 | Trabzonspor or Sebat Genclik Spor / Trabzonspor or Sebat Genclik Spor 1.32 | Trabzonspor or Sebat Genclik Spor / Sebat Genclik Spor or Draw 11 | Sebat Genclik Spor or Draw / Trabzonspor or Draw 3.3 | Sebat Genclik Spor or Draw / Trabzonspor or Sebat Genclik Spor 3.5 | Sebat Genclik Spor or Draw / Sebat Genclik Spor or Draw 7.9
+- **Next Team to Score First Half (Goal 1)**: Trabzonspor 1.34 | No Score 5.4 | Sebat Genclik Spor 4.9
+- **Both Teams to Score in First Half**: Yes 3.25 | No 1.3
+- **Correct Score in the First Half**: 1 - 0 4 | 2 - 0 4.65 | 2 - 1 11 | 3 - 0 7.8 | 3 - 1 18.5 | 3 - 2 80 | 4 - 0 17 | 4 - 1 40 | 4 - 2 175 | 5 - 0 45 | 5 - 1 110 | 5 - 2 500 | 6 - 0 150 | 6 - 1 350 | 7 - 0 500 | 0 - 0 5.4 | 1 - 1 9.5 | 2 - 2 50 | 3 - 3 500 | 0 - 1 15 | 0 - 2 65 | 1 - 2 40 | 0 - 3 400 | 1 - 3 250 | 2 - 3 300
+- **Halftime Draw No Bet**: Trabzonspor 1.09 | Sebat Genclik Spor 6.2
+- **Goal Scored in both Halves**: Yes 1.2 | No 4.05
+- **Half With Most Goals**: First Half 2.77 | Second Half 1.85 | Tie 4.35
+- **Trabzonspor to Win Both Halves**: Yes 1.75 | No 1.88
+- **Second-Half Result**: Trabzonspor 1.3 | Draw 4.55 | Sebat Genclik Spor 9.25
+- **Second-Half Double Chance**: Trabzonspor or Draw 1.06 | Trabzonspor or Sebat Genclik Spor 1.17 | Sebat Genclik Spor or Draw 3.2
+- **First Half Trabzonspor Exact Total Goals**: 0 4.2 | 1 2.72 | 2+ 1.85
+- **First Half Sebat Genclik Spor Exact Total Goals**: 0 1.4 | 1 3.05 | 2+ 8.25
+- **Second Half - Over/Under Total Goals Trabzonspor**: Over 1.5 1.55 | Under 1.5 2.32 | Over 2.5 2.57 | Under 2.5 1.45 | Over 3.5 4.65 | Under 3.5 1.16
+- **Second Half - Over/Under Total Goals Sebat Genclik Spor**: Over 0.5 2.35 | Under 0.5 1.53 | Over 1.5 6.7 | Under 1.5 1.07 | Over 2.5 11 | Under 2.5 1.01
+- **First Half Total Goals**: 0 5.4 | 1 3.4 | 2 3.3 | 3 4.6 | 4+ 4.75
+- **Halftime/Full Time and Over/Under Goals**: Trabzonspor / Trabzonspor and Over 2.5 1.55 | Trabzonspor / Trabzonspor and Under 2.5 10.75 | Trabzonspor / Draw and Over 2.5 45 | Trabzonspor / Draw and Under 2.5 65 | Draw / Trabzonspor and Over 2.5 6.1 | Draw / Trabzonspor and Under 2.5 16 | Draw / Draw and Over 2.5 45 | Draw / Draw and Under 2.5 24 | Draw / Sebat Genclik Spor and Over 2.5 55 | Draw / Sebat Genclik Spor and Under 2.5 90 | Sebat Genclik Spor / Draw and Over 2.5 45 | Sebat Genclik Spor / Draw and Under 2.5 70 | Sebat Genclik Spor / Sebat Genclik Spor and Over 2.5 35 | Sebat Genclik Spor / Sebat Genclik Spor and Under 2.5 80
+- **Halftime/Full Time and Over/Under Goals**: Trabzonspor / Trabzonspor and Over 3.5 1.83 | Trabzonspor / Trabzonspor and Under 3.5 4.85 | Trabzonspor / Draw and Over 3.5 50 | Trabzonspor / Draw and Under 3.5 70 | Draw / Trabzonspor and Over 3.5 8.5 | Draw / Trabzonspor and Under 3.5 9.25 | Draw / Draw and Over 3.5 45 | Draw / Draw and Under 3.5 25 | Draw / Sebat Genclik Spor and Over 3.5 110 | Draw / Sebat Genclik Spor and Under 3.5 55 | Sebat Genclik Spor / Draw and Over 3.5 50 | Sebat Genclik Spor / Draw and Under 3.5 70 | Sebat Genclik Spor / Sebat Genclik Spor and Over 3.5 60 | Sebat Genclik Spor / Sebat Genclik Spor and Under 3.5 45
+- **Trabzonspor to Score in Both Halves**: Yes 1.36 | No 2.92
+- **Sebat Genclik Spor to Score in Both Halves**: Yes 5.6 | No 1.11
+- **Winning Margin**: Trabzonspor to win by exactly 1 goal 5.8 | Trabzonspor to win by exactly 2 goals 4.7 | Trabzonspor to win by 3 or more goals 1.72 | Draw 8.75 | Sebat Genclik Spor to win by exactly 1 goal 21 | Sebat Genclik Spor to win by exactly 2 goals 65 | Sebat Genclik Spor to win by 3 or more goals 200
+- **Run of Play**: Trabzonspor to score first and win 1.26 | Trabzonspor to score first and draw 17 | Trabzonspor to score first and lose 50 | Sebat Genclik Spor to score first and win 17.5 | Sebat Genclik Spor to score first and draw 17 | Sebat Genclik Spor to score first and lose 6.5 | No Score 50
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.4 | (0-1) (0-2) or (0-3) 50 | (4-0) (5-0) or (6-0) 4.65 | (2-1) (3-1) or (4-1) 4.2 | (1-2) (1-3) or (1-4) 37 | (3-2) (4-2) (4-3) or (5-1) 6.6 | (2-3) (2-4) (3-4) or (1-5) 60 | Trabzonspor to win by any other score 5.1 | Sebat Genclik Spor to win by any other score 500 | Score Draw 10 | No Score 50
+- **Anytime Correct Score**: 1 - 0 1.2 | 2 - 0 1.5 | 2 - 1 2.77 | 3 - 0 1.98 | 3 - 1 3.1 | 3 - 2 8 | 4 - 0 2.85 | 4 - 1 4.05 | 4 - 2 10 | 4 - 3 35 | 5 - 0 4.55 | 5 - 1 6.1 | 5 - 2 14.5 | 5 - 3 50 | 5 - 4 300 | 6 - 0 7.9 | 6 - 1 10.25 | 6 - 2 24 | 6 - 3 90 | 7 - 0 15.5 | 7 - 1 19.5 | 7 - 2 45 | 7 - 3 200 | 8 - 0 32 | 8 - 1 40 | 8 - 2 100 | 9 - 0 80 | 9 - 1 100 | 9 - 2 300 | 10 - 0 250 | 10 - 1 300 | 1 - 1 3 | 2 - 2 7.9 | 3 - 3 29 | 4 - 4 175 | 0 - 1 4.1 | 0 - 2 20 | 1 - 2 10 | 0 - 3 110 | 1 - 3 45 | 2 - 3 30 | 2 - 4 150 | 3 - 4 150
+- **Asian Handicap (Current Score 0 - 0)**: Trabzonspor -3.0 2.05 | Sebat Genclik Spor +3.0 1.72 | Trabzonspor -2.5 0 1.7 | Sebat Genclik Spor +2.5 0 2.07
+- **Asian (Over/Under) Goals**: Over 4.0 1.57 | Under 4.0 2.3 | Over 4.5 1.91 | Under 4.5 1.83 | Over 5.0 2.4 | Under 5.0 1.53
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Trabzonspor -1.5 0 2.25 | Sebat Genclik Spor +1.5 0 1.6 | Trabzonspor -1.0 1.65 | Sebat Genclik Spor +1.0 2.15
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 0 1.55 | Under 1.5 0 2.35 | Over 2.0 1.98 | Under 2.0 1.78 | Over 2.5 0 2.62 | Under 2.5 0 1.45
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 2.72 | No Goal Before Minute 10:00 1.4 | Goal Before Minute 20:00 1.67 | No Goal Before Minute 20:00 2.07 | Goal Before Minute 30:00 1.33 | No Goal Before Minute 30:00 3.05 | Goal Before Minute 40:00 1.17 | No Goal Before Minute 40:00 4.4 | Goal Before Minute 50:00 1.09 | No Goal Before Minute 50:00 6.2 | Goal Before Minute 60:00 1.05 | No Goal Before Minute 60:00 8 | Goal Before Minute 70:00 1.025 | No Goal Before Minute 70:00 9.5 | Goal Before Minute 80:00 1.015 | No Goal Before Minute 80:00 10.75
+- **Trabzonspor Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 3.1 | No Goal Before Minute 10 10:00 1.32 | Goal Before Minute 20 20:00 1.88 | No Goal Before Minute 20 20:00 1.82 | Goal Before Minute 30 30:00 1.47 | No Goal Before Minute 30 30:00 2.52 | Goal Before Minute 40 40:00 1.26 | No Goal Before Minute 40 40:00 3.45 | Goal Before Minute 50 50:00 1.15 | No Goal Before Minute 50 50:00 4.75 | Goal Before Minute 60 60:00 1.09 | No Goal Before Minute 60 60:00 6.2 | Goal Before Minute 70 70:00 1.05 | No Goal Before Minute 70 70:00 7.7 | Goal Before Minute 80 80:00 1.03 | No Goal Before Minute 80 80:00 9
+- **Sebat Genclik Spor Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.5 | No Goal Before Minute 10 10:00 1.06 | Goal Before Minute 20 20:00 5 | No Goal Before Minute 20 20:00 1.13 | Goal Before Minute 30 30:00 3.8 | No Goal Before Minute 30 30:00 1.23 | Goal Before Minute 40 40:00 3.05 | No Goal Before Minute 40 40:00 1.33 | Goal Before Minute 50 50:00 2.55 | No Goal Before Minute 50 50:00 1.45 | Goal Before Minute 60 60:00 2.25 | No Goal Before Minute 60 60:00 1.57 | Goal Before Minute 70 70:00 2 | No Goal Before Minute 70 70:00 1.72 | Goal Before Minute 80 80:00 1.82 | No Goal Before Minute 80 80:00 1.88
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 2.72 | 10:00 - 19:59 3.7 | 20:00 - 29:59 5.4 | 30:00 - 39:59 7.9 | 40:00 - 49:59 11.5 | 50:00 - 59:59 19.5 | 60:00 - 69:59 30 | 70:00 - 79:59 50 | 80:00 - 90+ 60 | No Score 70
+- **Time of Next Goal Trabzonspor (Goal 1)**: 00:00 - 09:59 3.1 | 10:00 - 19:59 4.05 | 20:00 - 29:59 5.4 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9.75 | 50:00 - 59:59 15.5 | 60:00 - 69:59 22 | 70:00 - 79:59 32 | 80:00 - 90+ 37 | No Score 32
+- **Time of Next Goal Sebat Genclik Spor (Goal 1)**: 00:00 - 09:59 7.5 | 10:00 - 19:59 11.25 | 20:00 - 29:59 11.75 | 30:00 - 39:59 12 | 40:00 - 49:59 12 | 50:00 - 59:59 14 | 60:00 - 69:59 14.5 | 70:00 - 79:59 15.5 | 80:00 - 90+ 12.5 | No Score 2.15
+- **Exact Total Goals**: 0 50 | 1 17 | 2 7.8 | 3 5.2 | 4 4.6 | 5 5 | 6 6.3 | 7+ 4.25
+- **Win Rest of Match [0 - 0]**: Trabzonspor 1.12 | Draw 8.75 | Sebat Genclik Spor 14.5
+- **Second-Half Draw No Bet**: Trabzonspor 1.07 | Sebat Genclik Spor 6.7
+
+### Besiktas JK - Eskisehirspor · 24/12 14:30
+- **Match Result**: 1 1.05 | X 11.25 | 2 25
+- **To Qualify**: Besiktas JK 1.015 | Eskisehirspor 11.5
+- **Method Of Qualification**: Besiktas JK in Regular Time 1.05 | Eskisehirspor in Regular Time 25 | Besiktas JK in Extra Time 12.5 | Eskisehirspor in Extra Time 80 | Besiktas JK on Penalties 40 | Eskisehirspor on Penalties 40
+- **Over/Under Total Goals**: Over 2.5 1.13 | Under 2.5 5.1 | Over 3.5 1.34 | Under 3.5 3 | Over 4.5 1.75 | Under 4.5 1.98 | Over 5.5 2.5 | Under 5.5 1.47 | Over 6.5 3.75 | Under 6.5 1.23 | Over 7.5 5.7 | Under 7.5 1.11 | Over 8.5 8.25 | Under 8.5 1.04
+- **Double Chance**: Besiktas JK or Draw 1.01 | Besiktas JK or Eskisehirspor 1.025 | Eskisehirspor or Draw 5.1
+- **Both Teams to Score**: Yes 2.05 | No 1.7
+- **First-Half Result**: Besiktas JK 1.26 | Draw 4.1 | Eskisehirspor 14.5
+- **Over/Under First Half Goals**: Over 0.5 1.11 | Under 0.5 5.5 | Over 1.5 1.53 | Under 1.5 2.35 | Over 2.5 2.55 | Under 2.5 1.45 | Over 3.5 4.7 | Under 3.5 1.15 | Over 4.5 8 | Under 4.5 1.05
+- **Besiktas JK - Over/Under Total Goals**: Over 2.5 1.22 | Under 2.5 4 | Over 3.5 1.55 | Under 3.5 2.35 | Over 4.5 2.2 | Under 4.5 1.62 | Over 5.5 3.35 | Under 5.5 1.29 | Over 6.5 5.4 | Under 6.5 1.13
+- **Eskisehirspor - Over/Under Total Goals**: Over 0.5 2.05 | Under 0.5 1.72 | Over 1.5 5.8 | Under 1.5 1.12 | Over 2.5 11.75 | Under 2.5 1.015
+- **Both Teams to Score or Over 2.5**: Yes 1.11 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 5.7
+- **Draw No Bet**: Besiktas JK 1.01 | Eskisehirspor 11
+- **Handicap Match Result**: Besiktas JK -5 0 4.45 | Draw -5 0 6 | Eskisehirspor +5 0 1.44 | Besiktas JK -4 0 2.77 | Draw -4 0 5 | Eskisehirspor +4 0 1.9 | Besiktas JK -3 0 1.88 | Draw -3 0 4.7 | Eskisehirspor +3 0 2.9
+- **Halftime/Full Time**: Besiktas JK / Besiktas JK 1.25 | Besiktas JK / Draw 37 | Besiktas JK / Eskisehirspor 150 | Draw / Besiktas JK 4.25 | Draw / Draw 19 | Draw / Eskisehirspor 50 | Eskisehirspor / Besiktas JK 18.5 | Eskisehirspor / Draw 40 | Eskisehirspor / Eskisehirspor 45
+- **Correct Score**: 1 - 0 23 | 2 - 0 11.5 | 2 - 1 18 | 3 - 0 8.25 | 3 - 1 13 | 3 - 2 40 | 4 - 0 7.8 | 4 - 1 12.5 | 4 - 2 37 | 4 - 3 175 | 5 - 0 9 | 5 - 1 14 | 5 - 2 45 | 5 - 3 200 | 6 - 0 12.5 | 6 - 1 19.5 | 6 - 2 60 | 6 - 3 250 | 7 - 0 19.5 | 7 - 1 32 | 7 - 2 90 | 7 - 3 400 | 8 - 0 35 | 8 - 1 55 | 8 - 2 175 | 8 - 3 600 | 9 - 0 70 | 9 - 1 110 | 9 - 2 350 | 10 - 0 150 | 10 - 1 250 | 10 - 2 800 | 11 - 0 400 | 11 - 1 600 | 12 - 0 1000 | 0 - 0 50 | 1 - 1 35 | 2 - 2 55 | 3 - 3 175 | 4 - 4 900 | 0 - 1 150 | 0 - 2 450 | 1 - 2 110 | 1 - 3 500 | 2 - 3 250 | 3 - 4 1000
+- **Match to be decided in Extra Time**: Yes 10.75 | No 1.025
+- **Match to go to Penalties**: Yes 13.5 | No 1.007
+- **Next Team to Score (Goal 1)**: Besiktas JK 1.11 | No Score 50 | Eskisehirspor 5.5
+- **Over/Under First Half Goals Besiktas JK**: Over 0.5 1.16 | Under 0.5 4.65 | Over 1.5 1.72 | Under 1.5 2.02 | Over 2.5 3.05 | Under 2.5 1.33
+- **Over/Under First Half Goals Eskisehirspor**: Over 0.5 3.6 | Under 0.5 1.25 | Over 1.5 10.25 | Under 1.5 1.02
+- **Over/Under Second Half Goals**: Over 0.5 1.05 | Under 0.5 8 | Over 1.5 1.26 | Under 1.5 3.5 | Over 2.5 1.78 | Under 2.5 1.93
+- **Goals**: 0-2 5.1 | 0-3 3 | 0-4 1.98 | 1-2 5.3 | 1-3 2.82 | 1-4 1.88 | 1-5 1.45 | 2-4 2.02 | 2-5 1.52 | 2-6 1.28 | 3-4 2.45 | 3-5 1.75 | 3-6 1.42 | 5-6 2.52
+- **Goals (extra)**: 0-1 9 | 2-3 3.55 | 4-6 1.85 | 7+ 3.75
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Match Result with Over/Under (2.5)**: Besiktas JK and Over 2.5 1.15 | Besiktas JK and Under 2.5 6 | Eskisehirspor and Over 2.5 35 | Eskisehirspor and Under 2.5 55 | Draw and Over 2.5 25 | Draw and Under 2.5 17
+- **Match Result with Over/Under (3.5)**: Besiktas JK and Over 3.5 1.35 | Besiktas JK and Under 3.5 3.15 | Eskisehirspor and Over 3.5 80 | Eskisehirspor and Under 3.5 37 | Draw and Over 3.5 29 | Draw and Under 3.5 17
+- **Double Chance with Over/Under (1.5)**: Besiktas JK or Eskisehirspor and Over 1.5 1.07 | Besiktas JK or Eskisehirspor and Under 1.5 12 | Besiktas JK or Draw and Over 1.5 1.05 | Besiktas JK or Draw and Under 1.5 11.25 | Eskisehirspor or Draw and Over 1.5 9.75 | Eskisehirspor or Draw and Under 1.5 28
+- **Double Chance with Over/Under (2.5)**: Besiktas JK or Eskisehirspor and Over 2.5 1.15 | Besiktas JK or Eskisehirspor and Under 2.5 6.3 | Besiktas JK or Draw and Over 2.5 1.14 | Besiktas JK or Draw and Under 2.5 5.4 | Eskisehirspor or Draw and Over 2.5 19.5 | Eskisehirspor or Draw and Under 2.5 16.5
+- **Double Chance with Over/Under (3.5)**: Besiktas JK or Eskisehirspor and Over 3.5 1.37 | Besiktas JK or Eskisehirspor and Under 3.5 3.25 | Besiktas JK or Draw and Over 3.5 1.35 | Besiktas JK or Draw and Under 3.5 3.1 | Eskisehirspor or Draw and Over 3.5 28 | Eskisehirspor or Draw and Under 3.5 16.5
+- **Double Chance with Over/Under (4.5)**: Besiktas JK or Eskisehirspor and Over 4.5 1.75 | Besiktas JK or Eskisehirspor and Under 4.5 2.12 | Besiktas JK or Draw and Over 4.5 1.75 | Besiktas JK or Draw and Under 4.5 2 | Eskisehirspor or Draw and Over 4.5 75 | Eskisehirspor or Draw and Under 4.5 13
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 2.12 | No and Over 2.5 2.1 | Yes and Under 2.5 35 | No and Under 2.5 6.7
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.4 | No and Over 3.5 2.7 | Yes and Under 3.5 11.25 | No and Under 3.5 3.95
+- **Match Result / Both Teams to Score**: Besiktas JK / Yes 2.15 | Besiktas JK / No 1.67 | Draw / Yes 15.5 | Draw / No 50 | Eskisehirspor / Yes 45 | Eskisehirspor / No 70
+- **Double Chance / Both Teams to Score**: Besiktas JK or Eskisehirspor and Yes 2.22 | Besiktas JK or Eskisehirspor and No 1.72 | Besiktas JK or Draw and Yes 2.1 | Besiktas JK or Draw and No 1.72 | Eskisehirspor or Draw and Yes 15 | Eskisehirspor or Draw and No 45
+- **Halftime Double Chance**: Besiktas JK or Draw 1.04 | Besiktas JK or Eskisehirspor 1.19 | Eskisehirspor or Draw 3.8
+- **Handicap First Half**: Besiktas JK -1 0 1.95 | Draw -1 0 3.15 | Eskisehirspor +1 0 3.8
+- **Win Either Half**: Besiktas JK 1.03 | Eskisehirspor 7.7
+- **Half- or Full-Time Result**: Besiktas JK 1.05 | Draw 3.75 | Eskisehirspor 12.5
+- **Halftime/Full Time - Double Chance**: Besiktas JK or Draw / Besiktas JK or Draw 1.05 | Besiktas JK or Draw / Besiktas JK or Eskisehirspor 1.08 | Besiktas JK or Draw / Eskisehirspor or Draw 15 | Besiktas JK or Eskisehirspor / Besiktas JK or Draw 1.22 | Besiktas JK or Eskisehirspor / Besiktas JK or Eskisehirspor 1.23 | Besiktas JK or Eskisehirspor / Eskisehirspor or Draw 20 | Eskisehirspor or Draw / Besiktas JK or Draw 3.7 | Eskisehirspor or Draw / Besiktas JK or Eskisehirspor 4 | Eskisehirspor or Draw / Eskisehirspor or Draw 13.5
+- **Next Team to Score First Half (Goal 1)**: Besiktas JK 1.25 | No Score 5.5 | Eskisehirspor 7
+- **Both Teams to Score in First Half**: Yes 4.1 | No 1.2
+- **Correct Score in the First Half**: 1 - 0 3.75 | 2 - 0 4.05 | 2 - 1 13.5 | 3 - 0 6.3 | 3 - 1 21 | 3 - 2 120 | 4 - 0 13 | 4 - 1 45 | 4 - 2 250 | 5 - 0 32 | 5 - 1 110 | 6 - 0 90 | 6 - 1 300 | 7 - 0 300 | 0 - 0 5.5 | 1 - 1 12.5 | 2 - 2 90 | 0 - 1 22 | 0 - 2 150 | 1 - 2 80
+- **Halftime Draw No Bet**: Besiktas JK 1.04 | Eskisehirspor 8.25
+- **Goal Scored in both Halves**: Yes 1.18 | No 4.3
+- **Half With Most Goals**: First Half 3 | Second Half 1.72 | Tie 4.55
+- **Besiktas JK to Win Both Halves**: Yes 1.5 | No 2.32
+- **Second-Half Result**: Besiktas JK 1.18 | Draw 5.6 | Eskisehirspor 13.5
+- **Second-Half Double Chance**: Besiktas JK or Draw 1.03 | Besiktas JK or Eskisehirspor 1.11 | Eskisehirspor or Draw 4.15
+- **First Half Besiktas JK Exact Total Goals**: 0 4.65 | 1 2.87 | 2+ 1.72
+- **First Half Eskisehirspor Exact Total Goals**: 0 1.25 | 1 3.6 | 2+ 10.25
+- **Second Half - Over/Under Total Goals Besiktas JK**: Over 1.5 1.38 | Under 1.5 2.82 | Over 2.5 2.07 | Under 2.5 1.67 | Over 3.5 3.55 | Under 3.5 1.25
+- **Second Half - Over/Under Total Goals Eskisehirspor**: Over 0.5 2.87 | Under 0.5 1.37 | Over 1.5 8.25 | Under 1.5 1.04
+- **First Half Total Goals**: 0 5.5 | 1 3.45 | 2 3.3 | 3 4.6 | 4+ 4.7
+- **Halftime/Full Time and Over/Under Goals**: Besiktas JK / Besiktas JK and Over 2.5 1.37 | Besiktas JK / Besiktas JK and Under 2.5 10.5 | Besiktas JK / Draw and Over 2.5 80 | Besiktas JK / Draw and Under 2.5 90 | Draw / Besiktas JK and Over 2.5 6 | Draw / Besiktas JK and Under 2.5 14.5 | Draw / Draw and Over 2.5 70 | Draw / Draw and Under 2.5 30 | Draw / Eskisehirspor and Over 2.5 110 | Draw / Eskisehirspor and Under 2.5 120 | Eskisehirspor / Draw and Over 2.5 80 | Eskisehirspor / Draw and Under 2.5 90 | Eskisehirspor / Eskisehirspor and Over 2.5 80 | Eskisehirspor / Eskisehirspor and Under 2.5 150
+- **Halftime/Full Time and Over/Under Goals**: Besiktas JK / Besiktas JK and Over 3.5 1.57 | Besiktas JK / Besiktas JK and Under 3.5 4.8 | Besiktas JK / Draw and Over 3.5 90 | Besiktas JK / Draw and Under 3.5 100 | Draw / Besiktas JK and Over 3.5 8.5 | Draw / Besiktas JK and Under 3.5 9 | Draw / Draw and Over 3.5 80 | Draw / Draw and Under 3.5 32 | Draw / Eskisehirspor and Over 3.5 300 | Draw / Eskisehirspor and Under 3.5 90 | Eskisehirspor / Draw and Over 3.5 90 | Eskisehirspor / Draw and Under 3.5 100 | Eskisehirspor / Eskisehirspor and Over 3.5 175 | Eskisehirspor / Eskisehirspor and Under 3.5 90
+- **Besiktas JK to Score in Both Halves**: Yes 1.27 | No 3.4
+- **Eskisehirspor to Score in Both Halves**: Yes 7.7 | No 1.05
+- **Winning Margin**: Besiktas JK to win by exactly 1 goal 7.4 | Besiktas JK to win by exactly 2 goals 5.4 | Besiktas JK to win by 3 or more goals 1.4 | Draw 11.25 | Eskisehirspor to win by exactly 1 goal 40 | Eskisehirspor to win by exactly 2 goals 150
+- **Run of Play**: Besiktas JK to score first and win 1.14 | Besiktas JK to score first and draw 23 | Besiktas JK to score first and lose 90 | Eskisehirspor to score first and win 32 | Eskisehirspor to score first and draw 24 | Eskisehirspor to score first and lose 7.3 | No Score 50
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 4.2 | (0-1) (0-2) or (0-3) 100 | (4-0) (5-0) or (6-0) 3.35 | (2-1) (3-1) or (4-1) 5 | (1-2) (1-3) or (1-4) 90 | (3-2) (4-2) (4-3) or (5-1) 8.25 | (2-3) (2-4) (3-4) or (1-5) 175 | Besiktas JK to win by any other score 4.05 | Score Draw 15.5 | No Score 50
+- **Anytime Correct Score**: 1 - 0 1.11 | 2 - 0 1.32 | 2 - 1 3.35 | 3 - 0 1.62 | 3 - 1 3.45 | 3 - 2 12.5 | 4 - 0 2.12 | 4 - 1 4.1 | 4 - 2 14 | 4 - 3 70 | 5 - 0 3.1 | 5 - 1 5.6 | 5 - 2 18 | 5 - 3 90 | 6 - 0 4.9 | 6 - 1 8.5 | 6 - 2 27 | 6 - 3 150 | 7 - 0 8.5 | 7 - 1 14.5 | 7 - 2 45 | 7 - 3 300 | 8 - 0 16.5 | 8 - 1 28 | 8 - 2 90 | 9 - 0 35 | 9 - 1 65 | 9 - 2 250 | 10 - 0 90 | 10 - 1 175 | 11 - 0 250 | 1 - 1 3.9 | 2 - 2 13.5 | 3 - 3 65 | 0 - 1 5.5 | 0 - 2 40 | 1 - 2 19 | 1 - 3 120 | 2 - 3 80
+- **Asian Handicap (Current Score 0 - 0)**: Besiktas JK -4.0 2.3 | Eskisehirspor +4.0 1.57 | Besiktas JK -3.5 0 1.87 | Eskisehirspor +3.5 0 1.88 | Besiktas JK -3.0 1.55 | Eskisehirspor +3.0 2.35
+- **Asian (Over/Under) Goals**: Over 4.5 1.75 | Under 4.5 2 | Over 5.0 2.12 | Under 5.0 1.67
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Besiktas JK -2.0 2.82 | Eskisehirspor +2.0 1.4 | Besiktas JK -1.5 0 1.95 | Eskisehirspor +1.5 0 1.8 | Besiktas JK -1.0 1.42 | Eskisehirspor +1.0 2.7
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 0 1.55 | Under 1.5 0 2.37 | Over 2.0 1.95 | Under 2.0 1.78 | Over 2.5 0 2.57 | Under 2.5 0 1.47
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 2.7 | No Goal Before Minute 10:00 1.4 | Goal Before Minute 20:00 1.67 | No Goal Before Minute 20:00 2.07 | Goal Before Minute 30:00 1.32 | No Goal Before Minute 30:00 3.1 | Goal Before Minute 40:00 1.17 | No Goal Before Minute 40:00 4.45 | Goal Before Minute 50:00 1.08 | No Goal Before Minute 50:00 6.3 | Goal Before Minute 60:00 1.04 | No Goal Before Minute 60:00 8.25 | Goal Before Minute 70:00 1.02 | No Goal Before Minute 70:00 9.75 | Goal Before Minute 80:00 1.01 | No Goal Before Minute 80:00 11
+- **Besiktas JK Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 2.95 | No Goal Before Minute 10 10:00 1.35 | Goal Before Minute 20 20:00 1.8 | No Goal Before Minute 20 20:00 1.91 | Goal Before Minute 30 30:00 1.4 | No Goal Before Minute 30 30:00 2.72 | Goal Before Minute 40 40:00 1.22 | No Goal Before Minute 40 40:00 3.8 | Goal Before Minute 50 50:00 1.12 | No Goal Before Minute 50 50:00 5.3 | Goal Before Minute 60 60:00 1.07 | No Goal Before Minute 60 60:00 7 | Goal Before Minute 70 70:00 1.04 | No Goal Before Minute 70 70:00 8.75 | Goal Before Minute 80 80:00 1.02 | No Goal Before Minute 80 80:00 10
+- **Eskisehirspor Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 9 | No Goal Before Minute 10 10:00 1.03 | Goal Before Minute 20 20:00 6.4 | No Goal Before Minute 20 20:00 1.08 | Goal Before Minute 30 30:00 4.9 | No Goal Before Minute 30 30:00 1.14 | Goal Before Minute 40 40:00 4 | No Goal Before Minute 40 40:00 1.2 | Goal Before Minute 50 50:00 3.35 | No Goal Before Minute 50 50:00 1.28 | Goal Before Minute 60 60:00 2.87 | No Goal Before Minute 60 60:00 1.37 | Goal Before Minute 70 70:00 2.55 | No Goal Before Minute 70 70:00 1.45 | Goal Before Minute 80 80:00 2.3 | No Goal Before Minute 80 80:00 1.55
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 2.7 | 10:00 - 19:59 3.7 | 20:00 - 29:59 5.4 | 30:00 - 39:59 7.9 | 40:00 - 49:59 11.25 | 50:00 - 59:59 19 | 60:00 - 69:59 30 | 70:00 - 79:59 50 | 80:00 - 90+ 70 | No Score 90
+- **Time of Next Goal Besiktas JK (Goal 1)**: 00:00 - 09:59 2.95 | 10:00 - 19:59 3.9 | 20:00 - 29:59 5.4 | 30:00 - 39:59 7.6 | 40:00 - 49:59 10 | 50:00 - 59:59 16 | 60:00 - 69:59 24 | 70:00 - 79:59 37 | 80:00 - 90+ 45 | No Score 50
+- **Time of Next Goal Eskisehirspor (Goal 1)**: 00:00 - 09:59 9 | 10:00 - 19:59 15.5 | 20:00 - 29:59 15.5 | 30:00 - 39:59 15.5 | 40:00 - 49:59 14.5 | 50:00 - 59:59 15.5 | 60:00 - 69:59 16 | 70:00 - 79:59 17 | 80:00 - 90+ 13 | No Score 1.72
+- **Exact Total Goals**: 0 50 | 1 20 | 2 8.75 | 3 5.7 | 4 4.75 | 5 4.9 | 6 5.9 | 7+ 3.75
+- **Win Rest of Match [0 - 0]**: Besiktas JK 1.05 | Draw 11.25 | Eskisehirspor 25
+- **Second-Half Draw No Bet**: Besiktas JK 1.03 | Eskisehirspor 9
