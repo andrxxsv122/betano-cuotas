@@ -1,0 +1,21 @@
+{
+ "generado": "2026-12-24T05:14:17.805777-03:00",
+ "deporte": "futbol",
+ "modo": "completo",
+ "input": {
+  "country": "CL",
+  "sport": "football",
+  "hoursAhead": "24",
+  "maxEvents": 6,
+  "markets": [
+   "all"
+  ],
+  "searchQueries": [
+   "Gaziantep FK - Balikesirspor",
+   "Al Nasr SC Dubai - Khor Fakkan",
+   "Goztepe SK - Corum Belediyespor",
+   "Al Sharjah Club - Al Ain FC"
+  ]
+ },
+ "partidos": []
+}
