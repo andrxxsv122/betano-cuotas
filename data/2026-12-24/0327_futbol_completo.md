@@ -1,0 +1,290 @@
+# Cuotas Betano Chile — futbol — 24/12/2026 03:27 (hora Chile)
+Modo: completo · Eventos: 4
+
+## Pro League
+### Al Nasr SC Dubai - Khor Fakkan · 24/12 09:50
+- **Match Result**: 1 1.57 | X 4.15 | 2 5
+- **Over/Under Total Goals**: Over 0.5 1.03 | Under 0.5 9.25 | Over 1.5 1.16 | Under 1.5 4.6 | Over 2.5 1.5 | Under 2.5 2.42 | Over 3.5 2.18 | Under 3.5 1.62 | Over 4.5 3.5 | Under 4.5 1.26 | Over 5.5 5.7 | Under 5.5 1.1 | Over 6.5 8.5 | Under 6.5 1.04
+- **Double Chance**: Al Nasr SC Dubai or Draw 1.16 | Al Nasr SC Dubai or Khor Fakkan 1.21 | Khor Fakkan or Draw 2.4
+- **Both Teams to Score**: Yes 1.55 | No 2.3
+- **Over/Under Corners**: Over 8.5 1.5 | Under 8.5 2.42 | Over 9.5 1.85 | Under 9.5 1.85 | Over 10.5 2.4 | Under 10.5 1.5
+- **First-Half Result**: Al Nasr SC Dubai 2.05 | Draw 2.42 | Khor Fakkan 4.8
+- **Over/Under First Half Goals**: Over 0.5 1.28 | Under 0.5 3.35 | Over 1.5 2.2 | Under 1.5 1.6 | Over 2.5 4.5 | Under 2.5 1.17 | Over 3.5 8.25 | Under 3.5 1.04
+- **Over/Under 1st Half Corners**: Over 4.5 1.85 | Under 4.5 1.85
+- **Al Nasr SC Dubai - Over/Under Total Goals**: Over 0.5 1.1 | Under 0.5 6.2 | Over 1.5 1.5 | Under 1.5 2.5 | Over 2.5 2.45 | Under 2.5 1.52 | Over 3.5 4.55 | Under 3.5 1.18 | Over 4.5 8 | Under 4.5 1.06
+- **Khor Fakkan - Over/Under Total Goals**: Over 0.5 1.42 | Under 0.5 2.75 | Over 1.5 2.87 | Under 1.5 1.38 | Over 2.5 6.6 | Under 2.5 1.09 | Over 3.5 11.5 | Under 3.5 1.015
+- **Both Teams to Score or Over 2.5**: Yes 1.31 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 3.15
+- **Draw No Bet**: Al Nasr SC Dubai 1.24 | Khor Fakkan 3.65
+- **Handicap Match Result**: Al Nasr SC Dubai -3 0 8.75 | Draw -3 0 6.8 | Khor Fakkan +3 0 1.21 | Al Nasr SC Dubai -2 0 4.4 | Draw -2 0 4.65 | Khor Fakkan +2 0 1.55 | Al Nasr SC Dubai -1 0 2.42 | Draw -1 0 3.8 | Khor Fakkan +1 0 2.4
+- **Halftime/Full Time**: Al Nasr SC Dubai / Al Nasr SC Dubai 2.32 | Al Nasr SC Dubai / Draw 14.5 | Al Nasr SC Dubai / Khor Fakkan 40 | Draw / Al Nasr SC Dubai 4.3 | Draw / Draw 6.7 | Draw / Khor Fakkan 10.75 | Khor Fakkan / Al Nasr SC Dubai 18.5 | Khor Fakkan / Draw 15 | Khor Fakkan / Khor Fakkan 8.25
+- **Correct Score**: 1 - 0 10 | 2 - 0 9.25 | 2 - 1 8.25 | 3 - 0 12.5 | 3 - 1 11 | 3 - 2 18.5 | 4 - 0 23 | 4 - 1 19.5 | 4 - 2 32 | 4 - 3 80 | 5 - 0 50 | 5 - 1 45 | 5 - 2 70 | 5 - 3 175 | 5 - 4 500 | 6 - 0 120 | 6 - 1 110 | 6 - 2 175 | 6 - 3 450 | 7 - 0 350 | 7 - 1 350 | 7 - 2 500 | 0 - 0 9.25 | 1 - 1 8.5 | 2 - 2 13.5 | 3 - 3 45 | 4 - 4 250 | 0 - 1 19 | 0 - 2 35 | 1 - 2 15.5 | 0 - 3 90 | 1 - 3 40 | 2 - 3 35 | 0 - 4 300 | 1 - 4 150 | 2 - 4 120 | 3 - 4 150 | 1 - 5 600 | 2 - 5 500 | 3 - 5 600
+- **Next Team to Score (Goal 1)**: Al Nasr SC Dubai 1.47 | No Score 9.25 | Khor Fakkan 2.75
+- **Over/Under First Half Goals Al Nasr SC Dubai**: Over 0.5 1.55 | Under 0.5 2.3 | Over 1.5 3.45 | Under 1.5 1.27 | Over 2.5 7.6 | Under 2.5 1.05
+- **Over/Under First Half Goals Khor Fakkan**: Over 0.5 2.37 | Under 0.5 1.52 | Over 1.5 7 | Under 1.5 1.07
+- **Over/Under Second Half Goals**: Over 0.5 1.15 | Under 0.5 4.85 | Over 1.5 1.67 | Under 1.5 2.07 | Over 2.5 2.92 | Under 2.5 1.35
+- **Goals**: 0-2 2.42 | 0-3 1.62 | 0-4 1.26 | 1-2 2.5 | 1-3 1.65 | 1-4 1.3 | 1-5 1.15 | 2-4 1.5 | 2-5 1.3 | 2-6 1.21 | 3-4 2.1 | 3-5 1.7 | 3-6 1.55 | 5-6 3.95
+- **Goals (extra)**: 0-1 4.6 | 2-3 2.15 | 4-6 2.45 | 7+ 8.5
+- **Total Goals Odd/Even**: Odd 1.87 | Even 1.83
+- **Corners 3-Way**: Over 8 1.5 | Exactly 8 6.2 | Under 8 3.4 | Over 9 1.85 | Exactly 9 6.1 | Under 9 2.42 | Over 10 2.4 | Exactly 10 6.1 | Under 10 1.85
+- **First Half Corners 3-Way**: Over 4 1.85 | Exactly 4 3.85 | Under 4 2.57
+- **Total Corners**: 0-5 9.5 | 6-8 2.95 | 9-11 2.42 | 12-14 4.25 | 15+ 11
+- **Match Result with Over/Under (2.5)**: Al Nasr SC Dubai and Over 2.5 2.07 | Al Nasr SC Dubai and Under 2.5 4.9 | Khor Fakkan and Over 2.5 7 | Khor Fakkan and Under 2.5 12.5 | Draw and Over 2.5 10 | Draw and Under 2.5 6
+- **Match Result with Over/Under (3.5)**: Al Nasr SC Dubai and Over 3.5 3.1 | Al Nasr SC Dubai and Under 3.5 2.7 | Khor Fakkan and Over 3.5 13 | Khor Fakkan and Under 3.5 6.9 | Draw and Over 3.5 10 | Draw and Under 3.5 6
+- **Double Chance with Over/Under (1.5)**: Al Nasr SC Dubai or Khor Fakkan and Over 1.5 1.42 | Al Nasr SC Dubai or Khor Fakkan and Under 1.5 6.5 | Al Nasr SC Dubai or Draw and Over 1.5 1.36 | Al Nasr SC Dubai or Draw and Under 1.5 6.5 | Khor Fakkan or Draw and Over 1.5 2.85 | Khor Fakkan or Draw and Under 1.5 9.5
+- **Double Chance with Over/Under (2.5)**: Al Nasr SC Dubai or Khor Fakkan and Over 2.5 1.7 | Al Nasr SC Dubai or Khor Fakkan and Under 2.5 3.8 | Al Nasr SC Dubai or Draw and Over 2.5 1.8 | Al Nasr SC Dubai or Draw and Under 2.5 2.95 | Khor Fakkan or Draw and Over 2.5 4.5 | Khor Fakkan or Draw and Under 2.5 4.4
+- **Double Chance with Over/Under (3.5)**: Al Nasr SC Dubai or Khor Fakkan and Over 3.5 2.67 | Al Nasr SC Dubai or Khor Fakkan and Under 3.5 2.07 | Al Nasr SC Dubai or Draw and Over 3.5 2.52 | Al Nasr SC Dubai or Draw and Under 3.5 2 | Khor Fakkan or Draw and Over 3.5 6.2 | Khor Fakkan or Draw and Under 3.5 3.5
+- **Double Chance with Over/Under (4.5)**: Al Nasr SC Dubai or Khor Fakkan and Over 4.5 3.95 | Al Nasr SC Dubai or Khor Fakkan and Under 4.5 1.65 | Al Nasr SC Dubai or Draw and Over 4.5 4.3 | Al Nasr SC Dubai or Draw and Under 4.5 1.52 | Khor Fakkan or Draw and Over 4.5 13 | Khor Fakkan or Draw and Under 4.5 2.7
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.83 | No and Over 2.5 6.4 | Yes and Under 2.5 8.5 | No and Under 2.5 3.25
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.52 | No and Over 3.5 13.5 | Yes and Under 3.5 3.55 | No and Under 3.5 2.67
+- **Match Result / Both Teams to Score**: Al Nasr SC Dubai / Yes 2.7 | Al Nasr SC Dubai / No 3.1 | Draw / Yes 4.85 | Draw / No 9.25 | Khor Fakkan / Yes 7.6 | Khor Fakkan / No 10.75
+- **Double Chance / Both Teams to Score**: Al Nasr SC Dubai or Khor Fakkan and Yes 2.15 | Al Nasr SC Dubai or Khor Fakkan and No 2.57 | Al Nasr SC Dubai or Draw and Yes 1.88 | Al Nasr SC Dubai or Draw and No 2.8 | Khor Fakkan or Draw and Yes 3.25 | Khor Fakkan or Draw and No 7.6
+- **Halftime Double Chance**: Al Nasr SC Dubai or Draw 1.18 | Al Nasr SC Dubai or Khor Fakkan 1.5 | Khor Fakkan or Draw 1.72
+- **Handicap First Half**: Al Nasr SC Dubai -1 0 5.1 | Draw -1 0 3.15 | Khor Fakkan +1 0 1.72
+- **Win Either Half**: Al Nasr SC Dubai 1.28 | Khor Fakkan 2.42
+- **Half- or Full-Time Result**: Al Nasr SC Dubai 1.4 | Draw 1.9 | Khor Fakkan 3.2
+- **Halftime/Full Time - Double Chance**: Al Nasr SC Dubai or Draw / Al Nasr SC Dubai or Draw 1.32 | Al Nasr SC Dubai or Draw / Al Nasr SC Dubai or Khor Fakkan 1.47 | Al Nasr SC Dubai or Draw / Khor Fakkan or Draw 3.65 | Al Nasr SC Dubai or Khor Fakkan / Al Nasr SC Dubai or Draw 1.85 | Al Nasr SC Dubai or Khor Fakkan / Al Nasr SC Dubai or Khor Fakkan 1.8 | Al Nasr SC Dubai or Khor Fakkan / Khor Fakkan or Draw 4.45 | Khor Fakkan or Draw / Al Nasr SC Dubai or Draw 2.4 | Khor Fakkan or Draw / Al Nasr SC Dubai or Khor Fakkan 2.4 | Khor Fakkan or Draw / Khor Fakkan or Draw 2.85
+- **Next Team to Score First Half (Goal 1)**: Al Nasr SC Dubai 1.87 | No Score 3.35 | Khor Fakkan 3.5
+- **Both Teams to Score in First Half**: Yes 3.5 | No 1.26
+- **Correct Score in the First Half**: 1 - 0 3.7 | 2 - 0 7.4 | 2 - 1 14 | 3 - 0 21 | 3 - 1 40 | 3 - 2 150 | 4 - 0 80 | 4 - 1 150 | 4 - 2 500 | 5 - 0 350 | 0 - 0 3.35 | 1 - 1 6.9 | 2 - 2 50 | 0 - 1 7 | 0 - 2 26 | 1 - 2 26 | 0 - 3 150 | 1 - 3 150 | 2 - 3 250
+- **Halftime Draw No Bet**: Al Nasr SC Dubai 1.33 | Khor Fakkan 3.05
+- **Goal Scored in both Halves**: Yes 1.5 | No 2.42
+- **Half With Most Goals**: First Half 3.05 | Second Half 1.87 | Tie 3.7
+- **Al Nasr SC Dubai to Win Both Halves**: Yes 3.45 | No 1.23
+- **Khor Fakkan to Win Both Halves**: Yes 8.5 | No 1.02
+- **Second-Half Result**: Al Nasr SC Dubai 1.85 | Draw 2.95 | Khor Fakkan 4.5
+- **Second-Half Double Chance**: Al Nasr SC Dubai or Draw 1.2 | Al Nasr SC Dubai or Khor Fakkan 1.36 | Khor Fakkan or Draw 1.85
+- **First Half Al Nasr SC Dubai Exact Total Goals**: 0 2.3 | 1 2.37 | 2+ 3.45
+- **First Half Khor Fakkan Exact Total Goals**: 0 1.52 | 1 2.77 | 2+ 7
+- **Second Half - Over/Under Total Goals Al Nasr SC Dubai**: Over 0.5 1.34 | Under 0.5 3 | Over 1.5 2.5 | Under 1.5 1.47 | Over 2.5 5.3 | Under 2.5 1.12
+- **Second Half - Over/Under Total Goals Khor Fakkan**: Over 0.5 1.93 | Under 0.5 1.78 | Over 1.5 5.2 | Under 1.5 1.13 | Over 2.5 10.25 | Under 2.5 1.02
+- **First Half Total Goals**: 0 3.35 | 1 2.65 | 2 3.6 | 3 7.2 | 4+ 8.25
+- **Halftime/Full Time and Over/Under Goals**: Al Nasr SC Dubai / Al Nasr SC Dubai and Over 2.5 3.05 | Al Nasr SC Dubai / Al Nasr SC Dubai and Under 2.5 8.75 | Al Nasr SC Dubai / Draw and Over 2.5 29 | Al Nasr SC Dubai / Draw and Under 2.5 30 | Draw / Al Nasr SC Dubai and Over 2.5 7.2 | Draw / Al Nasr SC Dubai and Under 2.5 10.5 | Draw / Draw and Over 2.5 26 | Draw / Draw and Under 2.5 9.25 | Draw / Khor Fakkan and Over 2.5 20 | Draw / Khor Fakkan and Under 2.5 24 | Khor Fakkan / Draw and Over 2.5 30 | Khor Fakkan / Draw and Under 2.5 32 | Khor Fakkan / Khor Fakkan and Over 2.5 12.5 | Khor Fakkan / Khor Fakkan and Under 2.5 24
+- **Halftime/Full Time and Over/Under Goals**: Al Nasr SC Dubai / Al Nasr SC Dubai and Over 3.5 4.4 | Al Nasr SC Dubai / Al Nasr SC Dubai and Under 3.5 4.6 | Al Nasr SC Dubai / Draw and Over 3.5 29 | Al Nasr SC Dubai / Draw and Under 3.5 30 | Draw / Al Nasr SC Dubai and Over 3.5 12.5 | Draw / Al Nasr SC Dubai and Under 3.5 6.5 | Draw / Draw and Over 3.5 26 | Draw / Draw and Under 3.5 9.25 | Draw / Khor Fakkan and Over 3.5 45 | Draw / Khor Fakkan and Under 3.5 15 | Khor Fakkan / Draw and Over 3.5 30 | Khor Fakkan / Draw and Under 3.5 32 | Khor Fakkan / Khor Fakkan and Over 3.5 22 | Khor Fakkan / Khor Fakkan and Under 3.5 13.5
+- **Al Nasr SC Dubai to Score in Both Halves**: Yes 2.1 | No 1.65
+- **Khor Fakkan to Score in Both Halves**: Yes 4.3 | No 1.18
+- **Winning Margin**: Al Nasr SC Dubai to win by exactly 1 goal 3.8 | Al Nasr SC Dubai to win by exactly 2 goals 4.65 | Al Nasr SC Dubai to win by 3 or more goals 4.4 | Draw 4.15 | Khor Fakkan to win by exactly 1 goal 7.3 | Khor Fakkan to win by exactly 2 goals 17.5 | Khor Fakkan to win by 3 or more goals 40
+- **Run of Play**: Al Nasr SC Dubai to score first and win 1.82 | Al Nasr SC Dubai to score first and draw 9 | Al Nasr SC Dubai to score first and lose 20 | Khor Fakkan to score first and win 5.9 | Khor Fakkan to score first and draw 9.25 | Khor Fakkan to score first and lose 8.75 | No Score 9.25
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.85 | (0-1) (0-2) or (0-3) 11.75 | (4-0) (5-0) or (6-0) 15 | (0-4) (0-5) or (0-6) 200 | (2-1) (3-1) or (4-1) 4.15 | (1-2) (1-3) or (1-4) 11.25 | (3-2) (4-2) (4-3) or (5-1) 9.25 | (2-3) (2-4) (3-4) or (1-5) 24 | Al Nasr SC Dubai to win by any other score 24 | Khor Fakkan to win by any other score 200 | Score Draw 4.85 | No Score 9.25
+- **Anytime Correct Score**: 1 - 0 1.47 | 2 - 0 2.4 | 2 - 1 2.92 | 3 - 0 4.45 | 3 - 1 4.75 | 3 - 2 8.75 | 4 - 0 9.25 | 4 - 1 9.5 | 4 - 2 16.5 | 4 - 3 45 | 5 - 0 23 | 5 - 1 22 | 5 - 2 37 | 5 - 3 100 | 5 - 4 400 | 6 - 0 65 | 6 - 1 60 | 6 - 2 100 | 6 - 3 300 | 7 - 0 250 | 7 - 1 200 | 7 - 2 400 | 1 - 1 2.3 | 2 - 2 5.8 | 3 - 3 23 | 4 - 4 150 | 0 - 1 2.75 | 0 - 2 8 | 1 - 2 5.4 | 0 - 3 28 | 1 - 3 16.5 | 2 - 3 16.5 | 0 - 4 120 | 1 - 4 65 | 2 - 4 60 | 3 - 4 90 | 2 - 5 350
+- **Asian Handicap (Current Score 0 - 0)**: Al Nasr SC Dubai -1.5 0 2.4 | Khor Fakkan +1.5 0 1.53 | Al Nasr SC Dubai -1.0 1.88 | Khor Fakkan +1.0 1.85 | Al Nasr SC Dubai -0.5 1.55 | Khor Fakkan +0.5 2.35
+- **Asian (Over/Under) Goals**: Over 2.5 1.5 | Under 2.5 2.47 | Over 3.0 1.75 | Under 3.0 2 | Over 3.5 2.2 | Under 3.5 1.62
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Al Nasr SC Dubai -1.0 3.6 | Khor Fakkan +1.0 1.26 | Al Nasr SC Dubai -0.5 2.05 | Khor Fakkan +0.5 1.72 | Al Nasr SC Dubai 0.0 1.34 | Khor Fakkan 0.0 3.1
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.53 | Under 1.0 2.4 | Over 1.5 0 2.22 | Under 1.5 0 1.62
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.55 | No Goal Before Minute 10:00 1.25 | Goal Before Minute 20:00 2.15 | No Goal Before Minute 20:00 1.62 | Goal Before Minute 30:00 1.62 | No Goal Before Minute 30:00 2.15 | Goal Before Minute 40:00 1.38 | No Goal Before Minute 40:00 2.82 | Goal Before Minute 50:00 1.23 | No Goal Before Minute 50:00 3.8 | Goal Before Minute 60:00 1.14 | No Goal Before Minute 60:00 4.9 | Goal Before Minute 70:00 1.09 | No Goal Before Minute 70:00 6.2 | Goal Before Minute 80:00 1.05 | No Goal Before Minute 80:00 7.6
+- **Al Nasr SC Dubai Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.65 | No Goal Before Minute 10 10:00 1.16 | Goal Before Minute 20 20:00 2.8 | No Goal Before Minute 20 20:00 1.38 | Goal Before Minute 30 30:00 2.07 | No Goal Before Minute 30 30:00 1.67 | Goal Before Minute 40 40:00 1.7 | No Goal Before Minute 40 40:00 2.02 | Goal Before Minute 50 50:00 1.47 | No Goal Before Minute 50 50:00 2.52 | Goal Before Minute 60 60:00 1.32 | No Goal Before Minute 60 60:00 3.1 | Goal Before Minute 70 70:00 1.22 | No Goal Before Minute 70 70:00 3.8 | Goal Before Minute 80 80:00 1.16 | No Goal Before Minute 80 80:00 4.6
+- **Khor Fakkan Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.9 | No Goal Before Minute 10 10:00 1.07 | Goal Before Minute 20 20:00 4.45 | No Goal Before Minute 20 20:00 1.17 | Goal Before Minute 30 30:00 3.3 | No Goal Before Minute 30 30:00 1.29 | Goal Before Minute 40 40:00 2.65 | No Goal Before Minute 40 40:00 1.42 | Goal Before Minute 50 50:00 2.2 | No Goal Before Minute 50 50:00 1.6 | Goal Before Minute 60 60:00 1.91 | No Goal Before Minute 60 60:00 1.8 | Goal Before Minute 70 70:00 1.7 | No Goal Before Minute 70 70:00 2.02 | Goal Before Minute 80 80:00 1.55 | No Goal Before Minute 80 80:00 2.3
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.55 | 10:00 - 19:59 4.55 | 20:00 - 29:59 5.8 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9 | 50:00 - 59:59 13 | 60:00 - 69:59 17.5 | 70:00 - 79:59 24 | 80:00 - 90+ 27 | No Score 9.25
+- **Time of Next Goal Al Nasr SC Dubai (Goal 1)**: 00:00 - 09:59 4.65 | 10:00 - 19:59 5.8 | 20:00 - 29:59 6.7 | 30:00 - 39:59 7.8 | 40:00 - 49:59 8.5 | 50:00 - 59:59 11 | 60:00 - 69:59 13.5 | 70:00 - 79:59 16.5 | 80:00 - 90+ 16 | No Score 6.2
+- **Time of Next Goal Khor Fakkan (Goal 1)**: 00:00 - 09:59 6.9 | 10:00 - 19:59 9.5 | 20:00 - 29:59 10 | 30:00 - 39:59 10.75 | 40:00 - 49:59 10.5 | 50:00 - 59:59 12 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 11.75 | No Score 2.75
+- **Exact Total Goals**: 0 9.25 | 1 6.9 | 2 4.3 | 3 4 | 4 4.75 | 5 7 | 6 12 | 7+ 8.5
+- **Win Rest of Match [0 - 0]**: Al Nasr SC Dubai 1.57 | Draw 4.15 | Khor Fakkan 5
+- **Second-Half Draw No Bet**: Al Nasr SC Dubai 1.32 | Khor Fakkan 3.15
+
+### Al Sharjah Club - Al Ain FC · 24/12 12:35
+- **Match Result**: 1 3.55 | X 3.6 | 2 1.93
+- **Over/Under Total Goals**: Over 0.5 1.04 | Under 0.5 8.5 | Over 1.5 1.2 | Under 1.5 4 | Over 2.5 1.62 | Under 2.5 2.18 | Over 3.5 2.42 | Under 3.5 1.5 | Over 4.5 4.1 | Under 4.5 1.2 | Over 5.5 6.7 | Under 5.5 1.07 | Over 6.5 9.5 | Under 6.5 1.025
+- **Double Chance**: Al Sharjah Club or Draw 1.87 | Al Sharjah Club or Al Ain FC 1.26 | Al Ain FC or Draw 1.3
+- **Both Teams to Score**: Yes 1.55 | No 2.3
+- **Over/Under Corners**: Over 8.5 1.62 | Under 8.5 2.15 | Over 9.5 2.05 | Under 9.5 1.7 | Over 10.5 2.75 | Under 10.5 1.4
+- **Al Sharjah Club Over/Under Corners**: Over 3.5 1.75
+- **Al Ain FC Over/Under Corners**: Over 5.5 2
+- **First-Half Result**: Al Sharjah Club 3.9 | Draw 2.22 | Al Ain FC 2.47
+- **Over/Under First Half Goals**: Over 0.5 1.33 | Under 0.5 3.05 | Over 1.5 2.37 | Under 1.5 1.52 | Over 2.5 5 | Under 2.5 1.14 | Over 3.5 9 | Under 3.5 1.03
+- **Over/Under 1st Half Corners**: Over 4.5 2 | Under 4.5 1.72
+- **Al Sharjah Club - Over/Under Total Goals**: Over 0.5 1.34 | Under 0.5 3.1 | Over 1.5 2.55 | Under 1.5 1.47 | Over 2.5 5.6 | Under 2.5 1.12 | Over 3.5 10.5 | Under 3.5 1.025
+- **Al Ain FC - Over/Under Total Goals**: Over 0.5 1.16 | Under 0.5 4.75 | Over 1.5 1.75 | Under 1.5 2 | Over 2.5 3.25 | Under 2.5 1.31 | Over 3.5 6.5 | Under 3.5 1.09 | Over 4.5 10.75 | Under 4.5 1.025
+- **Both Teams to Score or Over 2.5**: Yes 1.37 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.85
+- **Draw No Bet**: Al Sharjah Club 2.6 | Al Ain FC 1.44
+- **Handicap Match Result**: Al Sharjah Club -1 0 7.8 | Draw -1 0 5.3 | Al Ain FC +1 0 1.3 | Al Sharjah Club +1 0 1.87 | Draw +1 0 3.85 | Al Ain FC -1 0 3.4 | Al Sharjah Club +2 0 1.31 | Draw +2 0 5.4 | Al Ain FC -2 0 6.9
+- **Halftime/Full Time**: Al Sharjah Club / Al Sharjah Club 6 | Al Sharjah Club / Draw 13.5 | Al Sharjah Club / Al Ain FC 21 | Draw / Al Sharjah Club 7.9 | Draw / Draw 5.6 | Draw / Al Ain FC 4.85 | Al Ain FC / Al Sharjah Club 32 | Al Ain FC / Draw 13 | Al Ain FC / Al Ain FC 3
+- **Correct Score**: 1 - 0 13.5 | 2 - 0 22 | 2 - 1 12 | 3 - 0 50 | 3 - 1 28 | 3 - 2 29 | 4 - 0 150 | 4 - 1 90 | 4 - 2 90 | 4 - 3 120 | 5 - 0 600 | 5 - 1 300 | 5 - 2 350 | 5 - 3 500 | 5 - 4 1000 | 0 - 0 8.5 | 1 - 1 7.2 | 2 - 2 12 | 3 - 3 40 | 4 - 4 250 | 0 - 1 9.5 | 0 - 2 10.75 | 1 - 2 8.25 | 0 - 3 18 | 1 - 3 13.5 | 2 - 3 20 | 0 - 4 37 | 1 - 4 30 | 2 - 4 45 | 3 - 4 90 | 0 - 5 100 | 1 - 5 80 | 2 - 5 110 | 3 - 5 250 | 4 - 5 700 | 0 - 6 300 | 1 - 6 250 | 2 - 6 350 | 3 - 6 800 | 1 - 7 900
+- **Next Team to Score (Goal 1)**: Al Sharjah Club 2.32 | No Score 8.5 | Al Ain FC 1.67
+- **Over/Under First Half Goals Al Sharjah Club**: Over 0.5 2.2 | Under 0.5 1.6 | Over 1.5 6.3 | Under 1.5 1.08
+- **Over/Under First Half Goals Al Ain FC**: Over 0.5 1.75 | Under 0.5 1.98 | Over 1.5 4.3 | Under 1.5 1.18 | Over 2.5 9.25 | Under 2.5 1.03
+- **Over/Under Second Half Goals**: Over 0.5 1.18 | Under 0.5 4.35 | Over 1.5 1.78 | Under 1.5 1.93 | Over 2.5 3.25 | Under 2.5 1.29
+- **Goals**: 0-2 2.18 | 0-3 1.5 | 0-4 1.2 | 1-2 2.25 | 1-3 1.55 | 1-4 1.25 | 1-5 1.13 | 2-4 1.47 | 2-5 1.31 | 2-6 1.24 | 3-4 2.15 | 3-5 1.78 | 3-6 1.62 | 5-6 4.55
+- **Goals (extra)**: 0-1 4 | 2-3 2.05 | 4-6 2.7 | 7+ 9.5
+- **Total Goals Odd/Even**: Odd 1.88 | Even 1.83
+- **Corners 3-Way**: Over 8 1.62 | Exactly 8 6 | Under 8 2.95 | Over 9 2.05 | Exactly 9 6 | Under 9 2.15 | Over 10 2.75 | Exactly 10 6.2 | Under 10 1.7
+- **First Half Al Sharjah Club Over/Under Corners**: Over 1.5 1.75 | Under 1.5 1.95
+- **First Half Al Ain FC Over/Under Corners**: Over 2.5 1.87 | Under 2.5 1.85
+- **First Half Corners 3-Way**: Over 4 2 | Exactly 4 3.75 | Under 4 2.55
+- **Team With Most Corners**: Al Sharjah Club 3.25 | Tie 6.2 | Al Ain FC 1.47
+- **Race to X Corners**: Al Sharjah Club to 3 2.4 | Al Ain FC to 3 1.38 | Neither to 3 17 | Al Sharjah Club to 5 3.55 | Al Ain FC to 5 1.62 | Neither to 5 3.25 | Al Sharjah Club to 7 7.5 | Al Ain FC to 7 2.67 | Neither to 7 1.45 | Al Sharjah Club to 9 15.5 | Al Ain FC to 9 4.75 | Neither to 9 1.08
+- **Next Corner Team (Corner 1)**: Al Sharjah Club 2.3 | Al Ain FC 1.55
+- **Corners Handicap (2-Way)**: Al Sharjah Club +1.5 0 1.82 | Al Ain FC -1.5 0 1.75
+- **Corners Handicap 3-Way**: Al Sharjah Club +2 0 1.82 | Tie +2 0 5.8 | Al Ain FC -2 0 2.3
+- **Total Corners**: 0-5 7.9 | 6-8 2.7 | 9-11 2.45 | 12-14 4.9 | 15+ 14.5
+- **Match Result with Over/Under (2.5)**: Al Sharjah Club and Over 2.5 5.2 | Al Sharjah Club and Under 2.5 8.75 | Al Ain FC and Over 2.5 2.67 | Al Ain FC and Under 2.5 5.2 | Draw and Over 2.5 9.25 | Draw and Under 2.5 5
+- **Match Result with Over/Under (3.5)**: Al Sharjah Club and Over 3.5 9.5 | Al Sharjah Club and Under 3.5 4.9 | Al Ain FC and Over 3.5 4.4 | Al Ain FC and Under 3.5 2.95 | Draw and Over 3.5 9.25 | Draw and Under 3.5 5
+- **Double Chance with Over/Under (1.5)**: Al Sharjah Club or Al Ain FC and Over 1.5 1.57 | Al Sharjah Club or Al Ain FC and Under 1.5 5.7 | Al Sharjah Club or Draw and Over 1.5 2.3 | Al Sharjah Club or Draw and Under 1.5 7.2 | Al Ain FC or Draw and Over 1.5 1.55 | Al Ain FC or Draw and Under 1.5 5.9
+- **Double Chance with Over/Under (2.5)**: Al Sharjah Club or Al Ain FC and Over 2.5 1.88 | Al Sharjah Club or Al Ain FC and Under 2.5 3.55 | Al Sharjah Club or Draw and Over 2.5 3.55 | Al Sharjah Club or Draw and Under 2.5 3.45 | Al Ain FC or Draw and Over 2.5 2.2 | Al Ain FC or Draw and Under 2.5 2.77
+- **Double Chance with Over/Under (3.5)**: Al Sharjah Club or Al Ain FC and Over 3.5 3.2 | Al Sharjah Club or Al Ain FC and Under 3.5 1.98 | Al Sharjah Club or Draw and Over 3.5 5.1 | Al Sharjah Club or Draw and Under 3.5 2.67 | Al Ain FC or Draw and Over 3.5 3.2 | Al Ain FC or Draw and Under 3.5 2
+- **Double Chance with Over/Under (4.5)**: Al Sharjah Club or Al Ain FC and Over 4.5 4.85 | Al Sharjah Club or Al Ain FC and Under 4.5 1.65 | Al Sharjah Club or Draw and Over 4.5 10.5 | Al Sharjah Club or Draw and Under 4.5 2.1 | Al Ain FC or Draw and Over 4.5 5.9 | Al Ain FC or Draw and Under 4.5 1.55
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.88 | No and Over 2.5 8.75 | Yes and Under 2.5 7.2 | No and Under 2.5 2.92
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.72 | No and Over 3.5 22 | Yes and Under 3.5 3.15 | No and Under 3.5 2.52
+- **Match Result / Both Teams to Score**: Al Sharjah Club / Yes 5.8 | Al Sharjah Club / No 7.4 | Draw / Yes 4.25 | Draw / No 8.5 | Al Ain FC / Yes 3.3 | Al Ain FC / No 3.8
+- **Double Chance / Both Teams to Score**: Al Sharjah Club or Al Ain FC and Yes 2.27 | Al Sharjah Club or Al Ain FC and No 2.7 | Al Sharjah Club or Draw and Yes 2.67 | Al Sharjah Club or Draw and No 5.3 | Al Ain FC or Draw and Yes 2.02 | Al Ain FC or Draw and No 3.2
+- **Halftime Double Chance**: Al Sharjah Club or Draw 1.52 | Al Sharjah Club or Al Ain FC 1.57 | Al Ain FC or Draw 1.24
+- **Handicap First Half**: Al Sharjah Club +1 0 1.52 | Draw +1 0 3.45 | Al Ain FC -1 0 7.1
+- **Win Either Half**: Al Sharjah Club 2.02 | Al Ain FC 1.44
+- **Half- or Full-Time Result**: Al Sharjah Club 2.52 | Draw 1.75 | Al Ain FC 1.62
+- **Halftime/Full Time - Double Chance**: Al Sharjah Club or Draw / Al Sharjah Club or Draw 2.2 | Al Sharjah Club or Draw / Al Sharjah Club or Al Ain FC 2.18 | Al Sharjah Club or Draw / Al Ain FC or Draw 2.35 | Al Sharjah Club or Al Ain FC / Al Sharjah Club or Draw 3.45 | Al Sharjah Club or Al Ain FC / Al Sharjah Club or Al Ain FC 1.98 | Al Sharjah Club or Al Ain FC / Al Ain FC or Draw 2.18 | Al Ain FC or Draw / Al Sharjah Club or Draw 2.92 | Al Ain FC or Draw / Al Sharjah Club or Al Ain FC 1.65 | Al Ain FC or Draw / Al Ain FC or Draw 1.47
+- **Next Team to Score First Half (Goal 1)**: Al Sharjah Club 3.05 | No Score 3.05 | Al Ain FC 2.15
+- **Both Teams to Score in First Half**: Yes 3.55 | No 1.25
+- **Correct Score in the First Half**: 1 - 0 5.7 | 2 - 0 19 | 2 - 1 22 | 3 - 0 90 | 3 - 1 110 | 3 - 2 250 | 0 - 0 3.05 | 1 - 1 6.6 | 2 - 2 50 | 0 - 1 4.05 | 0 - 2 9.75 | 1 - 2 16 | 0 - 3 32 | 1 - 3 55 | 2 - 3 175 | 0 - 4 150 | 1 - 4 250
+- **Halftime Draw No Bet**: Al Sharjah Club 2.37 | Al Ain FC 1.52
+- **Goal Scored in both Halves**: Yes 1.6 | No 2.22
+- **Half With Most Goals**: First Half 3.1 | Second Half 1.9 | Tie 3.55
+- **Al Sharjah Club to Win Both Halves**: Yes 7.4 | No 1.04
+- **Al Ain FC to Win Both Halves**: Yes 4.55 | No 1.13
+- **Second-Half Result**: Al Sharjah Club 3.6 | Draw 2.7 | Al Ain FC 2.22
+- **Second-Half Double Chance**: Al Sharjah Club or Draw 1.6 | Al Sharjah Club or Al Ain FC 1.42 | Al Ain FC or Draw 1.28
+- **First Half Al Sharjah Club Exact Total Goals**: 0 1.6 | 1 2.67 | 2+ 6.3
+- **First Half Al Ain FC Exact Total Goals**: 0 1.98 | 1 2.42 | 2+ 4.3
+- **Second Half - Over/Under Total Goals Al Sharjah Club**: Over 0.5 1.8 | Under 0.5 1.91 | Over 1.5 4.6 | Under 1.5 1.16 | Over 2.5 9.5 | Under 2.5 1.025
+- **Second Half - Over/Under Total Goals Al Ain FC**: Over 0.5 1.47 | Under 0.5 2.5 | Over 1.5 3.1 | Under 1.5 1.32 | Over 2.5 6.9 | Under 2.5 1.07
+- **First Half Total Goals**: 0 3.05 | 1 2.6 | 2 3.75 | 3 8 | 4+ 9
+- **Halftime/Full Time and Over/Under Goals**: Al Sharjah Club / Al Sharjah Club and Over 2.5 9 | Al Sharjah Club / Al Sharjah Club and Under 2.5 17 | Al Sharjah Club / Draw and Over 2.5 28 | Al Sharjah Club / Draw and Under 2.5 27 | Draw / Al Sharjah Club and Over 2.5 15 | Draw / Al Sharjah Club and Under 2.5 17 | Draw / Draw and Over 2.5 23 | Draw / Draw and Under 2.5 7.4 | Draw / Al Ain FC and Over 2.5 8.5 | Draw / Al Ain FC and Under 2.5 10.75 | Al Ain FC / Draw and Over 2.5 27 | Al Ain FC / Draw and Under 2.5 26 | Al Ain FC / Al Ain FC and Over 2.5 4.2 | Al Ain FC / Al Ain FC and Under 2.5 9.75
+- **Halftime/Full Time and Over/Under Goals**: Al Sharjah Club / Al Sharjah Club and Over 3.5 16 | Al Sharjah Club / Al Sharjah Club and Under 3.5 9.5 | Al Sharjah Club / Draw and Over 3.5 28 | Al Sharjah Club / Draw and Under 3.5 27 | Draw / Al Sharjah Club and Over 3.5 32 | Draw / Al Sharjah Club and Under 3.5 10.75 | Draw / Draw and Over 3.5 24 | Draw / Draw and Under 3.5 7.5 | Draw / Al Ain FC and Over 3.5 16.5 | Draw / Al Ain FC and Under 3.5 6.8 | Al Ain FC / Draw and Over 3.5 27 | Al Ain FC / Draw and Under 3.5 27 | Al Ain FC / Al Ain FC and Over 3.5 6.5 | Al Ain FC / Al Ain FC and Under 3.5 5.3
+- **Al Sharjah Club to Score in Both Halves**: Yes 3.8 | No 1.22
+- **Al Ain FC to Score in Both Halves**: Yes 2.57 | No 1.45
+- **Winning Margin**: Al Sharjah Club to win by exactly 1 goal 5.3 | Al Sharjah Club to win by exactly 2 goals 11.75 | Al Sharjah Club to win by 3 or more goals 25 | Draw 3.6 | Al Ain FC to win by exactly 1 goal 3.85 | Al Ain FC to win by exactly 2 goals 5.4 | Al Ain FC to win by 3 or more goals 6.9
+- **Run of Play**: Al Sharjah Club to score first and win 4.2 | Al Sharjah Club to score first and draw 8 | Al Sharjah Club to score first and lose 10.25 | Al Ain FC to score first and win 2.25 | Al Ain FC to score first and draw 7.9 | Al Ain FC to score first and lose 16.5 | No Score 8.5
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 7.9 | (0-1) (0-2) or (0-3) 4.3 | (4-0) (5-0) or (6-0) 120 | (0-4) (0-5) or (0-6) 27 | (2-1) (3-1) or (4-1) 8.25 | (1-2) (1-3) or (1-4) 4.8 | (3-2) (4-2) (4-3) or (5-1) 19.5 | (2-3) (2-4) (3-4) or (1-5) 11.5 | Al Sharjah Club to win by any other score 150 | Al Ain FC to win by any other score 45 | Score Draw 4.25 | No Score 8.5
+- **Anytime Correct Score**: 1 - 0 2.32 | 2 - 0 6 | 2 - 1 4.5 | 3 - 0 18.5 | 3 - 1 12 | 3 - 2 14 | 4 - 0 70 | 4 - 1 40 | 4 - 2 45 | 4 - 3 75 | 5 - 1 175 | 5 - 2 200 | 5 - 3 350 | 1 - 1 2.2 | 2 - 2 5.6 | 3 - 3 23 | 4 - 4 175 | 0 - 1 1.67 | 0 - 2 3.1 | 1 - 2 3.25 | 0 - 3 6.7 | 1 - 3 6.3 | 2 - 3 10.25 | 0 - 4 16.5 | 1 - 4 14.5 | 2 - 4 23 | 3 - 4 55 | 0 - 5 50 | 1 - 5 40 | 2 - 5 65 | 3 - 5 175 | 0 - 6 200 | 1 - 6 150 | 2 - 6 250
+- **Asian Handicap (Current Score 0 - 0)**: Al Sharjah Club 0.0 2.65 | Al Ain FC 0.0 1.45 | Al Sharjah Club +0.5 1.85 | Al Ain FC -0.5 1.88 | Al Sharjah Club +1.0 1.45 | Al Ain FC -1.0 2.6
+- **Asian (Over/Under) Goals**: Over 2.5 1.62 | Under 2.5 2.2 | Over 3.0 2 | Under 3.0 1.75 | Over 3.5 2.5 | Under 3.5 1.5
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Al Sharjah Club 0.0 2.42 | Al Ain FC 0.0 1.53 | Al Sharjah Club +0.5 1.5 | Al Ain FC -0.5 2.45
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.65 | Under 1.0 2.15 | Over 1.5 0 2.42 | Under 1.5 0 1.52
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.8 | No Goal Before Minute 10:00 1.23 | Goal Before Minute 20:00 2.27 | No Goal Before Minute 20:00 1.57 | Goal Before Minute 30:00 1.72 | No Goal Before Minute 30:00 2.02 | Goal Before Minute 40:00 1.44 | No Goal Before Minute 40:00 2.6 | Goal Before Minute 50:00 1.27 | No Goal Before Minute 50:00 3.4 | Goal Before Minute 60:00 1.17 | No Goal Before Minute 60:00 4.4 | Goal Before Minute 70:00 1.11 | No Goal Before Minute 70:00 5.5 | Goal Before Minute 80:00 1.07 | No Goal Before Minute 80:00 6.8
+- **Al Sharjah Club Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 6.5 | No Goal Before Minute 10 10:00 1.08 | Goal Before Minute 20 20:00 4.15 | No Goal Before Minute 20 20:00 1.19 | Goal Before Minute 30 30:00 3.05 | No Goal Before Minute 30 30:00 1.33 | Goal Before Minute 40 40:00 2.42 | No Goal Before Minute 40 40:00 1.5 | Goal Before Minute 50 50:00 2.05 | No Goal Before Minute 50 50:00 1.7 | Goal Before Minute 60 60:00 1.78 | No Goal Before Minute 60 60:00 1.93 | Goal Before Minute 70 70:00 1.6 | No Goal Before Minute 70 70:00 2.2 | Goal Before Minute 80 80:00 1.47 | No Goal Before Minute 80 80:00 2.52
+- **Al Ain FC Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 5.3 | No Goal Before Minute 10 10:00 1.12 | Goal Before Minute 20 20:00 3.2 | No Goal Before Minute 20 20:00 1.3 | Goal Before Minute 30 30:00 2.37 | No Goal Before Minute 30 30:00 1.52 | Goal Before Minute 40 40:00 1.93 | No Goal Before Minute 40 40:00 1.78 | Goal Before Minute 50 50:00 1.62 | No Goal Before Minute 50 50:00 2.15 | Goal Before Minute 60 60:00 1.45 | No Goal Before Minute 60 60:00 2.57 | Goal Before Minute 70 70:00 1.33 | No Goal Before Minute 70 70:00 3.05 | Goal Before Minute 80 80:00 1.24 | No Goal Before Minute 80 80:00 3.65
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.8 | 10:00 - 19:59 4.8 | 20:00 - 29:59 5.9 | 30:00 - 39:59 7.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 12 | 60:00 - 69:59 16 | 70:00 - 79:59 22 | 80:00 - 90+ 23 | No Score 8.5
+- **Time of Next Goal Al Sharjah Club (Goal 1)**: 00:00 - 09:59 6.5 | 10:00 - 19:59 8.75 | 20:00 - 29:59 9.25 | 30:00 - 39:59 10 | 40:00 - 49:59 10 | 50:00 - 59:59 11.5 | 60:00 - 69:59 13 | 70:00 - 79:59 14.5 | 80:00 - 90+ 12 | No Score 3.1
+- **Time of Next Goal Al Ain FC (Goal 1)**: 00:00 - 09:59 5.3 | 10:00 - 19:59 6.7 | 20:00 - 29:59 7.4 | 30:00 - 39:59 8.5 | 40:00 - 49:59 8.75 | 50:00 - 59:59 10.75 | 60:00 - 69:59 13 | 70:00 - 79:59 15 | 80:00 - 90+ 14 | No Score 4.75
+- **Exact Total Goals**: 0 8.5 | 1 5.9 | 2 3.95 | 3 4 | 4 5 | 5 8 | 6 14.5 | 7+ 9.5
+- **Win Rest of Match [0 - 0]**: Al Sharjah Club 3.55 | Draw 3.6 | Al Ain FC 1.93
+- **Second-Half Draw No Bet**: Al Sharjah Club 2.4 | Al Ain FC 1.5
+
+## Turkiye Kupasi
+### Gaziantep FK - Balikesirspor · 24/12 07:00
+- **Match Result**: 1 1.16 | X 6.9 | 2 11.75
+- **To Qualify**: Gaziantep FK 1.07 | Balikesirspor 7.2
+- **Method Of Qualification**: Gaziantep FK in Regular Time 1.16 | Balikesirspor in Regular Time 11.75 | Gaziantep FK in Extra Time 10 | Balikesirspor in Extra Time 45 | Gaziantep FK on Penalties 26 | Balikesirspor on Penalties 26
+- **Over/Under Total Goals**: Over 1.5 1.09 | Under 1.5 5.9 | Over 2.5 1.29 | Under 2.5 3.2 | Over 3.5 1.72 | Under 3.5 1.98 | Over 4.5 2.52 | Under 4.5 1.44 | Over 5.5 3.95 | Under 5.5 1.2
+- **Double Chance**: Gaziantep FK or Draw 1.04 | Gaziantep FK or Balikesirspor 1.08 | Balikesirspor or Draw 3.45
+- **Both Teams to Score**: Yes 1.83 | No 1.83
+- **First-Half Result**: Gaziantep FK 1.5 | Draw 3.05 | Balikesirspor 8.25
+- **Over/Under First Half Goals**: Over 0.5 1.18 | Under 0.5 3.7 | Over 1.5 1.8 | Under 1.5 1.78 | Over 2.5 3.2 | Under 2.5 1.24
+- **Gaziantep FK - Over/Under Total Goals**: Over 2.5 1.57 | Under 2.5 2.27
+- **Balikesirspor - Over/Under Total Goals**: Over 0.5 1.78 | Under 0.5 1.93
+- **Draw No Bet**: Gaziantep FK 1.05 | Balikesirspor 7.3
+- **Handicap Match Result**: Gaziantep FK -2 0 2.05 | Draw -2 0 4.1 | Balikesirspor +2 0 2.65
+- **Halftime/Full Time**: Gaziantep FK / Gaziantep FK 1.53 | Gaziantep FK / Draw 23 | Gaziantep FK / Balikesirspor 90 | Draw / Gaziantep FK 3.9 | Draw / Draw 11 | Draw / Balikesirspor 24 | Balikesirspor / Gaziantep FK 17 | Balikesirspor / Draw 24 | Balikesirspor / Balikesirspor 20
+- **Correct Score**: 1 - 0 8.75 | 2 - 0 6.1 | 2 - 1 7.7 | 3 - 0 5.9 | 3 - 1 7.4 | 3 - 2 15 | 4 - 0 7.2 | 4 - 1 9 | 4 - 2 18 | 4 - 3 37 | 5 - 0 10.25 | 5 - 1 12.5 | 5 - 2 24 | 5 - 3 45 | 5 - 4 70 | 6 - 0 16 | 6 - 1 19.5 | 6 - 2 35 | 6 - 3 55 | 7 - 0 26 | 7 - 1 32 | 7 - 2 50 | 7 - 3 65 | 8 - 0 40 | 8 - 1 45 | 8 - 2 60 | 9 - 0 60 | 9 - 1 60 | 0 - 0 26 | 1 - 1 10.75 | 2 - 2 15.5 | 3 - 3 35 | 4 - 4 65 | 0 - 1 23 | 0 - 2 37 | 1 - 2 21 | 0 - 3 60 | 1 - 3 40 | 2 - 3 35 | 1 - 4 65 | 2 - 4 60 | 3 - 4 60
+- **Match to be decided in Extra Time**: Yes 8 | No 1.06
+- **Match to go to Penalties**: Yes 10.25 | No 1.03
+- **Next Team to Score (Goal 1)**: Gaziantep FK 1.22 | No Score 26 | Balikesirspor 4.05
+- **Over/Under First Half Goals Gaziantep FK**: Over 1.5 2.3 | Under 1.5 1.55
+- **Over/Under First Half Goals Balikesirspor**: Over 0.5 3.1 | Under 0.5 1.32
+- **Over/Under Second Half Goals**: Over 2.5 2.32 | Under 2.5 1.52
+- **Goals**: 0-1 5.9 | 2-3 2.42 | 4-6 2.02 | 7+ 6.1
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Gaziantep FK Goals**: 0 17.5 | 0 1.93 | 1 0 6.2 | 1 0 2.52 | 2 0 4.1 | 2 0 6.2 | 3 0 3.95 | 3 0 22 | 4+ 2.35 | 4+ 90
+- **Halftime Double Chance**: Gaziantep FK or Draw 1.08 | Gaziantep FK or Balikesirspor 1.3 | Balikesirspor or Draw 2.52
+- **Handicap First Half**: Gaziantep FK -1 0 2.85 | Draw -1 0 2.9 | Balikesirspor +1 0 2.52
+- **Correct Score in the First Half**: 1 - 0 3.35 | 2 - 0 4.7 | 2 - 1 13 | 3 - 0 9.5 | 3 - 1 27 | 3 - 2 150 | 4 - 0 25 | 4 - 1 70 | 4 - 2 350 | 5 - 0 80 | 5 - 1 250 | 6 - 0 300 | 0 - 0 3.7 | 1 - 1 9 | 2 - 2 65 | 0 - 1 11.75 | 0 - 2 60 | 1 - 2 45 | 0 - 3 450 | 1 - 3 350 | 2 - 3 500
+- **Halftime Draw No Bet**: Gaziantep FK 1.1 | Balikesirspor 4.9
+- **Goal Scored in both Halves**: Yes 1.33 | No 3.05
+- **Half With Most Goals**: First Half 3 | Second Half 1.82 | Tie 4.05
+- **Second-Half Result**: Gaziantep FK 1.35 | Draw 3.85 | Balikesirspor 8.5
+- **First Half Gaziantep FK Exact Total Goals**: 0 3.25 | 1 2.5 | 2+ 2.3
+- **First Half Balikesirspor Exact Total Goals**: 0 1.32 | 1 3.3 | 2+ 13.5
+- **Asian Handicap (Current Score 0 - 0)**: Gaziantep FK -2.5 0 2.02 | Balikesirspor +2.5 0 1.7
+- **Asian (Over/Under) Goals**: Over 3.5 1.72 | Under 3.5 2
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Gaziantep FK -1.0 1.95 | Balikesirspor +1.0 1.72
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.5 0 1.85 | Under 1.5 0 1.82
+- **Second-Half Draw No Bet**: Gaziantep FK 1.08 | Balikesirspor 5.4
+
+### Goztepe SK - Corum Belediyespor · 24/12 11:00
+- **Match Result**: 1 1.47 | X 4.5 | 2 5.7
+- **To Qualify**: Goztepe SK 1.24 | Corum Belediyespor 3.8
+- **Method Of Qualification**: Goztepe SK in Regular Time 1.47 | Corum Belediyespor in Regular Time 5.7 | Goztepe SK in Extra Time 9.25 | Corum Belediyespor in Extra Time 24 | Goztepe SK on Penalties 16.5 | Corum Belediyespor on Penalties 16.5
+- **Over/Under Total Goals**: Over 0.5 1.03 | Under 0.5 9.25 | Over 1.5 1.17 | Under 1.5 4.45 | Over 2.5 1.53 | Under 2.5 2.35 | Over 3.5 2.27 | Under 3.5 1.57 | Over 4.5 3.7 | Under 4.5 1.23 | Over 5.5 6.1 | Under 5.5 1.09 | Over 6.5 9 | Under 6.5 1.03
+- **Double Chance**: Goztepe SK or Draw 1.15 | Goztepe SK or Corum Belediyespor 1.18 | Corum Belediyespor or Draw 2.7
+- **Both Teams to Score**: Yes 1.67 | No 2.07
+- **Over/Under Corners**: Over 8.5 1.65 | Under 8.5 2.1 | Over 9.5 2.07 | Under 9.5 1.67 | Over 10.5 2.77 | Under 10.5 1.39
+- **First-Half Result**: Goztepe SK 1.91 | Draw 2.5 | Corum Belediyespor 5.3
+- **Over/Under First Half Goals**: Over 0.5 1.27 | Under 0.5 3.4 | Over 1.5 2.2 | Under 1.5 1.6 | Over 2.5 4.5 | Under 2.5 1.17 | Over 3.5 8.25 | Under 3.5 1.04
+- **Over/Under 1st Half Corners**: Over 4.5 2.02 | Under 4.5 1.72
+- **Goztepe SK - Over/Under Total Goals**: Over 0.5 1.1 | Under 0.5 6.3 | Over 1.5 1.47 | Under 1.5 2.57 | Over 2.5 2.37 | Under 2.5 1.55 | Over 3.5 4.3 | Under 3.5 1.19 | Over 4.5 7.8 | Under 4.5 1.06
+- **Corum Belediyespor - Over/Under Total Goals**: Over 0.5 1.53 | Under 0.5 2.4 | Over 1.5 3.35 | Under 1.5 1.29 | Over 2.5 7.8 | Under 2.5 1.06 | Over 3.5 12.5 | Under 3.5 1.01
+- **Both Teams to Score or Over 2.5**: Yes 1.35 | No (2-0, 1-0, 0-0, 0-1 or 0-2) 2.95
+- **Draw No Bet**: Goztepe SK 1.19 | Corum Belediyespor 4.2
+- **Handicap Match Result**: Goztepe SK -3 0 7.5 | Draw -3 0 6.2 | Corum Belediyespor +3 0 1.26 | Goztepe SK -2 0 3.85 | Draw -2 0 4.4 | Corum Belediyespor +2 0 1.65 | Goztepe SK -1 0 2.2 | Draw -1 0 3.8 | Corum Belediyespor +1 0 2.7
+- **Halftime/Full Time**: Goztepe SK / Goztepe SK 2.1 | Goztepe SK / Draw 16.5 | Goztepe SK / Corum Belediyespor 50 | Draw / Goztepe SK 4.2 | Draw / Draw 7 | Draw / Corum Belediyespor 12 | Corum Belediyespor / Goztepe SK 19 | Corum Belediyespor / Draw 16 | Corum Belediyespor / Corum Belediyespor 9.25
+- **Correct Score**: 1 - 0 9 | 2 - 0 8 | 2 - 1 8.25 | 3 - 0 10.5 | 3 - 1 11 | 3 - 2 21 | 4 - 0 18 | 4 - 1 18.5 | 4 - 2 37 | 4 - 3 100 | 5 - 0 37 | 5 - 1 40 | 5 - 2 75 | 5 - 3 200 | 5 - 4 800 | 6 - 0 100 | 6 - 1 100 | 6 - 2 200 | 6 - 3 500 | 7 - 0 300 | 7 - 1 300 | 7 - 2 600 | 8 - 0 900 | 8 - 1 900 | 0 - 0 9.25 | 1 - 1 9 | 2 - 2 16 | 3 - 3 60 | 4 - 4 350 | 0 - 1 19.5 | 0 - 2 37 | 1 - 2 18 | 0 - 3 110 | 1 - 3 50 | 2 - 3 45 | 0 - 4 400 | 1 - 4 175 | 2 - 4 175 | 3 - 4 200 | 1 - 5 800 | 2 - 5 800 | 3 - 5 1000
+- **Match to be decided in Extra Time**: Yes 6.3 | No 1.1
+- **Match to go to Penalties**: Yes 7.2 | No 1.07
+- **Next Team to Score (Goal 1)**: Goztepe SK 1.42 | No Score 9.25 | Corum Belediyespor 2.95
+- **Over/Under First Half Goals Goztepe SK**: Over 0.5 1.52 | Under 0.5 2.37 | Over 1.5 3.25 | Under 1.5 1.29 | Over 2.5 7.2 | Under 2.5 1.06
+- **Over/Under First Half Goals Corum Belediyespor**: Over 0.5 2.55 | Under 0.5 1.45 | Over 1.5 7.5 | Under 1.5 1.06
+- **Over/Under Second Half Goals**: Over 0.5 1.16 | Under 0.5 4.55 | Over 1.5 1.75 | Under 1.5 1.98 | Over 2.5 3.15 | Under 2.5 1.31
+- **Goals**: 0-2 2.35 | 0-3 1.57 | 0-4 1.23 | 1-2 2.4 | 1-3 1.6 | 1-4 1.27 | 1-5 1.14 | 2-4 1.5 | 2-5 1.3 | 2-6 1.22 | 3-4 2.1 | 3-5 1.72 | 3-6 1.57 | 5-6 4.15
+- **Goals (extra)**: 0-1 4.45 | 2-3 2.1 | 4-6 2.52 | 7+ 9
+- **Total Goals Odd/Even**: Odd 1.85 | Even 1.85
+- **Corners 3-Way**: Over 8 1.65 | Exactly 8 5.9 | Under 8 2.92 | Over 9 2.07 | Exactly 9 6.1 | Under 9 2.1 | Over 10 2.77 | Exactly 10 6.3 | Under 10 1.67
+- **First Half Corners 3-Way**: Over 4 2.02 | Exactly 4 3.8 | Under 4 2.35
+- **Total Corners**: 0-5 7.8 | 6-8 2.65 | 9-11 2.47 | 12-14 5 | 15+ 14.5
+- **Match Result with Over/Under (2.5)**: Goztepe SK and Over 2.5 1.98 | Goztepe SK and Under 2.5 4.35 | Corum Belediyespor and Over 2.5 8.5 | Corum Belediyespor and Under 2.5 12.5 | Draw and Over 2.5 12 | Draw and Under 2.5 6.2
+- **Match Result with Over/Under (3.5)**: Goztepe SK and Over 3.5 3 | Goztepe SK and Under 3.5 2.45 | Corum Belediyespor and Over 3.5 16.5 | Corum Belediyespor and Under 3.5 7.5 | Draw and Over 3.5 12 | Draw and Under 3.5 6.2
+- **Double Chance with Over/Under (1.5)**: Goztepe SK or Corum Belediyespor and Over 1.5 1.42 | Goztepe SK or Corum Belediyespor and Under 1.5 6.1 | Goztepe SK or Draw and Over 1.5 1.34 | Goztepe SK or Draw and Under 1.5 6 | Corum Belediyespor or Draw and Over 1.5 3.25 | Corum Belediyespor or Draw and Under 1.5 9.25
+- **Double Chance with Over/Under (2.5)**: Goztepe SK or Corum Belediyespor and Over 2.5 1.7 | Goztepe SK or Corum Belediyespor and Under 2.5 3.5 | Goztepe SK or Draw and Over 2.5 1.78 | Goztepe SK or Draw and Under 2.5 2.77 | Corum Belediyespor or Draw and Over 2.5 5.4 | Corum Belediyespor or Draw and Under 2.5 4.55
+- **Double Chance with Over/Under (3.5)**: Goztepe SK or Corum Belediyespor and Over 3.5 2.7 | Goztepe SK or Corum Belediyespor and Under 3.5 1.98 | Goztepe SK or Draw and Over 3.5 2.57 | Goztepe SK or Draw and Under 3.5 1.88 | Corum Belediyespor or Draw and Over 3.5 7.7 | Corum Belediyespor or Draw and Under 3.5 3.7
+- **Double Chance with Over/Under (4.5)**: Goztepe SK or Corum Belediyespor and Over 4.5 4.1 | Goztepe SK or Corum Belediyespor and Under 4.5 1.57 | Goztepe SK or Draw and Over 4.5 4.4 | Goztepe SK or Draw and Under 4.5 1.44 | Corum Belediyespor or Draw and Over 4.5 17 | Corum Belediyespor or Draw and Under 4.5 2.92
+- **Both Score / Over/Under (2.5)**: Yes and Over 2.5 1.98 | No and Over 2.5 5.4 | Yes and Under 2.5 9 | No and Under 2.5 3.05
+- **Both Score / Over/Under (3.5)**: Yes and Over 3.5 2.77 | No and Over 3.5 10.75 | Yes and Under 3.5 3.75 | No and Under 3.5 2.45
+- **Match Result / Both Teams to Score**: Goztepe SK / Yes 2.77 | Goztepe SK / No 2.62 | Draw / Yes 5.4 | Draw / No 9.25 | Corum Belediyespor / Yes 9.25 | Corum Belediyespor / No 11.5
+- **Double Chance / Both Teams to Score**: Goztepe SK or Corum Belediyespor and Yes 2.3 | Goztepe SK or Corum Belediyespor and No 2.3 | Goztepe SK or Draw and Yes 1.98 | Goztepe SK or Draw and No 2.42 | Corum Belediyespor or Draw and Yes 3.75 | Corum Belediyespor or Draw and No 7.8
+- **Halftime Double Chance**: Goztepe SK or Draw 1.16 | Goztepe SK or Corum Belediyespor 1.47 | Corum Belediyespor or Draw 1.83
+- **Handicap First Half**: Goztepe SK -1 0 4.6 | Draw -1 0 3.05 | Corum Belediyespor +1 0 1.83
+- **Win Either Half**: Goztepe SK 1.24 | Corum Belediyespor 2.67
+- **Half- or Full-Time Result**: Goztepe SK 1.34 | Draw 2 | Corum Belediyespor 3.55
+- **Halftime/Full Time - Double Chance**: Goztepe SK or Draw / Goztepe SK or Draw 1.27 | Goztepe SK or Draw / Goztepe SK or Corum Belediyespor 1.4 | Goztepe SK or Draw / Corum Belediyespor or Draw 4.05 | Goztepe SK or Corum Belediyespor / Goztepe SK or Draw 1.75 | Goztepe SK or Corum Belediyespor / Goztepe SK or Corum Belediyespor 1.72 | Goztepe SK or Corum Belediyespor / Corum Belediyespor or Draw 5 | Corum Belediyespor or Draw / Goztepe SK or Draw 2.45 | Corum Belediyespor or Draw / Goztepe SK or Corum Belediyespor 2.52 | Corum Belediyespor or Draw / Corum Belediyespor or Draw 3.15
+- **Next Team to Score First Half (Goal 1)**: Goztepe SK 1.78 | No Score 3.4 | Corum Belediyespor 3.75
+- **Both Teams to Score in First Half**: Yes 3.7 | No 1.24
+- **Correct Score in the First Half**: 1 - 0 3.55 | 2 - 0 6.7 | 2 - 1 14 | 3 - 0 18 | 3 - 1 37 | 3 - 2 150 | 4 - 0 65 | 4 - 1 150 | 4 - 2 500 | 5 - 0 300 | 0 - 0 3.4 | 1 - 1 7.4 | 2 - 2 55 | 0 - 1 7.5 | 0 - 2 29 | 1 - 2 29 | 0 - 3 175 | 1 - 3 175 | 2 - 3 300
+- **Halftime Draw No Bet**: Goztepe SK 1.27 | Corum Belediyespor 3.4
+- **Goal Scored in both Halves**: Yes 1.5 | No 2.42
+- **Half With Most Goals**: First Half 2.9 | Second Half 1.95 | Tie 3.65
+- **Goztepe SK to Win Both Halves**: Yes 3.1 | No 1.29
+- **Corum Belediyespor to Win Both Halves**: Yes 8.75 | No 1.015
+- **Second-Half Result**: Goztepe SK 1.75 | Draw 2.95 | Corum Belediyespor 5.2
+- **Second-Half Double Chance**: Goztepe SK or Draw 1.16 | Goztepe SK or Corum Belediyespor 1.36 | Corum Belediyespor or Draw 1.95
+- **First Half Goztepe SK Exact Total Goals**: 0 2.37 | 1 2.37 | 2+ 3.25
+- **First Half Corum Belediyespor Exact Total Goals**: 0 1.45 | 1 2.9 | 2+ 7.5
+- **Second Half - Over/Under Total Goals Goztepe SK**: Over 0.5 1.34 | Under 0.5 3 | Over 1.5 2.5 | Under 1.5 1.47 | Over 2.5 5.3 | Under 2.5 1.12
+- **Second Half - Over/Under Total Goals Corum Belediyespor**: Over 0.5 2.15 | Under 0.5 1.62 | Over 1.5 6.1 | Under 1.5 1.09 | Over 2.5 11 | Under 2.5 1.01
+- **First Half Total Goals**: 0 3.4 | 1 2.62 | 2 3.6 | 3 7.1 | 4+ 8.25
+- **Halftime/Full Time and Over/Under Goals**: Goztepe SK / Goztepe SK and Over 2.5 2.82 | Goztepe SK / Goztepe SK and Under 2.5 7.5 | Goztepe SK / Draw and Over 2.5 35 | Goztepe SK / Draw and Under 2.5 32 | Draw / Goztepe SK and Over 2.5 7.4 | Draw / Goztepe SK and Under 2.5 9.5 | Draw / Draw and Over 2.5 32 | Draw / Draw and Under 2.5 9.25 | Draw / Corum Belediyespor and Over 2.5 24 | Draw / Corum Belediyespor and Under 2.5 26 | Corum Belediyespor / Draw and Over 2.5 35 | Corum Belediyespor / Draw and Under 2.5 32 | Corum Belediyespor / Corum Belediyespor and Over 2.5 15 | Corum Belediyespor / Corum Belediyespor and Under 2.5 25
+- **Halftime/Full Time and Over/Under Goals**: Goztepe SK / Goztepe SK and Over 3.5 4.1 | Goztepe SK / Goztepe SK and Under 3.5 4 | Goztepe SK / Draw and Over 3.5 35 | Goztepe SK / Draw and Under 3.5 32 | Draw / Goztepe SK and Over 3.5 13 | Draw / Goztepe SK and Under 3.5 6.2 | Draw / Draw and Over 3.5 32 | Draw / Draw and Under 3.5 9.25 | Draw / Corum Belediyespor and Over 3.5 55 | Draw / Corum Belediyespor and Under 3.5 16.5 | Corum Belediyespor / Draw and Over 3.5 35 | Corum Belediyespor / Draw and Under 3.5 32 | Corum Belediyespor / Corum Belediyespor and Over 3.5 28 | Corum Belediyespor / Corum Belediyespor and Under 3.5 14.5
+- **Goztepe SK to Score in Both Halves**: Yes 2.05 | No 1.7
+- **Corum Belediyespor to Score in Both Halves**: Yes 4.9 | No 1.14
+- **Winning Margin**: Goztepe SK to win by exactly 1 goal 3.8 | Goztepe SK to win by exactly 2 goals 4.4 | Goztepe SK to win by 3 or more goals 3.85 | Draw 4.5 | Corum Belediyespor to win by exactly 1 goal 7.1 | Corum Belediyespor to win by exactly 2 goals 21 | Corum Belediyespor to win by 3 or more goals 55
+- **Run of Play**: Goztepe SK to score first and win 1.67 | Goztepe SK to score first and draw 10 | Goztepe SK to score first and lose 26 | Corum Belediyespor to score first and win 6.6 | Corum Belediyespor to score first and draw 10 | Corum Belediyespor to score first and lose 8.75 | No Score 9.25
+- **Correct Score (Multiple)**: (1-0) (2-0) or (3-0) 3.3 | (0-1) (0-2) or (0-3) 12.5 | (4-0) (5-0) or (6-0) 11.75 | (0-4) (0-5) or (0-6) 350 | (2-1) (3-1) or (4-1) 4.1 | (1-2) (1-3) or (1-4) 13 | (3-2) (4-2) (4-3) or (5-1) 10 | (2-3) (2-4) (3-4) or (1-5) 32 | Goztepe SK to win by any other score 24 | Corum Belediyespor to win by any other score 300 | Score Draw 5.4 | No Score 9.25
+- **Anytime Correct Score**: 1 - 0 1.42 | 2 - 0 2.2 | 2 - 1 3.05 | 3 - 0 3.9 | 3 - 1 4.85 | 3 - 2 10.25 | 4 - 0 7.9 | 4 - 1 9.25 | 4 - 2 19 | 4 - 3 55 | 5 - 0 18.5 | 5 - 1 21 | 5 - 2 45 | 5 - 3 120 | 6 - 0 50 | 6 - 1 55 | 6 - 2 120 | 6 - 3 400 | 7 - 0 175 | 7 - 1 200 | 1 - 1 2.47 | 2 - 2 6.9 | 3 - 3 30 | 4 - 4 250 | 0 - 1 2.95 | 0 - 2 9.5 | 1 - 2 6.3 | 0 - 3 37 | 1 - 3 21 | 2 - 3 21 | 0 - 4 175 | 1 - 4 100 | 2 - 4 90 | 3 - 4 120
+- **Asian Handicap (Current Score 0 - 0)**: Goztepe SK -1.5 0 2.15 | Corum Belediyespor +1.5 0 1.65 | Goztepe SK -1.0 1.7 | Corum Belediyespor +1.0 2.07
+- **Asian (Over/Under) Goals**: Over 2.5 1.53 | Under 2.5 2.4 | Over 3.0 1.83 | Under 3.0 1.9 | Over 3.5 2.3 | Under 3.5 1.57
+- **Asian Handicap - First Half  (Current Score 0 - 0)**: Goztepe SK -1.0 3.2 | Corum Belediyespor +1.0 1.32 | Goztepe SK -0.5 1.93 | Corum Belediyespor +0.5 1.82 | Goztepe SK 0.0 1.28 | Corum Belediyespor 0.0 3.45
+- **Asian (Over/Under) - First Half Total Goals**: Over 1.0 1.52 | Under 1.0 2.42 | Over 1.5 0 2.22 | Under 1.5 0 1.62
+- **Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10:00 3.55 | No Goal Before Minute 10:00 1.25 | Goal Before Minute 20:00 2.12 | No Goal Before Minute 20:00 1.65 | Goal Before Minute 30:00 1.62 | No Goal Before Minute 30:00 2.18 | Goal Before Minute 40:00 1.37 | No Goal Before Minute 40:00 2.85 | Goal Before Minute 50:00 1.22 | No Goal Before Minute 50:00 3.8 | Goal Before Minute 60:00 1.14 | No Goal Before Minute 60:00 4.9 | Goal Before Minute 70:00 1.09 | No Goal Before Minute 70:00 6.2 | Goal Before Minute 80:00 1.06 | No Goal Before Minute 80:00 7.5
+- **Goztepe SK Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 4.5 | No Goal Before Minute 10 10:00 1.17 | Goal Before Minute 20 20:00 2.7 | No Goal Before Minute 20 20:00 1.4 | Goal Before Minute 30 30:00 2.02 | No Goal Before Minute 30 30:00 1.72 | Goal Before Minute 40 40:00 1.65 | No Goal Before Minute 40 40:00 2.1 | Goal Before Minute 50 50:00 1.44 | No Goal Before Minute 50 50:00 2.62 | Goal Before Minute 60 60:00 1.3 | No Goal Before Minute 60 60:00 3.2 | Goal Before Minute 70 70:00 1.21 | No Goal Before Minute 70 70:00 3.95 | Goal Before Minute 80 80:00 1.15 | No Goal Before Minute 80 80:00 4.75
+- **Corum Belediyespor Next Goal Before 10:00 (Goal 1)**: Goal Before Minute 10 10:00 7.2 | No Goal Before Minute 10 10:00 1.06 | Goal Before Minute 20 20:00 4.7 | No Goal Before Minute 20 20:00 1.15 | Goal Before Minute 30 30:00 3.5 | No Goal Before Minute 30 30:00 1.26 | Goal Before Minute 40 40:00 2.85 | No Goal Before Minute 40 40:00 1.37 | Goal Before Minute 50 50:00 2.37 | No Goal Before Minute 50 50:00 1.52 | Goal Before Minute 60 60:00 2.07 | No Goal Before Minute 60 60:00 1.67 | Goal Before Minute 70 70:00 1.85 | No Goal Before Minute 70 70:00 1.85 | Goal Before Minute 80 80:00 1.7 | No Goal Before Minute 80 80:00 2.05
+- **Time of Next Goal (Goal 1)**: 00:00 - 09:59 3.55 | 10:00 - 19:59 4.5 | 20:00 - 29:59 5.7 | 30:00 - 39:59 7.4 | 40:00 - 49:59 9.25 | 50:00 - 59:59 13.5 | 60:00 - 69:59 18 | 70:00 - 79:59 25 | 80:00 - 90+ 27 | No Score 9.25
+- **Time of Next Goal Goztepe SK (Goal 1)**: 00:00 - 09:59 4.5 | 10:00 - 19:59 5.6 | 20:00 - 29:59 6.6 | 30:00 - 39:59 7.7 | 40:00 - 49:59 8.75 | 50:00 - 59:59 11.5 | 60:00 - 69:59 14 | 70:00 - 79:59 17.5 | 80:00 - 90+ 16.5 | No Score 6.3
+- **Time of Next Goal Corum Belediyespor (Goal 1)**: 00:00 - 09:59 7.2 | 10:00 - 19:59 10.5 | 20:00 - 29:59 11 | 30:00 - 39:59 11.5 | 40:00 - 49:59 11.25 | 50:00 - 59:59 13 | 60:00 - 69:59 14 | 70:00 - 79:59 15 | 80:00 - 90+ 12 | No Score 2.4
+- **Exact Total Goals**: 0 9.25 | 1 6.5 | 2 4.15 | 3 3.95 | 4 4.8 | 5 7.3 | 6 13 | 7+ 9
+- **Win Rest of Match [0 - 0]**: Goztepe SK 1.47 | Draw 4.5 | Corum Belediyespor 5.7
+- **Second-Half Draw No Bet**: Goztepe SK 1.25 | Corum Belediyespor 3.55
