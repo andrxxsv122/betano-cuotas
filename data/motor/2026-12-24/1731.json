@@ -1,0 +1,23 @@
+{
+ "generado": "2026-12-24T17:31:17.946344-03:00",
+ "betano_generado": "2026-12-24T17:31:04.267005-03:00",
+ "lesiones_generado": "2026-12-24T17:31-03:00",
+ "referencia": {
+  "descargado": "2026-12-24T17:31:14.119430-03:00",
+  "credito": {
+   "usados": "248",
+   "restantes": "252",
+   "ultimo_costo": "0"
+  },
+  "metodo": "potencia-v2",
+  "casas": []
+ },
+ "props": [],
+ "version_reglas": "v2-2026-12-11",
+ "reglas_texto": "Reglas del usuario (v2, iguales a las del motor): \"Valor\" = 6+ puntos de ventaja con el promedio Y 6+ con el extremo bajo (puntos_ventaja_extremo_bajo, la casa más pesimista), 3+ casas (2+ con los dos lados), sin alarmas, hasta 1 u. \"Buena\" (en prueba) = 2 a 6 puntos con el PROMEDIO (puntos_ventaja), 3+ casas (2+ con los dos lados), sin alarmas, solo simple, hasta 0,5 u. \"Limpia\" (en prueba) = más de 0 y menos de 2 puntos con el PROMEDIO, mismas condiciones, solo simple, hasta 0,25 u. El extremo bajo NO define Buena ni Limpia: si es negativo es un dato en contra que pesas, no una exclusión automática. La clase que trae la ficha (\"clase_motor\") la calculó el motor y está congelada: no la recalcules. Usa los puntos que vienen en los datos; no los recalcules. Con cualquier alarma, máximo \"Precio justo\" y fuera de combinadas. Muestra los datos en contra; no presentes posibilidades como certezas. Stake: p = extremo bajo de TU rango de probabilidad; Kelly = (p × cuota − 1) / (cuota − 1); stake en u = (Kelly / 4) / 0,02 (1 u = 2 % de la banca), redondeado a 0,05 u, 0 si es negativo, con el tope de la categoría.",
+ "resumen": {
+  "props": 0,
+  "con_referencia": 0,
+  "con_stats": 0
+ }
+}

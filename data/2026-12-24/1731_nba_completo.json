@@ -1,0 +1,18 @@
+{
+ "generado": "2026-12-24T17:31:04.267005-03:00",
+ "deporte": "nba",
+ "modo": "completo",
+ "input": {
+  "country": "CL",
+  "sport": "basketball",
+  "hoursAhead": "12",
+  "maxEvents": 2,
+  "markets": [
+   "all"
+  ],
+  "leagues": [
+   "NBA"
+  ]
+ },
+ "partidos": []
+}

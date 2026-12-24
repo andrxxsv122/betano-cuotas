@@ -1,0 +1,22 @@
+{
+ "descargado": "2026-12-24T17:31:14.119430-03:00",
+ "mercados": "player_points,player_rebounds,player_assists,player_threes,player_steals,player_blocks,player_points_alternate,player_rebounds_alternate,player_assists_alternate",
+ "regiones": "us",
+ "casas_pedidas": "fanduel,draftkings,betmgm,betrivers,bovada,betonlineag,mybookieag,williamhill_us,pinnacle,lowvig",
+ "cierre": false,
+ "partidos": [],
+ "credito": {
+  "usados": "248",
+  "restantes": "252",
+  "ultimo_costo": "0"
+ },
+ "partidos_disponibles": 0,
+ "eventos_api_12h": 0,
+ "seleccion": {
+  "metodo": "sorteo-sha256-v1",
+  "saldo_antes": 252,
+  "elegibles": 0,
+  "pedidos": 0,
+  "sin_pedir_por_cupo": []
+ }
+}
