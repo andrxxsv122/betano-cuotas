@@ -1,9 +1,9 @@
 {
-  "id": "2026-12-25-1",
-  "deporte": "premier",
-  "partidos": ["Aston Villa - Leeds United"],
+  "id": "2026-12-25-nba-1",
+  "deporte": "nba",
+  "partidos": [],
   "mercados": ["h2h", "spreads", "totals"],
-  "listar": true,
-  "tope": 4,
+  "listar": false,
+  "tope": 3,
   "reserva": 100
 }
