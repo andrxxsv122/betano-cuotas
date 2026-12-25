@@ -1,9 +1,1 @@
-{
-  "id": "2026-12-25-nba-2-props",
-  "deporte": "nba",
-  "partidos": ["Boston Celtics - Miami Heat", "Los Angeles Lakers - Philadelphia 76ers", "Minnesota Timberwolves - Oklahoma City Thunder", "Golden State Warriors - Denver Nuggets"],
-  "mercados": ["player_points"],
-  "listar": false,
-  "tope": 4,
-  "reserva": 100
-}
+{"id": "2026-12-25-nba-3", "deporte": "nba", "partidos": [], "mercados": ["h2h", "spreads", "totals"], "listar": false, "tope": 3, "reserva": 100}
