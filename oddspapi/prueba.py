@@ -52,12 +52,14 @@ def filas(odds, catalogo):
             nombres = {str(o["outcomeId"]): o["outcomeName"] for o in c.get("outcomes", [])}
             for oid, o in (m.get("outcomes") or {}).items():
                 for p in (o.get("players") or {}).values():
-                    if p.get("active") is False or p.get("price") is None:
+                    if p.get("price") is None:
                         continue
+                    util = (p.get("active") is not False and m.get("marketActive") is not False
+                            and b.get("suspended") is not True and b.get("bookmakerIsActive") is not False)
                     out.append(dict(mercado=c.get("marketName", f"id {mid}"), tipo=c.get("marketType", "?"),
                                     periodo=c.get("period", "?"), linea=c.get("handicap"), prop=bool(c.get("playerProp")),
                                     lado=nombres.get(str(oid), str(oid)), jugador=p.get("playerName"), cuota=p["price"],
-                                    principal=bool(p.get("mainLine")), cambio=p.get("changedAt"), mid=str(mid)))
+                                    principal=bool(p.get("mainLine")), cambio=p.get("changedAt"), mid=str(mid), util=util))
     return out
 
 
@@ -87,35 +89,45 @@ def informe(nombre, fx, fs, odds):
         print(linea(f))
 
 
+def diagnostico(clave):
+    """Dos consultas: Coolbet en 5 torneos de una vez y calendario NBA sin filtrar por casa. Más el catálogo."""
+    ahora = dt.datetime.now(dt.timezone.utc)
+    iso = "%Y-%m-%dT%H:%M:%SZ"
+    catalogo = {str(m["marketId"]): m for m in get("markets", clave)}
+    r = get("odds-by-tournaments", clave, tournamentIds="17,8,23,132,138", bookmaker=CASA, verbosity=3)
+    evs = r if isinstance(r, list) else ([r] if "fixtureId" in r else list(r.values()))
+    print("eventos devueltos:", len(evs), "| por torneo:", dict(collections.Counter(e.get("tournamentName") or e.get("tournamentId") for e in evs)))
+    futuros = sorted((e for e in evs if e.get("statusId") == 0), key=lambda e: e["startTime"])
+    mejor = None
+    for e in futuros:
+        fs = filas(e, catalogo)
+        b = next((v for k, v in (e.get("bookmakerOdds") or {}).items() if k.split("+")[0] == CASA), {})
+        cambios = sorted(f["cambio"] for f in fs if f["cambio"])
+        if len(futuros) <= 70 or fs:
+            print("  ", hora(e["startTime"]), "| torneo", e.get("tournamentId"), "|", e.get("participant1Name"), "-", e.get("participant2Name"),
+                  "| activa", b.get("bookmakerIsActive"), "| suspendida", b.get("suspended"), "| selecciones", len(fs),
+                  "| utilizables", sum(f["util"] for f in fs), "| props", sum(f["prop"] for f in fs), "| último cambio", hora(cambios[-1]) if cambios else "s/d")
+        u = sum(f["util"] for f in fs)
+        if u and (mejor is None or u > mejor[2]):
+            mejor = (e, [f for f in fs if f["util"]], u)
+    if mejor:
+        informe("Mejor evento", mejor[0] | {"participant1Name": mejor[0].get("participant1Name"), "participant2Name": mejor[0].get("participant2Name")}, mejor[1], mejor[0])
+    else:
+        print("NINGÚN evento con selecciones utilizables de Coolbet.")
+    nba = get("fixtures", clave, tournamentId=132, **{"from": ahora.strftime(iso), "to": (ahora + dt.timedelta(days=2)).strftime(iso)})
+    print("NBA en calendario (48 h, sin filtrar por casa):", len(nba), "| con alguna cuota:", sum(bool(f.get("hasOdds")) for f in nba))
+
+
 def main():
     clave = os.environ.get("ODDSPAPI_KEY", "").strip()
     if not clave:
         print("FALTA_CLAVE: el secreto ODDSPAPI_KEY no existe o está vacío.")
         return 2
     try:
+        diagnostico(clave)
         cuenta = get("account", clave)
-        actual = cuenta.get("current_subscription_id")
         for s in cuenta.get("subscriptions") or []:
-            casas = json.dumps(s.get("bookmakers"))
-            print("plan:", "vigente" if actual in s.values() else "otro", "| límite:", s.get("request_limit"),
-                  "| usadas:", s.get("request_count"), "| nombra a coolbet:", CASA in casas.lower(), "| largo lista casas:", len(casas))
-        ahora = dt.datetime.now(dt.timezone.utc)
-        iso = "%Y-%m-%dT%H:%M:%SZ"
-        catalogo = {str(m["marketId"]): m for m in get("markets", clave)}
-        print("mercados en catálogo:", len(catalogo))
-        for nombre, tid in TORNEOS.items():
-            try:
-                fxs = get("fixtures", clave, tournamentId=tid, **{"from": ahora.strftime(iso), "to": (ahora + dt.timedelta(days=3)).strftime(iso)},
-                          statusId=0, hasOdds="true", bookmakers=CASA)
-                fxs = sorted((f for f in fxs if f.get("statusId") == 0), key=lambda f: f["startTime"])
-                print(f"\n== {nombre}: {len(fxs)} partidos con cuotas de Coolbet en 3 días")
-                for f in fxs[:15]:
-                    print("  ", hora(f["startTime"]), f["participant1Name"], "-", f["participant2Name"])
-                if fxs:
-                    odds = get("odds", clave, fixtureId=fxs[0]["fixtureId"], bookmakers=CASA, verbosity=3)
-                    informe(nombre, fxs[0], filas(odds, catalogo), odds)
-            except ErrorAPI as e:
-                print(f"ERROR {nombre}: {e}")
+            print("consultas usadas:", s.get("request_count"), "de", s.get("request_limit"))
     except ErrorAPI as e:
         print("ERROR", e)
         return 1
