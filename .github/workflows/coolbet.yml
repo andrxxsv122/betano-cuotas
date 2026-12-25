@@ -1,0 +1,30 @@
+name: Cuotas Coolbet a pedido
+
+# Corre cuando cambia coolbet/pedido.json en la rama "coolbet". No escribe en el repositorio.
+on:
+  push:
+    branches: [coolbet]
+    paths: ["coolbet/pedido.json"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: coolbet
+  cancel-in-progress: false
+
+jobs:
+  coolbet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruebas
+        run: python coolbet/test_descargar.py
+      - name: Descargar
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python coolbet/descargar.py
