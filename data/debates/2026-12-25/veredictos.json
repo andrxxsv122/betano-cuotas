@@ -1,0 +1,68 @@
+{
+ "generado": "2026-12-25 17:36 (Chile)",
+ "props": {
+  "Minnesota Timberwolves - Oklahoma City Thunder|Jared McCain|ast|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 49
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 52
+    }
+   },
+   "bots": {
+    "pre": "La justa es 51,8% contra 51,3% implícita: +0,6 puntos. Es positivo, así que entro, pero es mínimo y con el extremo bajo queda en -1,3. El historial de Betano en este mercado (ROI -6,4%, n 1295) no me hace subir nada.",
+    "rac": "No veo racha. Cumplió 2 de los últimos 5 y 5 de los últimos 10. El 9 de 15 muestra que antes iba mejor, pero eso se enfrió. Sin forma clara a favor, paso.",
+    "reg": "La temporada va 15 de 30, justo la mitad. El 2 de 5 reciente podría volver hacia ese 50%, que sigue bajo el 51,3% que pide la cuota. El promedio de 2,1 en los últimos 10 está sobre la línea. No hay extremo que aprovechar.",
+    "min": "Juega 31 minutos en los últimos 5, descansó 2 días, no figura en el reporte y no hay bajas nuevas de titulares. Con ese volumen tiene espacio de sobra para dar 2 asistencias. Para un Menos, la oportunidad juega levemente en contra.",
+    "riv": "Contra MIN hay un solo valor: 1. Favorece el Menos, pero un partido no es muestra. Contra los rivales recientes hay de todo, entre 1 y 5, sin un patrón de cruce que me sirva. Paso.",
+    "var": "La línea está pegada al piso: solo gano si queda en 1 o menos, y el piso de los últimos 10 es 1. El promedio es 2,1, con partidos de 3 y uno de 5. Una sola asistencia extra me hace perder. No compensa.",
+    "cal": "Base suficiente: 30 partidos, 7 casas, 5 con los dos lados, línea más/menos y sin alarmas. La referencia es utilizable. Apruebo con reserva: la ventaja es de 0,6 y el extremo bajo es negativo, así que la señal es muy débil aunque los datos sean buenos.",
+    "dia": "Pierde con solo 2 asistencias. Falló 3 de los últimos 5, promedia 2,1 en 10 y juega 31 minutos. La casa más pesimista deja la ventaja en -1,3. El 1 contra MIN es un solo partido y el historial Betano del mercado da ROI -6,4%.",
+    "mod": "Mi modelo no tiene número para esta apuesta. No comparo nada con la implícita de 51,3% y no invento una estimación a partir del promedio. Paso.",
+    "agr": "El valor esperado con la justa es cerca de +1% (0,518 × 1,95). Es positivo y la racha reciente no me frena. Entro, sabiendo que es un margen muy delgado y que desaparece con el extremo bajo."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 51,
+    "stake_u": 0,
+    "texto": "Estimo 48–54% (central 51%). Contra la cuota: +0,6 puntos con el promedio y -1,3 con el extremo bajo (ficha). El motor la clasificó Limpia y esa clase se mantiene registrada; mi juicio es que no hay ventaja práctica.\n\nA favor: referencia amplia (7 casas, 5 con dos lados) sin alarmas; 9 de 15 recientes en el Menos.\n\nEn contra: 2 de 5 y promedio de 2,1 en los últimos 10; 31 minutos dan oportunidad para 2 asistencias.\n\nStake: p=0,48; Kelly=(0,48×1,95−1)/0,95=−0,067; (Kelly/4)/0,02=−0,84. Negativo: 0 u.\n\nRevisar: cuota y línea cerca del inicio, minutos y rol confirmados, reporte de lesiones."
+   }
+  }
+ }
+}
