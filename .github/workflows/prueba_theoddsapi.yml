@@ -1,0 +1,24 @@
+name: Prueba The Odds API (Coolbet)
+
+# Solo corre al subir cambios a la rama de prueba. No escribe en el repositorio.
+on:
+  push:
+    branches: [prueba-oddspapi]
+    paths: ["theoddsapi/**", ".github/workflows/prueba_theoddsapi.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consultar The Odds API
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python theoddsapi/prueba.py
