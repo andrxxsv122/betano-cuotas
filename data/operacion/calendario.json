@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-25T12:41:35-03:00",
+"generado": "2026-12-25T17:28:32-03:00",
 "partidos": [
 {
 "id": "401910169",
@@ -150,15 +150,15 @@
 "inicio": "2026-12-25T17:00Z",
 "local": "New York Knicks",
 "visita": "San Antonio Spurs",
-"estado": "STATUS_SCHEDULED",
-"terminado": false
+"estado": "STATUS_FINAL",
+"terminado": true
 },
 {
 "id": "401909098",
 "inicio": "2026-12-25T19:30Z",
 "local": "Boston Celtics",
 "visita": "Miami Heat",
-"estado": "STATUS_SCHEDULED",
+"estado": "STATUS_IN_PROGRESS",
 "terminado": false
 },
 {

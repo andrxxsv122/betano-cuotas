@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-25T17:29:24-03:00",
+ "partidos": [
+  {
+   "partido": "Los Angeles Lakers - Philadelphia 76ers",
+   "inicio": "2026-12-25T22:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 197,
+   "mercados_jugador": 94,
+   "mercados_soportados": 18,
+   "props_motor": 874,
+   "registradas": 617,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Minnesota Timberwolves - Oklahoma City Thunder",
+   "inicio": "2026-12-26T01:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 178,
+   "mercados_jugador": 75,
+   "mercados_soportados": 18,
+   "props_motor": 586,
+   "registradas": 410,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": []
+}
