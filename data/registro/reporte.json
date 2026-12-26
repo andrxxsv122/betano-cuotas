@@ -1,36 +1,40 @@
 {
- "generado": "2026-12-26T16:46-03:00",
+ "generado": "2026-12-26T17:08-03:00",
  "aviso": "Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones.",
  "monto_simulado_clp": 10000,
  "version_reglas": "v2-2026-12-11",
  "version_liquidacion": "liq-v3-2026-12-19",
  "registro": {
-  "filas": 36784,
+  "filas": 37833,
   "estados": {
    "liquidada": 35769,
    "por_verificar": 586,
-   "no_jugo": 429
+   "no_jugo": 429,
+   "pendiente": 1049
   },
-  "v2_filas": 28720,
+  "v2_filas": 29769,
   "v2_estados": {
    "liquidada": 27825,
    "no_jugo": 386,
-   "por_verificar": 509
+   "por_verificar": 509,
+   "pendiente": 1049
   },
   "ultimo_dia_con_resultados": "2026-12-25"
  },
  "cohortes": [
   {
    "cohorte": "v2: todas",
-   "candidatas": 28720,
+   "candidatas": 29769,
    "estados": {
     "liquidada": 27825,
     "no_jugo": 386,
-    "por_verificar": 509
+    "por_verificar": 509,
+    "pendiente": 1049
    },
    "fuera_del_denominador": {
     "no_jugo": 386,
-    "por_verificar": 509
+    "por_verificar": 509,
+    "pendiente": 1049
    },
    "todas": {
     "n": 27825,
@@ -268,15 +272,17 @@
   },
   {
    "cohorte": "v2: con precio justo",
-   "candidatas": 16241,
+   "candidatas": 16803,
    "estados": {
     "liquidada": 15758,
     "no_jugo": 209,
-    "por_verificar": 274
+    "por_verificar": 274,
+    "pendiente": 562
    },
    "fuera_del_denominador": {
     "no_jugo": 209,
-    "por_verificar": 274
+    "por_verificar": 274,
+    "pendiente": 562
    },
    "todas": {
     "n": 15758,
@@ -470,13 +476,15 @@
   },
   {
    "cohorte": "v2: Buena",
-   "candidatas": 14,
+   "candidatas": 15,
    "estados": {
     "liquidada": 13,
-    "no_jugo": 1
+    "no_jugo": 1,
+    "pendiente": 1
    },
    "fuera_del_denominador": {
-    "no_jugo": 1
+    "no_jugo": 1,
+    "pendiente": 1
    },
    "todas": {
     "n": 13,
@@ -601,13 +609,15 @@
   },
   {
    "cohorte": "v2: Limpia",
-   "candidatas": 52,
+   "candidatas": 56,
    "estados": {
     "liquidada": 51,
-    "no_jugo": 1
+    "no_jugo": 1,
+    "pendiente": 4
    },
    "fuera_del_denominador": {
-    "no_jugo": 1
+    "no_jugo": 1,
+    "pendiente": 4
    },
    "todas": {
     "n": 51,
@@ -732,12 +742,14 @@
   },
   {
    "cohorte": "v2: Buena/Limpia, una por partido",
-   "candidatas": 31,
+   "candidatas": 33,
    "estados": {
     "liquidada": 29,
+    "pendiente": 2,
     "no_jugo": 2
    },
    "fuera_del_denominador": {
+    "pendiente": 2,
     "no_jugo": 2
    },
    "todas": {
@@ -863,15 +875,17 @@
   },
   {
    "cohorte": "v2: una por jugador y estadística, ventaja +",
-   "candidatas": 349,
+   "candidatas": 359,
    "estados": {
     "liquidada": 340,
     "no_jugo": 6,
-    "por_verificar": 3
+    "por_verificar": 3,
+    "pendiente": 10
    },
    "fuera_del_denominador": {
     "no_jugo": 6,
-    "por_verificar": 3
+    "por_verificar": 3,
+    "pendiente": 10
    },
    "todas": {
     "n": 340,
@@ -1055,15 +1069,17 @@
   },
   {
    "cohorte": "v2: extremo bajo > 0",
-   "candidatas": 187,
+   "candidatas": 188,
    "estados": {
     "liquidada": 177,
     "no_jugo": 4,
-    "por_verificar": 6
+    "por_verificar": 6,
+    "pendiente": 1
    },
    "fuera_del_denominador": {
     "no_jugo": 4,
-    "por_verificar": 6
+    "por_verificar": 6,
+    "pendiente": 1
    },
    "todas": {
     "n": 177,
