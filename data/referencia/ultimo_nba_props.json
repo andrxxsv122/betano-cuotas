@@ -1,17 +1,17 @@
 {
- "descargado": "2026-12-26T17:08:54.828410-03:00",
+ "descargado": "2026-12-26T18:39:14.919074-03:00",
  "mercados": "player_points,player_rebounds,player_assists,player_threes,player_steals,player_blocks",
  "regiones": "us",
  "casas_pedidas": "fanduel,draftkings,betmgm,betrivers,bovada,betonlineag,mybookieag,williamhill_us,pinnacle,lowvig",
  "cierre": true,
  "partidos": [
   {
-   "id": "9309de3312832381732f0c61d63dbf50",
+   "id": "6d44f442ccd625d5aa74066003030039",
    "sport_key": "basketball_nba",
    "sport_title": "NBA",
-   "commence_time": "2026-12-26T20:40:00Z",
-   "home_team": "Atlanta Hawks",
-   "away_team": "Charlotte Hornets",
+   "commence_time": "2026-12-26T22:10:00Z",
+   "home_team": "Utah Jazz",
+   "away_team": "Indiana Pacers",
    "bookmakers": [
     {
      "key": "draftkings",
@@ -19,505 +19,115 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:08:13Z",
+       "last_update": "2026-12-26T21:39:11Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.94,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.81,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.67,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.14,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
+         "description": "Andrew Nembhard",
          "price": 1.72,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Andrew Nembhard",
+         "price": 2.05,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
+         "price": 1.75,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 2.02,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "T.J. McConnell",
+         "price": 1.77,
          "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.05,
+         "description": "T.J. McConnell",
+         "price": 1.99,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.05,
+         "description": "Pascal Siakam",
+         "price": 2.26,
          "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.72,
+         "description": "Pascal Siakam",
+         "price": 1.6,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.58,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.3,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.67,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
+         "description": "Aaron Nesmith",
          "price": 2.13,
          "point": 2.5
         },
         {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.92,
-         "point": 2.5
-        },
-        {
          "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.83,
+         "description": "Aaron Nesmith",
+         "price": 1.67,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.56,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
+         "description": "Brice Sensabaugh",
          "price": 2.36,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Brice Sensabaugh",
+         "price": 1.56,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ace Bailey",
+         "price": 1.62,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Ace Bailey",
+         "price": 2.22,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Luguentz Dort",
+         "description": "Lauri Markkanen",
+         "price": 1.72,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Lauri Markkanen",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ivica Zubac",
          "price": 1.76,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.99,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.78,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.98,
-         "point": 1.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:13Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.93,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.84,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.83,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.95,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.86,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.92,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.83,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.94,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.99,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.79,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.88,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.88,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.95,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.82,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.79,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.0,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.93,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.85,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.0,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.78,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.79,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 2.0,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:13Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.73,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.04,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.1,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.69,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.68,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.12,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
+         "description": "Ivica Zubac",
          "price": 2.01,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.75,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.76,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.0,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.18,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.64,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.75,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 2.02,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.76,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.0,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.15,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.66,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.17,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.65,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.59,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.29,
-         "point": 2.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:13Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.33,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.57,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.66,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.14,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.14,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.66,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.31,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.57,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.54,
          "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.4,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.54,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.39,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.43,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.75,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.61,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.24,
-         "point": 0.5
         }
        ]
       }
@@ -529,1831 +139,43 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:08:18Z",
+       "last_update": "2026-12-26T21:38:22Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.64,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.18,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.02,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.74,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.16,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.65,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:18Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.85,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.88,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.98,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.78,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.05,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.71,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.89,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.85,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.06,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.71,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.88,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.86,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.73,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.03,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.91,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.83,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.07,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.71,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.96,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.79,
-         "point": 8.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:18Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.25,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.6,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.16,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.65,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.7,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.08,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.02,
+         "description": "Andrew Nembhard",
+         "price": 1.62,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.74,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.75,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.01,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
+         "description": "Andrew Nembhard",
          "price": 2.21,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.62,
-         "point": 3.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:18Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.41,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.53,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.49,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.5,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.61,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.24,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.62,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.45,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.01,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.75,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.34,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.56,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.52,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.49,
-         "point": 2.5
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "key": "bovada",
-     "title": "Bovada",
-     "markets": [
-      {
-       "key": "player_assists",
-       "last_update": "2026-12-26T20:08:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.42,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.75,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.05,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.74,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.77,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.0,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.74,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.05,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.45,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.53,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.5,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.5,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.95,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.8,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.7,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.43,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.67,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.15,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.25,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.61,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.77,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.0,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.67,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.15,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.6,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.47,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.59,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.3,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.4,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.91,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.83,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.56,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.35,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.65,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.45,
-         "point": 2.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.4,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.85,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.5,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.5,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.62,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.2,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.8,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.95,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.0,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.77,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.2,
-         "point": 23.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.62,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.5,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.5,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.41,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.8,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.56,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.35,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.77,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.0,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.0,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.77,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.3,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.59,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.65,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.45,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 3.1,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.34,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.38,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.9,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.56,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.35,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.77,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.0,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.05,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.74,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.35,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.56,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.75,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.42,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.45,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.65,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.67,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.15,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.91,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.83,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.25,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.61,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.65,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.45,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.36,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 3.0,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.53,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.45,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.69,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.1,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.95,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.8,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.25,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.61,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.65,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.45,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 3.1,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.34,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.47,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.6,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.67,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.15,
-         "point": 10.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.87,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.87,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.15,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.67,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.5,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.5,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.9,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.38,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.4,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.85,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.53,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.45,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.67,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.15,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.83,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.91,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.05,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.74,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.3,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.59,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.6,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.47,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.36,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 3.0,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.47,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.6,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.59,
-         "point": 20.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.3,
-         "point": 20.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.74,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.05,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.91,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.83,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.1,
-         "point": 23.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.69,
-         "point": 23.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.35,
-         "point": 24.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.56,
-         "point": 24.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.42,
-         "point": 12.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.75,
-         "point": 12.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.56,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.35,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.74,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.05,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.95,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.8,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.2,
-         "point": 16.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.62,
-         "point": 16.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.5,
-         "point": 17.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.5,
-         "point": 17.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.9,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.38,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.48,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.55,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
+         "description": "Keyonte George",
          "price": 1.69,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.1,
+         "description": "Keyonte George",
+         "price": 2.09,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.0,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.77,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.35,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.56,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.85,
-         "point": 10.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.4,
-         "point": 10.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.36,
+         "description": "Pascal Siakam",
+         "price": 2.19,
          "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Brandon Miller",
-         "price": 3.05,
+         "description": "Pascal Siakam",
+         "price": 1.63,
          "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.77,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.0,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.45,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.53,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.53,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.45,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.2,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.62,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.59,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.3,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.35,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.56,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.38,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.9,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.69,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.1,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.15,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.67,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.77,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.0,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.55,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.48,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.59,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.3,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.2,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.62,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.43,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.7,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.74,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.05,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.2,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.62,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.5,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.5,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.15,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.61,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.25,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.05,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.74,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.75,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.42,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.38,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.9,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.69,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.1,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.15,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.67,
-         "point": 8.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.67,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 2.15,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.6,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.47,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.42,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.75,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.3,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.59,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.42,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.75,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.9,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.38,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.61,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.25,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.54,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.4,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.65,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.45,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.36,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 3.0,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.15,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.67,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.54,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.4,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.35,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.56,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.54,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.4,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.65,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.45,
-         "point": 2.5
         }
        ]
       }
@@ -2365,540 +187,114 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:08:01Z",
+       "last_update": "2026-12-26T21:38:05Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.04,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.74,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.74,
+         "description": "Lauri Markkanen",
+         "price": 1.67,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.05,
+         "description": "Lauri Markkanen",
+         "price": 2.15,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.9,
-         "point": 2.5
+         "description": "Ace Bailey",
+         "price": 1.58,
+         "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.86,
-         "point": 2.5
+         "description": "Ace Bailey",
+         "price": 2.33,
+         "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Naz Reid",
+         "description": "Keyonte George",
          "price": 1.7,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 2.1,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Andrew Nembhard",
+         "price": 1.6,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Andrew Nembhard",
+         "price": 2.28,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Pascal Siakam",
+         "price": 2.2,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Pascal Siakam",
+         "price": 1.64,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Brice Sensabaugh",
+         "price": 2.3,
          "point": 2.5
         },
         {
          "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.1,
+         "description": "Brice Sensabaugh",
+         "price": 1.59,
          "point": 2.5
         },
         {
          "name": "Over",
-         "description": "Luguentz Dort",
+         "description": "Ivica Zubac",
          "price": 1.77,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
+         "description": "Ivica Zubac",
          "price": 2.01,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.61,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.26,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.98,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.79,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.58,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.31,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.68,
+         "description": "T.J. McConnell",
+         "price": 1.77,
          "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.14,
+         "description": "T.J. McConnell",
+         "price": 2.01,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.66,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.17,
-         "point": 5.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:01Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.87,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.89,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.9,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.86,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.03,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.75,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.98,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.79,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.92,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.84,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.93,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.83,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.93,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.83,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.84,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.92,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.06,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.73,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.83,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.93,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.88,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.88,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.79,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.98,
-         "point": 7.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:01Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.81,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.96,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.15,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.15,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.73,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.06,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.06,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.73,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.2,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.64,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.32,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.58,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.62,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.24,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.72,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.07,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 2.41,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.8,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.97,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.72,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.07,
-         "point": 7.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:01Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.62,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.23,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.55,
+         "description": "Aaron Nesmith",
+         "price": 1.39,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.38,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.32,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.58,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.39,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.55,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.09,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.71,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.46,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.52,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.4,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.88,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.41,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.88,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.88,
+         "description": "Aaron Nesmith",
+         "price": 2.9,
          "point": 1.5
         }
        ]
@@ -2906,546 +302,240 @@
      ]
     },
     {
-     "key": "betrivers",
-     "title": "BetRivers",
+     "key": "bovada",
+     "title": "Bovada",
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:08:17Z",
+       "last_update": "2026-12-26T21:39:12Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.92,
-         "point": 3.5
+         "description": "Aaron Nesmith",
+         "price": 1.38,
+         "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.81,
-         "point": 3.5
+         "description": "Aaron Nesmith",
+         "price": 2.9,
+         "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.64,
+         "description": "Aaron Nesmith",
+         "price": 2.15,
          "point": 2.5
         },
         {
          "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.16,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.97,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.75,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.1,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
+         "description": "Aaron Nesmith",
          "price": 1.67,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ace Bailey",
+         "price": 1.62,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Ace Bailey",
+         "price": 2.2,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ace Bailey",
+         "price": 2.85,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Ace Bailey",
+         "price": 1.4,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Andrew Nembhard",
+         "price": 1.36,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Andrew Nembhard",
+         "price": 3.0,
          "point": 6.5
         },
         {
          "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.74,
-         "point": 1.5
+         "description": "Andrew Nembhard",
+         "price": 1.69,
+         "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.0,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.63,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.18,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.63,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.17,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.67,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
+         "description": "Andrew Nembhard",
          "price": 2.1,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.64,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.14,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.94,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.79,
-         "point": 2.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:17Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.81,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.92,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.93,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.8,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.89,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.83,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.76,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.97,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.96,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.77,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.87,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.85,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.85,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.87,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.88,
-         "point": 18.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.83,
-         "point": 18.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.89,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.83,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.83,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.89,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.88,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.83,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.95,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.77,
-         "point": 8.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:17Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 2.08,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.68,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.83,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.88,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.02,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.72,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.7,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.06,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.88,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.85,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.88,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.83,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.12,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.66,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.74,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.0,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.78,
+         "description": "Andrew Nembhard",
+         "price": 2.2,
          "point": 8.5
         },
         {
          "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.95,
+         "description": "Andrew Nembhard",
+         "price": 1.62,
          "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.14,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.64,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.23,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.6,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.93,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.8,
-         "point": 7.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:17Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.55,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
+         "description": "Brice Sensabaugh",
          "price": 1.45,
          "point": 1.5
         },
         {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.56,
-         "point": 1.5
-        },
-        {
          "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 2.3,
+         "description": "Brice Sensabaugh",
+         "price": 2.65,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.64,
-         "point": 0.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.15,
-         "point": 0.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.61,
+         "description": "Brice Sensabaugh",
+         "price": 2.35,
          "point": 2.5
         },
         {
          "name": "Under",
-         "description": "Nickeil Alexander-Walker",
+         "description": "Brice Sensabaugh",
+         "price": 1.56,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Ivica Zubac",
+         "price": 1.77,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Ivica Zubac",
+         "price": 2.0,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
+         "price": 1.36,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 3.0,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
+         "price": 1.69,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 2.1,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
          "price": 2.2,
-         "point": 2.5
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 1.62,
+         "point": 8.5
         },
         {
          "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.56,
+         "description": "Lauri Markkanen",
+         "price": 1.74,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.32,
+         "description": "Lauri Markkanen",
+         "price": 2.05,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Corey Kispert",
+         "description": "Pascal Siakam",
+         "price": 1.5,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Pascal Siakam",
          "price": 2.5,
          "point": 2.5
         },
         {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.48,
-         "point": 2.5
-        },
-        {
          "name": "Over",
-         "description": "Brandon Miller",
+         "description": "Pascal Siakam",
          "price": 2.25,
          "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.57,
+         "description": "Pascal Siakam",
+         "price": 1.61,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.76,
-         "point": 1.5
+         "description": "T.J. McConnell",
+         "price": 1.34,
+         "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.97,
-         "point": 1.5
+         "description": "T.J. McConnell",
+         "price": 3.1,
+         "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.04,
-         "point": 2.5
+         "description": "T.J. McConnell",
+         "price": 1.77,
+         "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.72,
-         "point": 2.5
+         "description": "T.J. McConnell",
+         "price": 2.0,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "T.J. McConnell",
+         "price": 2.5,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "T.J. McConnell",
+         "price": 1.5,
+         "point": 5.5
         }
        ]
       }
@@ -3457,300 +547,234 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:06:45Z",
+       "last_update": "2026-12-26T21:39:05Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.83,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.91,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 2.05,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.71,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.57,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.3,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.1,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.67,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.65,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 2.15,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.67,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.1,
-         "point": 1.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:06:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.95,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.8,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.83,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.91,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.83,
-         "point": 14.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.9,
-         "point": 14.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.83,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.91,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.8,
-         "point": 21.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.95,
-         "point": 21.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 1.95,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.8,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.87,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.87,
-         "point": 6.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:06:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.74,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.0,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.0,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.74,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.1,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.15,
-         "point": 4.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.65,
-         "point": 4.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.05,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.69,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.0,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.74,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.77,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.95,
-         "point": 3.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:06:45Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
+         "description": "Ace Bailey",
          "price": 1.53,
          "point": 1.5
         },
         {
          "name": "Under",
-         "description": "Luguentz Dort",
+         "description": "Ace Bailey",
          "price": 2.4,
          "point": 1.5
         },
         {
          "name": "Over",
-         "description": "Nickeil Alexander-Walker",
+         "description": "Lauri Markkanen",
+         "price": 1.62,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Lauri Markkanen",
+         "price": 2.2,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Brice Sensabaugh",
+         "price": 2.2,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Brice Sensabaugh",
+         "price": 1.62,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Andrew Nembhard",
+         "price": 2.05,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Andrew Nembhard",
+         "price": 1.69,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "Pascal Siakam",
+         "price": 2.1,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Pascal Siakam",
+         "price": 1.67,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
+         "price": 2.1,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 1.67,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "T.J. McConnell",
+         "price": 1.74,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "T.J. McConnell",
+         "price": 2.0,
+         "point": 4.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betrivers",
+     "title": "BetRivers",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-26T21:38:18Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Andrew Nembhard",
+         "price": 1.94,
+         "point": 8.5
+        },
+        {
+         "name": "Under",
+         "description": "Andrew Nembhard",
+         "price": 1.78,
+         "point": 8.5
+        },
+        {
+         "name": "Over",
+         "description": "T.J. McConnell",
+         "price": 1.88,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "T.J. McConnell",
+         "price": 1.85,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Ace Bailey",
+         "price": 1.6,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Ace Bailey",
+         "price": 2.23,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jaren Jackson Jr",
+         "price": 1.88,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jaren Jackson Jr",
+         "price": 1.85,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Keyonte George",
+         "price": 1.73,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Keyonte George",
+         "price": 2.02,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Brice Sensabaugh",
+         "price": 2.43,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Brice Sensabaugh",
+         "price": 1.5,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Pascal Siakam",
          "price": 2.2,
          "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.62,
+         "description": "Pascal Siakam",
+         "price": 1.61,
          "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Onyeka Okongwu",
+         "description": "Lauri Markkanen",
+         "price": 1.64,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Lauri Markkanen",
+         "price": 2.15,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Obi Toppin",
+         "price": 2.08,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Obi Toppin",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Ivica Zubac",
+         "price": 1.51,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Ivica Zubac",
+         "price": 2.4,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Aaron Nesmith",
          "price": 2.3,
          "point": 2.5
         },
         {
          "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.57,
+         "description": "Aaron Nesmith",
+         "price": 1.56,
          "point": 2.5
         }
        ]
@@ -3763,481 +787,55 @@
      "markets": [
       {
        "key": "player_assists",
-       "last_update": "2026-12-26T20:08:27Z",
+       "last_update": "2026-12-26T21:39:06Z",
        "outcomes": [
         {
          "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.9,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.87,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.4,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.65,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 2.2,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 2.12,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.7,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.65,
+         "description": "T.J. McConnell",
+         "price": 1.74,
          "point": 4.5
         },
         {
          "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.2,
+         "description": "T.J. McConnell",
+         "price": 2.06,
          "point": 4.5
         },
         {
          "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.71,
-         "point": 2.5
+         "description": "Pascal Siakam",
+         "price": 2.22,
+         "point": 3.5
         },
         {
          "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.1,
-         "point": 2.5
+         "description": "Pascal Siakam",
+         "price": 1.64,
+         "point": 3.5
         },
         {
          "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 1.88,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.88,
-         "point": 2.5
-        }
-       ]
-      },
-      {
-       "key": "player_points",
-       "last_update": "2026-12-26T20:08:27Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.9,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.87,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.9,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Ryan Kalkbrenner",
-         "price": 1.87,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.83,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.94,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.88,
-         "point": 19.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.88,
-         "point": 19.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.06,
-         "point": 13.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.74,
-         "point": 13.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 1.83,
-         "point": 22.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.94,
-         "point": 22.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.06,
-         "point": 15.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.74,
-         "point": 15.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.88,
-         "point": 9.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 1.87,
-         "point": 9.5
-        },
-        {
-         "name": "Over",
-         "description": "Zuby Ejiofor",
-         "price": 1.87,
-         "point": 6.5
-        },
-        {
-         "name": "Under",
-         "description": "Zuby Ejiofor",
-         "price": 1.9,
-         "point": 6.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.83,
+         "description": "Andrew Nembhard",
+         "price": 1.68,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.94,
+         "description": "Andrew Nembhard",
+         "price": 2.16,
          "point": 7.5
         },
         {
          "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.04,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.76,
-         "point": 11.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.88,
-         "point": 11.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.88,
-         "point": 11.5
-        }
-       ]
-      },
-      {
-       "key": "player_rebounds",
-       "last_update": "2026-12-26T20:08:27Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Ryan Kalkbrenner",
+         "description": "Keyonte George",
          "price": 1.78,
          "point": 7.5
         },
         {
          "name": "Under",
-         "description": "Ryan Kalkbrenner",
+         "description": "Keyonte George",
          "price": 2.0,
          "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 1.72,
-         "point": 8.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 2.08,
-         "point": 8.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 1.65,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 2.2,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 2.18,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.28,
-         "point": 5.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.61,
-         "point": 5.5
-        },
-        {
-         "name": "Over",
-         "description": "Dyson Daniels",
-         "price": 1.77,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Dyson Daniels",
-         "price": 2.02,
-         "point": 7.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.18,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.67,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 2.42,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.16,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.68,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Kingston Flemings",
-         "price": 1.98,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Kingston Flemings",
-         "price": 1.8,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.12,
-         "point": 7.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.7,
-         "point": 7.5
-        }
-       ]
-      },
-      {
-       "key": "player_threes",
-       "last_update": "2026-12-26T20:08:27Z",
-       "outcomes": [
-        {
-         "name": "Over",
-         "description": "Brandon Miller",
-         "price": 2.44,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Brandon Miller",
-         "price": 1.54,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Dennis Schroder",
-         "price": 2.8,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Dennis Schroder",
-         "price": 1.43,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Grant Williams",
-         "price": 1.88,
-         "point": 1.5
-        },
-        {
-         "name": "Under",
-         "description": "Grant Williams",
-         "price": 1.88,
-         "point": 1.5
-        },
-        {
-         "name": "Over",
-         "description": "Onyeka Okongwu",
-         "price": 2.52,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Onyeka Okongwu",
-         "price": 1.51,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Nickeil Alexander-Walker",
-         "price": 2.34,
-         "point": 3.5
-        },
-        {
-         "name": "Under",
-         "description": "Nickeil Alexander-Walker",
-         "price": 1.58,
-         "point": 3.5
-        },
-        {
-         "name": "Over",
-         "description": "Luguentz Dort",
-         "price": 2.64,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Luguentz Dort",
-         "price": 1.47,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Naz Reid",
-         "price": 2.14,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Naz Reid",
-         "price": 1.68,
-         "point": 2.5
-        },
-        {
-         "name": "Over",
-         "description": "Corey Kispert",
-         "price": 2.46,
-         "point": 2.5
-        },
-        {
-         "name": "Under",
-         "description": "Corey Kispert",
-         "price": 1.53,
-         "point": 2.5
         }
        ]
       }
@@ -4247,10 +845,10 @@
   }
  ],
  "credito": {
-  "usados": "307",
-  "restantes": "193",
-  "ultimo_costo": "4"
+  "usados": "308",
+  "restantes": "192",
+  "ultimo_costo": "1"
  },
  "partidos_disponibles": 1,
- "eventos_api_12h": 7
+ "eventos_api_12h": 6
 }
