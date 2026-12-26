@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-26T11:53:11-03:00",
+"generado": "2026-12-26T16:45:55-03:00",
 "partidos": [
 {
 "id": "401910172",
@@ -166,7 +166,7 @@
 "inicio": "2026-12-26T18:00Z",
 "local": "Washington Wizards",
 "visita": "Portland Trail Blazers",
-"estado": "STATUS_SCHEDULED",
+"estado": "STATUS_IN_PROGRESS",
 "terminado": false
 },
 {

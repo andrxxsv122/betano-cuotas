@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-26T16:47:01-03:00",
+ "partidos": [
+  {
+   "partido": "Atlanta Hawks - Charlotte Hornets",
+   "inicio": "2026-12-26T20:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 190,
+   "mercados_jugador": 87,
+   "mercados_soportados": 18,
+   "props_motor": 821,
+   "registradas": 557,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Utah Jazz - Indiana Pacers",
+   "inicio": "2026-12-26T22:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 195,
+   "mercados_jugador": 92,
+   "mercados_soportados": 18,
+   "props_motor": 730,
+   "registradas": 492,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": []
+}
