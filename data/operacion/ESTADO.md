@@ -1,10 +1,11 @@
-# Estado de Prop Lab — 2026-12-24 21:39 (Chile)
+# Estado de Prop Lab — 2026-12-25 21:29 (Chile)
 
-Jornada revisada: 2026-12-24. Generado por `scripts/auditor.py`, sin intervención de Claude.
+Jornada revisada: 2026-12-25. Generado por `scripts/auditor.py`, sin intervención de Claude.
 
 | Nivel | Qué | Detalle |
 |---|---|---|
-| OK | odds_api | The Odds API: 252 créditos |
-| OK | apify | Apify: US$3.56 de US$5.00, ciclo hasta 2027-01-17 |
+| AVISO | cobertura | Cobertura 2026-12-25 parcial: 2 de 5 partidos registrados, 2 con referencia, 2 ya empezados. Sin captura: San Antonio Spurs @ New York Knicks; Miami Heat @ Boston Celtics; Denver Nuggets @ Golden State Warriors |
+| OK | odds_api | The Odds API: 222 créditos |
+| OK | apify | Apify: US$3.59 de US$5.00, ciclo hasta 2027-01-17 |
 | OK | reloj_cloudflare | Reloj cloudflare: 67 disparos en 24 h |
 | OK | reloj_github | Reloj github: 6 disparos en 24 h |
