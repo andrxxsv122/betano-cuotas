@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-26 17:12",
+ "props": {
+  "Atlanta Hawks - Charlotte Hornets|Corey Kispert|triples|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 74
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 63
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "var": {
+     "v": "A FAVOR",
+     "pr": 66
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 57
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 73
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 64
+    }
+   },
+   "bots": {
+    "pre": "La referencia justa da 62,4% y Betano cobra 59,9%: 2,5 puntos a favor, con seis casas de dos lados. Con la casa más pesimista quedo en -0,3, o sea, margen delgado. Entro chico. El historial del mercado (ROI -2,7) no me mueve.",
+    "rac": "Menos de 2.5 salió en 4 de los últimos 5, 8 de 10, 12 de 15 y 16 de 22. La forma es pareja en todas las ventanas y la cuota solo pide 59,9%. Sigo la tendencia.",
+    "reg": "Lleva 80% en L5 y L10 contra 73% en la temporada. Espero que baje algo, pero hacia 73%, todavía sobre el 59,9% implícito. El promedio reciente es 1,9, bajo la línea. No hay un extremo que obligue a ir en contra.",
+    "min": "Promedia 25 minutos en los últimos cinco, tuvo tres días desde su último partido, no figura en el reporte y no hay bajas nuevas de titulares. No veo señal de que su oportunidad suba. Con ese rol, el menos me sirve, aunque con ventaja corta.",
+    "riv": "Contra Charlotte hizo 3 y 1: una vez se pasó y una no. Dos partidos no alcanzan para leer el cruce. Ante los rivales recientes casi siempre quedó abajo, salvo DET e IND, pero eso no me dice cómo defiende hoy CHA.",
+    "var": "Piso 1, promedio 1,9 y línea 2,5. En los últimos diez no hubo ningún 3; los dos fallos fueron partidos de 4. Ojo: hubo tres partidos con 2, a un triple de perder. Riesgo moderado, a favor.",
+    "cal": "22 partidos, seis casas y las seis con ambos lados, línea de más/menos estándar y sin alarmas. La base alcanza para decidir. La ventaja es chica y con el extremo bajo queda levemente negativa, así que solo apoyo con exposición baja.",
+    "dia": "La pierde un par de triples tempraneros. Ya hizo 4 dos veces en diez partidos y 3 contra Charlotte. Con la casa más pesimista la ventaja es -0,3. Las rachas 8/10 suelen estar ya en el precio, y este mercado en Betano rinde -2,7% en 1197 casos.",
+    "mod": "Mi Poisson por minuto da 73,2% contra 59,9% implícito: 13,3 puntos. Voy a favor. Aviso que el modelo está en prueba, sin validar, y que se separa bastante del mercado, así que la diferencia puede ser error mío.",
+    "agr": "Valor esperado positivo: 62,4% a cuota 1,67 rinde cerca de 4%. Sin alarmas, seis casas y la racha además acompaña. El extremo bajo apenas negativo no me frena. Voy."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 63,
+    "stake_u": 0.05,
+    "texto": "Buena, en prueba y solo simple. Probabilidad 60-66% (central 63). Ventaja: +2,5 puntos con el promedio y -0,3 con el extremo bajo.\n\nA favor: seis casas con ambos lados y sin alarmas; menos de 2.5 en 16 de 22 (8 de los últimos 10).\nEn contra: con la casa más pesimista no hay ventaja; hizo 4 dos veces en diez partidos y 3 una vez ante Charlotte.\n\nEl 73,2% del modelo propio no está validado y pesa poco. Las rachas no reemplazan al precio.\n\nStake: Kelly = (0,60 × 1,67 − 1) / 0,67 = 0,003; (0,003 / 4) / 0,02 = 0,037, se redondea a 0,05 u (tope 0,5).\n\nRevisar antes del inicio: cuota todavía en 1,67 y misma línea, reporte de lesiones, titularidad y minutos esperados de Kispert."
+   }
+  },
+  "Atlanta Hawks - Charlotte Hornets|Kingston Flemings|pts|12.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 63
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 49
+    },
+    "min": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 51
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 57
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1,82 (implícita 54,9 %) y la justa es 56,2 %: 1,3 puntos a favor. Es poco y el extremo bajo da -0,1. El historial Betano en este mercado es ROI -2,7 %. Entro chico, solo por precio.",
+    "rac": "El menos cumple 6 de los últimos 10, 11 de 15 y 19 de 25 en la temporada. Ojo: en los últimos 5 va 2 de 5, con 19, 18 y 12. La tendencia larga me alcanza para seguirla.",
+    "reg": "Promedia 11,2 en los últimos 10, pero ahí hay 5, 4 y 2 que bajan la cifra. El 19 de 25 en menos (76 %) me parece alto para sostenerse. Lo reciente (2 de 5) sugiere corrección. Voy contra el menos.",
+    "min": "Juega 32,8 minutos en los últimos 5, no figura en lesiones y no hay bajas nuevas de titulares. Con esa oportunidad, pasar 12,5 es muy posible. Los últimos cinco: 11, 14, 12, 19, 18. No me gusta el menos.",
+    "riv": "Contra CHA hay un solo registro: 5 puntos. Una muestra de uno no dice nada. Los rivales recientes dan valores muy dispares, de 2 a 19, y no tengo datos defensivos de Charlotte. No decido.",
+    "var": "Va de 2 a 19 puntos: bastante disperso. El promedio 11,2 está apenas 1,3 bajo la línea, y hubo 11, 12, 11 y 14 cerca del corte. El margen es chico para una cuota 1,82. Paso.",
+    "cal": "25 partidos, tres casas de referencia, dos con ambos lados, mas/menos y sin alarmas. La base alcanza para decidir, aunque una referencia va marcada con asterisco. La ventaja es mínima: 1,3 puntos, y -0,1 en el extremo bajo.",
+    "dia": "Puede perder: 32,8 minutos, tres de los últimos cinco sobre la línea (14, 19, 18), y los 5, 4 y 2 antiguos inflan el historial del menos. La ventaja de 1,3 puntos desaparece con la casa más pesimista.",
+    "mod": "No tengo número: la probabilidad del modelo propio aparece como \"sin modelo\". Sin estimación no comparo con la implícita de 54,9 % y no elijo lado. El promedio y los minutos no reemplazan al modelo.",
+    "agr": "El valor esperado es positivo: 56,2 % justo contra 54,9 % implícito. Además 19 de 25 en la temporada. La racha corta es floja (2 de 5), pero acepto el riesgo con stake chico."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 55,
+    "stake_u": 0,
+    "texto": "Limpia (clase del motor), en prueba. Estimo 54-57 %. Ventaja: 1,3 puntos con promedio, -0,1 con extremo bajo. A favor: justa 56,2 % sobre implícita 54,9 %; menos en 19 de 25. En contra: 14, 19 y 18 entre los últimos cinco con 32,8 minutos; el extremo bajo es negativo y el historial Betano da ROI -2,7 %. Stake: p=0,54; Kelly=(0,54×1,82−1)/0,82=-0,021; (-0,021/4)/0,02=-0,26, o sea 0 u. Revisar: cuota y línea antes del inicio, reporte de lesiones y minutos esperados."
+   }
+  },
+  "Atlanta Hawks - Charlotte Hornets|Nickeil Alexander-Walker|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 62
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 63
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 58
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 57
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 56
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 63
+    }
+   },
+   "bots": {
+    "pre": "La referencia justa es 61,9 % y Betano implica 60,6 %: +1,3 puntos. Paga algo más de lo que debería, así que entro, pero chico. Con el extremo bajo queda en -1,1: el margen es delgado y depende de qué casa mires.",
+    "rac": "Los últimos 5 van 2 de 5 para el menos. En 10 son 6 de 10 y en 15, 10 de 15, pero lo más reciente no acompaña. No veo una racha que seguir, así que paso.",
+    "reg": "En la temporada cumple el menos 19 de 29, pero solo 2 de los últimos 5. Espero que vuelva hacia su patrón. El promedio de los últimos 10 es 3,4, bajo la línea de 3,5, aunque apenas.",
+    "min": "Juega 32,8 minutos en los últimos 5, no figura en el reporte y no hay bajas nuevas de titulares. El rol se ve estable, pero con esos minutos tiene oportunidad de sobra para llegar a 4. No veo ventaja por este lado.",
+    "riv": "Contra Charlotte registra 5 y 3 asistencias: una vez falló el menos y otra lo cumplió. Dos partidos no dicen nada. Los rivales recientes tampoco marcan una tendencia clara para este cruce. Paso.",
+    "var": "El rango reciente va de 2 a 6 y la línea de 3,5 cae al medio. Cinco de los últimos 10 terminaron en 3 o 4, pegados a la línea. Una asistencia decide, y a 1,65 ese riesgo no me compensa.",
+    "cal": "Hay 29 partidos, seis casas, sin alarmas y línea más/menos. Alcanza para decidir, pero justo: solo dos casas tienen los dos lados, el mínimo exigido. La base sirve para una apuesta chica en prueba, no para más.",
+    "dia": "Puede perder porque hizo 4 o más en dos de los últimos tres partidos (6 y 4 entre los últimos cinco, además del 5) y juega casi 33 minutos. El extremo bajo es -1,1. El historial de Betano en este mercado marca ROI -6,2 en 1.324 casos.",
+    "mod": "Mi modelo no tiene número para este jugador y mercado. Sin probabilidad propia no puedo compararla con el 60,6 % implícito. El promedio y los minutos no reemplazan al modelo. Paso.",
+    "agr": "Referencia 61,9 % contra 60,6 % implícito: el valor esperado con el promedio es positivo. Temporada 19 de 29 y 10 de 15 acompañan. El 2 de 5 reciente no me frena. Voy, sabiendo que el margen es corto."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 61,
+    "stake_u": 0,
+    "texto": "Limpia en prueba, a favor por poco. Probabilidad: 59,5 a 63 %. Ventaja: +1,3 puntos con el promedio y -1,1 con el extremo bajo.\n\nA favor: temporada 19 de 29; sin alarmas ni bajas nuevas, con seis casas de referencia.\n\nEn contra: 2 de 5 reciente; solo dos casas con ambos lados, y una asistencia puede decidirlo.\n\nStake: Kelly = (0,595 × 1,65 − 1) / 0,65 = -0,028; (-0,028 / 4) / 0,02 = -0,35 u, o sea 0 u. La categoría permite hasta 0,25 u, pero la fórmula no da monto.\n\nRevisar: reporte de lesiones, minutos y rol del base antes del inicio, y si la cuota sigue en 1,65 con la línea en 3,5."
+   }
+  },
+  "Atlanta Hawks - Charlotte Hornets|Luguentz Dort|reb|3.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 60
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 65
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 61
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 52
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 56
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 51
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 60
+    }
+   },
+   "bots": {
+    "pre": "La justa es 60,3% y Betano implica 59,9%: 0,4 puntos a favor. Paga algo más de lo debido, así que entro, pero es mínimo. Con el extremo bajo queda en -2,1.",
+    "rac": "Cumplió 4 de los últimos 5 y 6 de 10. Los tres más recientes fueron 9, 5 y 4. Viene respondiendo a esta línea y apuesto a que sigue.",
+    "reg": "En la temporada lleva 11 de 27, cerca de 41%, y en los últimos 5 va 4 de 5. Eso está muy por encima de su nivel. El promedio de 10, 3,8, apenas supera la línea. Espero corrección.",
+    "min": "Promedia 30,8 minutos en los últimos 5, no figura en el reporte de lesiones y tuvo 3 días desde su último partido. Hay oportunidad para 4 rebotes. No hay bajas nuevas de titulares que cambien su rol. El piso 0 molesta.",
+    "riv": "Contra CHA registra 5 y 1: uno sobre la línea y otro debajo. Son solo dos datos. Los rivales recientes muestran de 0 a 9, sin patrón claro. El cruce no me permite decidir.",
+    "var": "Va de 0 a 9 rebotes en los últimos 10, con dos ceros. El promedio, 3,8, está apenas 0,3 sobre la línea. Tres veces quedó en 4 o 3, pegado al corte. Demasiada dispersión para cuota 1,67.",
+    "cal": "Hay 27 partidos, 6 casas y ninguna alarma, pero solo 2 casas tienen los dos lados, el mínimo exigido. Además es línea de escalera. La base cumple, aunque es justa para una diferencia tan fina. Paso.",
+    "dia": "El extremo bajo está en -2,1 y la temporada va 11 de 27. Tiene dos ceros recientes y un 1 contra CHA. Betano registra en este mercado ROI -18,2% en 7.908 casos. La racha 4 de 5 puede engañar.",
+    "mod": "Mi modelo no tiene número para esta apuesta, así que no puedo compararlo con la implícita de 59,9%. Los minutos y el promedio no reemplazan el cálculo. Paso.",
+    "agr": "El valor esperado con la justa de 60,3% es apenas positivo, cerca de 0,7%. Juega 30,8 minutos y no hay alarmas. Acepto el riesgo, sabiendo que el extremo bajo y el historial del mercado van en contra."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Limpia",
+    "pr": 56,
+    "stake_u": 0,
+    "texto": "Limpia (en prueba) según el motor, sin stake. Probabilidad: 53-60%. Ventaja: +0,4 puntos con promedio y -2,1 con extremo bajo.\nA favor: 4 de 5 recientes; 30,8 minutos, sin figurar lesionado.\nEn contra: 11 de 27 en temporada; dos ceros en los últimos 10.\nTambién pesa el ROI -18,2% del mercado en Betano. Contra CHA (5 y 1) no define.\nKelly: (0,53×1,67−1)/0,67 = -0,17. Stake: (-0,17/4)/0,02 = -2,15; queda en 0 u.\nRevisar: minutos, reporte de lesiones y si la cuota 1,67 o la línea 3,5 cambian antes del inicio."
+   }
+  }
+ }
+}

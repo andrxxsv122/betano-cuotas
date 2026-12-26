@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Atlanta Hawks - Charlotte Hornets|Corey Kispert|triples|2.5|menos",
+  "jugador": "Corey Kispert",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.67,
+  "puntos": 2.5,
+  "partido": "Atlanta Hawks - Charlotte Hornets"
+ },
+ {
+  "n": 2,
+  "clave": "Atlanta Hawks - Charlotte Hornets|Kingston Flemings|pts|12.5|menos",
+  "jugador": "Kingston Flemings",
+  "stat": "pts",
+  "linea": 12.5,
+  "lado": "menos",
+  "cuota": 1.82,
+  "puntos": 1.3,
+  "partido": "Atlanta Hawks - Charlotte Hornets"
+ },
+ {
+  "n": 3,
+  "clave": "Atlanta Hawks - Charlotte Hornets|Nickeil Alexander-Walker|ast|3.5|menos",
+  "jugador": "Nickeil Alexander-Walker",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.65,
+  "puntos": 1.3,
+  "partido": "Atlanta Hawks - Charlotte Hornets"
+ },
+ {
+  "n": 4,
+  "clave": "Atlanta Hawks - Charlotte Hornets|Luguentz Dort|reb|3.5|mas",
+  "jugador": "Luguentz Dort",
+  "stat": "reb",
+  "linea": 3.5,
+  "lado": "mas",
+  "cuota": 1.67,
+  "puntos": 0.4,
+  "partido": "Atlanta Hawks - Charlotte Hornets"
+ }
+]
