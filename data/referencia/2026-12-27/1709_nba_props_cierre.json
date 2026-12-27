@@ -1,0 +1,1748 @@
+{
+ "descargado": "2026-12-27T17:09:07.149926-03:00",
+ "mercados": "player_points,player_rebounds,player_assists,player_threes,player_steals,player_blocks",
+ "regiones": "us",
+ "casas_pedidas": "fanduel,draftkings,betmgm,betrivers,bovada,betonlineag,mybookieag,williamhill_us,pinnacle,lowvig",
+ "cierre": true,
+ "partidos": [
+  {
+   "id": "1d08c42d1c7e9e05aa7999caa59e843d",
+   "sport_key": "basketball_nba",
+   "sport_title": "NBA",
+   "commence_time": "2026-12-27T20:40:00Z",
+   "home_team": "Houston Rockets",
+   "away_team": "Oklahoma City Thunder",
+   "bookmakers": [
+    {
+     "key": "fanduel",
+     "title": "FanDuel",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:07:17Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 2.16,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.68,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.16,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.68,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.14,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.68,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.78,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.0,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.4,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.56,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.7,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 2.12,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 2.02,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.83,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.94,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.98,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.8,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.93,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.85,
+         "point": 2.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:07:17Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.83,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.94,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.83,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.96,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.14,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.59,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.32,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.14,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.06,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.02,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.34,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.58,
+         "point": 3.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betonlineag",
+     "title": "BetOnline.ag",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:08:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.17,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.66,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.9,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.86,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.28,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.6,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.88,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.88,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.68,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.13,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.84,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.92,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 2.0,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 2.17,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 1.66,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.79,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.98,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.26,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.61,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 2.15,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.67,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:08:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.24,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.62,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 1.91,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.85,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.15,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.67,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.78,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.99,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.77,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.01,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.3,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.59,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.07,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.72,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.58,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.32,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.81,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.95,
+         "point": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "draftkings",
+     "title": "DraftKings",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:07:44Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.94,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.8,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.17,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.65,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.83,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.92,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.8,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.21,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.62,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.34,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.56,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.02,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.02,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.83,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.92,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 2.14,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.67,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 2.16,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 1.65,
+         "point": 1.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:07:44Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.23,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.62,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 1.88,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.85,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.03,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.53,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.42,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.73,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 2.04,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.76,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.0,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.16,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.65,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.32,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.57,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.75,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 2.01,
+         "point": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betrivers",
+     "title": "BetRivers",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:08:00Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.71,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.05,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.6,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 2.23,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 2.0,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.74,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.08,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.68,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.63,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 2.18,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.95,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.12,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.66,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.74,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 2.0,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.06,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.7,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.2,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.61,
+         "point": 3.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:08:00Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.0,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.75,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.63,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.18,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.6,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.23,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.16,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.64,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 1.94,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.78,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.91,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.82,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.02,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.73,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.89,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.83,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 2.08,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "betmgm",
+     "title": "BetMGM",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:08:34Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.83,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.91,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.8,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.25,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.61,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.1,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.67,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 2.0,
+         "point": 2.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:08:34Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.83,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.91,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 1.85,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.9,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.67,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.1,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.8,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.2,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.62,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "bovada",
+     "title": "Bovada",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:08:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 1.61,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 2.25,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Aday Mara",
+         "price": 2.45,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Aday Mara",
+         "price": 1.53,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.53,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 2.45,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 2.0,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.77,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 2.8,
+         "point": 7.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.41,
+         "point": 7.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 1.56,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 2.35,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.35,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.56,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 1.56,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 2.35,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.35,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.56,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 1.61,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 2.25,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.2,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.62,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 2.15,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 1.67,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.77,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.0,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.85,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.4,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.95,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 1.8,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.8,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 2.7,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.43,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 1.83,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.91,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 3.05,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.36,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 1.69,
+         "point": 4.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 2.1,
+         "point": 4.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 2.35,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.56,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:08:05Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.77,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 2.0,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.05,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.74,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 1.87,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.87,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.53,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.45,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 2.55,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 1.48,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 1.5,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 2.5,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.25,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.61,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.74,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.74,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 2.05,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.35,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.56,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.15,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.67,
+         "point": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "pinnacle",
+     "title": "Pinnacle",
+     "markets": [
+      {
+       "key": "player_assists",
+       "last_update": "2026-12-27T20:08:20Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.83,
+         "point": 6.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.91,
+         "point": 6.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.09,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.69,
+         "point": 5.5
+        },
+        {
+         "name": "Over",
+         "description": "Amen Thompson",
+         "price": 2.16,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Amen Thompson",
+         "price": 1.65,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.79,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Nikola Topic",
+         "price": 2.15,
+         "point": 5.5
+        },
+        {
+         "name": "Under",
+         "description": "Nikola Topic",
+         "price": 1.65,
+         "point": 5.5
+        }
+       ]
+      },
+      {
+       "key": "player_threes",
+       "last_update": "2026-12-27T20:08:20Z",
+       "outcomes": [
+        {
+         "name": "Over",
+         "description": "Alperen Sengun",
+         "price": 1.88,
+         "point": 0.5
+        },
+        {
+         "name": "Under",
+         "description": "Alperen Sengun",
+         "price": 1.86,
+         "point": 0.5
+        },
+        {
+         "name": "Over",
+         "description": "Bennett Stirtz",
+         "price": 2.08,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Bennett Stirtz",
+         "price": 1.7,
+         "point": 2.5
+        },
+        {
+         "name": "Over",
+         "description": "Jabari Smith Jr",
+         "price": 1.6,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Jabari Smith Jr",
+         "price": 2.25,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Jared McCain",
+         "price": 2.32,
+         "point": 3.5
+        },
+        {
+         "name": "Under",
+         "description": "Jared McCain",
+         "price": 1.56,
+         "point": 3.5
+        },
+        {
+         "name": "Over",
+         "description": "Kenrich Williams",
+         "price": 1.76,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kenrich Williams",
+         "price": 2.0,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Kevin Durant",
+         "price": 1.79,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Kevin Durant",
+         "price": 1.95,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Marcus Smart",
+         "price": 2.12,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Marcus Smart",
+         "price": 1.68,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Tari Eason",
+         "price": 2.12,
+         "point": 1.5
+        },
+        {
+         "name": "Under",
+         "description": "Tari Eason",
+         "price": 1.67,
+         "point": 1.5
+        },
+        {
+         "name": "Over",
+         "description": "Fred VanVleet",
+         "price": 2.01,
+         "point": 2.5
+        },
+        {
+         "name": "Under",
+         "description": "Fred VanVleet",
+         "price": 1.75,
+         "point": 2.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "credito": {
+  "usados": "328",
+  "restantes": "172",
+  "ultimo_costo": "2"
+ },
+ "partidos_disponibles": 1,
+ "eventos_api_12h": 12
+}
