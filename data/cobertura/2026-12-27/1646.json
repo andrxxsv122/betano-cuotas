@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-27T16:46:26-03:00",
+ "partidos": [
+  {
+   "partido": "Houston Rockets - Oklahoma City Thunder",
+   "inicio": "2026-12-27T20:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 199,
+   "mercados_jugador": 97,
+   "mercados_soportados": 18,
+   "props_motor": 819,
+   "registradas": 551,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Sacramento Kings - Utah Jazz",
+   "inicio": "2026-12-27T23:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 195,
+   "mercados_jugador": 92,
+   "mercados_soportados": 18,
+   "props_motor": 538,
+   "registradas": 383,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": []
+}
