@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Houston Rockets - Oklahoma City Thunder|Fred VanVleet|triples|2.5|menos",
+  "jugador": "Fred VanVleet",
+  "stat": "triples",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 2.02,
+  "puntos": 3.0,
+  "partido": "Houston Rockets - Oklahoma City Thunder"
+ },
+ {
+  "n": 2,
+  "clave": "Houston Rockets - Oklahoma City Thunder|Marcus Smart|triples|1.5|menos",
+  "jugador": "Marcus Smart",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.8,
+  "puntos": 2.2,
+  "partido": "Houston Rockets - Oklahoma City Thunder"
+ },
+ {
+  "n": 3,
+  "clave": "Houston Rockets - Oklahoma City Thunder|Amen Thompson|ast|3.5|menos",
+  "jugador": "Amen Thompson",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 1.75,
+  "puntos": 1.5,
+  "partido": "Houston Rockets - Oklahoma City Thunder"
+ },
+ {
+  "n": 4,
+  "clave": "Houston Rockets - Oklahoma City Thunder|Alperen Sengun|triples|0.5|menos",
+  "jugador": "Alperen Sengun",
+  "stat": "triples",
+  "linea": 0.5,
+  "lado": "menos",
+  "cuota": 2.1,
+  "puntos": 1.3,
+  "partido": "Houston Rockets - Oklahoma City Thunder"
+ }
+]
