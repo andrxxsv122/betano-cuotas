@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-28T16:46:55-03:00",
+ "partidos": [
+  {
+   "partido": "Toronto Raptors - New Orleans Pelicans",
+   "inicio": "2026-12-29T00:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 206,
+   "mercados_jugador": 103,
+   "mercados_soportados": 18,
+   "props_motor": 825,
+   "registradas": 561,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Boston Celtics - Cleveland Cavaliers",
+   "inicio": "2026-12-29T01:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 203,
+   "mercados_jugador": 100,
+   "mercados_soportados": 18,
+   "props_motor": 910,
+   "registradas": 651,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": []
+}
