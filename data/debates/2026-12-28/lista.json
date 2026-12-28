@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Boston Celtics - Cleveland Cavaliers|Peyton Watson|triples|1.5|menos",
+  "jugador": "Peyton Watson",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.7,
+  "puntos": 6.4,
+  "partido": "Boston Celtics - Cleveland Cavaliers"
+ },
+ {
+  "n": 2,
+  "clave": "Boston Celtics - Cleveland Cavaliers|Meleek Thomas|ast|1.5|menos",
+  "jugador": "Meleek Thomas",
+  "stat": "ast",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.75,
+  "puntos": 1.3,
+  "partido": "Boston Celtics - Cleveland Cavaliers"
+ },
+ {
+  "n": 3,
+  "clave": "Boston Celtics - Cleveland Cavaliers|Donovan Mitchell|pts|23.5|menos",
+  "jugador": "Donovan Mitchell",
+  "stat": "pts",
+  "linea": 23.5,
+  "lado": "menos",
+  "cuota": 1.83,
+  "puntos": 0.8,
+  "partido": "Boston Celtics - Cleveland Cavaliers"
+ },
+ {
+  "n": 4,
+  "clave": "Boston Celtics - Cleveland Cavaliers|Meleek Thomas|triples|1.5|menos",
+  "jugador": "Meleek Thomas",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.9,
+  "puntos": 0.7,
+  "partido": "Boston Celtics - Cleveland Cavaliers"
+ }
+]
