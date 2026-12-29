@@ -1,0 +1,483 @@
+{
+ "generado": "2026-12-28T21:08-03:00",
+ "partidos": [
+  "NO @ TOR",
+  "CLE @ BOS",
+  "GS @ PHX",
+  "MIN @ DEN",
+  "CHI @ ATL",
+  "ORL @ CHA",
+  "LAC @ IND",
+  "MIA @ DAL",
+  "SA @ MEM",
+  "MIL @ OKC",
+  "BKN @ POR",
+  "PHI @ SAC",
+  "HOU @ LAL"
+ ],
+ "equipos": {
+  "TOR": [
+   {
+    "jugador": "Scottie Barnes",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
+   {
+    "jugador": "Trayce Jackson-Davis",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Kawhi Leonard",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ],
+  "NO": [],
+  "BOS": [],
+  "CLE": [
+   {
+    "jugador": "Jaylon Tyson",
+    "estado": "Out",
+    "detalle": "Ankle Leg"
+   },
+   {
+    "jugador": "Nae'Qwan Tomlin",
+    "estado": "Out",
+    "detalle": "Back Torso"
+   }
+  ],
+  "PHX": [
+   {
+    "jugador": "Dillon Brooks",
+    "estado": "Out",
+    "detalle": "Knee Leg Strain"
+   },
+   {
+    "jugador": "Koa Peat",
+    "estado": "Out",
+    "detalle": "Ankle Leg"
+   },
+   {
+    "jugador": "Mark Williams",
+    "estado": "Out",
+    "detalle": "Shoulder Arm Surgery"
+   }
+  ],
+  "GS": [
+   {
+    "jugador": "Draymond Green",
+    "estado": "Out",
+    "detalle": "Rest Other"
+   },
+   {
+    "jugador": "De'Anthony Melton",
+    "estado": "Out",
+    "detalle": "Knee Leg Soreness"
+   },
+   {
+    "jugador": "Al Horford",
+    "estado": "Out",
+    "detalle": "Rest Other"
+   },
+   {
+    "jugador": "Stephen Curry",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
+   {
+    "jugador": "Moses Moody",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ],
+  "DEN": [
+   {
+    "jugador": "Trevon Brazile",
+    "estado": "Out",
+    "detalle": "Thumb Arm Sprain"
+   },
+   {
+    "jugador": "Spencer Jones",
+    "estado": "Out",
+    "detalle": "Thumb Arm Sprain"
+   },
+   {
+    "jugador": "Rui Hachimura",
+    "estado": "Day-To-Day",
+    "detalle": "Illness Other"
+   }
+  ],
+  "MIN": [
+   {
+    "jugador": "Jonathan Kuminga",
+    "estado": "Out",
+    "detalle": "Shoulder Arm Sprain"
+   },
+   {
+    "jugador": "Joan Beringer",
+    "estado": "Out",
+    "detalle": "Knee Leg Sprain"
+   },
+   {
+    "jugador": "Jaylen Clark",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Terrence Shannon Jr.",
+    "estado": "Out",
+    "detalle": "Wrist Arm Bruise"
+   },
+   {
+    "jugador": "Bones Hyland",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   }
+  ],
+  "ATL": [
+   {
+    "jugador": "Mouhamed Gueye",
+    "estado": "Out",
+    "detalle": "Foot Leg Fracture"
+   },
+   {
+    "jugador": "Aaron Wiggins",
+    "estado": "Out",
+    "detalle": "Achilles Leg Tendinitis"
+   },
+   {
+    "jugador": "Jalen Johnson",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Corey Kispert",
+    "estado": "Day-To-Day",
+    "detalle": "Personal Other"
+   },
+   {
+    "jugador": "CJ McCollum",
+    "estado": "Out",
+    "detalle": "Calf Leg Strain"
+   }
+  ],
+  "CHI": [
+   {
+    "jugador": "Nic Claxton",
+    "estado": "Day-To-Day",
+    "detalle": "Foot Leg"
+   },
+   {
+    "jugador": "Jalen Smith",
+    "estado": "Out",
+    "detalle": "Calf Leg Strain"
+   }
+  ],
+  "CHA": [
+   {
+    "jugador": "Moussa Diabate",
+    "estado": "Out",
+    "detalle": "Concussion Head"
+   },
+   {
+    "jugador": "Coby White",
+    "estado": "Out",
+    "detalle": "Groin Groin Strain"
+   },
+   {
+    "jugador": "Naz Reid",
+    "estado": "Day-To-Day",
+    "detalle": "Knee Leg Tendinitis"
+   },
+   {
+    "jugador": "Kon Knueppel",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "ORL": [
+   {
+    "jugador": "Jonathan Isaac",
+    "estado": "Out",
+    "detalle": "Knee Leg Not Specified"
+   },
+   {
+    "jugador": "Paolo Banchero",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Jase Richardson",
+    "estado": "Out",
+    "detalle": "Concussion Head"
+   },
+   {
+    "jugador": "Franz Wagner",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Goga Bitadze",
+    "estado": "Out",
+    "detalle": "Pectoral Torso Ruptured"
+   }
+  ],
+  "IND": [
+   {
+    "jugador": "Jarace Walker",
+    "estado": "Day-To-Day",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "Pascal Siakam",
+    "estado": "Day-To-Day",
+    "detalle": "Personal Other"
+   },
+   {
+    "jugador": "Tyrese Haliburton",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Quenton Jackson",
+    "estado": "Out",
+    "detalle": "Foot Leg Fracture"
+   },
+   {
+    "jugador": "Ben Sheppard",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   }
+  ],
+  "LAC": [
+   {
+    "jugador": "Isaiah Jackson",
+    "estado": "Out",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "Baba Miller",
+    "estado": "Day-To-Day",
+    "detalle": "Foot Leg Soreness"
+   },
+   {
+    "jugador": "Darius Garland",
+    "estado": "Day-To-Day",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Bradley Beal",
+    "estado": "Out",
+    "detalle": "Knee Leg Inflammation"
+   },
+   {
+    "jugador": "Jordan Miller",
+    "estado": "Out",
+    "detalle": "Shoulder Arm Surgery"
+   }
+  ],
+  "DAL": [
+   {
+    "jugador": "Tobi Lawal",
+    "estado": "Out",
+    "detalle": "Ankle Leg Pinched Nerve"
+   },
+   {
+    "jugador": "P.J. Washington",
+    "estado": "Out",
+    "detalle": "Finger Arm Sprain"
+   },
+   {
+    "jugador": "Kyrie Irving",
+    "estado": "Out",
+    "detalle": "Knee Leg Not Specified"
+   },
+   {
+    "jugador": "Dereck Lively II",
+    "estado": "Out",
+    "detalle": "Foot Leg Surgery"
+   },
+   {
+    "jugador": "Jett Howard",
+    "estado": "Out",
+    "detalle": "Knee Leg Sprain"
+   }
+  ],
+  "MIA": [],
+  "MEM": [
+   {
+    "jugador": "Quinten Post",
+    "estado": "Out",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Kris Murray",
+    "estado": "Day-To-Day",
+    "detalle": "Back Torso Soreness"
+   },
+   {
+    "jugador": "Karim Lopez",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   },
+   {
+    "jugador": "Lawson Lovering",
+    "estado": "Day-To-Day",
+    "detalle": "Toe Leg Sprain"
+   },
+   {
+    "jugador": "Ty Jerome",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "SA": [
+   {
+    "jugador": "Jordan McLaughlin",
+    "estado": "Day-To-Day",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "Victor Wembanyama",
+    "estado": "Day-To-Day",
+    "detalle": "Ankle Leg Sprain"
+   },
+   {
+    "jugador": "Maliq Brown",
+    "estado": "Day-To-Day",
+    "detalle": "Lower Leg Leg"
+   },
+   {
+    "jugador": "Jayden Quaintance",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   },
+   {
+    "jugador": "De'Aaron Fox",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "OKC": [
+   {
+    "jugador": "Jaylin Williams",
+    "estado": "Out",
+    "detalle": "Illness Other"
+   },
+   {
+    "jugador": "Ajay Mitchell",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
+   {
+    "jugador": "Jalen Williams",
+    "estado": "Out",
+    "detalle": "Leg Leg Fracture"
+   },
+   {
+    "jugador": "Thomas Sorber",
+    "estado": "Out",
+    "detalle": "Knee Leg"
+   },
+   {
+    "jugador": "Cason Wallace",
+    "estado": "Out",
+    "detalle": "Shoulder Arm Surgery"
+   }
+  ],
+  "MIL": [
+   {
+    "jugador": "Jaime Jaquez Jr.",
+    "estado": "Out",
+    "detalle": "Ankle Leg Inflammation"
+   },
+   {
+    "jugador": "Kyle Kuzma",
+    "estado": "Out",
+    "detalle": "Abdomen Torso Soreness"
+   },
+   {
+    "jugador": "Myles Turner",
+    "estado": "Out",
+    "detalle": "Knee Leg Sprain"
+   }
+  ],
+  "POR": [
+   {
+    "jugador": "Robert Williams III",
+    "estado": "Day-To-Day",
+    "detalle": "Rest Other"
+   },
+   {
+    "jugador": "Donovan Clingan",
+    "estado": "Day-To-Day",
+    "detalle": "Ankle Leg"
+   },
+   {
+    "jugador": "Damian Lillard",
+    "estado": "Out",
+    "detalle": "Calf Leg Soreness"
+   },
+   {
+    "jugador": "Vit Krejci",
+    "estado": "Out",
+    "detalle": "Ankle Leg"
+   },
+   {
+    "jugador": "Shaedon Sharpe",
+    "estado": "Out",
+    "detalle": "Knee Leg Surgery"
+   }
+  ],
+  "BKN": [
+   {
+    "jugador": "Nolan Traore",
+    "estado": "Out",
+    "detalle": "Hamstring Leg Strain"
+   }
+  ],
+  "SAC": [
+   {
+    "jugador": "Leaky Black",
+    "estado": "Day-To-Day",
+    "detalle": "Ankle Leg Soreness"
+   },
+   {
+    "jugador": "Keegan Murray",
+    "estado": "Out",
+    "detalle": "Ankle Leg"
+   },
+   {
+    "jugador": "Ben Simmons",
+    "estado": "Out",
+    "detalle": "Achilles Leg Surgery"
+   }
+  ],
+  "PHI": [
+   {
+    "jugador": "LeBron James",
+    "estado": "Day-To-Day",
+    "detalle": "Back Torso"
+   },
+   {
+    "jugador": "Ariel Hukporti",
+    "estado": "Out",
+    "detalle": "Achilles Leg Surgery"
+   }
+  ],
+  "LAL": [
+   {
+    "jugador": "Cameron Carr",
+    "estado": "Day-To-Day",
+    "detalle": "Hip Torso Bruise"
+   },
+   {
+    "jugador": "Luka Doncic",
+    "estado": "Day-To-Day",
+    "detalle": "Quadriceps Leg Bruise"
+   }
+  ],
+  "HOU": []
+ }
+}
