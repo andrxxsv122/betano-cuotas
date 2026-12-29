@@ -7,3 +7,4 @@ fecha,hora,estado,evento,run_id,partidos_betano,props_motor,filas_registradas_ho
 2026-12-26,16:47:01,ok,schedule,51996020474,2,1551,1049,7,197,"cobertura parcial: cartelera 8, registrados 2, ya empezados 1, con referencia 2",0
 2026-12-27,16:46:26,ok,schedule,52159861811,2,1357,934,12,174,"cobertura parcial: cartelera 12, registrados 2, ya empezados 0, con referencia 2",0
 2026-12-28,16:46:55,ok,schedule,52363187844,2,1735,1212,4,154,"cobertura parcial: cartelera 4, registrados 2, ya empezados 0, con referencia 2",0
+2026-12-29,17:42:02,ok,push,52609309803,2,1709,1143,9,134,"cobertura parcial: cartelera 9, registrados 2, ya empezados 0, con referencia 2",0

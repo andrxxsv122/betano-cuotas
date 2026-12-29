@@ -1,0 +1,28 @@
+{
+ "generado": "2026-12-29T17:42:02-03:00",
+ "partidos": [
+  {
+   "partido": "Indiana Pacers - Los Angeles Clippers",
+   "inicio": "2026-12-30T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 181,
+   "mercados_jugador": 80,
+   "mercados_soportados": 18,
+   "props_motor": 683,
+   "registradas": 465,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Atlanta Hawks - Chicago Bulls",
+   "inicio": "2026-12-30T00:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 180,
+   "mercados_jugador": 79,
+   "mercados_soportados": 18,
+   "props_motor": 1026,
+   "registradas": 678,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": []
+}
