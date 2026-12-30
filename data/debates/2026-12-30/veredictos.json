@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-30 17:48",
+ "props": {
+  "Utah Jazz - New York Knicks|Jaren Jackson Jr.|ast|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 48
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 52
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 44
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 49
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 2.12 (47,2% implícito) y la referencia justa es 48,4%: 1,2 puntos con el promedio. Entro, pero chico. Con la casa más pesimista quedan -4,4, así que el margen es frágil.",
+    "rac": "El menos salió 3 de los últimos 5, 5 de 10 y 5 de 11 en la temporada. No veo racha que seguir: es prácticamente una moneda. Paso.",
+    "reg": "Promedia 1,8 en los últimos 10, sobre la línea de 1.5, y en la temporada el menos va 5 de 11. No hay racha extrema, pero el promedio apunta levemente al más. Voto en contra, con poca convicción.",
+    "min": "Promedia 20 minutos en los últimos 5: poca oportunidad para juntar asistencias, lo que ayuda al menos. No figura en el reporte de lesiones ni hay bajas nuevas de titulares que le cambien el rol. A favor, moderado.",
+    "riv": "Contra NY hay un solo registro: 1 asistencia, que habría cobrado. Ante rivales recientes aparece de todo, desde 0 con BOS hasta 5 con SAC. Un partido no define un cruce. Paso.",
+    "var": "Piso 0, máximo 5 y promedio 1,8 contra línea 1.5. En 7 de los últimos 10 hizo 1 o 2, justo al borde: una sola asistencia cambia el resultado. Riesgo alto para una ventaja mínima. Paso.",
+    "cal": "Sin alarmas, línea de más/menos, 5 casas de referencia y 3 con los dos lados: cumple el mínimo. Pero son apenas 11 partidos y el extremo bajo da -4,4. La base no basta para decidir con confianza. Paso.",
+    "dia": "Puede perder fácil: basta con 2 asistencias. Promedia 1,8, el menos va 5 de 11 y la casa más pesimista deja -4,4 puntos. El mercado de asistencias en Betano registra ROI -6,9 en 1.435 casos. La ventaja de 1,2 es muy delgada.",
+    "mod": "Mi modelo no tiene número para esta línea (\"sin modelo\"). Sin probabilidad propia no comparo contra el 47,2% implícito, y los promedios sueltos no lo reemplazan. Paso.",
+    "agr": "Valor esperado positivo con el promedio: 48,4% contra 47,2% implícito, a cuota 2.12. Juega 20 minutos y no hay alarmas. La racha no acompaña mucho, pero acepto el riesgo, con stake bajo."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 48,
+    "stake_u": 0,
+    "texto": "Limpia (en prueba), solo simple y sin stake. Probabilidad estimada: 45-51%. Ventaja: +1,2 puntos con el promedio; -4,4 con el extremo bajo.\n\nA favor: cuota 2.12 sobre la referencia justa (48,4%); 20 minutos promedio en los últimos 5.\n\nEn contra: promedio de 1,8 sobre la línea; menos en solo 5 de 11.\n\nStake: p=0,45. Kelly=(0,45×2,12−1)/1,12=−0,041. Negativo: 0 u (tope de categoría 0,25 u).\n\nEl voto a favor refleja una ventaja de precio marginal, no una certeza. El cruce con NY es un solo partido.\n\nRevisar antes del inicio: cuota vigente (bajo 2,07 desaparece la ventaja frente a 48,4%), línea, reporte de lesiones y minutos esperados."
+   }
+  },
+  "Utah Jazz - New York Knicks|Keyonte George|pts|18.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 51
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 51
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 47
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 53
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1,98 (50,5%) y la referencia justa es 51,3%: hay 0,8 puntos con cinco casas de dos lados. Es poco, pero positivo. Con la casa más pesimista queda en -1,1, así que solo entro chico.",
+    "rac": "No veo racha. Cumplió 2 de los últimos 5, 5 de los últimos 10 y 8 de los últimos 15. Eso es moneda al aire. Sin una seguidilla clara, no tengo de dónde agarrarme.",
+    "reg": "En los últimos 5 cumplió 2, bajo su ritmo de temporada (18 de 32, cerca de 56%). Espero una corrección al alza. El promedio de los últimos 10 (18,7) apenas supera la línea, así que la señal es moderada.",
+    "min": "Promedia 34,6 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares. La oportunidad está. El piso de 9 recuerda que los minutos no garantizan puntos, pero me inclino al más.",
+    "riv": "Contra NY solo hay un dato: 17, bajo la línea. Es muestra mínima, no sentencia. Entre los rivales recientes alterna mucho: 26 ante LAL, 9 ante BOS. El cruce no me da motivo para el más y me inclino en contra.",
+    "var": "La línea 18,5 está pegada al promedio de 18,7. El rango va de 9 a 26, con tres partidos en 17, apenas abajo. Dispersión alta y margen nulo: un par de tiros decide. No veo ventaja que compense.",
+    "cal": "Base suficiente: 32 partidos, 6 casas, 5 con los dos lados, sin alarmas y 3 días desde el último juego. La línea es de escalera, a tener en cuenta. Los datos permiten decidir, pero la ventaja es mínima (0,8).",
+    "dia": "Puede perder así: 2 de 5 recientes, 17 contra NY y tres 17 en diez juegos. Con la casa pesimista la ventaja es -1,1. Además, el historial de Betano en este mercado marca ROI -15,8% en 11.904 casos, con 36,2% real contra 41,3% implícito.",
+    "mod": "Mi modelo no entrega número para este jugador (sin modelo). No tengo probabilidad independiente que comparar con el 50,5% implícito, así que paso. Los minutos y promedios no reemplazan al modelo, que además sigue en prueba y sin validar.",
+    "agr": "Valor esperado positivo con la referencia promedio: 51,3% contra 50,5% implícito. Juega 34,6 minutos, no figura lesionado y en temporada cumplió 18 de 32. La racha tibia no me frena. Acepto el riesgo, con poco monto."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Limpia",
+    "pr": 51,
+    "stake_u": 0,
+    "texto": "Limpia (en prueba) por precio, pero sin stake. Rango: 48-53%. Ventaja: +0,8 puntos con el promedio, -1,1 con el extremo bajo.\nA favor: 34,6 minutos sin reporte de lesión; 18 de 32 en temporada.\nEn contra: 2 de 5 recientes (17 ante NY, un solo partido); historial Betano del mercado con ROI -15,8%.\nKelly: p=0,48; (0,48×1,98−1)/0,98 = −0,051; stake 0 u (tope 0,25).\nRevisar: reporte de lesiones, minutos esperados, y que cuota y línea sigan iguales antes del inicio."
+   }
+  },
+  "Utah Jazz - New York Knicks|OG Anunoby|ast|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 65
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 50
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 60
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 58
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 64
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 59
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 65
+    }
+   },
+   "bots": {
+    "pre": "El mercado justo da 65,2% y Betano cobra 64,5%: hay 0,7 puntos a favor. Es poco, pero positivo, así que voy, con stake chico. Con el extremo bajo queda en -1,1; no todas las casas lo respaldan. Las rachas me dan igual.",
+    "rac": "La forma reciente no empuja: el Menos salió en 2 de los últimos 5 y en 5 de los últimos 10. El 10 de 15 y el 19 de 26 son de más atrás. A cuota 1,55 necesito una racha clara y no la veo. En contra.",
+    "reg": "En la temporada el Menos va 19 de 26, cerca de 73%, y en los últimos 5 apenas 2. Espero que vuelva hacia su nivel habitual. El promedio de 2,6 en diez partidos está inflado en parte por un 7 aislado. A favor.",
+    "min": "Juega 32,0 minutos en los últimos cinco, no figura en el reporte y no hay bajas nuevas de titulares. El rol se ve estable, sin un cambio de oportunidad que mueva las asistencias hacia un lado. No encuentro ventaja desde los minutos. Paso.",
+    "riv": "Contra Utah aparece un solo antecedente en la muestra: 3 asistencias, que habría perdido. Un partido no define un cruce. Ante los rivales recientes hay de todo, desde 1 hasta 7. El cruce no me da señal suficiente. Paso.",
+    "var": "La línea de 2,5 está pegada al promedio de 2,6. En 6 de los últimos 10 terminó en 2 o 3, o sea, a media asistencia de la línea. El piso es 1 y hubo un 7. Una jugada decide; a 1,55 no me compensa.",
+    "cal": "Hay 26 partidos, siete casas de referencia, cuatro con los dos lados, línea de más/menos y ninguna alarma. La base alcanza para decidir. La ventaja es delgada y la referencia da 65,2% contra 64,5% implícito: voto a favor, sin mucha convicción.",
+    "dia": "Pierde con solo 3 asistencias, y marcó 3 en cuatro de los últimos diez, incluido el antecedente contra Utah. El extremo bajo es -1,1 y el historial de este mercado en Betano tiene ROI -6,9% en 1.435 casos. El 0,7 de ventaja es muy frágil.",
+    "mod": "Mi modelo no tiene número para esta línea: figura como \"sin modelo\". Sin probabilidad propia no puedo compararla con el 64,5% implícito. Además, el modelo sigue en prueba y sin validar. Paso.",
+    "agr": "El valor esperado es positivo con el promedio: 65,2% contra 64,5%. La racha corta no acompaña, pero el Menos va 10 de 15 y 19 de 26. Acepto el riesgo como simple y chico, sabiendo que el extremo bajo da -1,1."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 64,
+    "stake_u": 0,
+    "texto": "Probabilidad: 61–67% (central 64%). Ventaja de referencia: +0,7 puntos con el promedio y -1,1 con el extremo bajo. El motor la clasifica Limpia y esa clase se mantiene registrada; mi veredicto es más cauto.\n\nA favor: 19 de 26 en la temporada; 32 minutos, sin alarmas y cuatro casas con ambos lados.\n\nEn contra: 5 de 10 reciente, con promedio 2,6 sobre la línea; cuatro veces marcó exactamente 3 en esos diez.\n\nStake: p=0,61. Kelly=(0,61×1,55−1)/0,55=−0,099. Negativo: 0 u.\n\nRevisar: que la cuota siga en 1,55 o mejore, línea 2,5, reporte de lesiones y minutos previstos. La temporada favorece el Menos, pero no basta para asegurar ventaja."
+   }
+  },
+  "Utah Jazz - New York Knicks|Karl-Anthony Towns|ast|3.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 49
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 43
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 46
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 49
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 49
+    }
+   },
+   "bots": {
+    "pre": "La cuota 2.07 implica 48,3% y la referencia justa es 48,7%, con 7 casas de dos lados. Ventaja de 0,4 puntos: mínima, pero positiva. Con el extremo bajo queda en -0,5. Entro solo con muy poco.",
+    "rac": "No veo racha a favor: el Menos salió 2 de 5, 5 de 10, 5 de 15 y 13 de 30 en la temporada. Los últimos cinco fueron 4, 2, 3, 6 y 4. La forma no acompaña.",
+    "reg": "El promedio de los últimos 10 es 3,4, casi en la línea. La temporada da Menos en 13 de 30 (43%). El 5 de 15 podría corregirse hacia arriba, pero volver al promedio de temporada sigue sin alcanzar el 48,3% que pide la cuota.",
+    "min": "Juega 35,4 minutos en los últimos cinco, no figura en el reporte, no hay bajas nuevas de titulares y lleva 3 días desde el último partido. Rol estable y harta oportunidad de asistir. No veo un cambio que favorezca el Menos.",
+    "riv": "Contra Utah hay un solo registro: 3 asistencias, que cumple el Menos. Un partido no dice mucho. Los rivales recientes muestran de 1 a 6, sin un patrón claro que pueda trasladar al cruce de hoy.",
+    "var": "Rango de 1 a 6 en los últimos 10, piso 1 y promedio 3,4 frente a línea 3,5. Cuatro de diez quedaron en 3 o 4, pegados a la línea. Es prácticamente una moneda: una asistencia decide.",
+    "cal": "La base alcanza: 30 partidos, 8 casas, 7 con los dos lados, línea de más/menos y sin alarmas. Los datos permiten decidir, aunque la ventaja de 0,4 puntos es muy chica y el extremo bajo es negativo.",
+    "dia": "Puede perder porque juega 35,4 minutos y llega a 4 o más con frecuencia: 5 de los últimos 10, y el Menos va 13 de 30. El extremo bajo da -0,5. Además, el historial de Betano en este mercado muestra ROI de -6,9% en 1435 casos.",
+    "mod": "Mi modelo no tiene número para este jugador y mercado, así que no puedo compararlo con el 48,3% implícito de Betano. Los promedios no reemplazan al modelo. Paso.",
+    "agr": "Con 48,7% justo y cuota 2.07, el valor esperado es apenas positivo, cerca de 0,8%. Acepto el riesgo aunque la racha no acompañe. Eso sí, el margen se pierde con la casa más pesimista."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Limpia",
+    "pr": 48,
+    "stake_u": 0,
+    "texto": "Limpia (en prueba), por clase del motor; sin stake. Probabilidad: 47,8% a 49%. Ventaja: +0,4 puntos con promedio, -0,5 con extremo bajo.\nA favor: 7 casas con dos lados y sin alarmas; promedio reciente 3,4, bajo la línea.\nEn contra: Menos en 13 de 30; 35,4 minutos sostienen la oportunidad de asistir.\nStake: p=0,478; Kelly=(0,478×2,07−1)/1,07=−0,010; (Kelly/4)/0,02 es negativo: 0 u.\nRevisar: cuota vigente (bajo 2,07 la ventaja casi desaparece), reporte de lesiones, titularidad y bajas de compañeros."
+   }
+  }
+ }
+}

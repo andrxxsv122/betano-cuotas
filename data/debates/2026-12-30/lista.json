@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Utah Jazz - New York Knicks|Jaren Jackson Jr.|ast|1.5|menos",
+  "jugador": "Jaren Jackson Jr.",
+  "stat": "ast",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 2.12,
+  "puntos": 1.2,
+  "partido": "Utah Jazz - New York Knicks"
+ },
+ {
+  "n": 2,
+  "clave": "Utah Jazz - New York Knicks|Keyonte George|pts|18.5|mas",
+  "jugador": "Keyonte George",
+  "stat": "pts",
+  "linea": 18.5,
+  "lado": "mas",
+  "cuota": 1.98,
+  "puntos": 0.8,
+  "partido": "Utah Jazz - New York Knicks"
+ },
+ {
+  "n": 3,
+  "clave": "Utah Jazz - New York Knicks|OG Anunoby|ast|2.5|menos",
+  "jugador": "OG Anunoby",
+  "stat": "ast",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.55,
+  "puntos": 0.7,
+  "partido": "Utah Jazz - New York Knicks"
+ },
+ {
+  "n": 4,
+  "clave": "Utah Jazz - New York Knicks|Karl-Anthony Towns|ast|3.5|menos",
+  "jugador": "Karl-Anthony Towns",
+  "stat": "ast",
+  "linea": 3.5,
+  "lado": "menos",
+  "cuota": 2.07,
+  "puntos": 0.4,
+  "partido": "Utah Jazz - New York Knicks"
+ }
+]
