@@ -1,4 +1,4 @@
-# Reporte Prop Lab — 2026-12-30T13:02-03:00
+# Reporte Prop Lab — 2026-12-30T17:42-03:00
 
 _Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones._ Monto simulado: $10.000 por fila.
 
