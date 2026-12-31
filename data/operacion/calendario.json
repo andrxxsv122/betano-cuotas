@@ -1,5 +1,5 @@
 {
-"generado": "2026-12-31T13:22:02-03:00",
+"generado": "2026-12-31T17:41:00-03:00",
 "partidos": [
 {
 "id": "401910207",
@@ -158,15 +158,15 @@
 "inicio": "2026-12-31T18:00Z",
 "local": "Charlotte Hornets",
 "visita": "San Antonio Spurs",
-"estado": "STATUS_SCHEDULED",
-"terminado": false
+"estado": "STATUS_FINAL",
+"terminado": true
 },
 {
 "id": "401910227",
 "inicio": "2026-12-31T20:00Z",
 "local": "Atlanta Hawks",
 "visita": "Milwaukee Bucks",
-"estado": "STATUS_SCHEDULED",
+"estado": "STATUS_IN_PROGRESS",
 "terminado": false
 },
 {
@@ -174,7 +174,7 @@
 "inicio": "2026-12-31T20:00Z",
 "local": "Cleveland Cavaliers",
 "visita": "LA Clippers",
-"estado": "STATUS_SCHEDULED",
+"estado": "STATUS_IN_PROGRESS",
 "terminado": false
 },
 {
@@ -182,7 +182,7 @@
 "inicio": "2026-12-31T20:00Z",
 "local": "Indiana Pacers",
 "visita": "Orlando Magic",
-"estado": "STATUS_SCHEDULED",
+"estado": "STATUS_IN_PROGRESS",
 "terminado": false
 },
 {
