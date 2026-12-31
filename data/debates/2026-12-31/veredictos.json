@@ -1,0 +1,257 @@
+{
+ "generado": "2026-12-31 17:48",
+ "props": {
+  "Phoenix Suns - New York Knicks|Dejounte Murray|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 82
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 66
+    },
+    "min": {
+     "v": "A FAVOR",
+     "pr": 69
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 66
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 65
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 68
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 63
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 71
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 69
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1,52 (65,8 % implícito) y el mercado justo da 67,9 %. Son 2,1 puntos con el promedio y 0,9 con la casa más pesimista, con cinco casas de dos lados. Ventaja chica, pero existe. Entro por precio, con stake moderado.",
+    "rac": "Cumplió el menos en 4 de los últimos 5, 9 de 10 y 13 de 15. En la temporada va 17 de 20. La única falla reciente fue un partido de 3 triples. La forma acompaña claramente; voy a que sigue.",
+    "reg": "9 de 10 reciente contra 17 de 20 en la temporada: algo por encima, sin ser un salto enorme. El promedio de 1,0 está bajo la línea, pero un 85 % o 90 % suele moderarse. Contra 65,8 % implícito no veo margen claro. Paso.",
+    "min": "Promedia 24,2 minutos en los últimos 5, no figura en el reporte de lesiones y no hay bajas nuevas de titulares que le amplíen el rol. Juega con un día desde el anterior. Con esa oportunidad acotada, el menos se sostiene.",
+    "riv": "No hay registros contra NY, así que del cruce de hoy no sé nada. Ante los rivales recientes se quedó en 1 o menos en nueve de diez; solo GS vio 3. Eso no me dice cómo defiende este rival. Paso.",
+    "var": "Promedio 1,0, piso 0 y línea 1,5. Solo una vez en diez se pasó, pero en siete hizo exactamente 1: un triple más y se pierde. El colchón es corto y la cuota 1,52 castiga cada fallo. Paso.",
+    "cal": "Veinte partidos de temporada, cinco casas y las cinco con ambos lados, línea más/menos estándar y sin alarmas. La base alcanza para decidir. La muestra del jugador sigue siendo moderada, pero la referencia de mercado es sólida.",
+    "dia": "La ventaja con el extremo bajo es apenas 0,9 puntos. Siete de diez partidos quedaron a un triple de perder. El 17 de 20 probablemente ya está en el precio. El historial de Betano en este mercado marca ROI de -3 % en 1.362 casos. Margen muy delgado.",
+    "mod": "Mi modelo por minuto, con Poisson, da 70,5 % al menos de 1,5, contra 65,8 % implícito: 4,7 puntos a favor. No mira precios ajenos y sigue en prueba, sin validar. Aun así, elijo lado: a favor.",
+    "agr": "Valor esperado positivo: 67,9 % justo contra 65,8 % que paga Betano. La racha además acompaña, con 9 de 10. No es una ventaja grande, pero sin alarmas y con cinco casas la tomo."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Buena",
+    "pr": 68,
+    "stake_u": 0.35,
+    "texto": "Buena (en prueba), solo simple. Probabilidad estimada: 66,7 % a 70 %. Ventaja contra 1,52: +2,1 puntos con promedio y +0,9 con extremo bajo.\nA favor: cinco casas con ambos lados y sin alarmas; 9 de 10 bajo la línea (17 de 20 en la temporada).\nEn contra: margen delgado con la casa pesimista; siete de diez quedaron a un triple de perder.\nLa racha no se suma como ventaja aparte. El modelo propio (70,5 %) no está validado.\nStake: Kelly = (0,667 × 1,52 − 1) / 0,52 = 0,027; (0,027 / 4) / 0,02 = 0,33, redondeado a 0,35 u (tope 0,5).\nRevisar: que la cuota siga en 1,52 o más, reporte de lesiones, minutos tras jugar el día anterior y cambios de rol."
+   }
+  },
+  "Oklahoma City Thunder - Miami Heat|Kenrich Williams|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 54
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 56
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "mod": {
+     "v": "EN CONTRA",
+     "pr": 54
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 57
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1.83 (54,6 %) y la referencia justa da 56,6 %: 1,9 puntos a favor, con 7 casas de dos lados. Entro, pero chico. Ojo: con la casa más pesimista quedo 2,4 puntos abajo, así que la ventaja es frágil.",
+    "rac": "Lleva 3 de 5 y 6 de 10, pero 7 de 15. No veo una racha que empuje. Los últimos tres partidos de la lista reciente alternan y la temporada (18 de 33) es casi moneda al aire. Paso.",
+    "reg": "La temporada da 18 de 33, cerca del 54,5 %, casi igual a lo que cobra Betano. Los últimos 10 (6 de 10, promedio 1,2) están apenas sobre eso. No hay extremo que corregir. Paso.",
+    "min": "Juega 26,6 minutos en los últimos 5, no figura en el reporte, no hay bajas nuevas de titulares y descansó 2 días. El rol se ve estable, pero eso no me dice que la cuota esté mal puesta. Paso.",
+    "riv": "Contra Miami tengo un solo dato: 2 triples, o sea este lado habría perdido. Es muy poco para decidir. Ante los últimos rivales anotó 2 en cuatro de diez. No encuentro ventaja en el cruce. Paso.",
+    "var": "Sus últimos 10 van de 0 a 2: dispersión baja, pero la línea 1.5 está pegada al promedio 1,2. Cuatro veces hizo 2 y un solo triple separa ganar de perder. Riesgo parejo, sin colchón. Paso.",
+    "cal": "La base alcanza: 33 partidos, 7 casas y las 7 con ambos lados, línea más/menos estándar, sin alarmas. A favor por calidad de datos, con ventaja chica (1,9) y extremo bajo negativo (-2,4) como reparo.",
+    "dia": "Con la casa más pesimista la ventaja es -2,4. En los últimos 15 este lado salió 7 veces, menos de la mitad. Hizo 2 triples en cuatro de diez y también contra Miami. El historial Betano del mercado da ROI -3 % (n 1362).",
+    "mod": "Mi modelo da 54,0 % contra 54,6 % implícito: -0,6 puntos. Por regla propia voto en contra, aunque la diferencia es mínima y el modelo está en prueba, sin validar. No lo tomaría como señal fuerte.",
+    "agr": "Con 56,6 % justo y cuota 1.83 el valor esperado es cercano a +3,6 %. Es positivo, así que voy, aunque L15 (7 de 15) no acompañe. Margen chico y extremo bajo negativo: nada de agrandar el stake."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 55,
+    "stake_u": 0,
+    "texto": "Limpia en prueba, solo simple. Rango 52,2-57 %. Ventaja: +1,9 puntos con el promedio y -2,4 con el extremo bajo.\nA favor: 7 casas con ambos lados y sin alarmas; minutos estables (26,6), sin figurar en el reporte.\nEn contra: con la casa más pesimista no hay ventaja; este lado va 7 de 15 y el modelo propio queda levemente abajo (54,0 %).\nStake: p = 0,522. Kelly = (0,522 × 1,83 − 1) / 0,83 = −0,054. u = (−0,054 / 4) / 0,02 = −0,68, o sea 0 u (tope Limpia 0,25). Se registra sin stake.\nRevisar antes del partido: cuota y línea vigentes, reporte de lesiones y minutos esperados. Si Betano baja de 1.77, la ventaja promedio desaparece."
+   }
+  },
+  "Minnesota Timberwolves - Denver Nuggets|Rudy Gobert|pts|12.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 54
+    },
+    "rac": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "reg": {
+     "v": "A FAVOR",
+     "pr": 58
+    },
+    "min": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 49
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 51
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 53
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 49
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 54
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 1,93 (implícita 51,8%) y la referencia da 53,6%: +1,8 puntos, +0,9 en el extremo bajo, con 5 casas de dos lados. Ventaja chica, pero positiva. Entro en formato Limpia, sin entusiasmo.",
+    "rac": "No me subo. El Menos salió apenas 1 de los últimos 5, y los dos más recientes fueron 17 y 17. En 10 va 5 de 10, moneda al aire. La forma corta apunta al Más.",
+    "reg": "En la temporada el Menos va 22 de 32; en los últimos 5, solo 1 de 5. Espero que se corrija hacia su historial. Ojo: el promedio de los últimos 10 es 13,0, apenas sobre la línea.",
+    "min": "Promedia 36,2 minutos en los últimos 5, no figura en el reporte y no hay bajas nuevas de titulares. Con tanta cancha tiene oportunidad de sobra para pasar 12,5. Para un Menos, eso me juega en contra.",
+    "riv": "Contra DEN solo tengo un registro: 17, sobre la línea y además el más reciente. Con una muestra de uno no concluyo nada firme. Los otros rivales van de 5 a 23. Paso.",
+    "var": "Rango de 5 a 23 en 10 partidos, promedio 13,0 sobre línea 12,5, y tres marcas pegadas a ella (12, 13, 13). El piso está lejos, pero es un volado. Riesgo alto para la ventaja disponible. Paso.",
+    "cal": "Base suficiente: 32 partidos, 7 casas, 5 con los dos lados, línea más/menos, sin alarmas y 3 días desde el último partido. Los datos alcanzan para decidir, aunque la ventaja es pequeña. Apoyo como Limpia.",
+    "dia": "Puede perder: 17 en el último, justo contra DEN; 36,2 minutos; promedio reciente 13,0 sobre la línea; Menos 1 de 5. Además, el historial de Betano en este mercado marca ROI -3,2% en 1517 casos. El colchón de 0,9 es mínimo.",
+    "mod": "Mi modelo no tiene número para esta apuesta, así que no puedo comparar con el 51,8% implícito. Los minutos y el promedio por sí solos no son mi probabilidad. Paso.",
+    "agr": "Con 53,6% a cuota 1,93 el valor esperado es cerca de +3,4%. Es positivo aunque el Menos venga 1 de 5. La temporada (22 de 32) acompaña. Voy, con stake chico porque la ventaja es delgada."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 53,
+    "stake_u": 0.05,
+    "texto": "Limpia (en prueba), solo simple. Probabilidad estimada: 52-55%. Ventaja contra la cuota: +1,8 puntos con el promedio y +0,9 con el extremo bajo.\nA favor: precio sobre la implícita con 5 casas de dos lados y sin alarmas; Menos 22 de 32 en la temporada.\nEn contra: 36,2 minutos y 17 puntos en el último, ante DEN (un solo dato); Menos 1 de 5 y promedio de 10 en 13,0.\nStake: p=0,52; Kelly=(0,52×1,93−1)/0,93=0,0039; (0,0039/4)/0,02=0,05 u (tope 0,25).\nRevisar: que la cuota siga en 1,93 con línea 12,5, el reporte de lesiones y cambios de rol antes del inicio. Si la cuota baja de 1,87, la ventaja prácticamente desaparece."
+   }
+  },
+  "Sacramento Kings - Brooklyn Nets|Trey Murphy III|ast|2.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 66
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 48
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 53
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 55
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 57
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 52
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 58
+    }
+   },
+   "bots": {
+    "pre": "La referencia justa da 57,4 % y Betano cobra 55,6 %: 1,8 puntos con el promedio y 0,4 en el extremo bajo, con 6 casas de dos lados. Es poco, pero positivo. Apuesto chico, como Limpia.",
+    "rac": "Menos de 2.5 salió en 4 de los últimos 5, 7 de 10 y 10 de 15. Viene con 1 y 0 en los dos más recientes. Sigo la forma, aunque la temporada (11 de 24) va por debajo de la mitad.",
+    "reg": "En la temporada este lado salió 11 de 24 (45,8 %), contra 4 de 5 reciente. El promedio de 1,9 en los últimos 10 me parece un tramo bajo que puede corregirse hacia arriba. A 1.80 voy en contra.",
+    "min": "Promedia 31,6 minutos en los últimos 5, descansó 2 días, no figura en el reporte y no hay bajas nuevas de titulares. El rol se ve estable, pero eso no me dice hacia qué lado está el error del precio. Paso.",
+    "riv": "Contra SAC hay un solo registro: 3 asistencias, que habría perdido. En los últimos 10 rivales hizo 3 ante NO, DAL y BOS. Con un dato del cruce no puedo afirmar nada. Paso.",
+    "var": "El promedio (1,9) queda 0,6 bajo la línea y el piso es 0. Pero en 7 de los últimos 10 terminó en 2 o 3, pegado al corte: una asistencia cambia el resultado. Margen frágil para una cuota de 1.80. Paso.",
+    "cal": "24 partidos, 7 casas de referencia, 6 con los dos lados, línea de más/menos y sin alarmas. La base alcanza para decidir. La ventaja es mínima, así que solo como Limpia y en simple.",
+    "dia": "Puede perder así: con una sola asistencia sobre su promedio reciente llega a 3. En la temporada este lado va 11 de 24, contra SAC hizo 3 y el extremo bajo deja apenas 0,4 puntos. Además, Betano muestra ROI -6,4 en este mercado (n=1503).",
+    "mod": "Mi modelo no tiene número para este jugador y mercado. Los minutos y el promedio reciente no reemplazan la tasa por minuto calculada. Sin probabilidad propia no puedo comparar con el 55,6 % de Betano. Paso.",
+    "agr": "El valor esperado es positivo con el promedio (57,4 % contra 55,6 %) y sigue positivo en el extremo bajo. Sin alarmas, 31,6 minutos y 7 de 10 recientes. La ventaja es chica, pero la tomo con el tope de Limpia."
+   },
+   "juez": {
+    "voto": "A FAVOR",
+    "veredicto": "Limpia",
+    "pr": 56,
+    "stake_u": 0.15,
+    "texto": "Limpia, en prueba y solo simple. Probabilidad: 56-58 %. Ventaja: +1,8 puntos con el promedio y +0,4 con el extremo bajo. A favor: 6 casas con los dos lados y sin alarmas; 7 de los últimos 10 bajo la línea, con 31,6 minutos recientes. En contra: temporada 11 de 24; contra SAC registra un 3 (muestra de uno). Stake simulado: Kelly = (0,56×1,8−1)/0,8 = 0,01; (0,01/4)/0,02 = 0,125, redondeado a 0,15 u (tope 0,25). Es frágil: con p bajo 55,6 % queda en cero. Revisar antes del inicio cuota (bajo 1.79 no hay margen en el extremo bajo), línea 2.5, reporte de lesiones y minutos esperados."
+   }
+  }
+ }
+}

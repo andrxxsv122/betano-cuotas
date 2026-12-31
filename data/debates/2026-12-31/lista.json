@@ -1,0 +1,46 @@
+[
+ {
+  "n": 1,
+  "clave": "Phoenix Suns - New York Knicks|Dejounte Murray|triples|1.5|menos",
+  "jugador": "Dejounte Murray",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.52,
+  "puntos": 2.1,
+  "partido": "Phoenix Suns - New York Knicks"
+ },
+ {
+  "n": 2,
+  "clave": "Oklahoma City Thunder - Miami Heat|Kenrich Williams|triples|1.5|menos",
+  "jugador": "Kenrich Williams",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 1.83,
+  "puntos": 1.9,
+  "partido": "Oklahoma City Thunder - Miami Heat"
+ },
+ {
+  "n": 3,
+  "clave": "Minnesota Timberwolves - Denver Nuggets|Rudy Gobert|pts|12.5|menos",
+  "jugador": "Rudy Gobert",
+  "stat": "pts",
+  "linea": 12.5,
+  "lado": "menos",
+  "cuota": 1.93,
+  "puntos": 1.8,
+  "partido": "Minnesota Timberwolves - Denver Nuggets"
+ },
+ {
+  "n": 4,
+  "clave": "Sacramento Kings - Brooklyn Nets|Trey Murphy III|ast|2.5|menos",
+  "jugador": "Trey Murphy III",
+  "stat": "ast",
+  "linea": 2.5,
+  "lado": "menos",
+  "cuota": 1.8,
+  "puntos": 1.8,
+  "partido": "Sacramento Kings - Brooklyn Nets"
+ }
+]
