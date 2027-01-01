@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T21:42-03:00",
+ "generado": "2026-12-31T22:42-03:00",
  "registradas": 46454,
  "pendientes": 2667,
  "anuladas": 881,
@@ -212,9 +212,9 @@
  },
  "clv": {
   "todas": {
-   "n": 1239,
-   "clv_medio": -4.15,
-   "pct_positivo": 11.2
+   "n": 1254,
+   "clv_medio": -4.13,
+   "pct_positivo": 11.6
   },
   "valor": {
    "n": 0
@@ -232,9 +232,9 @@
  },
  "clv_v2": {
   "todas": {
-   "n": 1048,
-   "clv_medio": -4.23,
-   "pct_positivo": 10.9
+   "n": 1063,
+   "clv_medio": -4.21,
+   "pct_positivo": 11.3
   },
   "valor": {
    "n": 0
@@ -960,7 +960,7 @@
   "pendiente": 2345
  },
  "reporte": {
-  "generado": "2026-12-31T21:42-03:00",
+  "generado": "2026-12-31T22:42-03:00",
   "aviso": "Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones.",
   "monto_simulado_clp": 10000,
   "version_reglas": "v2-2026-12-11",
