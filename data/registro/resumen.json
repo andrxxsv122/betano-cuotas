@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T06:34-03:00",
+ "generado": "2027-01-01T13:38-03:00",
  "registradas": 46454,
  "pendientes": 362,
  "anuladas": 966,
@@ -978,7 +978,7 @@
   "no_jugo": 574
  },
  "reporte": {
-  "generado": "2027-01-01T06:34-03:00",
+  "generado": "2027-01-01T13:38-03:00",
   "aviso": "Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones.",
   "monto_simulado_clp": 10000,
   "version_reglas": "v2-2026-12-11",
