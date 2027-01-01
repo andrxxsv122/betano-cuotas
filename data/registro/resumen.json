@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T19:43-03:00",
+ "generado": "2026-12-31T21:42-03:00",
  "registradas": 46454,
  "pendientes": 2667,
  "anuladas": 881,
@@ -212,9 +212,9 @@
  },
  "clv": {
   "todas": {
-   "n": 1123,
-   "clv_medio": -4.16,
-   "pct_positivo": 11.0
+   "n": 1239,
+   "clv_medio": -4.15,
+   "pct_positivo": 11.2
   },
   "valor": {
    "n": 0
@@ -225,16 +225,16 @@
    "pct_positivo": 100.0
   },
   "limpia": {
-   "n": 32,
-   "clv_medio": 0.39,
-   "pct_positivo": 68.8
+   "n": 37,
+   "clv_medio": 0.4,
+   "pct_positivo": 67.6
   }
  },
  "clv_v2": {
   "todas": {
-   "n": 932,
-   "clv_medio": -4.26,
-   "pct_positivo": 10.6
+   "n": 1048,
+   "clv_medio": -4.23,
+   "pct_positivo": 10.9
   },
   "valor": {
    "n": 0
@@ -245,9 +245,9 @@
    "pct_positivo": 100.0
   },
   "limpia": {
-   "n": 30,
-   "clv_medio": 0.32,
-   "pct_positivo": 66.7
+   "n": 35,
+   "clv_medio": 0.35,
+   "pct_positivo": 65.7
   }
  },
  "clv_v1": {
@@ -960,7 +960,7 @@
   "pendiente": 2345
  },
  "reporte": {
-  "generado": "2026-12-31T19:43-03:00",
+  "generado": "2026-12-31T21:42-03:00",
   "aviso": "Resultados SIMULADOS a importe fijo por fila. No son apuestas reales ni recomendaciones.",
   "monto_simulado_clp": 10000,
   "version_reglas": "v2-2026-12-11",
