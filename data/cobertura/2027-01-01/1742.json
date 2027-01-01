@@ -1,0 +1,93 @@
+{
+ "generado": "2027-01-01T17:42:20-03:00",
+ "partidos": [
+  {
+   "partido": "Washington Wizards - San Antonio Spurs",
+   "inicio": "2027-01-01T22:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 166,
+   "mercados_jugador": 65,
+   "mercados_soportados": 18,
+   "props_motor": 615,
+   "registradas": 254,
+   "casas_referencia": 0
+  },
+  {
+   "partido": "Toronto Raptors - Los Angeles Clippers",
+   "inicio": "2027-01-02T00:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 149,
+   "mercados_jugador": 48,
+   "mercados_soportados": 18,
+   "props_motor": 438,
+   "registradas": 206,
+   "casas_referencia": 0
+  },
+  {
+   "partido": "Detroit Pistons - Orlando Magic",
+   "inicio": "2027-01-02T00:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 178,
+   "mercados_jugador": 77,
+   "mercados_soportados": 18,
+   "props_motor": 875,
+   "registradas": 579,
+   "casas_referencia": 8
+  },
+  {
+   "partido": "Milwaukee Bucks - Philadelphia 76ers",
+   "inicio": "2027-01-02T01:00:00.000Z",
+   "en_vivo": false,
+   "mercados": 181,
+   "mercados_jugador": 80,
+   "mercados_soportados": 18,
+   "props_motor": 633,
+   "registradas": 248,
+   "casas_referencia": 0
+  },
+  {
+   "partido": "Houston Rockets - Dallas Mavericks",
+   "inicio": "2027-01-02T01:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 151,
+   "mercados_jugador": 50,
+   "mercados_soportados": 18,
+   "props_motor": 708,
+   "registradas": 273,
+   "casas_referencia": 0
+  },
+  {
+   "partido": "Utah Jazz - Boston Celtics",
+   "inicio": "2027-01-02T02:30:00.000Z",
+   "en_vivo": false,
+   "mercados": 127,
+   "mercados_jugador": 26,
+   "mercados_soportados": 18,
+   "props_motor": 483,
+   "registradas": 323,
+   "casas_referencia": 8
+  }
+ ],
+ "alertas": [
+  {
+   "partido": "Washington Wizards - San Antonio Spurs",
+   "tipo": "sin_referencia",
+   "detalle": "The Odds API sin casas para este partido"
+  },
+  {
+   "partido": "Toronto Raptors - Los Angeles Clippers",
+   "tipo": "sin_referencia",
+   "detalle": "The Odds API sin casas para este partido"
+  },
+  {
+   "partido": "Milwaukee Bucks - Philadelphia 76ers",
+   "tipo": "sin_referencia",
+   "detalle": "The Odds API sin casas para este partido"
+  },
+  {
+   "partido": "Houston Rockets - Dallas Mavericks",
+   "tipo": "sin_referencia",
+   "detalle": "The Odds API sin casas para este partido"
+  }
+ ]
+}
