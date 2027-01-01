@@ -1,0 +1,131 @@
+{
+ "generado": "2027-01-01 17:45 (Chile)",
+ "props": {
+  "Detroit Pistons - Orlando Magic|Jalen Suggs|triples|1.5|menos": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 45
+    },
+    "rac": {
+     "v": "A FAVOR",
+     "pr": 55
+    },
+    "reg": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 46
+    },
+    "riv": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "var": {
+     "v": "PASAR",
+     "pr": 47
+    },
+    "cal": {
+     "v": "A FAVOR",
+     "pr": 46
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 43
+    },
+    "mod": {
+     "v": "A FAVOR",
+     "pr": 49
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 47
+    }
+   },
+   "bots": {
+    "pre": "Betano paga 2.25, implícita 44,4 % contra 45,1 % justa, con siete casas con ambos lados. Son 0,7 puntos: poco, pero paga más de lo justo. Entro chico, sabiendo que con el extremo bajo queda en -2,4.",
+    "rac": "Cumplió el Menos en 4 de los últimos 5 y viene con 1, 0, 1, 1. Me subo. Ojo: en 10 va 5 de 10 y en 15, 8 de 15, así que la racha es corta.",
+    "reg": "El 4 de 5 reciente está muy por encima de su temporada (14 de 25, 56 %). Espero corrección. Además promedia 1,7 en diez, sobre la línea. La temporada aún favorece algo el Menos, pero no compro la racha.",
+    "min": "Juega 31,4 minutos, no figura en el reporte y no hay bajas nuevas de titulares. Con esos minutos tiene oportunidad de sobra para meter dos. Jugó hace un día, pero no sé cuánto le afecta. No veo ventaja de rol para el Menos.",
+    "riv": "Contra Detroit hay solo dos datos, 0 y 3: uno a cada lado. Los rivales recientes tampoco muestran un patrón claro. El cruce no me dice nada suficiente para jugar.",
+    "var": "Va de 0 a 3, con piso 0 y promedio 1,7, apenas sobre la línea 1,5. En 6 de los últimos 10 hizo 1 o 2, pegado al corte. Un solo triple decide. Demasiado parejo para una ventaja tan chica.",
+    "cal": "Base suficiente: 25 partidos, siete casas y las siete con ambos lados, línea más/menos y sin alarmas. Los datos permiten decidir. La ventaja es mínima (0,7), así que solo apoyo como apuesta muy chica.",
+    "dia": "Pierde con solo dos triples, y lo hizo o superó en 5 de los últimos 10. Promedia 1,7 y juega 31,4 minutos. Con la casa más pesimista la ventaja es -2,4. El historial Betano de este mercado tiene ROI -2,9 % en 1417 casos.",
+    "mod": "Mi modelo da 49,4 % contra 44,4 % implícita: 5 puntos a favor. Voy con el Menos. Es un modelo en prueba, sin validar, y no mira los precios de otras casas.",
+    "agr": "Valor esperado positivo: 45,1 % a cuota 2.25 deja cerca de +1,5 %. El modelo propio acompaña con 49,4 %. Acepto el riesgo, aunque el margen es flaco y el extremo bajo queda en contra."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 46,
+    "stake_u": 0,
+    "texto": "Probabilidad 43-49 %. Ventaja: +0,7 puntos con el promedio, -2,4 con el extremo bajo. A favor: siete casas con ambos lados y sin alarmas; modelo propio 49,4 % (sin validar). En contra: promedio10 1,7 sobre la línea, con 31,4 minutos; con la casa más pesimista no hay ventaja. El 4 de 5 reciente pesa poco frente al 5 de 10. Stake: p=0,43; Kelly=(0,43×2,25−1)/1,25=−0,026; negativo, 0 u. La clase del motor sigue siendo Limpia (congelada); mi stake no da para jugarla. Revisar: cuota antes del inicio, minutos previstos tras jugar ayer y reporte de lesiones."
+   }
+  },
+  "Detroit Pistons - Orlando Magic|Nikola Vucevic|pts|9.5|mas": {
+   "votos": {
+    "pre": {
+     "v": "A FAVOR",
+     "pr": 49
+    },
+    "rac": {
+     "v": "PASAR",
+     "pr": 50
+    },
+    "reg": {
+     "v": "EN CONTRA",
+     "pr": 40
+    },
+    "min": {
+     "v": "PASAR",
+     "pr": 48
+    },
+    "riv": {
+     "v": "EN CONTRA",
+     "pr": 43
+    },
+    "var": {
+     "v": "EN CONTRA",
+     "pr": 45
+    },
+    "cal": {
+     "v": "PASAR",
+     "pr": 49
+    },
+    "dia": {
+     "v": "EN CONTRA",
+     "pr": 41
+    },
+    "mod": {
+     "v": "PASAR",
+     "pr": null
+    },
+    "agr": {
+     "v": "A FAVOR",
+     "pr": 49
+    }
+   },
+   "bots": {
+    "pre": "La referencia justa es 49,0% y Betano implica 48,8%: paga apenas más (+0,2 puntos). Entro por precio, pero el margen es mínimo y con el extremo bajo queda en -2,1.",
+    "rac": "Cumplió 3 de los últimos 5 y 5 de los últimos 10: es mitad y mitad. En 15 va 5. No veo una racha firme que seguir.",
+    "reg": "En la temporada superó 9,5 solo 7 de 30 veces y en los últimos 5 lleva 3. Espero corrección hacia abajo. Además, promedia 9,3 en los últimos 10, bajo la línea.",
+    "min": "Promedia 26,4 minutos en los últimos 5, no figura en el reporte y no hay bajas nuevas de titulares. Jugó hace un día. Nada cambia su oportunidad a favor.",
+    "riv": "Contra Detroit hay un solo registro: 3 puntos. Es muy poca muestra, pero no ayuda. Sus buenas noches recientes (16 CHA, 18 SAC) fueron ante otros rivales.",
+    "var": "Va de 2 a 18 puntos en los últimos 10, con piso muy lejos de la línea. El promedio, 9,3, está bajo 9,5. Dispersión alta para una ventaja casi nula.",
+    "cal": "Base suficiente: 30 partidos, 8 casas, 7 con ambos lados y sin alarmas. La línea es de escalera. Los datos sirven, pero la ventaja de 0,2 no permite distinguirla de un precio justo.",
+    "dia": "Solo 7 de 30 en la temporada, 3 puntos contra Detroit, juega con un día de distancia y el extremo bajo da -2,1. El historial de Betano en este mercado muestra ROI de -15,3% en 13.007 casos.",
+    "mod": "Mi modelo no tiene número para este jugador, así que no puedo compararlo con el 48,8% implícito. Paso.",
+    "agr": "El valor esperado con la referencia es positivo, aunque apenas: 0,49 × 2,05 - 1 = +0,5%. Lo tomo, sabiendo que la temporada (7 de 30) va en contra."
+   },
+   "juez": {
+    "voto": "PASAR",
+    "veredicto": "Precio justo",
+    "pr": 47,
+    "stake_u": 0,
+    "texto": "Estimo 45%-49%. Ventaja de mercado: +0,2 puntos con el promedio y -2,1 con el extremo bajo. El motor la clasificó Limpia (se conserva), pero no veo margen para apostarla.\nA favor: 7 casas con ambos lados y sin alarmas; 26,4 minutos recientes y 5 de 10 sobre la línea.\nEn contra: 7 de 30 en la temporada; 3 puntos en el único registro ante Detroit.\nStake: p=0,45; Kelly=(0,45×2,05−1)/1,05=−0,074; (Kelly/4)/0,02 es negativo: 0 u.\nRevisar: minutos y reporte de lesiones tras jugar hace un día, titularidad y cuota antes del inicio."
+   }
+  }
+ }
+}

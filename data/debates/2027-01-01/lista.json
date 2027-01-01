@@ -1,0 +1,24 @@
+[
+ {
+  "n": 1,
+  "clave": "Detroit Pistons - Orlando Magic|Jalen Suggs|triples|1.5|menos",
+  "jugador": "Jalen Suggs",
+  "stat": "triples",
+  "linea": 1.5,
+  "lado": "menos",
+  "cuota": 2.25,
+  "puntos": 0.7,
+  "partido": "Detroit Pistons - Orlando Magic"
+ },
+ {
+  "n": 2,
+  "clave": "Detroit Pistons - Orlando Magic|Nikola Vucevic|pts|9.5|mas",
+  "jugador": "Nikola Vucevic",
+  "stat": "pts",
+  "linea": 9.5,
+  "lado": "mas",
+  "cuota": 2.05,
+  "puntos": 0.2,
+  "partido": "Detroit Pistons - Orlando Magic"
+ }
+]
